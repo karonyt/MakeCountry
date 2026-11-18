@@ -1,6 +1,7 @@
 import { MineralSmeltingRecipes } from './mineral-recipes.js';
+import { withPreciousForgeAdditives } from '../minerals/precious-sinks.js';
 
-export const FurnaceRecipes = {
+const BaseFurnaceRecipes = {
     ...MineralSmeltingRecipes,
     "glass": {
         name: "minecraft:glass",
@@ -943,3 +944,5 @@ export const FurnaceRecipes = {
     },
 
 };
+
+export const FurnaceRecipes = withPreciousForgeAdditives(BaseFurnaceRecipes);

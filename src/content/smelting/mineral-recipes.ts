@@ -1012,5 +1012,121 @@ export const MineralSmeltingRecipes = {
     "maxAdditives": 2,
     "baseMoney": 60,
     "baseXp": 36
+  },
+  "copper_wire": {
+    "name": "mc:copper_wire",
+    "result": {
+      "id": "mc:copper_wire",
+      "count": 4
+    },
+    "requiredLevel": 6,
+    "baseActions": 24,
+    "needTemperature": [
+      1090,
+      1390
+    ],
+    "ingredients": {
+      "minecraft:copper_ingot": 6
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 12,
+    "baseXp": 36
+  },
+  "gold_leaf": {
+    "name": "mc:gold_leaf",
+    "result": {
+      "id": "mc:gold_leaf",
+      "count": 4
+    },
+    "requiredLevel": 8,
+    "baseActions": 26,
+    "needTemperature": [
+      1120,
+      1420
+    ],
+    "ingredients": {
+      "minecraft:gold_ingot": 12
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 16,
+    "baseXp": 48
+  },
+  "gold_brazing_alloy": {
+    "name": "mc:gold_brazing_alloy",
+    "result": {
+      "id": "mc:gold_brazing_alloy",
+      "count": 2
+    },
+    "requiredLevel": 12,
+    "baseActions": 30,
+    "needTemperature": [
+      1180,
+      1480
+    ],
+    "ingredients": {
+      "minecraft:gold_ingot": 8,
+      "minecraft:copper_ingot": 8,
+      "mc:calcined_flint": 2
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 24,
+    "baseXp": 72
+  },
+  "gold_contact": {
+    "name": "mc:gold_contact",
+    "result": {
+      "id": "mc:gold_contact",
+      "count": 2
+    },
+    "requiredLevel": 14,
+    "baseActions": 32,
+    "needTemperature": [
+      1210,
+      1510
+    ],
+    "ingredients": {
+      "mc:gold_leaf": 2,
+      "mc:copper_wire": 2,
+      "minecraft:gold_ingot": 4
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 28,
+    "baseXp": 84
+  },
+  "netherite_temper": {
+    "name": "mc:netherite_temper",
+    "result": {
+      "id": "mc:netherite_temper",
+      "count": 3
+    },
+    "requiredLevel": 30,
+    "baseActions": 38,
+    "needTemperature": [
+      1450,
+      1750
+    ],
+    "ingredients": {
+      "minecraft:netherite_ingot": 1,
+      "minecraft:gold_ingot": 4,
+      "mc:diamond_grit": 1
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 60,
+    "baseXp": 180
   }
 };

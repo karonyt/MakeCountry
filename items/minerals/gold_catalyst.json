@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:gold_catalyst",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "gold_catalyst",
+      "minecraft:display_name": {
+        "value": "item.mc:gold_catalyst"
+      }
+    }
+  }
+}

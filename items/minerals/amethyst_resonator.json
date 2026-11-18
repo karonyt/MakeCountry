@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:amethyst_resonator",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "amethyst_resonator",
+      "minecraft:display_name": {
+        "value": "item.mc:amethyst_resonator"
+      }
+    }
+  }
+}

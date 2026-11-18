@@ -1,5 +1,6 @@
 import { MineralChemistryRecipes } from './mineral-recipes.js';
 import { PackagingChemistryRecipes } from './packaging-recipes.js';
+import { withPreciousLabCatalysts } from '../minerals/precious-sinks.js';
 
 const NeonLightRecipes = Object.fromEntries([
     ["red", "minecraft:red_dye"],
@@ -22,7 +23,8 @@ const NeonLightRecipes = Object.fromEntries([
             "mc:polyethylene_pellet": 4,
             "minecraft:glowstone_dust": 4,
             "minecraft:glass": 1,
-            [dye]: 1
+            [dye]: 1,
+            "mc:copper_wire": 1
         },
         catalysts: {
             "minecraft:redstone": 1
@@ -34,7 +36,7 @@ const NeonLightRecipes = Object.fromEntries([
     }
 ]));
 
-export const ChemistryRecipes = {
+const BaseChemistryRecipes = {
     ...PackagingChemistryRecipes,
     ...MineralChemistryRecipes,
     ...NeonLightRecipes,
@@ -687,3 +689,5 @@ export const ChemistryRecipes = {
         baseXp: 114
     }
 };
+
+export const ChemistryRecipes = withPreciousLabCatalysts(BaseChemistryRecipes);

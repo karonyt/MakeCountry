@@ -1622,7 +1622,18 @@
               "mc:silica_powder",
               "mc:glow_pigment",
               "mc:garnet_abrasive",
-              "mc:abrasive_steel"
+              "mc:abrasive_steel",
+              "mc:copper_wire",
+              "mc:gold_leaf",
+              "mc:gold_contact",
+              "mc:gold_brazing_alloy",
+              "mc:gold_catalyst",
+              "mc:redstone_paste",
+              "mc:circuit_board",
+              "mc:diamond_grit",
+              "mc:calcined_flint",
+              "mc:amethyst_resonator",
+              "mc:netherite_temper"
             ]
           }
         ]
