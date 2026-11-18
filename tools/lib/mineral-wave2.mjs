@@ -109,10 +109,10 @@ export const extraForge = [
  ['fluorite_stainless','stainless_steel',22,[['chromium_ingot',1],['nickel_ingot',1],['iron_alloy',3],['fluorspar_flux',1]],5],
  ['porcelain_beaker','beaker',12,[['porcelain_mix',2]],4],
  ['copper_wire','copper_wire',6,[['minecraft:copper_ingot',6]],4],
- ['gold_leaf','gold_leaf',8,[['minecraft:gold_ingot',12]],4],
- ['gold_brazing_alloy','gold_brazing_alloy',12,[['minecraft:gold_ingot',8],['minecraft:copper_ingot',8],['calcined_flint',2]],2],
- ['gold_contact','gold_contact',14,[['gold_leaf',2],['copper_wire',2],['minecraft:gold_ingot',4]],2],
- ['netherite_temper','netherite_temper',30,[['minecraft:netherite_ingot',1],['minecraft:gold_ingot',4],['diamond_grit',1]],3],
+ ['gold_leaf','gold_leaf',8,[['minecraft:gold_block',48]],4],
+ ['gold_brazing_alloy','gold_brazing_alloy',12,[['minecraft:gold_block',32],['minecraft:copper_ingot',8],['calcined_flint',2]],2],
+ ['gold_contact','gold_contact',14,[['gold_leaf',2],['copper_wire',2],['minecraft:gold_block',16]],2],
+ ['netherite_temper','netherite_temper',30,[['minecraft:netherite_ingot',1],['minecraft:gold_block',16],['diamond_grit',1]],3],
 ];
 export const extraChemistry = [
  ['pyrite_sulfur','sulfur',8,[['pyrite',2],['oxygen_gas',1]],3,'decomposition'],
@@ -130,7 +130,7 @@ export const extraChemistry = [
  ['lithium_polymer','polyethylene_pellet',30,[['ethylene',4],['lithium_catalyst',1]],14,'polymerization'],
  ['gypsum_fertilizer','phosphate_fertilizer',14,[['apatite',2],['fine_plaster',2],['sulfuric_acid',1]],6,'neutralization'],
  ['redstone_paste','redstone_paste',10,[['minecraft:redstone',16],['gold_leaf',1],['water_beaker',1]],4,'precipitation'],
- ['gold_catalyst','gold_catalyst',14,[['minecraft:gold_ingot',10],['minecraft:redstone',6],['minecraft:quartz',1]],2,'reduction'],
+ ['gold_catalyst','gold_catalyst',14,[['minecraft:gold_block',40],['minecraft:redstone',6],['minecraft:quartz',1]],2,'reduction'],
  ['diamond_grit','diamond_grit',18,[['minecraft:diamond',2]],3,'decomposition'],
  ['calcined_flint','calcined_flint',4,[['minecraft:flint',8]],4,'decomposition'],
  ['amethyst_resonator','amethyst_resonator',16,[['minecraft:amethyst_shard',12],['minecraft:redstone',4],['water_beaker',1]],2,'precipitation'],
@@ -147,13 +147,13 @@ export const utilityItems = {
   conduit_lamp:['潮の導灯','Tide Lamp',[60,170,230],'device'],
 };
 extraForge.push(
- ['gold_magnet','gold_magnet',16,[['minecraft:gold_ingot',8],['copper_wire',4],['redstone_paste',2]],4],
- ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_ingot',4],['copper_wire',2]],2],
- ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_ingot',6],['calcined_flint',4]],2],
- ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_ingot',8],['diamond_grit',2]],2],
+ ['gold_magnet','gold_magnet',16,[['minecraft:gold_block',32],['copper_wire',4],['redstone_paste',2]],4],
+ ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_block',16],['copper_wire',2]],2],
+ ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_block',24],['calcined_flint',4]],2],
+ ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_block',32],['diamond_grit',2]],2],
  ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2]],2],
- ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_ingot',6],['minecraft:glass',2],['minecraft:redstone',6]],2],
- ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_ingot',4],['copper_wire',4],['redstone_paste',1]],2],
+ ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_block',24],['minecraft:glass',2],['minecraft:redstone',6]],2],
+ ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_block',16],['copper_wire',4],['redstone_paste',1]],2],
 );
 // These sinks reward profession XP rather than money so melting surplus metal does not print currency.
 export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper',...Object.keys(utilityItems)];

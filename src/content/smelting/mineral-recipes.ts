@@ -1048,7 +1048,7 @@ export const MineralSmeltingRecipes = {
       1420
     ],
     "ingredients": {
-      "minecraft:gold_ingot": 12
+      "minecraft:gold_block": 48
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1070,7 +1070,7 @@ export const MineralSmeltingRecipes = {
       1480
     ],
     "ingredients": {
-      "minecraft:gold_ingot": 8,
+      "minecraft:gold_block": 32,
       "minecraft:copper_ingot": 8,
       "mc:calcined_flint": 2
     },
@@ -1096,7 +1096,7 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "mc:gold_leaf": 2,
       "mc:copper_wire": 2,
-      "minecraft:gold_ingot": 4
+      "minecraft:gold_block": 16
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1119,7 +1119,7 @@ export const MineralSmeltingRecipes = {
     ],
     "ingredients": {
       "minecraft:netherite_ingot": 1,
-      "minecraft:gold_ingot": 4,
+      "minecraft:gold_block": 16,
       "mc:diamond_grit": 1
     },
     "additives": {
@@ -1142,7 +1142,7 @@ export const MineralSmeltingRecipes = {
       1540
     ],
     "ingredients": {
-      "minecraft:gold_ingot": 8,
+      "minecraft:gold_block": 32,
       "mc:copper_wire": 4,
       "mc:redstone_paste": 2
     },
@@ -1167,7 +1167,7 @@ export const MineralSmeltingRecipes = {
     ],
     "ingredients": {
       "minecraft:redstone": 24,
-      "minecraft:gold_ingot": 4,
+      "minecraft:gold_block": 16,
       "mc:copper_wire": 2
     },
     "additives": {
@@ -1191,7 +1191,7 @@ export const MineralSmeltingRecipes = {
     ],
     "ingredients": {
       "mc:diamond_grit": 3,
-      "minecraft:gold_ingot": 6,
+      "minecraft:gold_block": 24,
       "mc:calcined_flint": 4
     },
     "additives": {
@@ -1216,7 +1216,7 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "minecraft:netherite_ingot": 1,
       "mc:netherite_temper": 1,
-      "minecraft:gold_ingot": 8,
+      "minecraft:gold_block": 32,
       "mc:diamond_grit": 2
     },
     "additives": {
@@ -1263,7 +1263,7 @@ export const MineralSmeltingRecipes = {
       1480
     ],
     "ingredients": {
-      "minecraft:gold_ingot": 6,
+      "minecraft:gold_block": 24,
       "minecraft:glass": 2,
       "minecraft:redstone": 6
     },
@@ -1288,7 +1288,7 @@ export const MineralSmeltingRecipes = {
     ],
     "ingredients": {
       "mc:diamond_grit": 1,
-      "minecraft:gold_ingot": 4,
+      "minecraft:gold_block": 16,
       "mc:copper_wire": 4,
       "mc:redstone_paste": 1
     },

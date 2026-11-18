@@ -619,7 +619,7 @@ export const MineralChemistryRecipes = {
     "requiredLevel": 14,
     "baseActions": 26,
     "ingredients": {
-      "minecraft:gold_ingot": 10,
+      "minecraft:gold_block": 40,
       "minecraft:redstone": 6,
       "minecraft:quartz": 1
     },
