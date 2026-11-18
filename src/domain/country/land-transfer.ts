@@ -180,8 +180,9 @@ export function acceptLandTransfer(player: any, id: string): LandTransferRequest
     if (target.territories.length + ids.length > (config.chunkLimit ?? 3200)) fail("limit");
     const cells: [number, number][] = ids.map(id => { const m = CHUNK.exec(id)!; return [Number(m[1]), Number(m[2])]; });
     // Apply existing land rules to the recipient; consent must not bypass them.
+    // The sending country consented, so its own land (the transferred chunks and what it keeps) is not "too close".
     let ruleDenied = false;
-    if (deniesNewTerritory({ sendMessage: (message: string) => { ruleDenied = true; player.sendMessage(message); } }, cells, "overworld", target) || ruleDenied) fail("rules");
+    if (deniesNewTerritory({ sendMessage: (message: string) => { ruleDenied = true; player.sendMessage(message); } }, cells, "overworld", target, Number(source.id)) || ruleDenied) fail("rules");
     const fee = ids.length * LAND_TRANSFER_FEE;
     if (source.money < fee || target.money < fee) fail("funds", String(fee));
     for (const country of [source, target]) {
