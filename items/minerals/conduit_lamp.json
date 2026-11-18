@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:conduit_lamp",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "conduit_lamp",
+      "minecraft:display_name": {
+        "value": "item.mc:conduit_lamp"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:use_modifiers": {
+        "use_duration": 0.1,
+        "movement_modifier": 1
+      },
+      "minecraft:interact_button": true
+    }
+  }
+}

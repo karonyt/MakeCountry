@@ -1,5 +1,5 @@
-import { extraOres, extraMaterials, extraTerrain, extraBiomes, extraTools, extraForge, extraChemistry, cookware, preciousSinkRecipeIds } from './mineral-wave2.mjs';
-export { cookware };
+import { extraOres, extraMaterials, extraTerrain, extraBiomes, extraTools, extraForge, extraChemistry, cookware, preciousSinkRecipeIds, utilityItems } from './mineral-wave2.mjs';
+export { cookware, utilityItems };
 // Gameplay values are intentionally simplified; these are game recipes, not
 // real chemical procedures. Keep raw materials, recipes and worldgen together.
 export const ores = [

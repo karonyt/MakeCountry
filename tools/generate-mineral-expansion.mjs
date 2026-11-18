@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
-import { ores, materials, terrain, biomes, tools, smelting, chemical, cooking, cookware } from './lib/mineral-content.mjs';
+import { ores, materials, terrain, biomes, tools, smelting, chemical, cooking, cookware, utilityItems } from './lib/mineral-content.mjs';
 
 const bp = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // リソースパックの場所 (既定: このパックと同じ親フォルダの MakeCountryResourcePack)
@@ -80,6 +80,43 @@ function icon(id, color, kind = 'powder') {
       if (head) return shade(color, n + 12);
       return [0,0,0,0];
     }
+    if (kind === 'magnet') {
+      const arm = (x >= 3 && x <= 5 || x >= 10 && x <= 12) && y >= 3 && y <= 10;
+      const bend = y >= 10 && y <= 12 && x >= 3 && x <= 12 && (x - 7.5) ** 2 + (y - 8) ** 2 <= 22;
+      if (arm && y <= 4) return shade([210,215,222], n / 2 + 10);
+      if (arm || bend) return shade(color, n / 2 + (x <= 5 ? 18 : -10));
+      return [0,0,0,0];
+    }
+    if (kind === 'charm') {
+      if (x === 7 && y >= 1 && y <= 4) return [190,170,120,255];
+      const d = (x - 7.5) ** 2 + (y - 9) ** 2;
+      if (d <= 9) return shade(color, n / 2 + 30 - d * 3);
+      if (d <= 20) return shade([224,186,64], n / 2 + (x + y < 16 ? 15 : -15));
+      return [0,0,0,0];
+    }
+    if (kind === 'kit') {
+      if (x >= 7 && x <= 8 && y >= 7 && y <= 11 || y >= 8 && y <= 9 && x >= 5 && x <= 10) return [236,196,70,255];
+      if (x >= 2 && x <= 13 && y >= 5 && y <= 13) return shade(color, x === 2 || y === 5 ? 25 : x === 13 || y === 13 ? -25 : n / 2);
+      if (y >= 3 && y <= 4 && x >= 6 && x <= 9 && (y === 3 || x === 6 || x === 9)) return shade([224,186,64], 0);
+      return [0,0,0,0];
+    }
+    if (kind === 'device') {
+      if ((x - 7.5) ** 2 + (y - 8) ** 2 <= 5) return shade(color, 30);
+      if (x >= 3 && x <= 12 && y >= 4 && y <= 12) return shade([150,120,60], x === 3 || y === 4 ? 25 : x === 12 || y === 12 ? -25 : n / 3);
+      if (y === 2 || y === 3) return x === 5 || x === 10 ? [200,200,200,255] : [0,0,0,0];
+      return [0,0,0,0];
+    }
+    if (kind === 'spring') {
+      if (x >= 4 && x <= 11 && y >= 2 && y <= 13 && (y % 3 === 0 ? true : y % 3 === 1 ? x === 4 || x === 11 : false)) return shade(color, n / 2 + (y % 3 === 0 ? 20 : -10));
+      return [0,0,0,0];
+    }
+    if (kind === 'goggles') {
+      if (y === 7 && (x <= 1 || x >= 14)) return [70,50,40,255];
+      const left = (x - 4.5) ** 2 + (y - 8) ** 2, right = (x - 10.5) ** 2 + (y - 8) ** 2;
+      if (left <= 4 || right <= 4) return [80,200,120,220];
+      if (left <= 9 || right <= 9 || y === 8 && x >= 7 && x <= 8) return shade(color, n / 2 + (y < 8 ? 18 : -12));
+      return [0,0,0,0];
+    }
     if (kind === 'ingot') {
       if (y >= 5 && y <= 11 && x >= 3 - Number(y > 7) && x <= 12 + Number(y > 7)) return shade(color, y === 5 ? 35 : y >= 10 ? -30 : n / 2);
     } else if (kind === 'can') {
@@ -141,6 +178,9 @@ for (const [id, [ja, en, color]] of Object.entries(materials)) {
   const kind = id.includes('ingot') || id.includes('steel') || id.includes('alloy') ? 'ingot' : id.includes('can') ? 'can' : id.includes('rig') ? 'rig' : 'powder';
   const food = id === 'canned_fish' ? { 'minecraft:food': { nutrition: 8, saturation_modifier: 0.8, can_always_eat: false }, 'minecraft:use_animation': 'eat', 'minecraft:use_modifiers': { use_duration: 1.6, movement_modifier: 0.35 } } : {};
   item(id, ja, en, color, kind, food);
+}
+for (const [id, [ja, en, color, kind]] of Object.entries(utilityItems)) {
+  item(id, ja, en, color, kind, { 'minecraft:max_stack_size': 16, 'minecraft:use_modifiers': { use_duration: 0.1, movement_modifier: 1 }, 'minecraft:interact_button': true });
 }
 for (const [id, [ja, en, color, pattern, options]] of Object.entries(terrain)) block(id, ja, en, color, pattern, false, options);
 for (const [id, tool] of Object.entries(tools)) {

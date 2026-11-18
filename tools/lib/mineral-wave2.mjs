@@ -136,5 +136,24 @@ export const extraChemistry = [
  ['amethyst_resonator','amethyst_resonator',16,[['minecraft:amethyst_shard',12],['minecraft:redstone',4],['water_beaker',1]],2,'precipitation'],
  ['circuit_board','circuit_board',22,[['copper_wire',4],['gold_contact',2],['redstone_paste',2],['polyethylene_pellet',2]],1,'polymerization'],
 ];
+// Everyday consumables (2026-11-18). Behaviour: src/features/items/everyday-tools.ts.
+export const utilityItems = {
+  gold_magnet:['金の磁石','Gold Magnet',[236,196,70],'magnet'],
+  redstone_accelerator:['俊足の加速器','Swiftness Accelerator',[200,40,40],'device'],
+  diamond_ward_charm:['ダイヤの守り護符','Diamond Ward Charm',[110,220,215],'charm'],
+  netherite_repair_kit:['ネザライトの万能修理キット','Netherite Repair Kit',[85,72,78],'kit'],
+  copper_spring:['銅のばね','Copper Spring',[196,112,64],'spring'],
+  gold_night_goggles:['金縁の暗視ゴーグル','Gold-Rimmed Night Goggles',[232,190,60],'goggles'],
+  conduit_lamp:['潮の導灯','Tide Lamp',[60,170,230],'device'],
+};
+extraForge.push(
+ ['gold_magnet','gold_magnet',16,[['minecraft:gold_ingot',8],['copper_wire',4],['redstone_paste',2]],4],
+ ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_ingot',4],['copper_wire',2]],2],
+ ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_ingot',6],['calcined_flint',4]],2],
+ ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_ingot',8],['diamond_grit',2]],2],
+ ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2]],2],
+ ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_ingot',6],['minecraft:glass',2],['minecraft:redstone',6]],2],
+ ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_ingot',4],['copper_wire',4],['redstone_paste',1]],2],
+);
 // These sinks reward profession XP rather than money so melting surplus metal does not print currency.
-export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper'];
+export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper',...Object.keys(utilityItems)];

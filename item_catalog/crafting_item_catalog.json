@@ -1633,7 +1633,14 @@
               "mc:diamond_grit",
               "mc:calcined_flint",
               "mc:amethyst_resonator",
-              "mc:netherite_temper"
+              "mc:netherite_temper",
+              "mc:gold_magnet",
+              "mc:redstone_accelerator",
+              "mc:diamond_ward_charm",
+              "mc:netherite_repair_kit",
+              "mc:copper_spring",
+              "mc:gold_night_goggles",
+              "mc:conduit_lamp"
             ]
           }
         ]

@@ -1128,5 +1128,175 @@ export const MineralSmeltingRecipes = {
     "maxAdditives": 2,
     "baseMoney": 60,
     "baseXp": 180
+  },
+  "gold_magnet": {
+    "name": "mc:gold_magnet",
+    "result": {
+      "id": "mc:gold_magnet",
+      "count": 4
+    },
+    "requiredLevel": 16,
+    "baseActions": 34,
+    "needTemperature": [
+      1240,
+      1540
+    ],
+    "ingredients": {
+      "minecraft:gold_ingot": 8,
+      "mc:copper_wire": 4,
+      "mc:redstone_paste": 2
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 32,
+    "baseXp": 96
+  },
+  "redstone_accelerator": {
+    "name": "mc:redstone_accelerator",
+    "result": {
+      "id": "mc:redstone_accelerator",
+      "count": 2
+    },
+    "requiredLevel": 14,
+    "baseActions": 32,
+    "needTemperature": [
+      1210,
+      1510
+    ],
+    "ingredients": {
+      "minecraft:redstone": 24,
+      "minecraft:gold_ingot": 4,
+      "mc:copper_wire": 2
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 28,
+    "baseXp": 84
+  },
+  "diamond_ward_charm": {
+    "name": "mc:diamond_ward_charm",
+    "result": {
+      "id": "mc:diamond_ward_charm",
+      "count": 2
+    },
+    "requiredLevel": 20,
+    "baseActions": 38,
+    "needTemperature": [
+      1300,
+      1600
+    ],
+    "ingredients": {
+      "mc:diamond_grit": 3,
+      "minecraft:gold_ingot": 6,
+      "mc:calcined_flint": 4
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 40,
+    "baseXp": 120
+  },
+  "netherite_repair_kit": {
+    "name": "mc:netherite_repair_kit",
+    "result": {
+      "id": "mc:netherite_repair_kit",
+      "count": 2
+    },
+    "requiredLevel": 32,
+    "baseActions": 38,
+    "needTemperature": [
+      1480,
+      1780
+    ],
+    "ingredients": {
+      "minecraft:netherite_ingot": 1,
+      "mc:netherite_temper": 1,
+      "minecraft:gold_ingot": 8,
+      "mc:diamond_grit": 2
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 64,
+    "baseXp": 192
+  },
+  "copper_spring": {
+    "name": "mc:copper_spring",
+    "result": {
+      "id": "mc:copper_spring",
+      "count": 2
+    },
+    "requiredLevel": 10,
+    "baseActions": 28,
+    "needTemperature": [
+      1150,
+      1450
+    ],
+    "ingredients": {
+      "minecraft:copper_ingot": 16,
+      "minecraft:redstone": 8,
+      "mc:calcined_flint": 2
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 20,
+    "baseXp": 60
+  },
+  "gold_night_goggles": {
+    "name": "mc:gold_night_goggles",
+    "result": {
+      "id": "mc:gold_night_goggles",
+      "count": 2
+    },
+    "requiredLevel": 12,
+    "baseActions": 30,
+    "needTemperature": [
+      1180,
+      1480
+    ],
+    "ingredients": {
+      "minecraft:gold_ingot": 6,
+      "minecraft:glass": 2,
+      "minecraft:redstone": 6
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 24,
+    "baseXp": 72
+  },
+  "conduit_lamp": {
+    "name": "mc:conduit_lamp",
+    "result": {
+      "id": "mc:conduit_lamp",
+      "count": 2
+    },
+    "requiredLevel": 24,
+    "baseActions": 38,
+    "needTemperature": [
+      1360,
+      1660
+    ],
+    "ingredients": {
+      "mc:diamond_grit": 1,
+      "minecraft:gold_ingot": 4,
+      "mc:copper_wire": 4,
+      "mc:redstone_paste": 1
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 48,
+    "baseXp": 144
   }
 };
