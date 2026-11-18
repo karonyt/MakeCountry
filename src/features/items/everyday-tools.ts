@@ -5,30 +5,42 @@ import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
 
 // Everyday consumables made from surplus gold, copper, redstone, diamond,
 // flint and netherite (2026-11-18). Each use consumes one item.
-interface EffectSpec { readonly id: string; readonly amplifier: number; readonly ticks: number; }
+// Artisan quality (F=0 … KARON=12) scales every tool (2026-11-18 運営指示).
+interface EffectSpec { readonly id: string; readonly amplifier: number; readonly maxAmplifier: number; readonly ticks: number; }
 const EFFECT_TOOLS: Readonly<Record<string, readonly EffectSpec[]>> = {
-    "mc:redstone_accelerator": [{ id: "speed", amplifier: 1, ticks: 12000 }, { id: "haste", amplifier: 0, ticks: 12000 }],
-    "mc:diamond_ward_charm": [{ id: "fire_resistance", amplifier: 0, ticks: 12000 }, { id: "resistance", amplifier: 0, ticks: 12000 }],
-    "mc:copper_spring": [{ id: "jump_boost", amplifier: 1, ticks: 12000 }],
-    "mc:gold_night_goggles": [{ id: "night_vision", amplifier: 0, ticks: 24000 }],
-    "mc:conduit_lamp": [{ id: "conduit_power", amplifier: 0, ticks: 12000 }],
+    "mc:redstone_accelerator": [{ id: "speed", amplifier: 1, maxAmplifier: 2, ticks: 12000 }, { id: "haste", amplifier: 0, maxAmplifier: 2, ticks: 12000 }],
+    // Resistance stops at II so a top-quality charm cannot make PvP/war damage negligible.
+    "mc:diamond_ward_charm": [{ id: "fire_resistance", amplifier: 0, maxAmplifier: 0, ticks: 12000 }, { id: "resistance", amplifier: 0, maxAmplifier: 1, ticks: 12000 }],
+    "mc:copper_spring": [{ id: "jump_boost", amplifier: 1, maxAmplifier: 2, ticks: 12000 }],
+    "mc:gold_night_goggles": [{ id: "night_vision", amplifier: 0, maxAmplifier: 0, ticks: 24000 }],
+    "mc:conduit_lamp": [{ id: "conduit_power", amplifier: 0, maxAmplifier: 0, ticks: 12000 }],
 };
 const MAGNET = "mc:gold_magnet", REPAIR = "mc:netherite_repair_kit";
 export const EVERYDAY_TOOL_IDS: ReadonlySet<string> = new Set([...Object.keys(EFFECT_TOOLS), MAGNET, REPAIR]);
-const MAGNET_RADIUS = 12, MAGNET_LIMIT = 64;
 const ARMOR_SLOTS = [EquipmentSlot.Head, EquipmentSlot.Chest, EquipmentSlot.Legs, EquipmentSlot.Feet, EquipmentSlot.Offhand] as const;
 const lastUse = new Map<string, number>();
 
-/** Duration grows 3% per artisan quality, the same rule as the hunter charms. */
+const clampQuality = (quality: number) => Math.max(0, Math.min(12, Number.isFinite(quality) ? Math.floor(quality) : 0));
+/** Duration +5% per quality step (KARON = 1.6x). */
 export function everydayEffectTicks(ticks: number, quality: number): number {
-    return Math.round(ticks * (1 + Math.max(0, Math.min(12, quality)) * 0.03));
+    return Math.round(ticks * (1 + clampQuality(quality) * 0.05));
 }
-/** Fraction of maximum durability restored per item. */
+/** One level stronger from SSS (8), another at KARON (12), never above the effect's cap. */
+export function everydayEffectAmplifier(spec: Pick<EffectSpec, "amplifier" | "maxAmplifier">, quality: number): number {
+    const q = clampQuality(quality);
+    return Math.min(spec.maxAmplifier, spec.amplifier + (q >= 8 ? 1 : 0) + (q >= 12 ? 1 : 0));
+}
+/** Fraction of maximum durability restored per item: 40% at F, +5% per step, full at KARON. */
 export function everydayRepairFraction(quality: number): number {
-    return 0.6 + Math.max(0, Math.min(10, quality)) * 0.02;
+    return Math.min(1, 0.4 + clampQuality(quality) * 0.05);
 }
-export function everydayEffectNeeded(current: { amplifier: number; duration: number } | undefined, spec: EffectSpec, ticks: number): boolean {
-    return !current || current.amplifier < spec.amplifier || current.amplifier === spec.amplifier && current.duration < ticks;
+/** Magnet reach 8 + quality blocks (20 at KARON), up to 32 + 8 x quality entities (128 at KARON). */
+export function everydayMagnetReach(quality: number): { radius: number; limit: number } {
+    const q = clampQuality(quality);
+    return { radius: 8 + q, limit: 32 + q * 8 };
+}
+export function everydayEffectNeeded(current: { amplifier: number; duration: number } | undefined, amplifier: number, ticks: number): boolean {
+    return !current || current.amplifier < amplifier || current.amplifier === amplifier && current.duration < ticks;
 }
 
 function consumeHeld(container: Container, slot: number, typeId: string): boolean {
@@ -62,7 +74,8 @@ function useRepairKit(player: Player, container: Container, slot: number, qualit
     player.sendMessage(`§a[万能修理] ${hotbar.length + worn.length}個の道具・防具を修理しました。`);
 }
 
-function useMagnet(player: Player, container: Container, slot: number): void {
+function useMagnet(player: Player, container: Container, slot: number, quality: number): void {
+    const { radius, limit } = everydayMagnetReach(quality);
     const dimension = player.dimension, origin = player.location, allowed = new Map<string, boolean>();
     const canPull = (x: number, z: number) => {
         const key = `${Math.floor(x / 16)},${Math.floor(z / 16)}`;
@@ -70,9 +83,9 @@ function useMagnet(player: Player, container: Container, slot: number): void {
         return allowed.get(key)!;
     };
     const targets = [
-        ...dimension.getEntities({ type: "minecraft:item", location: origin, maxDistance: MAGNET_RADIUS }),
-        ...dimension.getEntities({ type: "minecraft:xp_orb", location: origin, maxDistance: MAGNET_RADIUS }),
-    ].filter(entity => entity.isValid && canPull(entity.location.x, entity.location.z)).slice(0, MAGNET_LIMIT);
+        ...dimension.getEntities({ type: "minecraft:item", location: origin, maxDistance: radius }),
+        ...dimension.getEntities({ type: "minecraft:xp_orb", location: origin, maxDistance: radius }),
+    ].filter(entity => entity.isValid && canPull(entity.location.x, entity.location.z)).slice(0, limit);
     // The player's own spot must allow it too, so items cannot be dragged out of a protected area.
     if (!targets.length || !canPull(origin.x, origin.z)) { player.sendMessage("§7近くに引き寄せられる落とし物がありません。"); return; }
     if (!consumeHeld(container, slot, MAGNET)) { player.sendMessage("§7所持品がロック中か利用できません。"); return; }
@@ -85,10 +98,11 @@ function useMagnet(player: Player, container: Container, slot: number): void {
 }
 
 function useEffectTool(player: Player, container: Container, slot: number, typeId: string, quality: number): void {
-    const effects = EFFECT_TOOLS[typeId].filter(spec => everydayEffectNeeded(player.getEffect(spec.id), spec, everydayEffectTicks(spec.ticks, quality)));
+    const ticks = (spec: EffectSpec) => everydayEffectTicks(spec.ticks, quality);
+    const effects = EFFECT_TOOLS[typeId].filter(spec => everydayEffectNeeded(player.getEffect(spec.id), everydayEffectAmplifier(spec, quality), ticks(spec)));
     if (!effects.length) { player.sendMessage("§7同等以上の効果が十分に残っています。"); return; }
     if (!consumeHeld(container, slot, typeId)) { player.sendMessage("§7所持品がロック中か利用できません。"); return; }
-    for (const spec of effects) player.addEffect(spec.id, everydayEffectTicks(spec.ticks, quality), { amplifier: spec.amplifier, showParticles: false });
+    for (const spec of effects) player.addEffect(spec.id, ticks(spec), { amplifier: everydayEffectAmplifier(spec, quality), showParticles: false });
     player.sendMessage("§b[道具使用] 効果を得ました。");
 }
 
@@ -103,7 +117,7 @@ export function useEverydayTool(player: Player, typeId: string): void {
     if (!container || held?.typeId !== typeId) return;
     const quality = getArtisanQuality(held);
     if (typeId === REPAIR) useRepairKit(player, container, slot, quality);
-    else if (typeId === MAGNET) useMagnet(player, container, slot);
+    else if (typeId === MAGNET) useMagnet(player, container, slot, quality);
     else useEffectTool(player, container, slot, typeId, quality);
 }
 
