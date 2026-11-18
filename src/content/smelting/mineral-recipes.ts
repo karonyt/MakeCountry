@@ -1144,7 +1144,8 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "minecraft:gold_block": 32,
       "mc:copper_wire": 4,
-      "mc:redstone_paste": 2
+      "mc:redstone_paste": 2,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1168,7 +1169,8 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "minecraft:redstone": 24,
       "minecraft:gold_block": 16,
-      "mc:copper_wire": 2
+      "mc:copper_wire": 2,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1192,7 +1194,8 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "mc:diamond_grit": 3,
       "minecraft:gold_block": 24,
-      "mc:calcined_flint": 4
+      "mc:calcined_flint": 4,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1217,7 +1220,8 @@ export const MineralSmeltingRecipes = {
       "minecraft:netherite_ingot": 1,
       "mc:netherite_temper": 1,
       "minecraft:gold_block": 32,
-      "mc:diamond_grit": 2
+      "mc:diamond_grit": 2,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1241,7 +1245,8 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "minecraft:copper_ingot": 16,
       "minecraft:redstone": 8,
-      "mc:calcined_flint": 2
+      "mc:calcined_flint": 2,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1265,7 +1270,8 @@ export const MineralSmeltingRecipes = {
     "ingredients": {
       "minecraft:gold_block": 24,
       "minecraft:glass": 2,
-      "minecraft:redstone": 6
+      "minecraft:redstone": 6,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3
@@ -1290,7 +1296,8 @@ export const MineralSmeltingRecipes = {
       "mc:diamond_grit": 1,
       "minecraft:gold_block": 16,
       "mc:copper_wire": 4,
-      "mc:redstone_paste": 1
+      "mc:redstone_paste": 1,
+      "mc:circuit_board": 1
     },
     "additives": {
       "mc:borax_flux": 3

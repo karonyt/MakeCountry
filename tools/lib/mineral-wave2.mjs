@@ -147,13 +147,13 @@ export const utilityItems = {
   conduit_lamp:['潮の導灯','Tide Lamp',[60,170,230],'device'],
 };
 extraForge.push(
- ['gold_magnet','gold_magnet',16,[['minecraft:gold_block',32],['copper_wire',4],['redstone_paste',2]],4],
- ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_block',16],['copper_wire',2]],2],
- ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_block',24],['calcined_flint',4]],2],
- ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_block',32],['diamond_grit',2]],2],
- ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2]],2],
- ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_block',24],['minecraft:glass',2],['minecraft:redstone',6]],2],
- ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_block',16],['copper_wire',4],['redstone_paste',1]],2],
+ ['gold_magnet','gold_magnet',16,[['minecraft:gold_block',32],['copper_wire',4],['redstone_paste',2],['circuit_board',1]],4],
+ ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_block',16],['copper_wire',2],['circuit_board',1]],2],
+ ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_block',24],['calcined_flint',4],['circuit_board',1]],2],
+ ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_block',32],['diamond_grit',2],['circuit_board',1]],2],
+ ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2],['circuit_board',1]],2],
+ ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_block',24],['minecraft:glass',2],['minecraft:redstone',6],['circuit_board',1]],2],
+ ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_block',16],['copper_wire',4],['redstone_paste',1],['circuit_board',1]],2],
 );
 // These sinks reward profession XP rather than money so melting surplus metal does not print currency.
 export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper',...Object.keys(utilityItems)];
