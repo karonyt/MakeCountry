@@ -1,3 +1,4 @@
+import { preciousHowToRawtext } from "@/content/minerals/precious-howto.js";
 import { resolveArtisanFilterPreference } from "@/shared/ui/artisan-filter-preferences.js";
 import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
 import { addCraftableFilterButton, craftableOnly, toggleCraftableOnly, filterCraftableRecipeIds, CRAFTABLE_FILTER_SLOT } from "@/shared/ui/craftable-filter.js";
@@ -474,7 +475,8 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             materials.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: ` x${r.ingredients[key]}` }
+                { text: ` x${r.ingredients[key]}` },
+                ...preciousHowToRawtext(key)
             );
         }
 
@@ -483,7 +485,7 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             additives.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: `` }
+                ...preciousHowToRawtext(key)
             );
         }
 
