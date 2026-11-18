@@ -1640,7 +1640,8 @@
               "mc:netherite_repair_kit",
               "mc:copper_spring",
               "mc:gold_night_goggles",
-              "mc:conduit_lamp"
+              "mc:conduit_lamp",
+              "mc:redstone_drill_pickaxe"
             ]
           }
         ]

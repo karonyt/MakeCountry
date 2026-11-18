@@ -145,6 +145,8 @@ export const utilityItems = {
   copper_spring:['銅のばね','Copper Spring',[196,112,64],'spring'],
   gold_night_goggles:['金縁の暗視ゴーグル','Gold-Rimmed Night Goggles',[232,190,60],'goggles'],
   conduit_lamp:['潮の導灯','Tide Lamp',[60,170,230],'device'],
+  // 2026-11-18 要望: 整地用の重いコストの採掘道具（3x3・燃料は導電ペースト）
+  redstone_drill_pickaxe:['レッドストーンドリル','Redstone Drill',[200,40,40],'drill'],
 };
 extraForge.push(
  ['gold_magnet','gold_magnet',16,[['minecraft:gold_block',32],['copper_wire',4],['redstone_paste',2],['circuit_board',1]],4],
@@ -154,6 +156,7 @@ extraForge.push(
  ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2],['circuit_board',1]],2],
  ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_block',24],['minecraft:glass',2],['minecraft:redstone',6],['circuit_board',1]],2],
  ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_block',16],['copper_wire',4],['redstone_paste',1],['circuit_board',1]],2],
+ ['redstone_drill_pickaxe','redstone_drill_pickaxe',40,[['minecraft:netherite_ingot',2],['circuit_board',4],['netherite_temper',2],['diamond_grit',4],['copper_spring',2],['minecraft:gold_block',64]],1],
 );
 // These sinks reward profession XP rather than money so melting surplus metal does not print currency.
 export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper',...Object.keys(utilityItems)];

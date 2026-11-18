@@ -53,7 +53,8 @@ function consumeHeld(container: Container, slot: number, typeId: string): boolea
 
 function repairable(item: ItemStack | undefined) {
     // Same rule as the portable repair kit: forged/custom tools keep their own repair policy.
-    if (!item || !item.typeId.startsWith("minecraft:") || item.lockMode !== "none") return undefined;
+    // The redstone drill (2026-11-18) is the one custom tool this kit also repairs.
+    if (!item || !(item.typeId.startsWith("minecraft:") || item.typeId === "mc:redstone_drill_pickaxe") || item.lockMode !== "none") return undefined;
     const durability = item.getComponent(ItemComponentTypes.Durability);
     return durability && durability.maxDurability > 0 && durability.damage > 0 ? durability : undefined;
 }

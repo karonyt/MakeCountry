@@ -1305,5 +1305,32 @@ export const MineralSmeltingRecipes = {
     "maxAdditives": 2,
     "baseMoney": 48,
     "baseXp": 144
+  },
+  "redstone_drill_pickaxe": {
+    "name": "mc:redstone_drill_pickaxe",
+    "result": {
+      "id": "mc:redstone_drill_pickaxe",
+      "count": 1
+    },
+    "requiredLevel": 40,
+    "baseActions": 38,
+    "needTemperature": [
+      1600,
+      1900
+    ],
+    "ingredients": {
+      "minecraft:netherite_ingot": 2,
+      "mc:circuit_board": 4,
+      "mc:netherite_temper": 2,
+      "mc:diamond_grit": 4,
+      "mc:copper_spring": 2,
+      "minecraft:gold_block": 64
+    },
+    "additives": {
+      "mc:borax_flux": 3
+    },
+    "maxAdditives": 2,
+    "baseMoney": 80,
+    "baseXp": 240
   }
 };

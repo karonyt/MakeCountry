@@ -106,6 +106,12 @@ function icon(id, color, kind = 'powder') {
       if (y === 2 || y === 3) return x === 5 || x === 10 ? [200,200,200,255] : [0,0,0,0];
       return [0,0,0,0];
     }
+    if (kind === 'drill') {
+      if (x >= 10 && Math.abs(y - 7.5) <= (15 - x) * 0.6) return shade([190,190,200], n / 2 + (x % 2 ? 15 : -15));
+      if (x >= 2 && x <= 9 && y >= 4 && y <= 11) return shade(color, x === 2 || y === 4 ? 25 : x === 9 || y === 11 ? -25 : n / 3);
+      if (x >= 4 && x <= 6 && y >= 12 && y <= 14) return shade([70,50,40], n / 3);
+      return [0,0,0,0];
+    }
     if (kind === 'spring') {
       if (x >= 4 && x <= 11 && y >= 2 && y <= 13 && (y % 3 === 0 ? true : y % 3 === 1 ? x === 4 || x === 11 : false)) return shade(color, n / 2 + (y % 3 === 0 ? 20 : -10));
       return [0,0,0,0];
@@ -180,6 +186,13 @@ for (const [id, [ja, en, color]] of Object.entries(materials)) {
   item(id, ja, en, color, kind, food);
 }
 for (const [id, [ja, en, color, kind]] of Object.entries(utilityItems)) {
+  if (kind === 'drill') {
+    // Faster than an Efficiency V netherite pickaxe with Haste II; 3x3, fuel and wear are scripted (redstone-drill.ts).
+    item(id, ja, en, color, kind, { 'minecraft:max_stack_size': 1, 'minecraft:hand_equipped': true, 'minecraft:durability': { max_durability: 8000 },
+      'minecraft:enchantable': { slot: 'pickaxe', value: 10 }, 'mc:drill': {}, 'minecraft:use_modifiers': { use_duration: 0.1, movement_modifier: 1 }, 'minecraft:interact_button': true,
+      'minecraft:digger': { use_efficiency: true, destroy_speeds: [{ block: { tags: "q.any_tag('minecraft:is_pickaxe_item_destructible')" }, speed: 40 }, { block: { tags: "q.any_tag('minecraft:is_shovel_item_destructible')" }, speed: 40 }] } });
+    continue;
+  }
   item(id, ja, en, color, kind, { 'minecraft:max_stack_size': 16, 'minecraft:use_modifiers': { use_duration: 0.1, movement_modifier: 1 }, 'minecraft:interact_button': true });
 }
 for (const [id, [ja, en, color, pattern, options]] of Object.entries(terrain)) block(id, ja, en, color, pattern, false, options);

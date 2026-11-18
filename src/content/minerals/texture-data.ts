@@ -116,6 +116,7 @@ export const MINERAL_TEXTURES = {
   "mc:copper_spring": "textures/items/minerals/copper_spring",
   "mc:gold_night_goggles": "textures/items/minerals/gold_night_goggles",
   "mc:conduit_lamp": "textures/items/minerals/conduit_lamp",
+  "mc:redstone_drill_pickaxe": "textures/items/minerals/redstone_drill_pickaxe",
   "mc:mineral_slate": "textures/blocks/minerals/mineral_slate",
   "mc:mineral_slate_bricks": "textures/blocks/minerals/mineral_slate_bricks",
   "mc:mineral_moss": "textures/blocks/minerals/mineral_moss",
