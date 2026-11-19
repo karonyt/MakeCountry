@@ -4,6 +4,7 @@
  */
 import {
     INDUSTRIAL_CYCLE_MS,
+    industrialCycleMs,
     INDUSTRIAL_FUELS,
     INDUSTRIAL_FUEL_ORDER,
     INDUSTRIAL_LOG_LIMIT,
@@ -94,7 +95,7 @@ export function parseIndustrialState(raw: unknown, kind: IndustrialKind): Indust
         ownerName: typeof data.ownerName === "string" ? data.ownerName : "",
         recipe: typeof data.recipe === "string" ? data.recipe : undefined,
         last: typeof data.last === "number" && Number.isFinite(data.last) ? data.last : Date.now(),
-        progress: Math.max(0, Math.min(INDUSTRIAL_CYCLE_MS, Number(data.progress) || 0)),
+        progress: Math.max(0, Math.min(INDUSTRIAL_OFFLINE_CAP_MS, Number(data.progress) || 0)),
         fuel: nonNegativeInteger(data.fuel),
         fuelItems: countMap(data.fuelItems),
         stock: countMap(data.stock),
@@ -183,7 +184,7 @@ export function advanceIndustrial(state: IndustrialState, recipe: IndustrialReci
             state.progress = 0;
             break;
         }
-        const need = INDUSTRIAL_CYCLE_MS - state.progress;
+        const need = Math.max(0, industrialCycleMs(recipe.requiredLevel) - state.progress);
         if (elapsed < need) {
             state.progress += elapsed;
             break;

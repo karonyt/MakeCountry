@@ -26,7 +26,7 @@ import { ActionFormData, ModalFormData } from "@minecraft/server-ui";
 import {
     FILLER_ITEM_ID,
     INDUSTRIAL_CONTAINER_SIZE,
-    INDUSTRIAL_CYCLE_MS,
+    industrialCycleMs,
     INDUSTRIAL_MACHINES,
     INDUSTRIAL_MACHINES_PER_PLAYER,
     SLOT_FILLERS,
@@ -213,10 +213,13 @@ function recipeResultMessage(recipe: IndustrialCatalogEntry | undefined): RawMes
 }
 
 function formatDuration(ms: number): string {
-    const totalMinutes = Math.max(0, Math.ceil(ms / 60000));
-    const hours = Math.floor(totalMinutes / 60);
-    const minutes = totalMinutes % 60;
-    return hours > 0 ? `${hours}h${String(minutes).padStart(2, "0")}m` : `${minutes}m`;
+    const totalSeconds = Math.max(0, Math.ceil(ms / 1000));
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    if (hours > 0) return `${hours}h${String(minutes).padStart(2, "0")}m`;
+    if (minutes > 0) return `${minutes}m${String(seconds).padStart(2, "0")}s`;
+    return `${seconds}s`;
 }
 
 function jobLevel(player: Player, kind: IndustrialKind): number {
@@ -268,12 +271,13 @@ function gaugeStack(id: string, lore: RawMessage[]): ItemStack {
 function updateGauges(m: Machine, container: Container, state: IndustrialState, recipe: IndustrialCatalogEntry | undefined) {
     const status = industrialStatus(state, recipe);
     const running = status === "running";
-    const pFrame = progressFrame(state.progress, running);
+    const cycleMs = industrialCycleMs(recipe?.requiredLevel);
+    const pFrame = progressFrame(state.progress, running, cycleMs);
     const fuelLeft = totalFuel(state);
     const fFrame = flameFrame(fuelLeft);
-    const remaining = running ? INDUSTRIAL_CYCLE_MS - state.progress : 0;
+    const remaining = running ? Math.max(0, cycleMs - state.progress) : 0;
     const cycles = cyclesUntilEmpty(state, recipe);
-    const signature = [pFrame, fFrame, status, state.recipe ?? "", Math.ceil(remaining / 60000), fuelLeft, cycles, outputTotal(state)].join("|");
+    const signature = [pFrame, fFrame, status, state.recipe ?? "", Math.ceil(remaining / 1000), fuelLeft, cycles, outputTotal(state)].join("|");
     const cacheKey = m.key;
     const intact = container.getItem(SLOT_PROGRESS)?.typeId === progressItemId(pFrame)
         && container.getItem(SLOT_FLAME)?.typeId === flameItemId(fFrame)
@@ -300,7 +304,7 @@ function updateGauges(m: Machine, container: Container, state: IndustrialState, 
     ]));
     container.setItem(SLOT_FLAME, gaugeStack(flameItemId(fFrame), [
         { rawtext: [{ text: "§r§6" }, { translate: "industrial.lore.fuel", with: [String(fuelLeft)] }] },
-        { rawtext: [{ text: "§r§7" }, { translate: "industrial.lore.cycles_left", with: [String(cycles), formatDuration(cycles * INDUSTRIAL_CYCLE_MS)] }] },
+        { rawtext: [{ text: "§r§7" }, { translate: "industrial.lore.cycles_left", with: [String(cycles), formatDuration(cycles * industrialCycleMs(recipe?.requiredLevel))] }] },
         { rawtext: [{ text: "§r§8" }, { translate: "industrial.lore.fuel_hint" }] },
     ]));
     for (const slot of SLOT_FILLERS) {
@@ -758,7 +762,7 @@ async function openMachineMenu(player: Player, m: Machine): Promise<void> {
         { text: status === "running" ? "§a" : "§c" }, { translate: `industrial.status.${status}` }, { text: "§r\n" },
         { translate: "industrial.menu.fuel", with: [String(totalFuel(state))] }, { text: "\n" },
         { translate: "industrial.menu.stock_total", with: [String(stockTotal(state))] }, { text: "\n" },
-        { translate: "industrial.lore.cycles_left", with: [String(cycles), formatDuration(cycles * INDUSTRIAL_CYCLE_MS)] }, { text: "\n" },
+        { translate: "industrial.lore.cycles_left", with: [String(cycles), formatDuration(cycles * industrialCycleMs(recipe?.requiredLevel))] }, { text: "\n" },
         { translate: "industrial.lore.pending", with: [String(outputTotal(state))] }, { text: "\n" },
         { translate: "industrial.menu.made", with: [String(state.made)] }, { text: "\n\n" },
         { translate: "industrial.menu.help" },

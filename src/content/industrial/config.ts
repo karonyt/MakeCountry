@@ -42,7 +42,13 @@ export function industrialKindFromEntity(typeId: string): IndustrialKind | undef
 }
 
 /** 1 回の生産にかかる時間。 */
-export const INDUSTRIAL_CYCLE_MS = 5 * 60 * 1000;
+/** 1 回あたりの基本時間。実際の時間はレシピの解放レベル × これ（運営指定 11/19: Lv×5 秒）。 */
+export const INDUSTRIAL_SECONDS_PER_LEVEL = 5;
+export const INDUSTRIAL_CYCLE_MS = INDUSTRIAL_SECONDS_PER_LEVEL * 1000;
+/** レシピ 1 回にかかる時間（ミリ秒）。解放レベル × 5 秒。 */
+export function industrialCycleMs(requiredLevel: number | undefined): number {
+    return Math.max(1, Math.floor(Number(requiredLevel) || 1)) * INDUSTRIAL_CYCLE_MS;
+}
 /** 放置している間に進む時間の上限（開いた時点から数えて最大 12 時間分）。 */
 export const INDUSTRIAL_OFFLINE_CAP_MS = 12 * 60 * 60 * 1000;
 /** 出来上がった品を機械の中に貯めておける上限（個数）。超えると止まる。 */
@@ -110,9 +116,9 @@ export function flameFrame(fuelCycles: number): number {
     return 4;
 }
 
-export function progressFrame(progressMs: number, running: boolean): number {
+export function progressFrame(progressMs: number, running: boolean, cycleMs = INDUSTRIAL_CYCLE_MS): number {
     if (!running) return 0;
-    const ratio = Math.max(0, Math.min(1, progressMs / INDUSTRIAL_CYCLE_MS));
+    const ratio = Math.max(0, Math.min(1, progressMs / cycleMs));
     return Math.min(PROGRESS_FRAMES - 1, Math.floor(ratio * (PROGRESS_FRAMES - 1)) + 1);
 }
 
