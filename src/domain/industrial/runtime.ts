@@ -535,11 +535,27 @@ function isOwner(player: Player, state: IndustrialState | undefined): boolean {
     return !!state && (state.owner === player.id || player.hasTag("adminmode"));
 }
 
+// フォームを開いている間と閉じた直後は、続けて届く右クリックで機械の画面を開かない。
+const interactHold = new Map<string, number>();
+const INTERACT_HOLD_MS = 1500;
+function holdInteract(player: Player) {
+    interactHold.set(player.id, Date.now() + INTERACT_HOLD_MS);
+}
+const formOpen = new Set<string>();
+world.afterEvents.playerLeave.subscribe(({ playerId }) => {
+    formOpen.delete(playerId);
+    interactHold.delete(playerId);
+});
+
 world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
     if (event.cancel) return;
     const m = machineAt(event.block);
     if (!m) return;
     const player = event.player;
+    if (formOpen.has(player.id) || (interactHold.get(player.id) ?? 0) > Date.now()) {
+        event.cancel = true;
+        return;
+    }
     const state = parseIndustrialState(world.getDynamicProperty(STATE_PREFIX + m.key), m.kind);
     if (!state) {
         // 記録が無い機械（前の版で置いたもの等）は、持ち主として作り直す。
@@ -565,7 +581,15 @@ world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
     }
     if (player.isSneaking) {
         event.cancel = true;
-        if (event.isFirstEvent) system.run(() => { void openMachineMenu(player, m); });
+        if (event.isFirstEvent) {
+            formOpen.add(player.id);
+            system.run(() => {
+                openMachineMenu(player, m).finally(() => {
+                    formOpen.delete(player.id);
+                    holdInteract(player);
+                });
+            });
+        }
         return;
     }
     if (!event.isFirstEvent) return;
@@ -720,7 +744,7 @@ async function openMachineMenu(player: Player, m: Machine): Promise<void> {
         .button({ translate: "industrial.menu.stock" }, "textures/ui/inventory_icon")
         .button({ translate: "industrial.menu.log" }, "textures/ui/book_edit_default")
         .button({ translate: "industrial.menu.dismantle" }, "textures/ui/trash");
-    const response = await form.show(player);
+    const response = await form.show(player).finally(() => holdInteract(player));
     if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     switch (response.selection) {
         case 0: return openRecipeList(player, m, 0, "");
@@ -837,7 +861,7 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
         form.button({ rawtext: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)] }, icon);
         actions.push(() => confirmRecipe(player, m, recipe));
     }
-    const response = await form.show(player);
+    const response = await form.show(player).finally(() => holdInteract(player));
     if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     await actions[response.selection]?.();
 }
@@ -846,7 +870,7 @@ async function openRecipeSearch(player: Player, m: Machine): Promise<void> {
     const response = await new ModalFormData()
         .title({ translate: "industrial.recipe.search" })
         .textField({ translate: "industrial.recipe.search_label" }, "")
-        .show(player);
+        .show(player).finally(() => holdInteract(player));
     if (response.canceled || !stillUsable(player, m)) return;
     const query = String(response.formValues?.[0] ?? "");
     return openRecipeList(player, m, 0, query);
@@ -867,7 +891,7 @@ async function confirmRecipe(player: Player, m: Machine, recipe: IndustrialCatal
         .body({ rawtext: lines })
         .button({ translate: "industrial.recipe.set" })
         .button({ translate: "industrial.recipe.back" })
-        .show(player);
+        .show(player).finally(() => holdInteract(player));
     if (response.canceled || !stillUsable(player, m)) return;
     if (response.selection === 1) return openRecipeList(player, m, 0, "");
     if (response.selection !== 0) return;
@@ -937,7 +961,7 @@ async function openStock(player: Player, m: Machine): Promise<void> {
     form.button({ translate: "industrial.recipe.back" });
     actions.push("back");
 
-    const response = await form.show(player);
+    const response = await form.show(player).finally(() => holdInteract(player));
     if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     const action = actions[response.selection];
     if (!action) return;
@@ -968,7 +992,7 @@ async function openLog(player: Player, m: Machine): Promise<void> {
         .title({ translate: "industrial.menu.log" })
         .body({ rawtext: lines })
         .button({ translate: "industrial.recipe.back" })
-        .show(player);
+        .show(player).finally(() => holdInteract(player));
     if (!response.canceled && response.selection === 0 && stillUsable(player, m)) return openMachineMenu(player, m);
 }
 
@@ -978,7 +1002,7 @@ async function confirmDismantle(player: Player, m: Machine): Promise<void> {
         .body({ translate: "industrial.dismantle.body" })
         .button({ translate: "industrial.dismantle.yes" })
         .button({ translate: "industrial.recipe.back" })
-        .show(player);
+        .show(player).finally(() => holdInteract(player));
     if (response.canceled || response.selection !== 0 || !stillUsable(player, m)) return;
     const state = refreshMachine(m, player.name);
     if (!state || !isOwner(player, state)) return;
