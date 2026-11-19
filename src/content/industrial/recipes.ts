@@ -24,6 +24,8 @@ export type IndustrialCatalogEntry = IndustrialRecipe & {
     /** 料理の設備（翻訳キー industrial.station.<station>） */
     station?: string;
     requiredLevel: number;
+    /** 手作業の画面でアイコンに使う品（レシピ表の name） */
+    name?: string;
 };
 
 const COOKING_TABLES: ReadonlyArray<[string, Record<string, any>]> = [
@@ -50,6 +52,7 @@ function entry(key: string, recipe: any, station?: string): IndustrialCatalogEnt
         ingredients: recipe.ingredients,
         result: recipe.result,
         requiredLevel: Math.max(1, Number(recipe.requiredLevel) || 1),
+        name: typeof recipe.name === "string" ? recipe.name : undefined,
     };
 }
 

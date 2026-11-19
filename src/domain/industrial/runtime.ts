@@ -1045,7 +1045,7 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
         lore.push({ rawtext: [{ text: "§e" }, { translate: "industrial.recipe.time", with: [formatDuration(industrialCycleMs(recipe.requiredLevel)), String(recipe.requiredLevel)] }] });
         lore.push({ rawtext: [{ text: "§8" }, { translate: "industrial.lore.quality_fixed" }] });
         form.setButton(CHEST_RECIPE_SLOTS[index], {
-            iconPath: main ? getChestIconPath(main.id) : undefined,
+            iconPath: recipeIcon(recipe, main?.id),
             name: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)],
             lore,
             editedName: true,
@@ -1094,6 +1094,14 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
     if (!recipe) return;
     if (recipe.requiredLevel > level && !admin) return openRecipeList(player, m, current, cleanQuery, selectedFilter);
     return confirmRecipe(player, m, recipe);
+}
+
+/** レシピのアイコン。完成品の絵 → 手作業の画面と同じ品（name）の絵 → 品の ID の順に探す。 */
+function recipeIcon(recipe: IndustrialCatalogEntry, resultId: string | undefined): string | number | undefined {
+    const paths = itemIdToPath as Record<string, string>;
+    if (resultId && paths[resultId]) return paths[resultId];
+    if (recipe.name && paths[recipe.name]) return paths[recipe.name];
+    return resultId ? getChestIconPath(resultId) : undefined;
 }
 
 async function openStationFilter(player: Player, m: Machine, query: string): Promise<void> {
