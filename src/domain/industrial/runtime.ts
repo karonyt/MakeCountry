@@ -69,7 +69,9 @@ import { createResultStacks } from "@/domain/recipes/recipe-result.js";
 import { recipeMatchesSearch, cleanRecipeSearchQuery, isRecipeSearchActive } from "@/domain/recipes/recipe-list.js";
 import { ChestFormData } from "@/shared/ui/chest-form.js";
 import { getChestIconPath } from "@/shared/minecraft/item-presentation.js";
-import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
+import { gateGoodUsageRawtext, recipeListName } from "@/domain/recipes/recipe-display.js";
+import { preciousHowToRawtext } from "@/content/minerals/precious-howto.js";
+import { CheckPermissionFromLocation, langChangeItemName } from "@/shared/utils/minecraft.js";
 import { FurnaceRecipes } from "@/content/smelting/furnace-recipe.js";
 import { ChemistryRecipes } from "@/content/chemical/chemical-recipe.js";
 import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
@@ -1023,31 +1025,37 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
     for (const slot of CHEST_FRAME_SLOTS) {
         form.setButton(slot, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:black_stained_glass_pane"], name: " ", editedName: true });
     }
+    // 1 件の見た目は鍛冶・化学・料理の一覧と同じ（名前・絵・材料の書き方）。違うのは条件の代わりに時間と品質F固定を出すところだけ
+    const keyPrefix = m.kind === "forge" ? "smelting" : m.kind === "reactor" ? "chemistry" : "cooking";
+    const materialKey = m.kind === "forge" ? "smelting.material" : m.kind === "reactor" ? "chemistry.reagents" : "cooking.material";
     slice.forEach((recipe, index) => {
         const unlocked = recipe.requiredLevel <= level || admin;
         const main = resolveIndustrialResults(recipe.result)[0];
         if (!unlocked) {
             form.setButton(CHEST_RECIPE_SLOTS[index], {
                 iconPath: (itemIdToPath as Record<string, string>)["minecraft:barrier"],
-                name: "smelting.locked",
-                lore: [{ rawtext: [{ translate: "smelting.unlock_level" }, { text: ` ${recipe.requiredLevel}` }] }],
+                name: `${keyPrefix}.locked`,
+                lore: [{ rawtext: [{ translate: `${keyPrefix}.unlock_level` }, { text: ` ${recipe.requiredLevel}` }] }],
+                editedName: true,
             });
             return;
         }
-        const lore: RawMessage[] = [];
-        if (recipe.station) lore.push({ rawtext: [{ text: "§b" }, { translate: `industrial.station.${recipe.station}` }] });
-        const materials: RawMessage[] = [{ text: "§9" }, { translate: "industrial.recipe.ingredients" }];
-        for (const [id, n] of Object.entries(recipeIngredients(recipe))) materials.push({ text: "\n§7- " }, itemNameMessage(id), { text: ` x${n}` });
-        lore.push({ rawtext: materials });
-        const results: RawMessage[] = [{ text: "§9" }, { translate: "industrial.recipe.results" }];
-        for (const result of resolveIndustrialResults(recipe.result)) results.push({ text: "\n§7- " }, itemNameMessage(result.id), { text: ` x${result.count}` });
-        lore.push({ rawtext: results });
-        lore.push({ rawtext: [{ text: "§e" }, { translate: "industrial.recipe.time", with: [formatDuration(industrialCycleMs(recipe.requiredLevel)), String(recipe.requiredLevel)] }] });
-        lore.push({ rawtext: [{ text: "§8" }, { translate: "industrial.lore.quality_fixed" }] });
+        const display = { name: recipe.name ?? main?.id, result: recipe.result as any };
+        const materials: RawMessage[] = [];
+        for (const [id, n] of Object.entries(recipeIngredients(recipe))) {
+            materials.push({ text: "\n§7- " }, { translate: langChangeItemName(id) }, { text: ` x${n}` }, ...preciousHowToRawtext(id));
+        }
+        const lines: RawMessage[] = [];
+        if (recipe.station) lines.push({ text: "§b" }, { translate: `industrial.station.${recipe.station}` }, { text: "\n" });
+        lines.push({ text: "§9" }, { translate: materialKey }, { text: ":" }, ...materials, ...gateGoodUsageRawtext(recipe.result as any));
         form.setButton(CHEST_RECIPE_SLOTS[index], {
             iconPath: recipeIcon(recipe, main?.id),
-            name: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)],
-            lore,
+            name: recipeListName(display),
+            lore: [
+                { rawtext: lines },
+                { rawtext: [{ text: "§e" }, { translate: "industrial.recipe.time", with: [formatDuration(industrialCycleMs(recipe.requiredLevel)), String(recipe.requiredLevel)] }] },
+                { rawtext: [{ text: "§8" }, { translate: "industrial.lore.quality_fixed" }] },
+            ],
             editedName: true,
         });
     });
@@ -1099,8 +1107,8 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
 /** レシピのアイコン。完成品の絵 → 手作業の画面と同じ品（name）の絵 → 品の ID の順に探す。 */
 function recipeIcon(recipe: IndustrialCatalogEntry, resultId: string | undefined): string | number | undefined {
     const paths = itemIdToPath as Record<string, string>;
-    if (resultId && paths[resultId]) return paths[resultId];
     if (recipe.name && paths[recipe.name]) return paths[recipe.name];
+    if (resultId && paths[resultId]) return paths[resultId];
     return resultId ? getChestIconPath(resultId) : undefined;
 }
 
