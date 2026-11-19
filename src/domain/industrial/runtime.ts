@@ -281,6 +281,16 @@ function updateGauges(m: Machine, container: Container, state: IndustrialState, 
     if (intact && gaugeSignature.get(cacheKey) === signature) return;
     gaugeSignature.set(cacheKey, signature);
 
+    // 目盛りの枠に人の品が入っていたら（並びを変える前の版の品など）、消さずに外へ出す。
+    for (const slot of [SLOT_PROGRESS, SLOT_FLAME, ...SLOT_FILLERS]) {
+        const item = container.getItem(slot);
+        if (item && !isIndustrialGauge(item.typeId)) {
+            container.setItem(slot, undefined);
+            dropAt(m, item);
+        }
+    }
+    for (const key of Object.keys(state.placed)) if (!SLOT_OUTPUTS.includes(Number(key))) delete state.placed[key];
+
     container.setItem(SLOT_PROGRESS, gaugeStack(progressItemId(pFrame), [
         { rawtext: [{ text: "§r§f" }, { translate: "industrial.lore.recipe", with: { rawtext: [recipeResultMessage(recipe)] } }] },
         { rawtext: [{ text: running ? "§r§a" : "§r§c" }, { translate: `industrial.status.${status}` }] },

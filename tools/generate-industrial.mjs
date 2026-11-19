@@ -246,27 +246,42 @@ addItem('industrial_gauge_blank', canvas(16, 16).png(), { hidden: true, stack: 1
 /* ---------- 画面の背景 ---------- */
 // 上半分（176x74）。左に投入口 3x3（x=8,y=20）、真ん中に矢印・炎・燃料口（x=79）、右に取り出し口 3x3（x=114）。
 // 下の「インベントリ」の見出し（y=76）にかからないよう 74 で止める。
+// 画面の背景（176x74）。マスはバニラと同じ 9×3 の格子（左上 7,18・18px 間隔）に置く。
+// 列0〜2 投入口・列4 上から 進み具合/炎/燃料口・列6〜8 取り出し口。列3・5 は埋め草（枠を描かない）。
+const GRID_X = 7, GRID_Y = 18;
 function background(machine, index) {
     const c = canvas(176, 74);
+    const base = index === 0 ? [96, 92, 90] : index === 1 ? [84, 104, 104] : [112, 96, 92];
     for (let y = 0; y < 74; y++) for (let x = 0; x < 176; x++) {
         let rgb, a = 0;
-        const plate = x >= 4 && x <= 171 && y >= 17 && y <= 73;
-        if (plate) {
+        if (x >= 4 && x <= 171 && y >= 16 && y <= 73) {
             const noise = ((x * 7 + y * 3) % 5) - 2;
-            rgb = index === 0 ? [96 + noise, 92 + noise, 90 + noise] : index === 1 ? [84 + noise, 104 + noise, 104 + noise] : [112 + noise, 96 + noise, 92 + noise];
-            if (y === 17 || y === 73 || x === 4 || x === 171) rgb = shade(rgb, 0.6);
-            if ((x === 6 || x === 169) && (y === 19 || y === 71)) rgb = [220, 220, 228];
+            rgb = base.map((v) => v + noise);
+            if (y === 16 || y === 73 || x === 4 || x === 171) rgb = shade(rgb, 0.6);
             a = 255;
         }
-        if (y >= 13 && y <= 15 && x >= 4 && x <= 171) { rgb = machine.accent; a = 255; }
-        if (y >= 45 && y <= 48 && (x >= 62 && x <= 71 || x >= 105 && x <= 113)) { rgb = [150, 104, 70]; a = 255; }
-        if (x >= 72 && x <= 104 && y >= 18 && y <= 73) {
-            const t = (y - 18) / 120;
-            rgb = index === 0 ? mix([60, 40, 30], machine.accent, t) : index === 1 ? mix([30, 60, 60], machine.accent, t) : mix([60, 40, 40], machine.accent, t);
-            if (x === 72 || x === 104 || y === 18 || y === 73) rgb = [40, 40, 44];
+        if (y >= 12 && y <= 14 && x >= 4 && x <= 171) { rgb = machine.accent; a = 255; }
+        // 真ん中の列（進み具合・炎・燃料）の帯
+        const midX = GRID_X + 4 * 18;
+        if (x >= midX - 1 && x <= midX + 18 && y >= GRID_Y - 1 && y <= GRID_Y + 54) {
+            const t = (y - GRID_Y) / 80;
+            rgb = mix(shade(base, 0.55), machine.accent, t);
+            if (x === midX - 1 || x === midX + 18 || y === GRID_Y - 1 || y === GRID_Y + 54) rgb = [40, 40, 44];
             a = 255;
         }
+        // 投入口→機械→取り出し口 の管
+        if (y >= GRID_Y + 25 && y <= GRID_Y + 28 && (x >= GRID_X + 54 && x < midX - 1 || x > midX + 18 && x < GRID_X + 108)) { rgb = [150, 104, 70]; a = 255; }
         if (a) c.set(x, y, rgb, a);
+    }
+    const real = [0, 1, 2, 6, 7, 8].flatMap((col) => [0, 1, 2].map((row) => [col, row])).concat([[4, 2]]);
+    for (const [col, row] of real) {
+        const x0 = GRID_X + col * 18, y0 = GRID_Y + row * 18;
+        for (let y = 0; y < 18; y++) for (let x = 0; x < 18; x++) {
+            let rgb = [139, 139, 139];
+            if (x === 0 || y === 0) rgb = [55, 55, 55];
+            else if (x === 17 || y === 17) rgb = [255, 255, 255];
+            c.set(x0 + x, y0 + y, rgb, 255);
+        }
     }
     return c.png();
 }

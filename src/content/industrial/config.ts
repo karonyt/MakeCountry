@@ -72,13 +72,16 @@ export const INDUSTRIAL_FUEL_ORDER: readonly string[] = [
     "mc:industrial_fuel",
 ];
 
-/* ===== コンテナの並び（27 枠） ===== */
-export const SLOT_INPUTS: readonly number[] = [0, 1, 2, 3, 4, 5, 6, 7, 8];
-export const SLOT_FUEL = 9;
-export const SLOT_PROGRESS = 10;
-export const SLOT_FLAME = 11;
-export const SLOT_OUTPUTS: readonly number[] = [12, 13, 14, 15, 16, 17, 18, 19, 20];
-export const SLOT_FILLERS: readonly number[] = [21, 22, 23, 24, 25, 26];
+/* ===== コンテナの並び（27 枠） =====
+ * 画面はバニラと同じ 9×3 の格子で出す（格子なら番号が確実に振られる）。番号 = 行×9＋列。
+ *   列0〜2: 投入口 / 列3・5: 埋め草 / 列4: 上から 進み具合・炎・燃料口 / 列6〜8: 取り出し口
+ */
+export const SLOT_INPUTS: readonly number[] = [0, 1, 2, 9, 10, 11, 18, 19, 20];
+export const SLOT_FUEL = 22;
+export const SLOT_PROGRESS = 4;
+export const SLOT_FLAME = 13;
+export const SLOT_OUTPUTS: readonly number[] = [6, 7, 8, 15, 16, 17, 24, 25, 26];
+export const SLOT_FILLERS: readonly number[] = [3, 5, 12, 14, 21, 23];
 export const INDUSTRIAL_CONTAINER_SIZE = 27;
 
 /** 画面の表示用アイテム（取り出せない）。 */
