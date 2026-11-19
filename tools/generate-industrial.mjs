@@ -294,7 +294,7 @@ const TEXT = {
         'industrial.message.placed': '§a機械を置きました。しゃがみ＋右クリックでレシピを選んでください。', 'industrial.message.limit': '§c機械はこのサーバーで1人 %s 台までです。', 'industrial.message.not_owner': '§cこの機械は %s さんのものです。', 'industrial.message.rebuilt': '§e機械の中身が見つからなかったので作り直しました（中の在庫は戻りません）。', 'industrial.message.dismantled': '§a機械を撤去しました。', 'industrial.message.collected': '§a%s 個を受け取りました。', 'industrial.message.withdrawn': '§a素材 %s 個を取り出しました。', 'industrial.message.level': '§cこのレシピには職業Lv %s が必要です。', 'industrial.message.recipe_set': '§aレシピを「%s」にしました。', 'industrial.message.output_only': '§e取り出し口には品を入れられません。手持ちに戻しました。', 'industrial.message.inventory_full': '§e手持ちがいっぱいです。残りは機械の中にあります。', 'industrial.message.not_empty': '§c中に素材・燃料・出来上がった品が残っています。先に取り出してから撤去してください。', 'industrial.message.no_hopper': '§c機械の真下にはホッパーを置けません。',
         'industrial.ui.input': '投入口', 'industrial.ui.output': '取り出し口', 'industrial.ui.fuel': '燃料',
         'item.mc:industrial_fuel': '工業燃料',
-        'item.mc:industrial_gauge_progress': '進み具合', 'item.mc:industrial_gauge_flame': '燃料', 'item.mc:industrial_gauge_blank': ' ',
+        'item.mc:industrial_gauge_progress': '進み具合', 'item.mc:industrial_gauge_flame': '燃料', 'item.mc:industrial_gauge_blank': '§8―',
     },
     en: {
         'industrial.station.cuttingboard': 'Cutting Board', 'industrial.station.ironboard': 'Griddle', 'industrial.station.fryingpan': 'Frying Pan', 'industrial.station.stew': 'Pot', 'industrial.station.deepstew': 'Deep Pot', 'industrial.station.frystew': 'Fryer', 'industrial.station.mixer': 'Mixer', 'industrial.station.ovenrange': 'Oven', 'industrial.station.ricecooker': 'Rice Cooker', 'industrial.station.steamer': 'Steamer', 'industrial.station.fermentationmachine': 'Fermenter', 'industrial.station.shavedicemachine': 'Shaved Ice Machine',
@@ -310,7 +310,7 @@ const TEXT = {
         'industrial.message.placed': '§aMachine placed. Sneak + right-click to choose a recipe.', 'industrial.message.limit': '§cYou can place up to %s machines on this server.', 'industrial.message.not_owner': '§cThis machine belongs to %s.', 'industrial.message.rebuilt': '§eThe machine core was missing and has been rebuilt (stock inside is lost).', 'industrial.message.dismantled': '§aMachine removed.', 'industrial.message.collected': '§aCollected %s items.', 'industrial.message.withdrawn': '§aWithdrew %s materials.', 'industrial.message.level': '§cThis recipe needs job Lv %s.', 'industrial.message.recipe_set': '§aRecipe set to "%s".', 'industrial.message.output_only': '§eYou cannot put items in the output. They were returned to you.', 'industrial.message.inventory_full': '§eYour inventory is full. The rest stays in the machine.', 'industrial.message.not_empty': '§cMaterials, fuel or products are still inside. Withdraw them before removing the machine.', 'industrial.message.no_hopper': '§cHoppers cannot be placed directly under a machine.',
         'industrial.ui.input': 'Input', 'industrial.ui.output': 'Output', 'industrial.ui.fuel': 'Fuel',
         'item.mc:industrial_fuel': 'Industrial Fuel',
-        'item.mc:industrial_gauge_progress': 'Progress', 'item.mc:industrial_gauge_flame': 'Fuel', 'item.mc:industrial_gauge_blank': ' ',
+        'item.mc:industrial_gauge_progress': 'Progress', 'item.mc:industrial_gauge_flame': 'Fuel', 'item.mc:industrial_gauge_blank': '§8―',
     },
 };
 TEXT.ko = { ...TEXT.en,
@@ -366,15 +366,15 @@ for (const [file, table, nameKey] of LANGS) {
     const entries = { ...TEXT[table] };
     for (const machine of MACHINES) {
         entries[`tile.mc:${machine.id}.name`] = machine[nameKey];
-        entries[`item.mc:${machine.id}.name`] = machine[nameKey];
+        entries[`item.mc:${machine.id}`] = machine[nameKey];
         entries[`entity.mc:${machine.id}_core.name`] = UI_MARK[machine.id] + machine[nameKey];
     }
-    // アイテム名は .name を付ける
+    // アイテム名のキーはこのパックでは item.mc:<id>（.name なし）。念のため .name 付きも書く
     const lines = Object.entries(entries).map(([key, value]) => {
         if (key.startsWith('item.mc:industrial_') && !key.endsWith('.name')) {
-            if (key === 'item.mc:industrial_gauge_progress') return Array.from({ length: 9 }, (_, i) => `item.mc:industrial_gauge_progress_${i}.name=${value}`).join('\n');
-            if (key === 'item.mc:industrial_gauge_flame') return Array.from({ length: 5 }, (_, i) => `item.mc:industrial_gauge_flame_${i}.name=${value}`).join('\n');
-            return `${key}.name=${value}`;
+            if (key === 'item.mc:industrial_gauge_progress') return Array.from({ length: 9 }, (_, i) => `item.mc:industrial_gauge_progress_${i}=${value}\nitem.mc:industrial_gauge_progress_${i}.name=${value}`).join('\n');
+            if (key === 'item.mc:industrial_gauge_flame') return Array.from({ length: 5 }, (_, i) => `item.mc:industrial_gauge_flame_${i}=${value}\nitem.mc:industrial_gauge_flame_${i}.name=${value}`).join('\n');
+            return `${key}=${value}\n${key}.name=${value}`;
         }
         return `${key}=${value}`;
     });
