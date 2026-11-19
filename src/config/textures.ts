@@ -1,9 +1,11 @@
 import { MINERAL_TEXTURES } from '@/content/minerals/texture-data.js';
+import { INDUSTRIAL_ITEM_TEXTURES } from '@/content/industrial/config.js';
 import { PACKAGING_TEXTURES } from '@/content/packaging/textures.js';
 import { WAFUKU_TEXTURES } from '@/content/wafuku/data.js';
 
 export const itemIdToPath = {
   ...PACKAGING_TEXTURES,
+  ...INDUSTRIAL_ITEM_TEXTURES,
   ...MINERAL_TEXTURES,
   ...WAFUKU_TEXTURES,
   'minecraft:wind_charge': 'textures/items/wind_charge',

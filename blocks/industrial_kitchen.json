@@ -1,0 +1,109 @@
+{
+  "format_version": "1.21.110",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mc:industrial_kitchen",
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      },
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3
+      },
+      "minecraft:loot": "loot_tables/blocks/industrial_kitchen.json",
+      "minecraft:map_color": "#de4646",
+      "minecraft:collision_box": true,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "industrial_kitchen_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "industrial_kitchen_bottom",
+          "render_method": "opaque"
+        },
+        "north": {
+          "texture": "industrial_kitchen_front",
+          "render_method": "opaque"
+        },
+        "south": {
+          "texture": "industrial_kitchen_side",
+          "render_method": "opaque"
+        },
+        "east": {
+          "texture": "industrial_kitchen_side",
+          "render_method": "opaque"
+        },
+        "west": {
+          "texture": "industrial_kitchen_side",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "tag:industrial_machine": {},
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:light_emission": 4
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

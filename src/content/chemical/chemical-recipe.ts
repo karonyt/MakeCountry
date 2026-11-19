@@ -425,6 +425,29 @@ const BaseChemistryRecipes = {
         baseXp: 42
     },
 
+    /* 工業燃料：自動生産機の燃料。石炭の 16 倍もつ */
+    "industrial_fuel": {
+        name: "mc:industrial_fuel",
+        result: {
+            id: "mc:industrial_fuel",
+            count: 2
+        },
+        reactionType: "polymerization",
+        requiredLevel: 18,
+        baseActions: 20,
+        ingredients: {
+            "mc:naphtha": 4,
+            "mc:heavy_oil": 2
+        },
+        catalysts: {
+            "minecraft:redstone": 1
+        },
+        maxCatalysts: 2,
+        optimalTemperature: [220, 300],
+        baseMoney: 80,
+        baseXp: 48
+    },
+
     "crude_oil_fraction": {
         name: "mc:heavy_oil",
         result: {
