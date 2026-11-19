@@ -547,6 +547,30 @@ world.afterEvents.playerLeave.subscribe(({ playerId }) => {
     interactHold.delete(playerId);
 });
 
+function openMenuFor(player: Player, m: Machine) {
+    if (formOpen.has(player.id)) return;
+    formOpen.add(player.id);
+    openMachineMenu(player, m).finally(() => {
+        formOpen.delete(player.id);
+        holdInteract(player);
+    });
+}
+
+// 素手でしゃがむと右クリックの合図が来ないことがあるので、しゃがんで叩いてもメニューを開く。
+world.afterEvents.entityHitBlock.subscribe((event) => {
+    const player = event.damagingEntity;
+    if (!(player instanceof Player) || !player.isSneaking) return;
+    const m = machineAt(event.hitBlock);
+    if (!m) return;
+    const state = loadState(m);
+    if (!state) return;
+    if (!isOwner(player, state)) {
+        player.sendMessage({ translate: "industrial.message.not_owner", with: [state.ownerName || "?"] });
+        return;
+    }
+    openMenuFor(player, m);
+});
+
 world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
     if (event.cancel) return;
     const m = machineAt(event.block);
@@ -581,15 +605,7 @@ world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
     }
     if (player.isSneaking) {
         event.cancel = true;
-        if (event.isFirstEvent) {
-            formOpen.add(player.id);
-            system.run(() => {
-                openMachineMenu(player, m).finally(() => {
-                    formOpen.delete(player.id);
-                    holdInteract(player);
-                });
-            });
-        }
+        if (event.isFirstEvent) system.run(() => openMenuFor(player, m));
         return;
     }
     if (!event.isFirstEvent) return;
@@ -609,6 +625,7 @@ world.beforeEvents.playerBreakBlock.subscribe((event) => {
     const state = parseIndustrialState(world.getDynamicProperty(STATE_PREFIX + m.key), m.kind);
     if (!state) return; // 記録が無いものは普通に壊れる
     event.cancel = true;
+    if (player.isSneaking) return; // しゃがんで叩くのはメニューを開く操作。壊さない
     system.run(() => {
         const fresh = refreshMachine(m, player.name);
         if (!fresh) return;
