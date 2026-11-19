@@ -64,7 +64,6 @@ export const INDUSTRIAL_LOG_LIMIT = 40;
  */
 export const INDUSTRIAL_FUELS: Readonly<Record<string, number>> = {
     "minecraft:charcoal": 1,
-    "minecraft:magma": 2,
     "mc:mana_stone": 3,
     "minecraft:coal": 4,
     "mc:industrial_fuel": 64,
@@ -72,7 +71,6 @@ export const INDUSTRIAL_FUELS: Readonly<Record<string, number>> = {
 
 export const INDUSTRIAL_FUEL_ORDER: readonly string[] = [
     "minecraft:charcoal",
-    "minecraft:magma",
     "mc:mana_stone",
     "minecraft:coal",
     "mc:industrial_fuel",
