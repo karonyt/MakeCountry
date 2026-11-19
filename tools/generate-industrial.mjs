@@ -118,7 +118,7 @@ for (const [index, machine] of MACHINES.entries()) {
     const c = block.components;
     delete c['tag:blacksmith'];
     delete c['minecraft:crafting_table'];
-    c['tag:industrial_machine'] = {};
+    c['minecraft:tags'] = ['industrial_machine'];
     c['minecraft:loot'] = `loot_tables/blocks/${machine.id}.json`;
     c['minecraft:destructible_by_mining'] = { seconds_to_destroy: 3 };
     c['minecraft:destructible_by_explosion'] = false;

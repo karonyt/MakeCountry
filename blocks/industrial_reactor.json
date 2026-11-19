@@ -51,7 +51,9 @@
       "minecraft:movable": {
         "movement_type": "immovable"
       },
-      "tag:industrial_machine": {},
+      "minecraft:tags": [
+        "industrial_machine"
+      ],
       "minecraft:destructible_by_explosion": false,
       "minecraft:light_emission": 4,
       "minecraft:block_entity": {
