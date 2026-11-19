@@ -185,7 +185,7 @@ function addItem(id, png, { hidden = false, stack = 64 } = {}) {
         'minecraft:item': {
             description,
             components: {
-                'minecraft:icon': { texture: id },
+                'minecraft:icon': { textures: { default: id } },
                 'minecraft:max_stack_size': stack,
                 ...(hidden ? { 'minecraft:should_despawn': true } : {}),
             },

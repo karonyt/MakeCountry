@@ -10,7 +10,9 @@
     },
     "components": {
       "minecraft:icon": {
-        "texture": "industrial_gauge_blank"
+        "textures": {
+          "default": "industrial_gauge_blank"
+        }
       },
       "minecraft:max_stack_size": 1,
       "minecraft:should_despawn": true
