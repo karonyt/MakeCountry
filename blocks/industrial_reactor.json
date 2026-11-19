@@ -1,5 +1,5 @@
 {
-  "format_version": "1.21.110",
+  "format_version": "1.26.20",
   "minecraft:block": {
     "description": {
       "identifier": "mc:industrial_reactor",
@@ -53,7 +53,13 @@
       },
       "tag:industrial_machine": {},
       "minecraft:destructible_by_explosion": false,
-      "minecraft:light_emission": 4
+      "minecraft:light_emission": 4,
+      "minecraft:block_entity": {
+        "container": {
+          "slot_count": 27,
+          "title": "tile.mc:industrial_reactor.name"
+        }
+      }
     },
     "permutations": [
       {

@@ -1,7 +1,8 @@
 /**
  * 自動生産機（自動鍛造機・自動反応槽・自動調理機）。
  *
- * - 本体はブロック。中身は同じ場所に置く見えないエンティティのインベントリ（27 枠）。
+ * - 本体はブロック自体のコンテナ（minecraft:block_entity、27 枠）。タイトルのキーで専用の JSON UI に切り替える。
+ * - 機械の状態はワールドの動的プロパティに、場所ごとに保存する（ブロックの動的プロパティは API に無い）。
  * - 右クリック: 機械の画面（JSON UI で機械ごとに専用の見た目）。
  * - しゃがみ＋右クリック: フォーム（レシピ選択・まとめて受け取る・在庫・投入の記録・撤去）。
  * - 投入口に入れた素材・燃料は、機械が吸い込んで在庫として記録する。
@@ -10,7 +11,7 @@
  */
 import {
     BlockPermutation,
-    Entity,
+    type Entity,
     ItemLockMode,
     ItemStack,
     Player,
@@ -18,6 +19,7 @@ import {
     world,
     type Block,
     type Container,
+    type Dimension,
     type RawMessage,
 } from "@minecraft/server";
 import { ActionFormData, ModalFormData } from "@minecraft/server-ui";
@@ -68,7 +70,7 @@ import { recipeMatchesSearch, cleanRecipeSearchQuery } from "@/domain/recipes/re
 import { itemIdToPath } from "@/config/textures.js";
 import { finishForgedEquipmentItem } from "../../../../karoearth/src/solo-leveling/equipment/service.js";
 
-const STATE_KEY = "industrial:state";
+const STATE_PREFIX = "industrial:m:";
 const REGISTRY_KEY = "industrial:registry";
 const WATCH_MS = 2 * 60 * 1000;
 const RECIPES_PER_PAGE = 30;
@@ -118,32 +120,59 @@ function unregisterMachine(key: string) {
 }
 
 /* =========================================================
-   状態の読み書き
+   機械（場所）と状態の読み書き
 ========================================================= */
-function loadState(entity: Entity, kind: IndustrialKind): IndustrialState | undefined {
-    return parseIndustrialState(entity.getDynamicProperty(STATE_KEY), kind);
+type Machine = {
+    dimension: Dimension;
+    x: number;
+    y: number;
+    z: number;
+    key: string;
+    kind: IndustrialKind;
+};
+
+function machineAt(block: Block): Machine | undefined {
+    const kind = industrialKindFromBlock(block.typeId);
+    if (!kind) return undefined;
+    return { dimension: block.dimension, x: block.x, y: block.y, z: block.z, key: locationKey(block.dimension.id, block.x, block.y, block.z), kind };
 }
 
-function saveState(entity: Entity, state: IndustrialState) {
-    entity.setDynamicProperty(STATE_KEY, JSON.stringify(state));
-}
-
-function containerOf(entity: Entity): Container | undefined {
+function machineBlock(m: Machine): Block | undefined {
     try {
-        return (entity.getComponent("minecraft:inventory") as any)?.container as Container | undefined;
+        return m.dimension.getBlock({ x: m.x, y: m.y, z: m.z });
     } catch {
         return undefined;
     }
 }
 
-function machineBlockLocation(entity: Entity) {
-    const l = entity.location;
-    return { x: Math.floor(l.x), y: Math.floor(l.y + 0.05), z: Math.floor(l.z) };
+/** 読み込まれていて、まだ同じ機械のブロックがあるか。 */
+function machineIntact(m: Machine): boolean | undefined {
+    const block = machineBlock(m);
+    if (!block || !block.isValid) return undefined; // 読み込まれていない
+    return block.typeId === INDUSTRIAL_MACHINES[m.kind].block;
 }
 
-function machineBlock(entity: Entity): Block | undefined {
+const savedJson = new Map<string, string>();
+
+function loadState(m: Machine): IndustrialState | undefined {
+    return parseIndustrialState(world.getDynamicProperty(STATE_PREFIX + m.key), m.kind);
+}
+
+function saveState(m: Machine, state: IndustrialState) {
+    const json = JSON.stringify(state);
+    if (savedJson.get(m.key) === json) return;
+    world.setDynamicProperty(STATE_PREFIX + m.key, json);
+    savedJson.set(m.key, json);
+}
+
+function deleteState(m: Machine) {
+    world.setDynamicProperty(STATE_PREFIX + m.key, undefined);
+    savedJson.delete(m.key);
+}
+
+function containerOf(m: Machine): Container | undefined {
     try {
-        return entity.dimension.getBlock(machineBlockLocation(entity));
+        return (machineBlock(m)?.getComponent("minecraft:inventory") as any)?.container as Container | undefined;
     } catch {
         return undefined;
     }
@@ -236,7 +265,7 @@ function gaugeStack(id: string, lore: RawMessage[]): ItemStack {
     return stack;
 }
 
-function updateGauges(entity: Entity, container: Container, state: IndustrialState, recipe: IndustrialCatalogEntry | undefined) {
+function updateGauges(m: Machine, container: Container, state: IndustrialState, recipe: IndustrialCatalogEntry | undefined) {
     const status = industrialStatus(state, recipe);
     const running = status === "running";
     const pFrame = progressFrame(state.progress, running);
@@ -245,7 +274,7 @@ function updateGauges(entity: Entity, container: Container, state: IndustrialSta
     const remaining = running ? INDUSTRIAL_CYCLE_MS - state.progress : 0;
     const cycles = cyclesUntilEmpty(state, recipe);
     const signature = [pFrame, fFrame, status, state.recipe ?? "", Math.ceil(remaining / 60000), fuelLeft, cycles, outputTotal(state)].join("|");
-    const cacheKey = entity.id;
+    const cacheKey = m.key;
     const intact = container.getItem(SLOT_PROGRESS)?.typeId === progressItemId(pFrame)
         && container.getItem(SLOT_FLAME)?.typeId === flameItemId(fFrame)
         && SLOT_FILLERS.every((slot) => container.getItem(slot)?.typeId === FILLER_ITEM_ID);
@@ -318,7 +347,7 @@ function onlinePlayerByName(name: string): Player | undefined {
 }
 
 /** 取り出し口に人が入れた品は、入れた人へ戻す（いなければ足元へ落とす）。 */
-function guardOutputs(entity: Entity, container: Container, state: IndustrialState, who: string) {
+function guardOutputs(m: Machine, container: Container, state: IndustrialState, who: string) {
     for (const slot of SLOT_OUTPUTS) {
         const key = String(slot);
         const item = container.getItem(slot);
@@ -335,7 +364,7 @@ function guardOutputs(entity: Entity, container: Container, state: IndustrialSta
                 giveOrDrop(player, item!);
                 player.sendMessage({ translate: "industrial.message.output_only" });
             } else {
-                dropAt(entity, item!);
+                dropAt(m, item!);
             }
         }
     }
@@ -354,52 +383,50 @@ function fillOutputs(kind: IndustrialKind, container: Container, state: Industri
     return taken.length > 0;
 }
 
-/** 1 回分の更新。機械が壊れていれば中身を落として消す。 */
-function refreshMachine(entity: Entity, who = ""): IndustrialState | undefined {
-    if (!entity.isValid) return undefined;
-    const kind = industrialKindFromEntity(entity.typeId);
-    if (!kind) return undefined;
-    const block = machineBlock(entity);
-    if (block && block.typeId !== INDUSTRIAL_MACHINES[kind].block) {
-        dismantleMachine(entity, kind, undefined, false);
+/** 1 回分の更新。機械のブロックが無くなっていれば状態を消す。 */
+function refreshMachine(m: Machine, who = ""): IndustrialState | undefined {
+    const intact = machineIntact(m);
+    if (intact === undefined) return undefined;
+    if (!intact) {
+        forgetMachine(m);
         return undefined;
     }
-    const state = loadState(entity, kind);
-    const container = containerOf(entity);
+    const state = loadState(m);
+    const container = containerOf(m);
     if (!state || !container) return undefined;
     const now = Date.now();
-    const recipe = industrialRecipe(kind, state.recipe);
+    const recipe = industrialRecipe(m.kind, state.recipe);
     absorbInputs(container, state, recipe, who, now);
-    guardOutputs(entity, container, state, who);
+    guardOutputs(m, container, state, who);
     advanceIndustrial(state, recipe, now);
-    fillOutputs(kind, container, state);
-    updateGauges(entity, container, state, recipe);
-    saveState(entity, state);
+    fillOutputs(m.kind, container, state);
+    updateGauges(m, container, state, recipe);
+    saveState(m, state);
     return state;
 }
 
 /* =========================================================
    見ている間だけ 1 秒ごとに更新する
 ========================================================= */
-const watched = new Map<string, { entity: Entity; until: number; who: string }>();
+const watched = new Map<string, { m: Machine; until: number; who: string }>();
 
-function watch(entity: Entity, who: string) {
-    watched.set(entity.id, { entity, until: Date.now() + WATCH_MS, who });
+function watch(m: Machine, who: string) {
+    watched.set(m.key, { m, until: Date.now() + WATCH_MS, who });
 }
 
 system.runInterval(() => {
     if (watched.size === 0) return;
     const now = Date.now();
-    for (const [id, entry] of watched) {
-        if (now > entry.until || !entry.entity.isValid) {
-            watched.delete(id);
-            gaugeSignature.delete(id);
+    for (const [key, entry] of watched) {
+        if (now > entry.until) {
+            watched.delete(key);
+            gaugeSignature.delete(key);
             continue;
         }
         try {
-            refreshMachine(entry.entity, entry.who);
+            if (!refreshMachine(entry.m, entry.who)) watched.delete(key);
         } catch (error) {
-            watched.delete(id);
+            watched.delete(key);
             console.warn(`[industrial] refresh failed: ${error}`);
         }
     }
@@ -408,87 +435,77 @@ system.runInterval(() => {
 /* =========================================================
    撤去
 ========================================================= */
-function dropAt(entity: Entity, stack: ItemStack) {
+function dropAt(m: Machine, stack: ItemStack) {
     try {
-        entity.dimension.spawnItem(stack, { x: entity.location.x, y: entity.location.y + 0.5, z: entity.location.z });
+        m.dimension.spawnItem(stack, { x: m.x + 0.5, y: m.y + 1, z: m.z + 0.5 });
     } catch {
         // 読み込まれていない場所では落とせない。
     }
 }
 
-function dropCounts(entity: Entity, counts: Record<string, number>, make: (id: string, amount: number) => ItemStack | undefined) {
-    for (const [id, total] of Object.entries(counts)) {
-        let left = total;
-        const max = maxAmountOf(id);
-        while (left > 0) {
-            const amount = Math.min(max, left);
-            left -= amount;
-            const stack = make(id, amount);
-            if (stack) dropAt(entity, stack);
-        }
-    }
+/** ブロックが無くなった機械の記録を消す。 */
+function forgetMachine(m: Machine) {
+    deleteState(m);
+    unregisterMachine(m.key);
+    watched.delete(m.key);
+    gaugeSignature.delete(m.key);
 }
 
-function dismantleMachine(entity: Entity, kind: IndustrialKind, player: Player | undefined, giveBlock: boolean) {
-    const state = loadState(entity, kind);
-    const container = containerOf(entity);
-    const location = machineBlockLocation(entity);
-    const key = locationKey(entity.dimension.id, location.x, location.y, location.z);
+function machineIsEmpty(m: Machine, state: IndustrialState): boolean {
+    const container = containerOf(m);
+    const slotsBusy = [...SLOT_INPUTS, SLOT_FUEL, ...SLOT_OUTPUTS].some((slot) => !!container?.getItem(slot));
+    return !slotsBusy && Object.keys(state.stock).length === 0 && Object.keys(state.fuelItems).length === 0 && outputTotal(state) === 0;
+}
+
+/** 空の機械を撤去する。目盛りは消し、ブロックだけを落とす。 */
+function dismantleMachine(m: Machine, player: Player | undefined) {
+    const container = containerOf(m);
     if (container) {
         for (let slot = 0; slot < Math.min(container.size, INDUSTRIAL_CONTAINER_SIZE); slot++) {
             const item = container.getItem(slot);
-            if (item && !isIndustrialGauge(item.typeId)) dropAt(entity, item);
+            if (item && !isIndustrialGauge(item.typeId)) dropAt(m, item);
             container.setItem(slot, undefined);
         }
     }
-    if (state) {
-        dropCounts(entity, state.stock, (id, amount) => { try { return new ItemStack(id, amount); } catch { return undefined; } });
-        for (const [key, amount] of Object.entries(state.out)) {
-            const { id, plain } = parseOutputKey(key);
-            dropCounts(entity, { [id]: amount }, (itemId, n) => createProduct(kind, itemId, n, plain));
-        }
-        // 燃やしていない燃料はそのまま返す（燃えている 1 個分は戻らない）。
-        dropCounts(entity, state.fuelItems, (id, amount) => { try { return new ItemStack(id, amount); } catch { return undefined; } });
-    }
-    if (giveBlock) {
-        try {
-            const block = entity.dimension.getBlock(location);
-            if (block?.typeId === INDUSTRIAL_MACHINES[kind].block) block.setPermutation(BlockPermutation.resolve("minecraft:air"));
-        } catch { /* ignore */ }
-        dropAt(entity, new ItemStack(INDUSTRIAL_MACHINES[kind].block, 1));
-    }
-    unregisterMachine(key);
-    watched.delete(entity.id);
-    gaugeSignature.delete(entity.id);
-    entity.remove();
+    try {
+        const block = machineBlock(m);
+        if (block?.typeId === INDUSTRIAL_MACHINES[m.kind].block) block.setPermutation(BlockPermutation.resolve("minecraft:air"));
+    } catch { /* ignore */ }
+    dropAt(m, new ItemStack(INDUSTRIAL_MACHINES[m.kind].block, 1));
+    forgetMachine(m);
     player?.sendMessage({ translate: "industrial.message.dismantled" });
 }
 
 /* =========================================================
    設置
 ========================================================= */
-function spawnCore(block: Block, kind: IndustrialKind, player: Player): Entity | undefined {
-    const location = { x: block.x + 0.5, y: block.y, z: block.z + 0.5 };
-    const entity = block.dimension.spawnEntity(INDUSTRIAL_MACHINES[kind].entity as any, location);
-    saveState(entity, newIndustrialState(kind, player.id, player.name, Date.now()));
-    const container = containerOf(entity);
-    const state = loadState(entity, kind);
-    if (container && state) updateGauges(entity, container, state, undefined);
-    registerMachine(locationKey(block.dimension.id, block.x, block.y, block.z), player.id);
-    return entity;
-}
-
-function findCore(block: Block, kind: IndustrialKind): Entity | undefined {
-    try {
-        return block.dimension.getEntities({
-            type: INDUSTRIAL_MACHINES[kind].entity,
-            location: { x: block.x + 0.5, y: block.y, z: block.z + 0.5 },
-            maxDistance: 0.75,
-        })[0];
-    } catch {
-        return undefined;
+function setupMachine(block: Block, player: Player) {
+    const m = machineAt(block);
+    if (!m) return;
+    const state = newIndustrialState(m.kind, player.id, player.name, Date.now());
+    saveState(m, state);
+    registerMachine(m.key, player.id);
+    const container = containerOf(m);
+    if (container) {
+        container.clearAll();
+        updateGauges(m, container, state, undefined);
     }
 }
+
+// ホッパーで下から抜かれると、目盛りや取り出し口の中身が外へ出てしまう。機械の真下にホッパーを置かせない。
+world.beforeEvents.playerPlaceBlock.subscribe((event) => {
+    if (event.cancel) return;
+    const placing = event.permutationToPlace.type.id;
+    let blocked = false;
+    try {
+        if (placing === "minecraft:hopper") blocked = !!industrialKindFromBlock(event.block.above()?.typeId ?? "");
+        else if (industrialKindFromBlock(placing)) blocked = event.block.below()?.typeId === "minecraft:hopper";
+    } catch { /* ignore */ }
+    if (!blocked) return;
+    event.cancel = true;
+    const player = event.player;
+    system.run(() => player.sendMessage({ translate: "industrial.message.no_hopper" }));
+});
 
 world.beforeEvents.playerPlaceBlock.subscribe((event) => {
     const kind = industrialKindFromBlock(event.permutationToPlace.type.id);
@@ -502,10 +519,9 @@ world.beforeEvents.playerPlaceBlock.subscribe((event) => {
 });
 
 world.afterEvents.playerPlaceBlock.subscribe((event) => {
-    const kind = industrialKindFromBlock(event.block.typeId);
-    if (!kind) return;
+    if (!industrialKindFromBlock(event.block.typeId)) return;
     try {
-        if (!findCore(event.block, kind)) spawnCore(event.block, kind, event.player);
+        setupMachine(event.block, event.player);
         event.player.sendMessage({ translate: "industrial.message.placed" });
     } catch (error) {
         console.warn(`[industrial] place failed: ${error}`);
@@ -519,84 +535,171 @@ function isOwner(player: Player, state: IndustrialState | undefined): boolean {
     return !!state && (state.owner === player.id || player.hasTag("adminmode"));
 }
 
-world.beforeEvents.playerInteractWithEntity.subscribe((event) => {
-    const kind = industrialKindFromEntity(event.target.typeId);
-    if (!kind) return;
-    const { player, target } = event;
-    const state = parseIndustrialState(target.getDynamicProperty(STATE_KEY), kind);
+world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
+    if (event.cancel) return;
+    const m = machineAt(event.block);
+    if (!m) return;
+    const player = event.player;
+    const state = parseIndustrialState(world.getDynamicProperty(STATE_PREFIX + m.key), m.kind);
+    if (!state) {
+        // 記録が無い機械（前の版で置いたもの等）は、持ち主として作り直す。
+        event.cancel = true;
+        if (!event.isFirstEvent) return;
+        system.run(() => {
+            const block = machineBlock(m);
+            if (!block || block.typeId !== INDUSTRIAL_MACHINES[m.kind].block) return;
+            const owner = readRegistry()[m.key];
+            if (owner && owner !== player.id && !player.hasTag("adminmode")) {
+                player.sendMessage({ translate: "industrial.message.not_owner", with: ["?"] });
+                return;
+            }
+            setupMachine(block, player);
+            player.sendMessage({ translate: "industrial.message.placed" });
+        });
+        return;
+    }
     if (!isOwner(player, state)) {
         event.cancel = true;
-        system.run(() => player.sendMessage({ translate: "industrial.message.not_owner", with: [state?.ownerName ?? "?"] }));
+        if (event.isFirstEvent) system.run(() => player.sendMessage({ translate: "industrial.message.not_owner", with: [state.ownerName || "?"] }));
         return;
     }
     if (player.isSneaking) {
         event.cancel = true;
-        system.run(() => { void openMachineMenu(player, target, kind); });
+        if (event.isFirstEvent) system.run(() => { void openMachineMenu(player, m); });
         return;
     }
+    if (!event.isFirstEvent) return;
     const who = player.name;
     system.run(() => {
-        if (!target.isValid) return;
-        refreshMachine(target, who);
-        watch(target, who);
+        refreshMachine(m, who);
+        watch(m, who);
     });
 });
 
-// 中身のエンティティが無くなっていたとき（コマンドで消えた等）に、持ち主が触ると作り直す。
-world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
-    const kind = industrialKindFromBlock(event.block.typeId);
-    if (!kind || event.cancel) return;
-    const { player, block } = event;
+// 壊すのは持ち主だけ・空のときだけ。中の目盛りが落ちないよう、壊す処理はこちらで行う。
+world.beforeEvents.playerBreakBlock.subscribe((event) => {
+    if (event.cancel) return;
+    const m = machineAt(event.block);
+    if (!m) return;
+    const player = event.player;
+    const state = parseIndustrialState(world.getDynamicProperty(STATE_PREFIX + m.key), m.kind);
+    if (!state) return; // 記録が無いものは普通に壊れる
     event.cancel = true;
-    if (!event.isFirstEvent) return;
     system.run(() => {
-        if (findCore(block, kind)) return;
-        const owner = readRegistry()[locationKey(block.dimension.id, block.x, block.y, block.z)];
-        if (owner && owner !== player.id && !player.hasTag("adminmode")) {
-            player.sendMessage({ translate: "industrial.message.not_owner", with: ["?"] });
+        const fresh = refreshMachine(m, player.name);
+        if (!fresh) return;
+        if (!isOwner(player, fresh)) {
+            player.sendMessage({ translate: "industrial.message.not_owner", with: [fresh.ownerName || "?"] });
             return;
         }
-        spawnCore(block, kind, player);
-        player.sendMessage({ translate: "industrial.message.rebuilt" });
+        if (!machineIsEmpty(m, fresh)) {
+            player.sendMessage({ translate: "industrial.message.not_empty" });
+            return;
+        }
+        dismantleMachine(m, player);
     });
 });
 
-// 爆発などでブロックだけ壊れたときは、次に読み込まれたとき中身を落とす。
+/* =========================================================
+   旧版（見えないエンティティに中身を持たせていた版）からの移し替え
+========================================================= */
+const LEGACY_STATE_KEY = "industrial:state";
+
+function migrateLegacyCore(entity: Entity) {
+    const kind = industrialKindFromEntity(entity.typeId);
+    if (!kind || !entity.isValid) return;
+    const at = { x: Math.floor(entity.location.x), y: Math.floor(entity.location.y), z: Math.floor(entity.location.z) };
+    const block = entity.dimension.getBlock(at);
+    if (!block) return; // 読み込まれていない
+    const legacyContainer = (entity.getComponent("minecraft:inventory") as any)?.container as Container | undefined;
+    const m = machineAt(block);
+    const items: [number, ItemStack][] = [];
+    if (legacyContainer) {
+        for (let slot = 0; slot < legacyContainer.size; slot++) {
+            const item = legacyContainer.getItem(slot);
+            if (item && !isIndustrialGauge(item.typeId)) items.push([slot, item]);
+        }
+        legacyContainer.clearAll();
+    }
+    const drop = (stack: ItemStack) => entity.dimension.spawnItem(stack, { x: at.x + 0.5, y: at.y + 1, z: at.z + 0.5 });
+    if (m && m.kind === kind) {
+        if (!world.getDynamicProperty(STATE_PREFIX + m.key)) {
+            const legacy = parseIndustrialState(entity.getDynamicProperty(LEGACY_STATE_KEY), kind);
+            if (legacy) {
+                saveState(m, legacy);
+                registerMachine(m.key, legacy.owner);
+            }
+        }
+        const container = containerOf(m);
+        for (const [slot, item] of items) {
+            if (container && !container.getItem(slot)) container.setItem(slot, item);
+            else drop(item);
+        }
+        const state = loadState(m);
+        if (container && state) updateGauges(m, container, state, industrialRecipe(kind, state.recipe));
+    } else {
+        // ブロックが無くなっていた: 中身と記録の在庫をその場に落とす。
+        for (const [, item] of items) drop(item);
+        const legacy = parseIndustrialState(entity.getDynamicProperty(LEGACY_STATE_KEY), kind);
+        if (legacy) {
+            for (const [id, n] of [...Object.entries(legacy.stock), ...Object.entries(legacy.fuelItems)]) {
+                let left = n;
+                while (left > 0) {
+                    const stack = new ItemStack(id, Math.min(left, maxAmountOf(id)));
+                    left -= stack.amount;
+                    drop(stack);
+                }
+            }
+        }
+        unregisterMachine(locationKey(entity.dimension.id, at.x, at.y, at.z));
+    }
+    entity.remove();
+}
+
 world.afterEvents.entityLoad.subscribe((event) => {
     const entity = event.entity;
-    if (!entity.isValid || !industrialKindFromEntity(entity.typeId)) return;
+    if (!industrialKindFromEntity(entity.typeId)) return;
     system.run(() => {
-        try {
-            const kind = industrialKindFromEntity(entity.typeId)!;
-            const block = machineBlock(entity);
-            if (block && block.typeId !== INDUSTRIAL_MACHINES[kind].block) dismantleMachine(entity, kind, undefined, false);
-        } catch { /* ignore */ }
+        try { migrateLegacyCore(entity); } catch (error) { console.warn(`[industrial] migrate failed: ${error}`); }
     });
 });
 
-world.afterEvents.playerBreakBlock.subscribe((event) => {
-    const kind = industrialKindFromBlock(event.brokenBlockPermutation.type.id);
-    if (!kind) return;
-    const core = findCore(event.block, kind);
-    if (core) dismantleMachine(core, kind, undefined, false);
-    else unregisterMachine(locationKey(event.block.dimension.id, event.block.x, event.block.y, event.block.z));
+world.beforeEvents.playerInteractWithEntity.subscribe((event) => {
+    if (!industrialKindFromEntity(event.target.typeId)) return;
+    event.cancel = true;
+    const target = event.target;
+    system.run(() => {
+        try { migrateLegacyCore(target); } catch (error) { console.warn(`[industrial] migrate failed: ${error}`); }
+    });
 });
+
+system.runTimeout(() => {
+    for (const dimensionId of ["overworld", "nether", "the_end"]) {
+        try {
+            for (const id of new Set(Object.values(INDUSTRIAL_MACHINES).map((machine) => machine.entity))) {
+                for (const entity of world.getDimension(dimensionId).getEntities({ type: id })) {
+                    try { migrateLegacyCore(entity); } catch (error) { console.warn(`[industrial] migrate failed: ${error}`); }
+                }
+            }
+        } catch { /* ignore */ }
+    }
+}, 100);
 
 /* =========================================================
    フォーム
 ========================================================= */
-function stillUsable(player: Player, entity: Entity): boolean {
-    if (!player.isValid || !entity.isValid) return false;
-    if (player.dimension.id !== entity.dimension.id) return false;
-    const a = player.location, b = entity.location;
-    return (a.x - b.x) ** 2 + (a.y - b.y) ** 2 + (a.z - b.z) ** 2 <= 100;
+function stillUsable(player: Player, m: Machine): boolean {
+    if (!player.isValid) return false;
+    if (player.dimension.id !== m.dimension.id) return false;
+    const a = player.location;
+    return (a.x - m.x - 0.5) ** 2 + (a.y - m.y - 0.5) ** 2 + (a.z - m.z - 0.5) ** 2 <= 100;
 }
 
-async function openMachineMenu(player: Player, entity: Entity, kind: IndustrialKind): Promise<void> {
-    if (!stillUsable(player, entity)) return;
-    const state = refreshMachine(entity, player.name);
+async function openMachineMenu(player: Player, m: Machine): Promise<void> {
+    if (!stillUsable(player, m)) return;
+    const state = refreshMachine(m, player.name);
     if (!state || !isOwner(player, state)) return;
-    const recipe = industrialRecipe(kind, state.recipe);
+    const recipe = industrialRecipe(m.kind, state.recipe);
     const status = industrialStatus(state, recipe);
     const cycles = cyclesUntilEmpty(state, recipe);
     const body: RawMessage[] = [
@@ -610,7 +713,7 @@ async function openMachineMenu(player: Player, entity: Entity, kind: IndustrialK
         { translate: "industrial.menu.help" },
     ];
     const form = new ActionFormData()
-        .title({ translate: `tile.${INDUSTRIAL_MACHINES[kind].block}.name` })
+        .title({ translate: `tile.${INDUSTRIAL_MACHINES[m.kind].block}.name` })
         .body({ rawtext: body })
         .button({ translate: "industrial.menu.select_recipe" }, "textures/ui/icon_recipe_item")
         .button({ translate: "industrial.menu.collect" }, "textures/ui/download_backup")
@@ -618,13 +721,13 @@ async function openMachineMenu(player: Player, entity: Entity, kind: IndustrialK
         .button({ translate: "industrial.menu.log" }, "textures/ui/book_edit_default")
         .button({ translate: "industrial.menu.dismantle" }, "textures/ui/trash");
     const response = await form.show(player);
-    if (response.canceled || response.selection === undefined || !stillUsable(player, entity)) return;
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     switch (response.selection) {
-        case 0: return openRecipeList(player, entity, kind, 0, "");
-        case 1: return collectAll(player, entity, kind);
-        case 2: return openStock(player, entity, kind);
-        case 3: return openLog(player, entity, kind);
-        case 4: return confirmDismantle(player, entity, kind);
+        case 0: return openRecipeList(player, m, 0, "");
+        case 1: return collectAll(player, m);
+        case 2: return openStock(player, m);
+        case 3: return openLog(player, m);
+        case 4: return confirmDismantle(player, m);
     }
 }
 
@@ -667,9 +770,9 @@ function giveFromLedger(player: Player, ledger: Record<string, number>, onlyId: 
     return { given, full: false };
 }
 
-function collectAll(player: Player, entity: Entity, kind: IndustrialKind) {
-    const state = refreshMachine(entity, player.name);
-    const container = containerOf(entity);
+function collectAll(player: Player, m: Machine) {
+    const state = refreshMachine(m, player.name);
+    const container = containerOf(m);
     if (!state || !container) return;
     let total = 0, full = false;
     for (const slot of SLOT_OUTPUTS) {
@@ -692,21 +795,21 @@ function collectAll(player: Player, entity: Entity, kind: IndustrialKind) {
     if (!full) {
         const result = giveFromLedger(player, state.out, undefined, (key, n) => {
             const { id, plain } = parseOutputKey(key);
-            return createProduct(kind, id, n, plain);
+            return createProduct(m.kind, id, n, plain);
         });
         total += result.given;
         full = result.full;
     }
-    saveState(entity, state);
-    refreshMachine(entity, player.name);
+    saveState(m, state);
+    refreshMachine(m, player.name);
     player.sendMessage({ translate: "industrial.message.collected", with: [String(total)] });
     if (full) player.sendMessage({ translate: "industrial.message.inventory_full" });
 }
 
-async function openRecipeList(player: Player, entity: Entity, kind: IndustrialKind, page: number, query: string): Promise<void> {
-    const level = jobLevel(player, kind);
+async function openRecipeList(player: Player, m: Machine, page: number, query: string): Promise<void> {
+    const level = jobLevel(player, m.kind);
     const cleanQuery = cleanRecipeSearchQuery(query);
-    const all = [...industrialCatalog(kind).values()]
+    const all = [...industrialCatalog(m.kind).values()]
         .filter((recipe) => recipe.requiredLevel <= level || player.hasTag("adminmode"))
         .filter((recipe) => !cleanQuery || recipeMatchesSearch(recipe.key, recipe as any, cleanQuery))
         .sort((a, b) => a.requiredLevel - b.requiredLevel || a.key.localeCompare(b.key));
@@ -719,37 +822,37 @@ async function openRecipeList(player: Player, entity: Entity, kind: IndustrialKi
         .body({ rawtext: [{ translate: "industrial.recipe.body", with: [String(level), String(all.length), String(current + 1), String(pages)] }] });
     const actions: Array<() => Promise<void> | void> = [];
     form.button({ translate: "industrial.recipe.search" }, "textures/ui/magnifyingGlass");
-    actions.push(() => openRecipeSearch(player, entity, kind));
+    actions.push(() => openRecipeSearch(player, m));
     if (current > 0) {
         form.button({ translate: "industrial.recipe.prev" }, "textures/ui/arrow_left");
-        actions.push(() => openRecipeList(player, entity, kind, current - 1, query));
+        actions.push(() => openRecipeList(player, m, current - 1, query));
     }
     if (current < pages - 1) {
         form.button({ translate: "industrial.recipe.next" }, "textures/ui/arrow_right");
-        actions.push(() => openRecipeList(player, entity, kind, current + 1, query));
+        actions.push(() => openRecipeList(player, m, current + 1, query));
     }
     for (const recipe of slice) {
         const main = resolveIndustrialResults(recipe.result)[0];
         const icon = main ? (itemIdToPath as Record<string, string>)[main.id] : undefined;
         form.button({ rawtext: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)] }, icon);
-        actions.push(() => confirmRecipe(player, entity, kind, recipe));
+        actions.push(() => confirmRecipe(player, m, recipe));
     }
     const response = await form.show(player);
-    if (response.canceled || response.selection === undefined || !stillUsable(player, entity)) return;
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     await actions[response.selection]?.();
 }
 
-async function openRecipeSearch(player: Player, entity: Entity, kind: IndustrialKind): Promise<void> {
+async function openRecipeSearch(player: Player, m: Machine): Promise<void> {
     const response = await new ModalFormData()
         .title({ translate: "industrial.recipe.search" })
         .textField({ translate: "industrial.recipe.search_label" }, "")
         .show(player);
-    if (response.canceled || !stillUsable(player, entity)) return;
+    if (response.canceled || !stillUsable(player, m)) return;
     const query = String(response.formValues?.[0] ?? "");
-    return openRecipeList(player, entity, kind, 0, query);
+    return openRecipeList(player, m, 0, query);
 }
 
-async function confirmRecipe(player: Player, entity: Entity, kind: IndustrialKind, recipe: IndustrialCatalogEntry): Promise<void> {
+async function confirmRecipe(player: Player, m: Machine, recipe: IndustrialCatalogEntry): Promise<void> {
     const lines: RawMessage[] = [{ translate: "industrial.recipe.ingredients" }, { text: "\n" }];
     for (const [id, n] of Object.entries(recipeIngredients(recipe))) {
         lines.push({ text: "§7- §r" }, itemNameMessage(id), { text: ` ×${n}\n` });
@@ -765,12 +868,12 @@ async function confirmRecipe(player: Player, entity: Entity, kind: IndustrialKin
         .button({ translate: "industrial.recipe.set" })
         .button({ translate: "industrial.recipe.back" })
         .show(player);
-    if (response.canceled || !stillUsable(player, entity)) return;
-    if (response.selection === 1) return openRecipeList(player, entity, kind, 0, "");
+    if (response.canceled || !stillUsable(player, m)) return;
+    if (response.selection === 1) return openRecipeList(player, m, 0, "");
     if (response.selection !== 0) return;
-    const state = refreshMachine(entity, player.name);
+    const state = refreshMachine(m, player.name);
     if (!state || !isOwner(player, state)) return;
-    if (recipe.requiredLevel > jobLevel(player, kind) && !player.hasTag("adminmode")) {
+    if (recipe.requiredLevel > jobLevel(player, m.kind) && !player.hasTag("adminmode")) {
         player.sendMessage({ translate: "industrial.message.level", with: [String(recipe.requiredLevel)] });
         return;
     }
@@ -779,28 +882,28 @@ async function confirmRecipe(player: Player, entity: Entity, kind: IndustrialKin
         state.progress = 0;
         state.last = Date.now();
     }
-    saveState(entity, state);
-    refreshMachine(entity, player.name);
+    saveState(m, state);
+    refreshMachine(m, player.name);
     player.sendMessage({ rawtext: [{ translate: "industrial.message.recipe_set", with: { rawtext: [recipeResultMessage(recipe)] } }] });
 }
 
 type Withdrawal = { kind: "stock" | "fuel"; id?: string };
 
-function withdrawFrom(player: Player, entity: Entity, request: Withdrawal): { given: number; full: boolean } {
-    const state = refreshMachine(entity, player.name);
+function withdrawFrom(player: Player, m: Machine, request: Withdrawal): { given: number; full: boolean } {
+    const state = refreshMachine(m, player.name);
     if (!state || !isOwner(player, state)) return { given: 0, full: false };
     const ledger = request.kind === "stock" ? state.stock : state.fuelItems;
     const result = giveFromLedger(player, ledger, request.id, (id, n) => {
         try { return new ItemStack(id, n); } catch { return undefined; }
     });
     if (request.kind === "stock") state.progress = 0;
-    saveState(entity, state);
-    refreshMachine(entity, player.name);
+    saveState(m, state);
+    refreshMachine(m, player.name);
     return result;
 }
 
-async function openStock(player: Player, entity: Entity, kind: IndustrialKind): Promise<void> {
-    const state = refreshMachine(entity, player.name);
+async function openStock(player: Player, m: Machine): Promise<void> {
+    const state = refreshMachine(m, player.name);
     if (!state) return;
     const lines: RawMessage[] = [{ translate: "industrial.stock.title_line", with: [String(stockTotal(state))] }, { text: "\n" }];
     const stock = Object.entries(state.stock).sort();
@@ -835,18 +938,18 @@ async function openStock(player: Player, entity: Entity, kind: IndustrialKind): 
     actions.push("back");
 
     const response = await form.show(player);
-    if (response.canceled || response.selection === undefined || !stillUsable(player, entity)) return;
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
     const action = actions[response.selection];
     if (!action) return;
-    if (action === "back") return openMachineMenu(player, entity, kind);
-    const result = withdrawFrom(player, entity, action);
+    if (action === "back") return openMachineMenu(player, m);
+    const result = withdrawFrom(player, m, action);
     player.sendMessage({ translate: action.kind === "fuel" ? "industrial.message.withdrawn_fuel" : "industrial.message.withdrawn", with: [String(result.given)] });
     if (result.full) player.sendMessage({ translate: "industrial.message.inventory_full" });
-    return openStock(player, entity, kind);
+    return openStock(player, m);
 }
 
-async function openLog(player: Player, entity: Entity, kind: IndustrialKind): Promise<void> {
-    const state = refreshMachine(entity, player.name);
+async function openLog(player: Player, m: Machine): Promise<void> {
+    const state = refreshMachine(m, player.name);
     if (!state) return;
     const lines: RawMessage[] = [];
     if (state.log.length === 0) lines.push({ translate: "industrial.log.empty" });
@@ -866,26 +969,24 @@ async function openLog(player: Player, entity: Entity, kind: IndustrialKind): Pr
         .body({ rawtext: lines })
         .button({ translate: "industrial.recipe.back" })
         .show(player);
-    if (!response.canceled && response.selection === 0 && stillUsable(player, entity)) return openMachineMenu(player, entity, kind);
+    if (!response.canceled && response.selection === 0 && stillUsable(player, m)) return openMachineMenu(player, m);
 }
 
-async function confirmDismantle(player: Player, entity: Entity, kind: IndustrialKind): Promise<void> {
+async function confirmDismantle(player: Player, m: Machine): Promise<void> {
     const response = await new ActionFormData()
         .title({ translate: "industrial.menu.dismantle" })
         .body({ translate: "industrial.dismantle.body" })
         .button({ translate: "industrial.dismantle.yes" })
         .button({ translate: "industrial.recipe.back" })
         .show(player);
-    if (response.canceled || response.selection !== 0 || !stillUsable(player, entity)) return;
-    const state = refreshMachine(entity, player.name);
+    if (response.canceled || response.selection !== 0 || !stillUsable(player, m)) return;
+    const state = refreshMachine(m, player.name);
     if (!state || !isOwner(player, state)) return;
-    const container = containerOf(entity);
-    const slotsBusy = [...SLOT_INPUTS, SLOT_FUEL, ...SLOT_OUTPUTS].some((slot) => !!container?.getItem(slot));
-    if (slotsBusy || Object.keys(state.stock).length > 0 || Object.keys(state.fuelItems).length > 0 || outputTotal(state) > 0) {
+    if (!machineIsEmpty(m, state)) {
         player.sendMessage({ translate: "industrial.message.not_empty" });
         return;
     }
-    dismantleMachine(entity, kind, player, true);
+    dismantleMachine(m, player);
 }
 
 /* =========================================================

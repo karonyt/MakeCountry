@@ -111,6 +111,8 @@ for (const [index, machine] of MACHINES.entries()) {
         keys[face] = key;
     }
     const definition = structuredClone(blacksmith);
+    // ブロック自体のコンテナ（段ボール箱と同じ仕組み）。タイトルのキーで画面を切り替える。
+    definition.format_version = '1.26.20';
     const block = definition['minecraft:block'];
     block.description.identifier = `mc:${machine.id}`;
     const c = block.components;
@@ -122,6 +124,7 @@ for (const [index, machine] of MACHINES.entries()) {
     c['minecraft:destructible_by_explosion'] = false;
     c['minecraft:map_color'] = '#' + machine.accent.map((n) => n.toString(16).padStart(2, '0')).join('');
     c['minecraft:light_emission'] = 4;
+    c['minecraft:block_entity'] = { container: { slot_count: 27, title: `tile.mc:${machine.id}.name` } };
     c['minecraft:material_instances'] = Object.fromEntries(['up', 'down', 'north', 'south', 'east', 'west'].map((face) => [face, {
         texture: face === 'up' ? keys.top : face === 'down' ? keys.bottom : face === 'north' ? keys.front : keys.side,
         render_method: 'opaque',
@@ -130,7 +133,7 @@ for (const [index, machine] of MACHINES.entries()) {
     write(join(bp, `loot_tables/blocks/${machine.id}.json`), { pools: [{ rolls: 1, entries: [{ type: 'item', name: `mc:${machine.id}`, weight: 1 }] }] });
     blocks[`mc:${machine.id}`] = { sound: 'metal' };
 
-    // 中身（見えないエンティティ）。名前の先頭の色コードで、画面（JSON UI）を機械ごとに切り替える。
+    // 旧版の中身（見えないエンティティ）。11/19 10:41 の版で置かれたものを、ブロックのコンテナへ移すためだけに残す。
     const core = `mc:${machine.id}_core`;
     write(join(bp, `entities/${machine.id}_core.json`), {
         format_version: '1.21.0',
@@ -288,7 +291,7 @@ const TEXT = {
         'industrial.log.empty': 'まだ記録はありません', 'industrial.log.to_stock': '在庫', 'industrial.log.to_fuel': '燃料',
         'industrial.dismantle.body': '機械を撤去して、ブロックを足元に落とします。中の素材・燃料・出来上がった品は、先に取り出してください（燃えている途中の燃料 1 個分は戻りません）。',
         'industrial.dismantle.yes': '撤去する',
-        'industrial.message.placed': '§a機械を置きました。しゃがみ＋右クリックでレシピを選んでください。', 'industrial.message.limit': '§c機械はこのサーバーで1人 %s 台までです。', 'industrial.message.not_owner': '§cこの機械は %s さんのものです。', 'industrial.message.rebuilt': '§e機械の中身が見つからなかったので作り直しました（中の在庫は戻りません）。', 'industrial.message.dismantled': '§a機械を撤去しました。', 'industrial.message.collected': '§a%s 個を受け取りました。', 'industrial.message.withdrawn': '§a素材 %s 個を取り出しました。', 'industrial.message.level': '§cこのレシピには職業Lv %s が必要です。', 'industrial.message.recipe_set': '§aレシピを「%s」にしました。', 'industrial.message.output_only': '§e取り出し口には品を入れられません。手持ちに戻しました。', 'industrial.message.inventory_full': '§e手持ちがいっぱいです。残りは機械の中にあります。', 'industrial.message.not_empty': '§c中に素材・燃料・出来上がった品が残っています。先に取り出してから撤去してください。',
+        'industrial.message.placed': '§a機械を置きました。しゃがみ＋右クリックでレシピを選んでください。', 'industrial.message.limit': '§c機械はこのサーバーで1人 %s 台までです。', 'industrial.message.not_owner': '§cこの機械は %s さんのものです。', 'industrial.message.rebuilt': '§e機械の中身が見つからなかったので作り直しました（中の在庫は戻りません）。', 'industrial.message.dismantled': '§a機械を撤去しました。', 'industrial.message.collected': '§a%s 個を受け取りました。', 'industrial.message.withdrawn': '§a素材 %s 個を取り出しました。', 'industrial.message.level': '§cこのレシピには職業Lv %s が必要です。', 'industrial.message.recipe_set': '§aレシピを「%s」にしました。', 'industrial.message.output_only': '§e取り出し口には品を入れられません。手持ちに戻しました。', 'industrial.message.inventory_full': '§e手持ちがいっぱいです。残りは機械の中にあります。', 'industrial.message.not_empty': '§c中に素材・燃料・出来上がった品が残っています。先に取り出してから撤去してください。', 'industrial.message.no_hopper': '§c機械の真下にはホッパーを置けません。',
         'industrial.ui.input': '投入口', 'industrial.ui.output': '取り出し口', 'industrial.ui.fuel': '燃料',
         'item.mc:industrial_fuel': '工業燃料',
         'item.mc:industrial_gauge_progress': '進み具合', 'item.mc:industrial_gauge_flame': '燃料', 'item.mc:industrial_gauge_blank': ' ',
@@ -304,7 +307,7 @@ const TEXT = {
         'industrial.log.empty': 'No records yet', 'industrial.log.to_stock': 'stock', 'industrial.log.to_fuel': 'fuel',
         'industrial.dismantle.body': 'Remove the machine and drop the block at your feet. Withdraw materials, fuel and products first (the fuel item currently burning is not returned).',
         'industrial.dismantle.yes': 'Remove',
-        'industrial.message.placed': '§aMachine placed. Sneak + right-click to choose a recipe.', 'industrial.message.limit': '§cYou can place up to %s machines on this server.', 'industrial.message.not_owner': '§cThis machine belongs to %s.', 'industrial.message.rebuilt': '§eThe machine core was missing and has been rebuilt (stock inside is lost).', 'industrial.message.dismantled': '§aMachine removed.', 'industrial.message.collected': '§aCollected %s items.', 'industrial.message.withdrawn': '§aWithdrew %s materials.', 'industrial.message.level': '§cThis recipe needs job Lv %s.', 'industrial.message.recipe_set': '§aRecipe set to "%s".', 'industrial.message.output_only': '§eYou cannot put items in the output. They were returned to you.', 'industrial.message.inventory_full': '§eYour inventory is full. The rest stays in the machine.', 'industrial.message.not_empty': '§cMaterials, fuel or products are still inside. Withdraw them before removing the machine.',
+        'industrial.message.placed': '§aMachine placed. Sneak + right-click to choose a recipe.', 'industrial.message.limit': '§cYou can place up to %s machines on this server.', 'industrial.message.not_owner': '§cThis machine belongs to %s.', 'industrial.message.rebuilt': '§eThe machine core was missing and has been rebuilt (stock inside is lost).', 'industrial.message.dismantled': '§aMachine removed.', 'industrial.message.collected': '§aCollected %s items.', 'industrial.message.withdrawn': '§aWithdrew %s materials.', 'industrial.message.level': '§cThis recipe needs job Lv %s.', 'industrial.message.recipe_set': '§aRecipe set to "%s".', 'industrial.message.output_only': '§eYou cannot put items in the output. They were returned to you.', 'industrial.message.inventory_full': '§eYour inventory is full. The rest stays in the machine.', 'industrial.message.not_empty': '§cMaterials, fuel or products are still inside. Withdraw them before removing the machine.', 'industrial.message.no_hopper': '§cHoppers cannot be placed directly under a machine.',
         'industrial.ui.input': 'Input', 'industrial.ui.output': 'Output', 'industrial.ui.fuel': 'Fuel',
         'item.mc:industrial_fuel': 'Industrial Fuel',
         'item.mc:industrial_gauge_progress': 'Progress', 'item.mc:industrial_gauge_flame': 'Fuel', 'item.mc:industrial_gauge_blank': ' ',
@@ -319,7 +322,7 @@ TEXT.ko = { ...TEXT.en,
     'industrial.stock.title_line': '기계 안의 재료 (%s개):', 'industrial.menu.stock_total': '재료 재고: %s개', 'industrial.stock.empty': '(없음)', 'industrial.stock.note': '§7꺼내면 품질 설명이 사라지고 F·재료 Lv1로 취급됩니다.', 'industrial.stock.withdraw': '재료 모두 꺼내기', 'industrial.stock.withdraw_fuel': '연료 모두 꺼내기', 'industrial.stock.withdraw_one': '꺼내기:', 'industrial.stock.fuel_line': '연료 (%s회분 남음):', 'industrial.stock.burning': '타는 중: %s회 (꺼낼 수 없음)', 'industrial.message.withdrawn_fuel': '§a연료 %s개를 꺼냈습니다.',
     'industrial.log.empty': '아직 기록이 없습니다', 'industrial.log.to_stock': '재고', 'industrial.log.to_fuel': '연료',
     'industrial.dismantle.body': '기계를 철거하고 블록·재료·완성품·연료를 발밑에 떨어뜨립니다.', 'industrial.dismantle.yes': '철거',
-    'industrial.message.placed': '§a기계를 설치했습니다. 웅크리고 우클릭으로 레시피를 고르세요.', 'industrial.message.limit': '§c기계는 이 서버에서 1인당 %s대까지입니다.', 'industrial.message.not_owner': '§c이 기계는 %s 님의 것입니다.', 'industrial.message.rebuilt': '§e기계 내부를 찾지 못해 다시 만들었습니다 (재고는 돌아오지 않습니다).', 'industrial.message.dismantled': '§a기계를 철거했습니다.', 'industrial.message.collected': '§a%s개를 수령했습니다.', 'industrial.message.withdrawn': '§a재료 %s개를 꺼냈습니다.', 'industrial.message.level': '§c이 레시피는 직업 Lv %s가 필요합니다.', 'industrial.message.recipe_set': '§a레시피를 "%s"(으)로 했습니다.', 'industrial.message.output_only': '§e배출구에는 아이템을 넣을 수 없습니다. 돌려드렸습니다.', 'industrial.message.inventory_full': '§e인벤토리가 가득 찼습니다. 나머지는 기계 안에 있습니다.', 'industrial.message.not_empty': '§c재료·연료·완성품이 남아 있습니다. 먼저 꺼낸 뒤 철거하세요.',
+    'industrial.message.placed': '§a기계를 설치했습니다. 웅크리고 우클릭으로 레시피를 고르세요.', 'industrial.message.limit': '§c기계는 이 서버에서 1인당 %s대까지입니다.', 'industrial.message.not_owner': '§c이 기계는 %s 님의 것입니다.', 'industrial.message.rebuilt': '§e기계 내부를 찾지 못해 다시 만들었습니다 (재고는 돌아오지 않습니다).', 'industrial.message.dismantled': '§a기계를 철거했습니다.', 'industrial.message.collected': '§a%s개를 수령했습니다.', 'industrial.message.withdrawn': '§a재료 %s개를 꺼냈습니다.', 'industrial.message.level': '§c이 레시피는 직업 Lv %s가 필요합니다.', 'industrial.message.recipe_set': '§a레시피를 "%s"(으)로 했습니다.', 'industrial.message.output_only': '§e배출구에는 아이템을 넣을 수 없습니다. 돌려드렸습니다.', 'industrial.message.inventory_full': '§e인벤토리가 가득 찼습니다. 나머지는 기계 안에 있습니다.', 'industrial.message.not_empty': '§c재료·연료·완성품이 남아 있습니다. 먼저 꺼낸 뒤 철거하세요.', 'industrial.message.no_hopper': '§c기계 바로 아래에는 호퍼를 둘 수 없습니다.',
     'industrial.ui.input': '투입구', 'industrial.ui.output': '배출구', 'industrial.ui.fuel': '연료', 'item.mc:industrial_fuel': '공업 연료', 'item.mc:industrial_gauge_progress': '진행', 'item.mc:industrial_gauge_flame': '연료',
 };
 TEXT.zhCN = { ...TEXT.en,
@@ -331,7 +334,7 @@ TEXT.zhCN = { ...TEXT.en,
     'industrial.stock.title_line': '机器内的材料（%s 个）：', 'industrial.menu.stock_total': '材料库存：%s 个', 'industrial.stock.empty': '（无）', 'industrial.stock.note': '§7取出后品质说明会消失，按F・材料Lv1处理。', 'industrial.stock.withdraw': '取出全部材料', 'industrial.stock.withdraw_fuel': '取出全部燃料', 'industrial.stock.withdraw_one': '取出：', 'industrial.stock.fuel_line': '燃料（剩余 %s 次）：', 'industrial.stock.burning': '正在燃烧：%s 次（无法取出）', 'industrial.message.withdrawn_fuel': '§a已取出燃料 %s 个。',
     'industrial.log.empty': '暂无记录', 'industrial.log.to_stock': '库存', 'industrial.log.to_fuel': '燃料',
     'industrial.dismantle.body': '拆除机器，并将方块、材料、成品和燃料掉落在脚下。', 'industrial.dismantle.yes': '拆除',
-    'industrial.message.placed': '§a已放置机器。潜行+右键选择配方。', 'industrial.message.limit': '§c本服务器每人最多 %s 台机器。', 'industrial.message.not_owner': '§c这台机器属于 %s。', 'industrial.message.rebuilt': '§e未找到机器内部，已重建（内部库存不会返还）。', 'industrial.message.dismantled': '§a已拆除机器。', 'industrial.message.collected': '§a已领取 %s 个。', 'industrial.message.withdrawn': '§a已取出材料 %s 个。', 'industrial.message.level': '§c此配方需要职业 Lv %s。', 'industrial.message.recipe_set': '§a配方已设为“%s”。', 'industrial.message.output_only': '§e取出口不能放入物品，已退回。', 'industrial.message.inventory_full': '§e背包已满，剩余物品仍在机器内。', 'industrial.message.not_empty': '§c机器内还有材料、燃料或成品，请先取出再拆除。',
+    'industrial.message.placed': '§a已放置机器。潜行+右键选择配方。', 'industrial.message.limit': '§c本服务器每人最多 %s 台机器。', 'industrial.message.not_owner': '§c这台机器属于 %s。', 'industrial.message.rebuilt': '§e未找到机器内部，已重建（内部库存不会返还）。', 'industrial.message.dismantled': '§a已拆除机器。', 'industrial.message.collected': '§a已领取 %s 个。', 'industrial.message.withdrawn': '§a已取出材料 %s 个。', 'industrial.message.level': '§c此配方需要职业 Lv %s。', 'industrial.message.recipe_set': '§a配方已设为“%s”。', 'industrial.message.output_only': '§e取出口不能放入物品，已退回。', 'industrial.message.inventory_full': '§e背包已满，剩余物品仍在机器内。', 'industrial.message.not_empty': '§c机器内还有材料、燃料或成品，请先取出再拆除。', 'industrial.message.no_hopper': '§c机器正下方不能放置漏斗。',
     'industrial.ui.input': '投入口', 'industrial.ui.output': '取出口', 'industrial.ui.fuel': '燃料', 'item.mc:industrial_fuel': '工业燃料', 'item.mc:industrial_gauge_progress': '进度', 'item.mc:industrial_gauge_flame': '燃料',
 };
 TEXT.zhTW = { ...TEXT.zhCN,
@@ -343,7 +346,7 @@ TEXT.zhTW = { ...TEXT.zhCN,
     'industrial.stock.title_line': '機器內的材料（%s 個）：', 'industrial.menu.stock_total': '材料庫存：%s 個', 'industrial.stock.empty': '（無）', 'industrial.stock.note': '§7取出後品質說明會消失，按F・材料Lv1處理。', 'industrial.stock.withdraw': '取出全部材料', 'industrial.stock.withdraw_fuel': '取出全部燃料', 'industrial.stock.withdraw_one': '取出：', 'industrial.stock.fuel_line': '燃料（剩餘 %s 次）：', 'industrial.stock.burning': '正在燃燒：%s 次（無法取出）', 'industrial.message.withdrawn_fuel': '§a已取出燃料 %s 個。',
     'industrial.log.empty': '尚無紀錄', 'industrial.log.to_stock': '庫存', 'industrial.log.to_fuel': '燃料',
     'industrial.dismantle.body': '拆除機器，並將方塊、材料、成品和燃料掉落在腳下。', 'industrial.dismantle.yes': '拆除',
-    'industrial.message.placed': '§a已放置機器。潛行+右鍵選擇配方。', 'industrial.message.limit': '§c本伺服器每人最多 %s 台機器。', 'industrial.message.not_owner': '§c這台機器屬於 %s。', 'industrial.message.rebuilt': '§e找不到機器內部，已重建（內部庫存不會返還）。', 'industrial.message.dismantled': '§a已拆除機器。', 'industrial.message.collected': '§a已領取 %s 個。', 'industrial.message.withdrawn': '§a已取出材料 %s 個。', 'industrial.message.level': '§c此配方需要職業 Lv %s。', 'industrial.message.recipe_set': '§a配方已設為「%s」。', 'industrial.message.inventory_full': '§e背包已滿，剩餘物品仍在機器內。', 'industrial.message.not_empty': '§c機器內還有材料、燃料或成品，請先取出再拆除。', 'industrial.message.output_only': '§e取出口不能放入物品，已退回。',
+    'industrial.message.placed': '§a已放置機器。潛行+右鍵選擇配方。', 'industrial.message.limit': '§c本伺服器每人最多 %s 台機器。', 'industrial.message.not_owner': '§c這台機器屬於 %s。', 'industrial.message.rebuilt': '§e找不到機器內部，已重建（內部庫存不會返還）。', 'industrial.message.dismantled': '§a已拆除機器。', 'industrial.message.collected': '§a已領取 %s 個。', 'industrial.message.withdrawn': '§a已取出材料 %s 個。', 'industrial.message.level': '§c此配方需要職業 Lv %s。', 'industrial.message.recipe_set': '§a配方已設為「%s」。', 'industrial.message.inventory_full': '§e背包已滿，剩餘物品仍在機器內。', 'industrial.message.not_empty': '§c機器內還有材料、燃料或成品，請先取出再拆除。', 'industrial.message.no_hopper': '§c機器正下方不能放置漏斗。', 'industrial.message.output_only': '§e取出口不能放入物品，已退回。',
     'industrial.ui.input': '投入口', 'industrial.ui.output': '取出口', 'industrial.ui.fuel': '燃料', 'item.mc:industrial_fuel': '工業燃料', 'item.mc:industrial_gauge_progress': '進度', 'item.mc:industrial_gauge_flame': '燃料',
 };
 const KO_STATIONS = { cuttingboard: '도마', ironboard: '철판', fryingpan: '프라이팬', stew: '냄비', deepstew: '깊은 냄비', frystew: '튀김 냄비', mixer: '믹서', ovenrange: '오븐', ricecooker: '밥솥', steamer: '찜기', fermentationmachine: '발효기', shavedicemachine: '빙수기' };
