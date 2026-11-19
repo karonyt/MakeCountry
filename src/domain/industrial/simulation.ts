@@ -49,7 +49,13 @@ export type IndustrialState = {
     log: IndustrialLogEntry[];
     /** 機械が取り出し口に置いた品（枠番号 -> [ID, 個数]）。人が入れた品を見分けるため */
     placed: Record<string, [string, number]>;
+    /** 使える人: public = その場所でコンテナを開ける権限がある人（初期値）/ owner = 持ち主だけ / list = 持ち主と指定した人 */
+    access: IndustrialAccess;
+    /** access が list のときに使える人（プレイヤー ID -> 名前） */
+    shared: Record<string, string>;
 };
+
+export type IndustrialAccess = "public" | "owner" | "list";
 
 export type IndustrialResult = string | { id: string; count?: number };
 
@@ -62,7 +68,7 @@ export type IndustrialRecipe = {
 export type IndustrialStatus = "running" | "no_recipe" | "no_material" | "no_fuel" | "output_full";
 
 export function newIndustrialState(kind: IndustrialKind, owner: string, ownerName: string, now: number): IndustrialState {
-    return { v: 1, kind, owner, ownerName, last: now, progress: 0, fuel: 0, fuelItems: {}, stock: {}, out: {}, made: 0, log: [], placed: {} };
+    return { v: 1, kind, owner, ownerName, last: now, progress: 0, fuel: 0, fuelItems: {}, stock: {}, out: {}, made: 0, log: [], placed: {}, access: "public", shared: {} };
 }
 
 function nonNegativeInteger(value: unknown): number {
@@ -107,7 +113,16 @@ export function parseIndustrialState(raw: unknown, kind: IndustrialKind): Indust
                 .map((entry: any) => ({ t: Number(entry.t) || 0, who: entry.who, item: entry.item, n: nonNegativeInteger(entry.n), to: entry.to === "fuel" ? "fuel" : "stock" }))
             : [],
         placed: parsePlaced(data.placed),
+        access: data.access === "owner" || data.access === "list" ? data.access : "public",
+        shared: parseShared(data.shared),
     };
+}
+
+function parseShared(value: unknown): Record<string, string> {
+    const result: Record<string, string> = {};
+    if (!value || typeof value !== "object") return result;
+    for (const [id, name] of Object.entries(value as Record<string, unknown>)) if (typeof name === "string") result[id] = name;
+    return result;
 }
 
 function parsePlaced(value: unknown): Record<string, [string, number]> {

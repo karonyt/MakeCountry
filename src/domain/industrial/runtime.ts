@@ -68,6 +68,7 @@ import { JobLevel } from "@/domain/jobs/job-level.js";
 import { createResultStacks } from "@/domain/recipes/recipe-result.js";
 import { recipeMatchesSearch, cleanRecipeSearchQuery, isRecipeSearchActive } from "@/domain/recipes/recipe-list.js";
 import { ChestFormData } from "@/shared/ui/chest-form.js";
+import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
 import { FurnaceRecipes } from "@/content/smelting/furnace-recipe.js";
 import { ChemistryRecipes } from "@/content/chemical/chemical-recipe.js";
 import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
@@ -554,6 +555,20 @@ function isOwner(player: Player, state: IndustrialState | undefined): boolean {
     return !!state && (state.owner === player.id || player.hasTag("adminmode"));
 }
 
+/** 機械を使えるか（画面・レシピ・受け取り・在庫）。撤去と共有設定は持ち主だけ。 */
+function canUse(player: Player, state: IndustrialState | undefined, m: Machine): boolean {
+    if (!state) return false;
+    if (isOwner(player, state)) return true;
+    if (state.access === "owner") return false;
+    if (state.access === "list") return player.id in state.shared;
+    // 初期値: その場所でコンテナを開ける権限がある人なら誰でも
+    try {
+        return !CheckPermissionFromLocation(player, m.x, m.z, m.dimension.id, "openContainer");
+    } catch {
+        return false;
+    }
+}
+
 // フォームを開いている間と閉じた直後は、続けて届く右クリックで機械の画面を開かない。
 const interactHold = new Map<string, number>();
 const INTERACT_HOLD_MS = 1500;
@@ -583,7 +598,7 @@ world.afterEvents.entityHitBlock.subscribe((event) => {
     if (!m) return;
     const state = loadState(m);
     if (!state) return;
-    if (!isOwner(player, state)) {
+    if (!canUse(player, state, m)) {
         player.sendMessage({ translate: "industrial.message.not_owner", with: [state.ownerName || "?"] });
         return;
     }
@@ -617,7 +632,7 @@ world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
         });
         return;
     }
-    if (!isOwner(player, state)) {
+    if (!canUse(player, state, m)) {
         event.cancel = true;
         if (event.isFirstEvent) system.run(() => player.sendMessage({ translate: "industrial.message.not_owner", with: [state.ownerName || "?"] }));
         return;
@@ -758,7 +773,7 @@ function stillUsable(player: Player, m: Machine): boolean {
 async function openMachineMenu(player: Player, m: Machine): Promise<void> {
     if (!stillUsable(player, m)) return;
     const state = refreshMachine(m, player.name);
-    if (!state || !isOwner(player, state)) return;
+    if (!state || !canUse(player, state, m)) return;
     const recipe = industrialRecipe(m.kind, state.recipe);
     const status = industrialStatus(state, recipe);
     const cycles = cyclesUntilEmpty(state, recipe);
@@ -772,23 +787,103 @@ async function openMachineMenu(player: Player, m: Machine): Promise<void> {
         { translate: "industrial.menu.made", with: [String(state.made)] }, { text: "\n\n" },
         { translate: "industrial.menu.help" },
     ];
+    const owner = isOwner(player, state);
     const form = new ActionFormData()
         .title({ translate: `tile.${INDUSTRIAL_MACHINES[m.kind].block}.name` })
-        .body({ rawtext: body })
-        .button({ translate: "industrial.menu.select_recipe" }, "textures/ui/icon_recipe_item")
-        .button({ translate: "industrial.menu.collect" }, "textures/ui/download_backup")
-        .button({ translate: "industrial.menu.stock" }, "textures/ui/inventory_icon")
-        .button({ translate: "industrial.menu.log" }, "textures/ui/book_edit_default")
-        .button({ translate: "industrial.menu.dismantle" }, "textures/ui/trash");
+        .body({ rawtext: owner ? body : [...body, { text: "\n§7" }, { translate: "industrial.menu.owner", with: [state.ownerName || "?"] }] });
+    const actions: Array<() => Promise<void> | void> = [];
+    form.button({ translate: "industrial.menu.select_recipe" }, "textures/ui/icon_recipe_item");
+    actions.push(() => openRecipeList(player, m, 0, ""));
+    form.button({ translate: "industrial.menu.collect" }, "textures/ui/download_backup");
+    actions.push(() => collectAll(player, m));
+    form.button({ translate: "industrial.menu.stock" }, "textures/ui/inventory_icon");
+    actions.push(() => openStock(player, m));
+    form.button({ translate: "industrial.menu.log" }, "textures/ui/book_edit_default");
+    actions.push(() => openLog(player, m));
+    if (owner) {
+        form.button({ translate: "industrial.menu.share" }, "textures/ui/FriendsIcon");
+        actions.push(() => openShareSettings(player, m));
+        form.button({ translate: "industrial.menu.dismantle" }, "textures/ui/trash");
+        actions.push(() => confirmDismantle(player, m));
+    }
     const response = await form.show(player).finally(() => holdInteract(player));
     if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
-    switch (response.selection) {
-        case 0: return openRecipeList(player, m, 0, "");
-        case 1: return collectAll(player, m);
-        case 2: return openStock(player, m);
-        case 3: return openLog(player, m);
-        case 4: return confirmDismantle(player, m);
+    await actions[response.selection]?.();
+}
+
+/* ---------- 共有設定（持ち主だけ） ---------- */
+async function openShareSettings(player: Player, m: Machine): Promise<void> {
+    const state = refreshMachine(m, player.name);
+    if (!state || !isOwner(player, state)) return;
+    const names = Object.values(state.shared);
+    const body: RawMessage[] = [
+        { translate: "industrial.share.current" }, { text: " §e" }, { translate: `industrial.share.mode.${state.access}` }, { text: "§r\n§7" },
+        { translate: `industrial.share.desc.${state.access}` }, { text: "\n\n§r" },
+        { translate: "industrial.share.members", with: [names.length ? names.join(", ") : "-"] },
+    ];
+    const modes: Array<IndustrialState["access"]> = ["public", "owner", "list"];
+    const form = new ActionFormData().title({ translate: "industrial.menu.share" }).body({ rawtext: body });
+    for (const mode of modes) form.button({ rawtext: [{ text: mode === state.access ? "§2> " : "" }, { translate: `industrial.share.mode.${mode}` }] });
+    form.button({ translate: "industrial.share.add" }, "textures/ui/color_plus");
+    form.button({ translate: "industrial.share.remove" }, "textures/ui/minus");
+    form.button({ translate: "industrial.recipe.back" });
+    const response = await form.show(player).finally(() => holdInteract(player));
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
+    const selection = response.selection;
+    if (selection < modes.length) {
+        const fresh = refreshMachine(m, player.name);
+        if (!fresh || !isOwner(player, fresh)) return;
+        fresh.access = modes[selection];
+        saveState(m, fresh);
+        player.sendMessage({ rawtext: [{ translate: "industrial.message.share_set", with: { rawtext: [{ translate: `industrial.share.mode.${fresh.access}` }] } }] });
+        return openShareSettings(player, m);
     }
+    if (selection === modes.length) return addSharedPlayer(player, m);
+    if (selection === modes.length + 1) return removeSharedPlayer(player, m);
+    return openMachineMenu(player, m);
+}
+
+async function addSharedPlayer(player: Player, m: Machine): Promise<void> {
+    const state = refreshMachine(m, player.name);
+    if (!state || !isOwner(player, state)) return;
+    const candidates = world.getAllPlayers().filter((other) => other.id !== state.owner && !(other.id in state.shared));
+    if (candidates.length === 0) {
+        player.sendMessage({ translate: "industrial.share.no_candidates" });
+        return openShareSettings(player, m);
+    }
+    const response = await new ModalFormData()
+        .title({ translate: "industrial.share.add" })
+        .dropdown({ translate: "industrial.share.pick" }, candidates.map((other) => other.name))
+        .show(player).finally(() => holdInteract(player));
+    if (response.canceled || !stillUsable(player, m)) return;
+    const picked = candidates[Number(response.formValues?.[0] ?? -1)];
+    const fresh = refreshMachine(m, player.name);
+    if (!picked || !fresh || !isOwner(player, fresh)) return;
+    fresh.shared[picked.id] = picked.name;
+    if (fresh.access !== "list") fresh.access = "list";
+    saveState(m, fresh);
+    player.sendMessage({ translate: "industrial.message.share_added", with: [picked.name] });
+    return openShareSettings(player, m);
+}
+
+async function removeSharedPlayer(player: Player, m: Machine): Promise<void> {
+    const state = refreshMachine(m, player.name);
+    if (!state || !isOwner(player, state)) return;
+    const entries = Object.entries(state.shared);
+    if (entries.length === 0) return openShareSettings(player, m);
+    const form = new ActionFormData().title({ translate: "industrial.share.remove" });
+    for (const [, name] of entries) form.button(name);
+    form.button({ translate: "industrial.recipe.back" });
+    const response = await form.show(player).finally(() => holdInteract(player));
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
+    const entry = entries[response.selection];
+    const fresh = refreshMachine(m, player.name);
+    if (entry && fresh && isOwner(player, fresh)) {
+        delete fresh.shared[entry[0]];
+        saveState(m, fresh);
+        player.sendMessage({ translate: "industrial.message.share_removed", with: [entry[1]] });
+    }
+    return openShareSettings(player, m);
 }
 
 function giveOrDrop(player: Player, stack: ItemStack) {
@@ -1040,7 +1135,7 @@ async function confirmRecipe(player: Player, m: Machine, recipe: IndustrialCatal
     if (response.selection === 1) return openRecipeList(player, m, 0, "");
     if (response.selection !== 0) return;
     const state = refreshMachine(m, player.name);
-    if (!state || !isOwner(player, state)) return;
+    if (!state || !canUse(player, state, m)) return;
     if (recipe.requiredLevel > jobLevel(player, m.kind) && !player.hasTag("adminmode")) {
         player.sendMessage({ translate: "industrial.message.level", with: [String(recipe.requiredLevel)] });
         return;
@@ -1059,7 +1154,7 @@ type Withdrawal = { kind: "stock" | "fuel"; id?: string };
 
 function withdrawFrom(player: Player, m: Machine, request: Withdrawal): { given: number; full: boolean } {
     const state = refreshMachine(m, player.name);
-    if (!state || !isOwner(player, state)) return { given: 0, full: false };
+    if (!state || !canUse(player, state, m)) return { given: 0, full: false };
     const ledger = request.kind === "stock" ? state.stock : state.fuelItems;
     const result = giveFromLedger(player, ledger, request.id, (id, n) => {
         try { return new ItemStack(id, n); } catch { return undefined; }
