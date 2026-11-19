@@ -63,7 +63,7 @@ export const INDUSTRIAL_LOG_LIMIT = 40;
  * 木炭 < マグマブロック < マナ石 < 石炭 ≪ 工業燃料（石油から化学で作る。桁違い）
  */
 export const INDUSTRIAL_FUELS: Readonly<Record<string, number>> = {
-    "minecraft:charcoal": 1,
+    "minecraft:charcoal": 2,
     "mc:mana_stone": 3,
     "minecraft:coal": 4,
     "mc:industrial_fuel": 64,
