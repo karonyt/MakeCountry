@@ -124,7 +124,7 @@ for (const [index, machine] of MACHINES.entries()) {
     c['minecraft:destructible_by_explosion'] = false;
     c['minecraft:map_color'] = '#' + machine.accent.map((n) => n.toString(16).padStart(2, '0')).join('');
     c['minecraft:light_emission'] = 4;
-    c['minecraft:block_entity'] = { container: { slot_count: 27, title: `tile.mc:${machine.id}.name` } };
+    c['minecraft:block_entity'] = { container: { slot_count: 27, title: machine.id } };
     c['minecraft:material_instances'] = Object.fromEntries(['up', 'down', 'north', 'south', 'east', 'west'].map((face) => [face, {
         texture: face === 'up' ? keys.top : face === 'down' ? keys.bottom : face === 'north' ? keys.front : keys.side,
         render_method: 'opaque',

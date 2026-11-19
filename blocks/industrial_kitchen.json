@@ -59,7 +59,7 @@
       "minecraft:block_entity": {
         "container": {
           "slot_count": 27,
-          "title": "tile.mc:industrial_kitchen.name"
+          "title": "industrial_kitchen"
         }
       }
     },

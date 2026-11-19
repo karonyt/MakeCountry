@@ -59,7 +59,7 @@
       "minecraft:block_entity": {
         "container": {
           "slot_count": 27,
-          "title": "tile.mc:industrial_reactor.name"
+          "title": "industrial_reactor"
         }
       }
     },
