@@ -68,6 +68,7 @@ import { JobLevel } from "@/domain/jobs/job-level.js";
 import { createResultStacks } from "@/domain/recipes/recipe-result.js";
 import { recipeMatchesSearch, cleanRecipeSearchQuery, isRecipeSearchActive } from "@/domain/recipes/recipe-list.js";
 import { ChestFormData } from "@/shared/ui/chest-form.js";
+import { getChestIconPath } from "@/shared/minecraft/item-presentation.js";
 import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
 import { FurnaceRecipes } from "@/content/smelting/furnace-recipe.js";
 import { ChemistryRecipes } from "@/content/chemical/chemical-recipe.js";
@@ -1044,7 +1045,7 @@ async function openRecipeList(player: Player, m: Machine, page: number, query: s
         lore.push({ rawtext: [{ text: "§e" }, { translate: "industrial.recipe.time", with: [formatDuration(industrialCycleMs(recipe.requiredLevel)), String(recipe.requiredLevel)] }] });
         lore.push({ rawtext: [{ text: "§8" }, { translate: "industrial.lore.quality_fixed" }] });
         form.setButton(CHEST_RECIPE_SLOTS[index], {
-            iconPath: main ? (itemIdToPath as Record<string, string>)[main.id] : undefined,
+            iconPath: main ? getChestIconPath(main.id) : undefined,
             name: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)],
             lore,
             editedName: true,
