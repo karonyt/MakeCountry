@@ -66,14 +66,19 @@ import {
 } from "./simulation.js";
 import { JobLevel } from "@/domain/jobs/job-level.js";
 import { createResultStacks } from "@/domain/recipes/recipe-result.js";
-import { recipeMatchesSearch, cleanRecipeSearchQuery } from "@/domain/recipes/recipe-list.js";
+import { recipeMatchesSearch, cleanRecipeSearchQuery, isRecipeSearchActive } from "@/domain/recipes/recipe-list.js";
+import { ChestFormData } from "@/shared/ui/chest-form.js";
+import { FurnaceRecipes } from "@/content/smelting/furnace-recipe.js";
+import { ChemistryRecipes } from "@/content/chemical/chemical-recipe.js";
+import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
+import { resolveArtisanFilterPreference } from "@/shared/ui/artisan-filter-preferences.js";
+import { openArtisanRecipeFilter } from "@/shared/ui/artisan-recipe-filter.js";
 import { itemIdToPath } from "@/config/textures.js";
 import { finishForgedEquipmentItem } from "../../../../karoearth/src/solo-leveling/equipment/service.js";
 
 const STATE_PREFIX = "industrial:m:";
 const REGISTRY_KEY = "industrial:registry";
 const WATCH_MS = 2 * 60 * 1000;
-const RECIPES_PER_PAGE = 30;
 const SEPARATOR = "§r§a==============";
 
 /* =========================================================
@@ -861,50 +866,158 @@ function collectAll(player: Player, m: Machine) {
     if (full) player.sendMessage({ translate: "industrial.message.inventory_full" });
 }
 
-async function openRecipeList(player: Player, m: Machine, page: number, query: string): Promise<void> {
-    const level = jobLevel(player, m.kind);
-    const cleanQuery = cleanRecipeSearchQuery(query);
-    const all = [...industrialCatalog(m.kind).values()]
-        .filter((recipe) => recipe.requiredLevel <= level || player.hasTag("adminmode"))
-        .filter((recipe) => !cleanQuery || recipeMatchesSearch(recipe.key, recipe as any, cleanQuery))
-        .sort((a, b) => a.requiredLevel - b.requiredLevel || a.key.localeCompare(b.key));
-    const pages = Math.max(1, Math.ceil(all.length / RECIPES_PER_PAGE));
-    const current = Math.max(0, Math.min(pages - 1, page));
-    const slice = all.slice(current * RECIPES_PER_PAGE, (current + 1) * RECIPES_PER_PAGE);
+/* ---------- レシピ選択（鍛冶・化学・料理と同じチェスト型の画面） ---------- */
+const CHEST_RECIPES_PER_PAGE = 21;
+const CHEST_RECIPE_SLOTS = [
+    10, 11, 12, 13, 14, 15, 16,
+    19, 20, 21, 22, 23, 24, 25,
+    28, 29, 30, 31, 32, 33, 34,
+];
+const CHEST_FRAME_SLOTS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44];
+/** 料理の機械で選んでいる設備（"" はすべて）。 */
+const kitchenStation = new Map<string, string>();
+const COOKING_STATIONS = [
+    "cuttingboard", "ironboard", "fryingpan", "stew", "deepstew", "frystew",
+    "mixer", "ovenrange", "ricecooker", "steamer", "fermentationmachine", "shavedicemachine",
+];
 
-    const form = new ActionFormData()
-        .title({ translate: "industrial.menu.select_recipe" })
-        .body({ rawtext: [{ translate: "industrial.recipe.body", with: [String(level), String(all.length), String(current + 1), String(pages)] }] });
-    const actions: Array<() => Promise<void> | void> = [];
-    form.button({ translate: "industrial.recipe.search" }, "textures/ui/magnifyingGlass");
-    actions.push(() => openRecipeSearch(player, m));
-    if (current > 0) {
-        form.button({ translate: "industrial.recipe.prev" }, "textures/ui/arrow_left");
-        actions.push(() => openRecipeList(player, m, current - 1, query));
-    }
-    if (current < pages - 1) {
-        form.button({ translate: "industrial.recipe.next" }, "textures/ui/arrow_right");
-        actions.push(() => openRecipeList(player, m, current + 1, query));
-    }
-    for (const recipe of slice) {
-        const main = resolveIndustrialResults(recipe.result)[0];
-        const icon = main ? (itemIdToPath as Record<string, string>)[main.id] : undefined;
-        form.button({ rawtext: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)] }, icon);
-        actions.push(() => confirmRecipe(player, m, recipe));
-    }
-    const response = await form.show(player).finally(() => holdInteract(player));
-    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
-    await actions[response.selection]?.();
+function recipeSourceTable(kind: IndustrialKind): Record<string, any> | undefined {
+    if (kind === "forge") return FurnaceRecipes as Record<string, any>;
+    if (kind === "reactor") return ChemistryRecipes as Record<string, any>;
+    return undefined;
 }
 
-async function openRecipeSearch(player: Player, m: Machine): Promise<void> {
+function filterLabel(player: Player, m: Machine, filter: ArtisanRecipeFilter): RawMessage {
+    if (m.kind === "kitchen") {
+        const station = kitchenStation.get(player.id) ?? "";
+        return station ? { translate: `industrial.station.${station}` } : { translate: "industrial.recipe.all_stations" };
+    }
+    return { text: artisanFilterLabel(filter, m.kind === "forge") };
+}
+
+async function openRecipeList(player: Player, m: Machine, page: number, query: string, filter?: ArtisanRecipeFilter): Promise<void> {
+    const level = jobLevel(player, m.kind);
+    const admin = player.hasTag("adminmode");
+    const cleanQuery = cleanRecipeSearchQuery(query);
+    const searchActive = isRecipeSearchActive(cleanQuery);
+    const smithing = m.kind === "forge";
+    const table = recipeSourceTable(m.kind);
+    const selectedFilter = table ? resolveArtisanFilterPreference(player, smithing, filter) : {};
+    const catalog = industrialCatalog(m.kind);
+    let keys = [...catalog.values()]
+        .sort((a, b) => a.requiredLevel - b.requiredLevel || a.key.localeCompare(b.key))
+        .map((recipe) => recipe.key);
+    if (table) keys = filterArtisanRecipeIds(keys, table, selectedFilter, smithing);
+    else {
+        const station = kitchenStation.get(player.id) ?? "";
+        if (station) keys = keys.filter((key) => catalog.get(key)?.station === station);
+    }
+    // 検索中は解放済みだけ、そうでなければ未解放も鍵つきで並べる（手作業の画面と同じ）
+    const recipes = keys.map((key) => catalog.get(key)!).filter((recipe) => {
+        if (searchActive) return (recipe.requiredLevel <= level || admin) && recipeMatchesSearch(recipe.key, recipe as any, cleanQuery);
+        return true;
+    });
+    const pages = Math.max(1, Math.ceil(recipes.length / CHEST_RECIPES_PER_PAGE));
+    const current = Math.max(0, Math.min(pages - 1, page));
+    const slice = recipes.slice(current * CHEST_RECIPES_PER_PAGE, (current + 1) * CHEST_RECIPES_PER_PAGE);
+
+    const form = new ChestFormData("large");
+    form.enableLoreLineBreaks();
+    form.setTitle({ rawtext: [{ translate: `tile.${INDUSTRIAL_MACHINES[m.kind].block}.name` }] });
+    for (const slot of CHEST_FRAME_SLOTS) {
+        form.setButton(slot, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:black_stained_glass_pane"], name: " ", editedName: true });
+    }
+    slice.forEach((recipe, index) => {
+        const unlocked = recipe.requiredLevel <= level || admin;
+        const main = resolveIndustrialResults(recipe.result)[0];
+        if (!unlocked) {
+            form.setButton(CHEST_RECIPE_SLOTS[index], {
+                iconPath: (itemIdToPath as Record<string, string>)["minecraft:barrier"],
+                name: "smelting.locked",
+                lore: [{ rawtext: [{ translate: "smelting.unlock_level" }, { text: ` ${recipe.requiredLevel}` }] }],
+            });
+            return;
+        }
+        const lore: RawMessage[] = [];
+        if (recipe.station) lore.push({ rawtext: [{ text: "§b" }, { translate: `industrial.station.${recipe.station}` }] });
+        const materials: RawMessage[] = [{ text: "§9" }, { translate: "industrial.recipe.ingredients" }];
+        for (const [id, n] of Object.entries(recipeIngredients(recipe))) materials.push({ text: "\n§7- " }, itemNameMessage(id), { text: ` x${n}` });
+        lore.push({ rawtext: materials });
+        const results: RawMessage[] = [{ text: "§9" }, { translate: "industrial.recipe.results" }];
+        for (const result of resolveIndustrialResults(recipe.result)) results.push({ text: "\n§7- " }, itemNameMessage(result.id), { text: ` x${result.count}` });
+        lore.push({ rawtext: results });
+        lore.push({ rawtext: [{ text: "§e" }, { translate: "industrial.recipe.time", with: [formatDuration(industrialCycleMs(recipe.requiredLevel)), String(recipe.requiredLevel)] }] });
+        lore.push({ rawtext: [{ text: "§8" }, { translate: "industrial.lore.quality_fixed" }] });
+        form.setButton(CHEST_RECIPE_SLOTS[index], {
+            iconPath: main ? (itemIdToPath as Record<string, string>)[main.id] : undefined,
+            name: [{ text: `§8Lv${recipe.requiredLevel} §r` }, recipeResultMessage(recipe)],
+            lore,
+            editedName: true,
+        });
+    });
+    if (current > 0) form.setButton(45, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:arrow"], name: "smelting.page.prev", editedName: true });
+    if (current < pages - 1) form.setButton(53, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:arrow"], name: "smelting.page.next", editedName: true });
+    form.setButton(47, {
+        iconPath: (itemIdToPath as Record<string, string>)["minecraft:compass"],
+        name: searchActive ? [{ text: "§e" }, { translate: "industrial.recipe.search" }, { text: `: ${cleanQuery}` }] : [{ text: "§e" }, { translate: "industrial.recipe.search" }],
+        lore: [{ rawtext: [{ text: "§7" }, { translate: "industrial.recipe.search_label" }] }],
+        editedName: true,
+    });
+    if (searchActive) form.setButton(51, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:barrier"], name: [{ text: "§c" }, { translate: "industrial.recipe.search_clear" }], editedName: true });
+    form.setButton(48, {
+        iconPath: (itemIdToPath as Record<string, string>)["minecraft:hopper"],
+        name: [{ text: "§b" }, { translate: "industrial.recipe.filter" }],
+        lore: [{ rawtext: [{ text: "§7" }, filterLabel(player, m, selectedFilter)] }],
+        editedName: true,
+    });
+    form.setButton(49, {
+        iconPath: (itemIdToPath as Record<string, string>)["minecraft:paper"],
+        name: `§ePage ${current + 1}/${pages}`,
+        lore: [{ rawtext: [{ text: "§b" }, filterLabel(player, m, selectedFilter), { text: `\n§7${recipes.length}` }] }],
+        editedName: true,
+    });
+    form.setButton(50, { iconPath: (itemIdToPath as Record<string, string>)["minecraft:oak_door"], name: [{ translate: "industrial.recipe.back" }], editedName: true });
+
+    const response = await form.show(player).finally(() => holdInteract(player));
+    if (!response || response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
+    const selection = response.selection;
+    if (selection === 45 && current > 0) return openRecipeList(player, m, current - 1, cleanQuery, selectedFilter);
+    if (selection === 53 && current < pages - 1) return openRecipeList(player, m, current + 1, cleanQuery, selectedFilter);
+    if (selection === 47) return openRecipeSearch(player, m, cleanQuery, selectedFilter);
+    if (selection === 51 && searchActive) return openRecipeList(player, m, 0, "", selectedFilter);
+    if (selection === 50) return openMachineMenu(player, m);
+    if (selection === 48) {
+        if (table) {
+            openArtisanRecipeFilter(player, selectedFilter, smithing, (next) => { void openRecipeList(player, m, 0, cleanQuery, next); });
+            return;
+        }
+        return openStationFilter(player, m, cleanQuery);
+    }
+    const index = CHEST_RECIPE_SLOTS.indexOf(selection);
+    const recipe = index >= 0 ? slice[index] : undefined;
+    if (!recipe) return;
+    if (recipe.requiredLevel > level && !admin) return openRecipeList(player, m, current, cleanQuery, selectedFilter);
+    return confirmRecipe(player, m, recipe);
+}
+
+async function openStationFilter(player: Player, m: Machine, query: string): Promise<void> {
+    const form = new ActionFormData().title({ translate: "industrial.recipe.filter" });
+    form.button({ translate: "industrial.recipe.all_stations" });
+    for (const station of COOKING_STATIONS) form.button({ translate: `industrial.station.${station}` });
+    const response = await form.show(player).finally(() => holdInteract(player));
+    if (response.canceled || response.selection === undefined || !stillUsable(player, m)) return;
+    kitchenStation.set(player.id, response.selection === 0 ? "" : COOKING_STATIONS[response.selection - 1]);
+    return openRecipeList(player, m, 0, query);
+}
+
+async function openRecipeSearch(player: Player, m: Machine, current = "", filter?: ArtisanRecipeFilter): Promise<void> {
     const response = await new ModalFormData()
         .title({ translate: "industrial.recipe.search" })
-        .textField({ translate: "industrial.recipe.search_label" }, "")
+        .textField({ translate: "industrial.recipe.search_label" }, "", { defaultValue: current })
         .show(player).finally(() => holdInteract(player));
     if (response.canceled || !stillUsable(player, m)) return;
     const query = String(response.formValues?.[0] ?? "");
-    return openRecipeList(player, m, 0, query);
+    return openRecipeList(player, m, 0, query, filter);
 }
 
 async function confirmRecipe(player: Player, m: Machine, recipe: IndustrialCatalogEntry): Promise<void> {
