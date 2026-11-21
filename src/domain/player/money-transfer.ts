@@ -94,3 +94,33 @@ export function sendMoneyBetweenPlayers(sender: Player, receiver: Player | undef
     notify(receiver, { translate: 'command.sendmoney.result.receiver', with: [senderName, `${config.MoneyName} ${amount}`] });
     return true;
 }
+
+/**
+ * Add (positive) or take (negative) whole money from one online player's own wallet.
+ * Used by the money escrow in /trade (2026-11-21): the buyer pays and the seller later
+ * claims the payment, each on their own wallet, so an offline player's account is never written.
+ * Returns false (and leaves the wallet as it was) when the wallet cannot be read, the balance
+ * is too low, or the write fails.
+ */
+export function changeOwnMoney(player: Player, amount: number): boolean {
+    if (!player?.isValid || isUnsafeToPlay()) return false;
+    if (!Number.isSafeInteger(amount) || amount === 0) return false;
+    const database = new DynamicProperties('player');
+    let data;
+    try { data = readAccount(database, player.id); } catch { return false; }
+    const before = cents(data.money)!;
+    const after = before + amount * 100;
+    if (!Number.isSafeInteger(after) || after < 0) return false;
+    data.money = after / 100;
+    try {
+        database.set(`player_${player.id}`, data);
+        return true;
+    } catch (error) {
+        try {
+            const current = readAccount(database, player.id);
+            if (cents(current.money) !== before) { current.money = before / 100; database.set(`player_${player.id}`, current); }
+        } catch (restoreError) { console.warn('[MoneyTransfer] own wallet restore failed', restoreError); }
+        console.warn('[MoneyTransfer] own wallet save failed', error);
+        return false;
+    }
+}

@@ -1,7 +1,8 @@
 import { CommerceModalForm as ModalFormData } from "@/shared/ui/purpose-forms.js";
 import { sendMoneyDefaultForm } from "@/features/forms/default/menu/send_money/send_money.js";
 import { getInteractiveFormValues } from "@/shared/ui/form-class.js";
-import { getMoneyTransferBalance, sendMoneyBetweenPlayers } from "@/domain/player/money-transfer.js";
+import { getMoneyTransferBalance } from "@/domain/player/money-transfer.js";
+import { sendMoneyWithTradeNotice } from "@/domain/player/money-transfer-notice.js";
 
 export function sendMoneyCheckDefaultForm(sendPlayer: any, receivePlayer: any) {
     if (!sendPlayer?.isValid) return;
@@ -21,6 +22,6 @@ export function sendMoneyCheckDefaultForm(sendPlayer: any, receivePlayer: any) {
     form.show(sendPlayer).then((rs: any) => {
         if (!sendPlayer.isValid) return;
         if (rs.canceled) return sendMoneyDefaultForm(sendPlayer);
-        sendMoneyBetweenPlayers(sendPlayer, receivePlayer, Number(getInteractiveFormValues(rs)[0]));
+        sendMoneyWithTradeNotice(sendPlayer, receivePlayer, Number(getInteractiveFormValues(rs)[0]));
     });
 }
