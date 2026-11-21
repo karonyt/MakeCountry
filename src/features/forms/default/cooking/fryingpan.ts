@@ -1046,7 +1046,7 @@ function finish(player: any) {
                 buff.getMultiplier("chef") *
                 50
             ) / 100;
-        const xpReward = recipe.baseXp * mul * 100 * Math.min(pan.quantity, 25);
+        const xpReward = recipe.baseXp * mul * 100 * Math.min(pan.quantity, 25) * buff.getMultiplier("chef"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "chef", money: reward, xp: xpReward, rank, display: "cooking" };
     }, () => {
         consume(player, pan.scaledIngredients);

@@ -1499,7 +1499,7 @@ function finish(player: any) {
                 buff.getMultiplier("blacksmith") *
                 5
             ) / 100;
-        const xpReward = recipe.baseXp * xpMultiplier * jobs_config.blacksmithXpMultiplier * Math.min(furnace.quantity, 25);
+        const xpReward = recipe.baseXp * xpMultiplier * jobs_config.blacksmithXpMultiplier * Math.min(furnace.quantity, 25) * buff.getMultiplier("blacksmith"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "blacksmith", money: reward, xp: xpReward, rank, display: "smelting" };
     }, () => {
         consume(player, furnace.scaledIngredients);

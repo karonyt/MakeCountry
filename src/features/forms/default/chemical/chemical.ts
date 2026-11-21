@@ -2074,7 +2074,7 @@ function finish(player: any) {
                 buff.getMultiplier("chemist") *
                 5
             ) / 100;
-        const xpReward = recipe.baseXp * mul * Math.min(lab.quantity, 25);
+        const xpReward = recipe.baseXp * mul * Math.min(lab.quantity, 25) * buff.getMultiplier("chemist"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "chemist", money: reward, xp: xpReward, rank, display: "chemistry" };
     }, () => {
         consume(player, lab.scaledIngredients);
