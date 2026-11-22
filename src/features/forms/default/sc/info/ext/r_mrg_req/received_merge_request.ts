@@ -27,11 +27,14 @@ export function ReceivedMergeRequestDefaultForm(player: any) {
     const form = new ActionFormData();
     form.title({ translate: `received.merge.request` });
     form.button({ translate: `mc.button.close` });
+    // 2026-11-22: 消えた国を飛ばすとボタンの位置がずれて別の国（消えた国）を開いていたので、表示した国だけを並べて選ぶ
+    const shownCountryIds: any[] = [];
     for (const countryId of receivedMergeRequests) {
         const countryManager = new CountryManager(countryId);
         if (!countryManager.isVaildProperty) continue;
         const countryData = countryManager.countryData;
         form.button(`${countryData.name}\nID: ${countryData.id}`);
+        shownCountryIds.push(countryId);
     };
     form.show(player).then((rs) => {
         if (CheckPermission(player, `hostilityAdmin`)) {
@@ -48,7 +51,7 @@ export function ReceivedMergeRequestDefaultForm(player: any) {
             };
             default: {
                 // @ts-ignore TS(2532): Object is possibly 'undefined'.
-                MergeRequestCountryDefaultForm(player, receivedMergeRequests[rs.selection - 1]);
+                MergeRequestCountryDefaultForm(player, shownCountryIds[rs.selection - 1]);
                 break;
             };
         };

@@ -24,11 +24,14 @@ export function ReceivedFriendlyRequestDefaultForm(player: any) {
     const form = new ActionFormData();
     form.title({ translate: `received.friendly.request` });
     form.button({ translate: `mc.button.close` });
+    // 2026-11-22: 消えた国を飛ばすとボタンの位置がずれて別の国（消えた国）を開いていたので、表示した国だけを並べて選ぶ
+    const shownCountryIds: any[] = [];
     for (const countryId of receivedFriendlyRequests) {
         const countryManager = new CountryManager(countryId);
         if (!countryManager.isVaildProperty) continue;
         const countryData = countryManager.countryData;
         form.button(`${countryData.name}\nID: ${countryData.id}`);
+        shownCountryIds.push(countryId);
     };
     form.show(player).then((rs) => {
         if (CheckPermission(player, `allyAdmin`)) {
@@ -45,7 +48,7 @@ export function ReceivedFriendlyRequestDefaultForm(player: any) {
             };
             default: {
                 // @ts-ignore TS(2532): Object is possibly 'undefined'.
-                friendlyRequestCountryDefaultForm(player, receivedFriendlyRequests[rs.selection - 1]);
+                friendlyRequestCountryDefaultForm(player, shownCountryIds[rs.selection - 1]);
                 break;
             };
         };
