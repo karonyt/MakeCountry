@@ -13,7 +13,9 @@ export type RecipeListEntry = {
     seasonings?: Record<string, unknown>;
 };
 
-const SEARCHABLE_MAP_KEYS = ["ingredients", "additives", "catalysts", "seasonings"] as const;
+// 添加物(additives)と化学の触媒(catalysts)は検索対象にしない。焼入れ剤や金の触媒は全鍛冶・全化学レシピに
+// 入れられるため、検索するとそれを作るレシピが埋もれてしまう(2026-11-23 要望)。生成物・材料・調味料は従来どおり。
+const SEARCHABLE_MAP_KEYS = ["ingredients", "seasonings"] as const;
 
 function stripNamespace(value: string) {
     return value.replace(/^minecraft:/, "").replace(/^mc:/, "");
