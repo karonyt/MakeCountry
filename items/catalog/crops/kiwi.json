@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:kiwi",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "catalog_kiwi"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:kiwi_crop",
+        "use_on": [
+          "farmland"
+        ]
+      }
+    }
+  }
+}

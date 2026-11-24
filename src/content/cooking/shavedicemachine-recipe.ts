@@ -1,2007 +1,1319 @@
 export const ShavedIceMachineRecipes = {
+    // Food catalog start
     "bluehawaii_shavedice": {
-        name: "mc:bluehawaii_shavedice",
-        result: "mc:bluehawaii_shavedice",
-        requiredLevel: 100,
-        ingredients: { "minecraft:blue_ice": 3, "minecraft:dye": 1 },
+        "name": "mc:bluehawaii_shavedice",
+        "result": "mc:bluehawaii_shavedice",
+        "requiredLevel": 60,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:lemon_juice": 1,
+            "mc:pineapple_cut": 1
+        }
     },
     "glowberry_shavedice": {
-        name: "mc:glowberry_shavedice",
-        result: "mc:glowberry_shavedice",
-        requiredLevel: 100,
-        ingredients: { "minecraft:blue_ice": 3, "minecraft:glow_berries": 1 },
-    },
-    "kelp_shavedice": {
-        name: "mc:kelp_shavedice",
-        result: "mc:kelp_shavedice",
-        requiredLevel: 100,
-        ingredients: { "minecraft:blue_ice": 3, "minecraft:kelp": 1 },
+        "name": "mc:glowberry_shavedice",
+        "result": "mc:glowberry_shavedice",
+        "requiredLevel": 24,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "minecraft:glow_berries": 2
+        }
     },
     "sweetberry_shavedice": {
-        name: "mc:sweetberry_shavedice",
-        result: "mc:sweetberry_shavedice",
-        requiredLevel: 100,
-        ingredients: { "minecraft:blue_ice": 3, "minecraft:sweet_berries": 1 },
+        "name": "mc:sweetberry_shavedice",
+        "result": "mc:sweetberry_shavedice",
+        "requiredLevel": 24,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "minecraft:sweet_berries": 2
+        }
+    },
+    "softcream": {
+        "name": "mc:softcream",
+        "result": {
+            "id": "mc:softcream",
+            "count": 2
+        },
+        "requiredLevel": 70,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1
+        }
     },
     "watermelon_ice": {
-        name: "mc:watermelon_ice",
-        result: { id: "mc:watermelon_ice", count: 2 },
-        requiredLevel: 100,
-        ingredients: { "minecraft:sugar": 1, "minecraft:melon_slice": 1, "minecraft:snowball": 1, "minecraft:stick": 1 },
-    },
-    // Generated food expansion start
-    "icecraft_corn_parfait": {
-            "name": "mc:icecraft_corn_parfait",
-            "result": "mc:icecraft_corn_parfait",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_green_tea_frozen_yogurt": {
-            "name": "mc:icecraft_green_tea_frozen_yogurt",
-            "result": "mc:icecraft_green_tea_frozen_yogurt",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_milk_shaved_ice": {
-            "name": "mc:icecraft_milk_shaved_ice",
-            "result": "mc:icecraft_milk_shaved_ice",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_peanut_popsicle": {
-            "name": "mc:icecraft_peanut_popsicle",
-            "result": "mc:icecraft_peanut_popsicle",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pumpkin_granita": {
-            "name": "mc:icecraft_pumpkin_granita",
-            "result": "mc:icecraft_pumpkin_granita",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_rice_shaved_ice": {
-            "name": "mc:icecraft_rice_shaved_ice",
-            "result": "mc:icecraft_rice_shaved_ice",
-            "requiredLevel": 230,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_barley_sorbet": {
-            "name": "mc:icecraft_barley_sorbet",
-            "result": "mc:icecraft_barley_sorbet",
-            "requiredLevel": 231,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_coffee_sherbet": {
-            "name": "mc:icecraft_coffee_sherbet",
-            "result": "mc:icecraft_coffee_sherbet",
-            "requiredLevel": 231,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_sesame_gelato": {
-            "name": "mc:icecraft_sesame_gelato",
-            "result": "mc:icecraft_sesame_gelato",
-            "requiredLevel": 231,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_barley_gelato": {
-            "name": "mc:icecraft_barley_gelato",
-            "result": "mc:icecraft_barley_gelato",
-            "requiredLevel": 239,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_chocolate_shaved_ice": {
-            "name": "mc:icecraft_chocolate_shaved_ice",
-            "result": "mc:icecraft_chocolate_shaved_ice",
-            "requiredLevel": 239,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_milk_sorbet": {
-            "name": "mc:icecraft_milk_sorbet",
-            "result": "mc:icecraft_milk_sorbet",
-            "requiredLevel": 239,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_pineapple_shaved_ice": {
-            "name": "mc:icecraft_pineapple_shaved_ice",
-            "result": "mc:icecraft_pineapple_shaved_ice",
-            "requiredLevel": 239,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_corn_granita": {
-            "name": "mc:icecraft_corn_granita",
-            "result": "mc:icecraft_corn_granita",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_green_tea_sherbet": {
-            "name": "mc:icecraft_green_tea_sherbet",
-            "result": "mc:icecraft_green_tea_sherbet",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_peanut_parfait": {
-            "name": "mc:icecraft_peanut_parfait",
-            "result": "mc:icecraft_peanut_parfait",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pumpkin_frozen_yogurt": {
-            "name": "mc:icecraft_pumpkin_frozen_yogurt",
-            "result": "mc:icecraft_pumpkin_frozen_yogurt",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_rice_sorbet": {
-            "name": "mc:icecraft_rice_sorbet",
-            "result": "mc:icecraft_rice_sorbet",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_sesame_popsicle": {
-            "name": "mc:icecraft_sesame_popsicle",
-            "result": "mc:icecraft_sesame_popsicle",
-            "requiredLevel": 240,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_milk_gelato": {
-            "name": "mc:icecraft_milk_gelato",
-            "result": "mc:icecraft_milk_gelato",
-            "requiredLevel": 248,
-            "ingredients": {
-                    "mc:milk": 2,
-                    "minecraft:sugar": 1
-            }
-    },
-    "icecraft_strawberry_shaved_ice": {
-            "name": "mc:icecraft_strawberry_shaved_ice",
-            "result": "mc:icecraft_strawberry_shaved_ice",
-            "requiredLevel": 248,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_barley_popsicle": {
-            "name": "mc:icecraft_barley_popsicle",
-            "result": "mc:icecraft_barley_popsicle",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_cactus_shaved_ice": {
-            "name": "mc:icecraft_cactus_shaved_ice",
-            "result": "mc:icecraft_cactus_shaved_ice",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_chocolate_sorbet": {
-            "name": "mc:icecraft_chocolate_sorbet",
-            "result": "mc:icecraft_chocolate_sorbet",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_corn_frozen_yogurt": {
-            "name": "mc:icecraft_corn_frozen_yogurt",
-            "result": "mc:icecraft_corn_frozen_yogurt",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_peanut_granita": {
-            "name": "mc:icecraft_peanut_granita",
-            "result": "mc:icecraft_peanut_granita",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pineapple_sorbet": {
-            "name": "mc:icecraft_pineapple_sorbet",
-            "result": "mc:icecraft_pineapple_sorbet",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_pumpkin_sherbet": {
-            "name": "mc:icecraft_pumpkin_sherbet",
-            "result": "mc:icecraft_pumpkin_sherbet",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_rice_gelato": {
-            "name": "mc:icecraft_rice_gelato",
-            "result": "mc:icecraft_rice_gelato",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_sesame_parfait": {
-            "name": "mc:icecraft_sesame_parfait",
-            "result": "mc:icecraft_sesame_parfait",
-            "requiredLevel": 249,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_barley_granita": {
-            "name": "mc:icecraft_barley_granita",
-            "result": "mc:icecraft_barley_granita",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_barley_parfait": {
-            "name": "mc:icecraft_barley_parfait",
-            "result": "mc:icecraft_barley_parfait",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_beetroot_shaved_ice": {
-            "name": "mc:icecraft_beetroot_shaved_ice",
-            "result": "mc:icecraft_beetroot_shaved_ice",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_cactus_gelato": {
-            "name": "mc:icecraft_cactus_gelato",
-            "result": "mc:icecraft_cactus_gelato",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_carrot_shaved_ice": {
-            "name": "mc:icecraft_carrot_shaved_ice",
-            "result": "mc:icecraft_carrot_shaved_ice",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_carrot_sorbet": {
-            "name": "mc:icecraft_carrot_sorbet",
-            "result": "mc:icecraft_carrot_sorbet",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_chocolate_gelato": {
-            "name": "mc:icecraft_chocolate_gelato",
-            "result": "mc:icecraft_chocolate_gelato",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_mikan_shaved_ice": {
-            "name": "mc:icecraft_mikan_shaved_ice",
-            "result": "mc:icecraft_mikan_shaved_ice",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_milk_popsicle": {
-            "name": "mc:icecraft_milk_popsicle",
-            "result": "mc:icecraft_milk_popsicle",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_peanut_frozen_yogurt": {
-            "name": "mc:icecraft_peanut_frozen_yogurt",
-            "result": "mc:icecraft_peanut_frozen_yogurt",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_peanut_sherbet": {
-            "name": "mc:icecraft_peanut_sherbet",
-            "result": "mc:icecraft_peanut_sherbet",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pineapple_gelato": {
-            "name": "mc:icecraft_pineapple_gelato",
-            "result": "mc:icecraft_pineapple_gelato",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_pineapple_popsicle": {
-            "name": "mc:icecraft_pineapple_popsicle",
-            "result": "mc:icecraft_pineapple_popsicle",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_rice_parfait": {
-            "name": "mc:icecraft_rice_parfait",
-            "result": "mc:icecraft_rice_parfait",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_rice_popsicle": {
-            "name": "mc:icecraft_rice_popsicle",
-            "result": "mc:icecraft_rice_popsicle",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_sesame_frozen_yogurt": {
-            "name": "mc:icecraft_sesame_frozen_yogurt",
-            "result": "mc:icecraft_sesame_frozen_yogurt",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_strawberry_sorbet": {
-            "name": "mc:icecraft_strawberry_sorbet",
-            "result": "mc:icecraft_strawberry_sorbet",
-            "requiredLevel": 258,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_apple_shaved_ice": {
-            "name": "mc:icecraft_apple_shaved_ice",
-            "result": "mc:icecraft_apple_shaved_ice",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_apple_sorbet": {
-            "name": "mc:icecraft_apple_sorbet",
-            "result": "mc:icecraft_apple_sorbet",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_barley_frozen_yogurt": {
-            "name": "mc:icecraft_barley_frozen_yogurt",
-            "result": "mc:icecraft_barley_frozen_yogurt",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_berry_shaved_ice": {
-            "name": "mc:icecraft_berry_shaved_ice",
-            "result": "mc:icecraft_berry_shaved_ice",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_cactus_popsicle": {
-            "name": "mc:icecraft_cactus_popsicle",
-            "result": "mc:icecraft_cactus_popsicle",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_cactus_sorbet": {
-            "name": "mc:icecraft_cactus_sorbet",
-            "result": "mc:icecraft_cactus_sorbet",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_carrot_gelato": {
-            "name": "mc:icecraft_carrot_gelato",
-            "result": "mc:icecraft_carrot_gelato",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_chocolate_parfait": {
-            "name": "mc:icecraft_chocolate_parfait",
-            "result": "mc:icecraft_chocolate_parfait",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_chocolate_popsicle": {
-            "name": "mc:icecraft_chocolate_popsicle",
-            "result": "mc:icecraft_chocolate_popsicle",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_corn_sherbet": {
-            "name": "mc:icecraft_corn_sherbet",
-            "result": "mc:icecraft_corn_sherbet",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_ginger_shaved_ice": {
-            "name": "mc:icecraft_ginger_shaved_ice",
-            "result": "mc:icecraft_ginger_shaved_ice",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_mikan_gelato": {
-            "name": "mc:icecraft_mikan_gelato",
-            "result": "mc:icecraft_mikan_gelato",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_mikan_sorbet": {
-            "name": "mc:icecraft_mikan_sorbet",
-            "result": "mc:icecraft_mikan_sorbet",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_milk_granita": {
-            "name": "mc:icecraft_milk_granita",
-            "result": "mc:icecraft_milk_granita",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_milk_parfait": {
-            "name": "mc:icecraft_milk_parfait",
-            "result": "mc:icecraft_milk_parfait",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_sesame_granita": {
-            "name": "mc:icecraft_sesame_granita",
-            "result": "mc:icecraft_sesame_granita",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_strawberry_gelato": {
-            "name": "mc:icecraft_strawberry_gelato",
-            "result": "mc:icecraft_strawberry_gelato",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_strawberry_popsicle": {
-            "name": "mc:icecraft_strawberry_popsicle",
-            "result": "mc:icecraft_strawberry_popsicle",
-            "requiredLevel": 259,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_apple_gelato": {
-            "name": "mc:icecraft_apple_gelato",
-            "result": "mc:icecraft_apple_gelato",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_barley_sherbet": {
-            "name": "mc:icecraft_barley_sherbet",
-            "result": "mc:icecraft_barley_sherbet",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_beetroot_gelato": {
-            "name": "mc:icecraft_beetroot_gelato",
-            "result": "mc:icecraft_beetroot_gelato",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_beetroot_sorbet": {
-            "name": "mc:icecraft_beetroot_sorbet",
-            "result": "mc:icecraft_beetroot_sorbet",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_sorbet": {
-            "name": "mc:icecraft_berry_sorbet",
-            "result": "mc:icecraft_berry_sorbet",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_cactus_parfait": {
-            "name": "mc:icecraft_cactus_parfait",
-            "result": "mc:icecraft_cactus_parfait",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_carrot_popsicle": {
-            "name": "mc:icecraft_carrot_popsicle",
-            "result": "mc:icecraft_carrot_popsicle",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_chocolate_granita": {
-            "name": "mc:icecraft_chocolate_granita",
-            "result": "mc:icecraft_chocolate_granita",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_melon_shaved_ice": {
-            "name": "mc:icecraft_melon_shaved_ice",
-            "result": "mc:icecraft_melon_shaved_ice",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_mikan_popsicle": {
-            "name": "mc:icecraft_mikan_popsicle",
-            "result": "mc:icecraft_mikan_popsicle",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_milk_frozen_yogurt": {
-            "name": "mc:icecraft_milk_frozen_yogurt",
-            "result": "mc:icecraft_milk_frozen_yogurt",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:milk": 2,
-                    "minecraft:sugar": 1
-            }
-    },
-    "icecraft_pineapple_granita": {
-            "name": "mc:icecraft_pineapple_granita",
-            "result": "mc:icecraft_pineapple_granita",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_pineapple_parfait": {
-            "name": "mc:icecraft_pineapple_parfait",
-            "result": "mc:icecraft_pineapple_parfait",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_rice_frozen_yogurt": {
-            "name": "mc:icecraft_rice_frozen_yogurt",
-            "result": "mc:icecraft_rice_frozen_yogurt",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_rice_granita": {
-            "name": "mc:icecraft_rice_granita",
-            "result": "mc:icecraft_rice_granita",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_sesame_sherbet": {
-            "name": "mc:icecraft_sesame_sherbet",
-            "result": "mc:icecraft_sesame_sherbet",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_shiso_shaved_ice": {
-            "name": "mc:icecraft_shiso_shaved_ice",
-            "result": "mc:icecraft_shiso_shaved_ice",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_strawberry_parfait": {
-            "name": "mc:icecraft_strawberry_parfait",
-            "result": "mc:icecraft_strawberry_parfait",
-            "requiredLevel": 260,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_apple_popsicle": {
-            "name": "mc:icecraft_apple_popsicle",
-            "result": "mc:icecraft_apple_popsicle",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_basil_shaved_ice": {
-            "name": "mc:icecraft_basil_shaved_ice",
-            "result": "mc:icecraft_basil_shaved_ice",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_beetroot_popsicle": {
-            "name": "mc:icecraft_beetroot_popsicle",
-            "result": "mc:icecraft_beetroot_popsicle",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_gelato": {
-            "name": "mc:icecraft_berry_gelato",
-            "result": "mc:icecraft_berry_gelato",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_cactus_granita": {
-            "name": "mc:icecraft_cactus_granita",
-            "result": "mc:icecraft_cactus_granita",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_carrot_parfait": {
-            "name": "mc:icecraft_carrot_parfait",
-            "result": "mc:icecraft_carrot_parfait",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_chocolate_frozen_yogurt": {
-            "name": "mc:icecraft_chocolate_frozen_yogurt",
-            "result": "mc:icecraft_chocolate_frozen_yogurt",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_ginger_gelato": {
-            "name": "mc:icecraft_ginger_gelato",
-            "result": "mc:icecraft_ginger_gelato",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_ginger_sorbet": {
-            "name": "mc:icecraft_ginger_sorbet",
-            "result": "mc:icecraft_ginger_sorbet",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_honey_shaved_ice": {
-            "name": "mc:icecraft_honey_shaved_ice",
-            "result": "mc:icecraft_honey_shaved_ice",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_matcha_shaved_ice": {
-            "name": "mc:icecraft_matcha_shaved_ice",
-            "result": "mc:icecraft_matcha_shaved_ice",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_melon_sorbet": {
-            "name": "mc:icecraft_melon_sorbet",
-            "result": "mc:icecraft_melon_sorbet",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_mikan_parfait": {
-            "name": "mc:icecraft_mikan_parfait",
-            "result": "mc:icecraft_mikan_parfait",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_milk_sherbet": {
-            "name": "mc:icecraft_milk_sherbet",
-            "result": "mc:icecraft_milk_sherbet",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:milk": 1
-            }
-    },
-    "icecraft_pineapple_frozen_yogurt": {
-            "name": "mc:icecraft_pineapple_frozen_yogurt",
-            "result": "mc:icecraft_pineapple_frozen_yogurt",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_rice_sherbet": {
-            "name": "mc:icecraft_rice_sherbet",
-            "result": "mc:icecraft_rice_sherbet",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:rice": 1
-            }
-    },
-    "icecraft_shiso_sorbet": {
-            "name": "mc:icecraft_shiso_sorbet",
-            "result": "mc:icecraft_shiso_sorbet",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_strawberry_granita": {
-            "name": "mc:icecraft_strawberry_granita",
-            "result": "mc:icecraft_strawberry_granita",
-            "requiredLevel": 261,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_apple_parfait": {
-            "name": "mc:icecraft_apple_parfait",
-            "result": "mc:icecraft_apple_parfait",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_basil_gelato": {
-            "name": "mc:icecraft_basil_gelato",
-            "result": "mc:icecraft_basil_gelato",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_beetroot_granita": {
-            "name": "mc:icecraft_beetroot_granita",
-            "result": "mc:icecraft_beetroot_granita",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_popsicle": {
-            "name": "mc:icecraft_berry_popsicle",
-            "result": "mc:icecraft_berry_popsicle",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_cactus_frozen_yogurt": {
-            "name": "mc:icecraft_cactus_frozen_yogurt",
-            "result": "mc:icecraft_cactus_frozen_yogurt",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_cactus_sherbet": {
-            "name": "mc:icecraft_cactus_sherbet",
-            "result": "mc:icecraft_cactus_sherbet",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:cactus": 1
-            }
-    },
-    "icecraft_carrot_frozen_yogurt": {
-            "name": "mc:icecraft_carrot_frozen_yogurt",
-            "result": "mc:icecraft_carrot_frozen_yogurt",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_carrot_granita": {
-            "name": "mc:icecraft_carrot_granita",
-            "result": "mc:icecraft_carrot_granita",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_chocolate_sherbet": {
-            "name": "mc:icecraft_chocolate_sherbet",
-            "result": "mc:icecraft_chocolate_sherbet",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "icecraft_ginger_parfait": {
-            "name": "mc:icecraft_ginger_parfait",
-            "result": "mc:icecraft_ginger_parfait",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_ginger_popsicle": {
-            "name": "mc:icecraft_ginger_popsicle",
-            "result": "mc:icecraft_ginger_popsicle",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_honey_sorbet": {
-            "name": "mc:icecraft_honey_sorbet",
-            "result": "mc:icecraft_honey_sorbet",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_kelp_shaved_ice": {
-            "name": "mc:icecraft_kelp_shaved_ice",
-            "result": "mc:icecraft_kelp_shaved_ice",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_kelp_sorbet": {
-            "name": "mc:icecraft_kelp_sorbet",
-            "result": "mc:icecraft_kelp_sorbet",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_melon_gelato": {
-            "name": "mc:icecraft_melon_gelato",
-            "result": "mc:icecraft_melon_gelato",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_mikan_granita": {
-            "name": "mc:icecraft_mikan_granita",
-            "result": "mc:icecraft_mikan_granita",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_shiso_popsicle": {
-            "name": "mc:icecraft_shiso_popsicle",
-            "result": "mc:icecraft_shiso_popsicle",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_strawberry_frozen_yogurt": {
-            "name": "mc:icecraft_strawberry_frozen_yogurt",
-            "result": "mc:icecraft_strawberry_frozen_yogurt",
-            "requiredLevel": 262,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_apple_frozen_yogurt": {
-            "name": "mc:icecraft_apple_frozen_yogurt",
-            "result": "mc:icecraft_apple_frozen_yogurt",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_apple_granita": {
-            "name": "mc:icecraft_apple_granita",
-            "result": "mc:icecraft_apple_granita",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_basil_sorbet": {
-            "name": "mc:icecraft_basil_sorbet",
-            "result": "mc:icecraft_basil_sorbet",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_beetroot_parfait": {
-            "name": "mc:icecraft_beetroot_parfait",
-            "result": "mc:icecraft_beetroot_parfait",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_granita": {
-            "name": "mc:icecraft_berry_granita",
-            "result": "mc:icecraft_berry_granita",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_berry_parfait": {
-            "name": "mc:icecraft_berry_parfait",
-            "result": "mc:icecraft_berry_parfait",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_coffee_shaved_ice": {
-            "name": "mc:icecraft_coffee_shaved_ice",
-            "result": "mc:icecraft_coffee_shaved_ice",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_coffee_sorbet": {
-            "name": "mc:icecraft_coffee_sorbet",
-            "result": "mc:icecraft_coffee_sorbet",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_green_tea_shaved_ice": {
-            "name": "mc:icecraft_green_tea_shaved_ice",
-            "result": "mc:icecraft_green_tea_shaved_ice",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_honey_gelato": {
-            "name": "mc:icecraft_honey_gelato",
-            "result": "mc:icecraft_honey_gelato",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_honey_popsicle": {
-            "name": "mc:icecraft_honey_popsicle",
-            "result": "mc:icecraft_honey_popsicle",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_matcha_gelato": {
-            "name": "mc:icecraft_matcha_gelato",
-            "result": "mc:icecraft_matcha_gelato",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_matcha_sorbet": {
-            "name": "mc:icecraft_matcha_sorbet",
-            "result": "mc:icecraft_matcha_sorbet",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_melon_parfait": {
-            "name": "mc:icecraft_melon_parfait",
-            "result": "mc:icecraft_melon_parfait",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_melon_popsicle": {
-            "name": "mc:icecraft_melon_popsicle",
-            "result": "mc:icecraft_melon_popsicle",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_mikan_frozen_yogurt": {
-            "name": "mc:icecraft_mikan_frozen_yogurt",
-            "result": "mc:icecraft_mikan_frozen_yogurt",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_mikan_sherbet": {
-            "name": "mc:icecraft_mikan_sherbet",
-            "result": "mc:icecraft_mikan_sherbet",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:mikan": 1
-            }
-    },
-    "icecraft_pineapple_sherbet": {
-            "name": "mc:icecraft_pineapple_sherbet",
-            "result": "mc:icecraft_pineapple_sherbet",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "icecraft_shiso_gelato": {
-            "name": "mc:icecraft_shiso_gelato",
-            "result": "mc:icecraft_shiso_gelato",
-            "requiredLevel": 263,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_apple_sherbet": {
-            "name": "mc:icecraft_apple_sherbet",
-            "result": "mc:icecraft_apple_sherbet",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:apple": 1
-            }
-    },
-    "icecraft_basil_parfait": {
-            "name": "mc:icecraft_basil_parfait",
-            "result": "mc:icecraft_basil_parfait",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_basil_popsicle": {
-            "name": "mc:icecraft_basil_popsicle",
-            "result": "mc:icecraft_basil_popsicle",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_beetroot_frozen_yogurt": {
-            "name": "mc:icecraft_beetroot_frozen_yogurt",
-            "result": "mc:icecraft_beetroot_frozen_yogurt",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_frozen_yogurt": {
-            "name": "mc:icecraft_berry_frozen_yogurt",
-            "result": "mc:icecraft_berry_frozen_yogurt",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_carrot_sherbet": {
-            "name": "mc:icecraft_carrot_sherbet",
-            "result": "mc:icecraft_carrot_sherbet",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:carrot": 1
-            }
-    },
-    "icecraft_coffee_gelato": {
-            "name": "mc:icecraft_coffee_gelato",
-            "result": "mc:icecraft_coffee_gelato",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_ginger_frozen_yogurt": {
-            "name": "mc:icecraft_ginger_frozen_yogurt",
-            "result": "mc:icecraft_ginger_frozen_yogurt",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_ginger_granita": {
-            "name": "mc:icecraft_ginger_granita",
-            "result": "mc:icecraft_ginger_granita",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_green_tea_sorbet": {
-            "name": "mc:icecraft_green_tea_sorbet",
-            "result": "mc:icecraft_green_tea_sorbet",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_honey_parfait": {
-            "name": "mc:icecraft_honey_parfait",
-            "result": "mc:icecraft_honey_parfait",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_kelp_gelato": {
-            "name": "mc:icecraft_kelp_gelato",
-            "result": "mc:icecraft_kelp_gelato",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_kelp_popsicle": {
-            "name": "mc:icecraft_kelp_popsicle",
-            "result": "mc:icecraft_kelp_popsicle",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_matcha_popsicle": {
-            "name": "mc:icecraft_matcha_popsicle",
-            "result": "mc:icecraft_matcha_popsicle",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_melon_granita": {
-            "name": "mc:icecraft_melon_granita",
-            "result": "mc:icecraft_melon_granita",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_pumpkin_shaved_ice": {
-            "name": "mc:icecraft_pumpkin_shaved_ice",
-            "result": "mc:icecraft_pumpkin_shaved_ice",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_shiso_parfait": {
-            "name": "mc:icecraft_shiso_parfait",
-            "result": "mc:icecraft_shiso_parfait",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_strawberry_sherbet": {
-            "name": "mc:icecraft_strawberry_sherbet",
-            "result": "mc:icecraft_strawberry_sherbet",
-            "requiredLevel": 264,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:straw_berry": 1
-            }
-    },
-    "icecraft_basil_granita": {
-            "name": "mc:icecraft_basil_granita",
-            "result": "mc:icecraft_basil_granita",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_beetroot_sherbet": {
-            "name": "mc:icecraft_beetroot_sherbet",
-            "result": "mc:icecraft_beetroot_sherbet",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:beetroot": 2
-            }
-    },
-    "icecraft_berry_sherbet": {
-            "name": "mc:icecraft_berry_sherbet",
-            "result": "mc:icecraft_berry_sherbet",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:sweet_berries": 2
-            }
-    },
-    "icecraft_coffee_parfait": {
-            "name": "mc:icecraft_coffee_parfait",
-            "result": "mc:icecraft_coffee_parfait",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_coffee_popsicle": {
-            "name": "mc:icecraft_coffee_popsicle",
-            "result": "mc:icecraft_coffee_popsicle",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_corn_shaved_ice": {
-            "name": "mc:icecraft_corn_shaved_ice",
-            "result": "mc:icecraft_corn_shaved_ice",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_ginger_sherbet": {
-            "name": "mc:icecraft_ginger_sherbet",
-            "result": "mc:icecraft_ginger_sherbet",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:grated_ginger": 1
-            }
-    },
-    "icecraft_green_tea_gelato": {
-            "name": "mc:icecraft_green_tea_gelato",
-            "result": "mc:icecraft_green_tea_gelato",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_green_tea_popsicle": {
-            "name": "mc:icecraft_green_tea_popsicle",
-            "result": "mc:icecraft_green_tea_popsicle",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_honey_frozen_yogurt": {
-            "name": "mc:icecraft_honey_frozen_yogurt",
-            "result": "mc:icecraft_honey_frozen_yogurt",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_honey_granita": {
-            "name": "mc:icecraft_honey_granita",
-            "result": "mc:icecraft_honey_granita",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_kelp_parfait": {
-            "name": "mc:icecraft_kelp_parfait",
-            "result": "mc:icecraft_kelp_parfait",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_matcha_parfait": {
-            "name": "mc:icecraft_matcha_parfait",
-            "result": "mc:icecraft_matcha_parfait",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_melon_frozen_yogurt": {
-            "name": "mc:icecraft_melon_frozen_yogurt",
-            "result": "mc:icecraft_melon_frozen_yogurt",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_peanut_shaved_ice": {
-            "name": "mc:icecraft_peanut_shaved_ice",
-            "result": "mc:icecraft_peanut_shaved_ice",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pumpkin_sorbet": {
-            "name": "mc:icecraft_pumpkin_sorbet",
-            "result": "mc:icecraft_pumpkin_sorbet",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_shiso_frozen_yogurt": {
-            "name": "mc:icecraft_shiso_frozen_yogurt",
-            "result": "mc:icecraft_shiso_frozen_yogurt",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_shiso_granita": {
-            "name": "mc:icecraft_shiso_granita",
-            "result": "mc:icecraft_shiso_granita",
-            "requiredLevel": 265,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_barley_shaved_ice": {
-            "name": "mc:icecraft_barley_shaved_ice",
-            "result": "mc:icecraft_barley_shaved_ice",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:barley": 1
-            }
-    },
-    "icecraft_basil_frozen_yogurt": {
-            "name": "mc:icecraft_basil_frozen_yogurt",
-            "result": "mc:icecraft_basil_frozen_yogurt",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_basil_sherbet": {
-            "name": "mc:icecraft_basil_sherbet",
-            "result": "mc:icecraft_basil_sherbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:basil": 1
-            }
-    },
-    "icecraft_coffee_frozen_yogurt": {
-            "name": "mc:icecraft_coffee_frozen_yogurt",
-            "result": "mc:icecraft_coffee_frozen_yogurt",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_corn_popsicle": {
-            "name": "mc:icecraft_corn_popsicle",
-            "result": "mc:icecraft_corn_popsicle",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_corn_sorbet": {
-            "name": "mc:icecraft_corn_sorbet",
-            "result": "mc:icecraft_corn_sorbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_green_tea_granita": {
-            "name": "mc:icecraft_green_tea_granita",
-            "result": "mc:icecraft_green_tea_granita",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_kelp_frozen_yogurt": {
-            "name": "mc:icecraft_kelp_frozen_yogurt",
-            "result": "mc:icecraft_kelp_frozen_yogurt",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_kelp_granita": {
-            "name": "mc:icecraft_kelp_granita",
-            "result": "mc:icecraft_kelp_granita",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_matcha_granita": {
-            "name": "mc:icecraft_matcha_granita",
-            "result": "mc:icecraft_matcha_granita",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_matcha_sherbet": {
-            "name": "mc:icecraft_matcha_sherbet",
-            "result": "mc:icecraft_matcha_sherbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_melon_sherbet": {
-            "name": "mc:icecraft_melon_sherbet",
-            "result": "mc:icecraft_melon_sherbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:melon_slice": 2
-            }
-    },
-    "icecraft_peanut_gelato": {
-            "name": "mc:icecraft_peanut_gelato",
-            "result": "mc:icecraft_peanut_gelato",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pumpkin_gelato": {
-            "name": "mc:icecraft_pumpkin_gelato",
-            "result": "mc:icecraft_pumpkin_gelato",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_pumpkin_parfait": {
-            "name": "mc:icecraft_pumpkin_parfait",
-            "result": "mc:icecraft_pumpkin_parfait",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "icecraft_sesame_shaved_ice": {
-            "name": "mc:icecraft_sesame_shaved_ice",
-            "result": "mc:icecraft_sesame_shaved_ice",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:blue_ice": 2,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_sesame_sorbet": {
-            "name": "mc:icecraft_sesame_sorbet",
-            "result": "mc:icecraft_sesame_sorbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "icecraft_shiso_sherbet": {
-            "name": "mc:icecraft_shiso_sherbet",
-            "result": "mc:icecraft_shiso_sherbet",
-            "requiredLevel": 266,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "icecraft_coffee_granita": {
-            "name": "mc:icecraft_coffee_granita",
-            "result": "mc:icecraft_coffee_granita",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "minecraft:blue_ice": 1,
-                    "minecraft:snowball": 1,
-                    "mc:coffee": 1
-            }
-    },
-    "icecraft_corn_gelato": {
-            "name": "mc:icecraft_corn_gelato",
-            "result": "mc:icecraft_corn_gelato",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:sweet_corn": 1
-            }
-    },
-    "icecraft_green_tea_parfait": {
-            "name": "mc:icecraft_green_tea_parfait",
-            "result": "mc:icecraft_green_tea_parfait",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "mc:whipped_cream": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_honey_sherbet": {
-            "name": "mc:icecraft_honey_sherbet",
-            "result": "mc:icecraft_honey_sherbet",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "icecraft_kelp_sherbet": {
-            "name": "mc:icecraft_kelp_sherbet",
-            "result": "mc:icecraft_kelp_sherbet",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "icecraft_matcha_frozen_yogurt": {
-            "name": "mc:icecraft_matcha_frozen_yogurt",
-            "result": "mc:icecraft_matcha_frozen_yogurt",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "mc:milk": 1,
-                    "minecraft:sugar": 1,
-                    "mc:green_tea": 1
-            }
-    },
-    "icecraft_peanut_sorbet": {
-            "name": "mc:icecraft_peanut_sorbet",
-            "result": "mc:icecraft_peanut_sorbet",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "minecraft:snowball": 2,
-                    "minecraft:sugar": 1,
-                    "mc:peanut_butter": 1
-            }
-    },
-    "icecraft_pumpkin_popsicle": {
-            "name": "mc:icecraft_pumpkin_popsicle",
-            "result": "mc:icecraft_pumpkin_popsicle",
-            "requiredLevel": 267,
-            "ingredients": {
-                    "minecraft:snowball": 1,
-                    "minecraft:stick": 1,
-                    "minecraft:pumpkin": 1
-            }
+        "name": "mc:watermelon_ice",
+        "result": {
+            "id": "mc:watermelon_ice",
+            "count": 2
+        },
+        "requiredLevel": 25,
+        "ingredients": {
+            "minecraft:melon_slice": 2,
+            "minecraft:sugar": 1,
+            "minecraft:stick": 2
+        }
+    },
+    "fruit_strawberry_sorbet": {
+        "name": "mc:fruit_strawberry_sorbet",
+        "result": {
+            "id": "mc:fruit_strawberry_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:straw_berry": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_strawberry_icecream": {
+        "name": "mc:fruit_strawberry_icecream",
+        "result": {
+            "id": "mc:fruit_strawberry_icecream",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:straw_berry": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_strawberry_kakigori": {
+        "name": "mc:fruit_strawberry_kakigori",
+        "result": "mc:fruit_strawberry_kakigori",
+        "requiredLevel": 24,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:straw_berry": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_mikan_sorbet": {
+        "name": "mc:fruit_mikan_sorbet",
+        "result": {
+            "id": "mc:fruit_mikan_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:mikan": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_mikan_kakigori": {
+        "name": "mc:fruit_mikan_kakigori",
+        "result": "mc:fruit_mikan_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:mikan": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_pineapple_sorbet": {
+        "name": "mc:fruit_pineapple_sorbet",
+        "result": {
+            "id": "mc:fruit_pineapple_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:pineapple": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_pineapple_kakigori": {
+        "name": "mc:fruit_pineapple_kakigori",
+        "result": "mc:fruit_pineapple_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:pineapple": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_apple_sorbet": {
+        "name": "mc:fruit_apple_sorbet",
+        "result": {
+            "id": "mc:fruit_apple_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 15,
+        "ingredients": {
+            "minecraft:apple": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_sorbet": {
+        "name": "mc:fruit_melon_sorbet",
+        "result": {
+            "id": "mc:fruit_melon_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "minecraft:melon_slice": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_icecream": {
+        "name": "mc:fruit_melon_icecream",
+        "result": {
+            "id": "mc:fruit_melon_icecream",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_kakigori": {
+        "name": "mc:fruit_melon_kakigori",
+        "result": "mc:fruit_melon_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:melon_slice": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_lemon_sorbet": {
+        "name": "mc:fruit_lemon_sorbet",
+        "result": {
+            "id": "mc:fruit_lemon_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:lemon": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_lime_sorbet": {
+        "name": "mc:fruit_lime_sorbet",
+        "result": {
+            "id": "mc:fruit_lime_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:lime": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_yuzu_sorbet": {
+        "name": "mc:fruit_yuzu_sorbet",
+        "result": {
+            "id": "mc:fruit_yuzu_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 18,
+        "ingredients": {
+            "mc:yuzu": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_ume_sorbet": {
+        "name": "mc:fruit_ume_sorbet",
+        "result": {
+            "id": "mc:fruit_ume_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:ume": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_ume_kakigori": {
+        "name": "mc:fruit_ume_kakigori",
+        "result": "mc:fruit_ume_kakigori",
+        "requiredLevel": 24,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:ume": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_peach_sorbet": {
+        "name": "mc:fruit_peach_sorbet",
+        "result": {
+            "id": "mc:fruit_peach_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:peach": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_peach_kakigori": {
+        "name": "mc:fruit_peach_kakigori",
+        "result": "mc:fruit_peach_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:peach": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_grape_sorbet": {
+        "name": "mc:fruit_grape_sorbet",
+        "result": {
+            "id": "mc:fruit_grape_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:grape": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_grape_kakigori": {
+        "name": "mc:fruit_grape_kakigori",
+        "result": "mc:fruit_grape_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:grape": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_banana_icecream": {
+        "name": "mc:fruit_banana_icecream",
+        "result": {
+            "id": "mc:fruit_banana_icecream",
+            "count": 2
+        },
+        "requiredLevel": 77,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_coconut_icecream": {
+        "name": "mc:fruit_coconut_icecream",
+        "result": {
+            "id": "mc:fruit_coconut_icecream",
+            "count": 2
+        },
+        "requiredLevel": 77,
+        "ingredients": {
+            "mc:coconut": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_mango_sorbet": {
+        "name": "mc:fruit_mango_sorbet",
+        "result": {
+            "id": "mc:fruit_mango_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:mango": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_mango_kakigori": {
+        "name": "mc:fruit_mango_kakigori",
+        "result": "mc:fruit_mango_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:mango": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_kiwi_sorbet": {
+        "name": "mc:fruit_kiwi_sorbet",
+        "result": {
+            "id": "mc:fruit_kiwi_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "mc:kiwi": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_blueberry_icecream": {
+        "name": "mc:fruit_blueberry_icecream",
+        "result": {
+            "id": "mc:fruit_blueberry_icecream",
+            "count": 2
+        },
+        "requiredLevel": 77,
+        "ingredients": {
+            "mc:blueberry": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_persimmon_sorbet": {
+        "name": "mc:fruit_persimmon_sorbet",
+        "result": {
+            "id": "mc:fruit_persimmon_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:persimmon": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_pear_sorbet": {
+        "name": "mc:fruit_pear_sorbet",
+        "result": {
+            "id": "mc:fruit_pear_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:pear": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_pear_kakigori": {
+        "name": "mc:fruit_pear_kakigori",
+        "result": "mc:fruit_pear_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:pear": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_chestnut_icecream": {
+        "name": "mc:fruit_chestnut_icecream",
+        "result": {
+            "id": "mc:fruit_chestnut_icecream",
+            "count": 2
+        },
+        "requiredLevel": 77,
+        "ingredients": {
+            "mc:chestnut": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_raspberry_sorbet": {
+        "name": "mc:fruit_raspberry_sorbet",
+        "result": {
+            "id": "mc:fruit_raspberry_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:raspberry": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_papaya_sorbet": {
+        "name": "mc:fruit_papaya_sorbet",
+        "result": {
+            "id": "mc:fruit_papaya_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "mc:papaya": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_sweet_berry_sorbet": {
+        "name": "mc:fruit_sweet_berry_sorbet",
+        "result": {
+            "id": "mc:fruit_sweet_berry_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "minecraft:sweet_berries": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_glow_berry_sorbet": {
+        "name": "mc:fruit_glow_berry_sorbet",
+        "result": {
+            "id": "mc:fruit_glow_berry_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 16,
+        "ingredients": {
+            "minecraft:glow_berries": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_glow_berry_kakigori": {
+        "name": "mc:fruit_glow_berry_kakigori",
+        "result": "mc:fruit_glow_berry_kakigori",
+        "requiredLevel": 23,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:glow_berries": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_watermelon_sorbet": {
+        "name": "mc:fruit_watermelon_sorbet",
+        "result": {
+            "id": "mc:fruit_watermelon_sorbet",
+            "count": 2
+        },
+        "requiredLevel": 17,
+        "ingredients": {
+            "minecraft:melon_slice": 2,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_watermelon_kakigori": {
+        "name": "mc:fruit_watermelon_kakigori",
+        "result": "mc:fruit_watermelon_kakigori",
+        "requiredLevel": 24,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:melon_slice": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_icecream_vanilla": {
+        "name": "mc:sw_icecream_vanilla",
+        "result": {
+            "id": "mc:sw_icecream_vanilla",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:vanilla": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_choco": {
+        "name": "mc:sw_icecream_choco",
+        "result": {
+            "id": "mc:sw_icecream_choco",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cocoa_powder": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_matcha": {
+        "name": "mc:sw_icecream_matcha",
+        "result": {
+            "id": "mc:sw_icecream_matcha",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:matcha": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_caramel": {
+        "name": "mc:sw_icecream_caramel",
+        "result": {
+            "id": "mc:sw_icecream_caramel",
+            "count": 2
+        },
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:caramel_sauce": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_coffee": {
+        "name": "mc:sw_icecream_coffee",
+        "result": {
+            "id": "mc:sw_icecream_coffee",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:roasted_coffee_beans": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_hojicha": {
+        "name": "mc:sw_icecream_hojicha",
+        "result": {
+            "id": "mc:sw_icecream_hojicha",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:green_tea_leaves": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_black_sesame": {
+        "name": "mc:sw_icecream_black_sesame",
+        "result": {
+            "id": "mc:sw_icecream_black_sesame",
+            "count": 2
+        },
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_kinako": {
+        "name": "mc:sw_icecream_kinako",
+        "result": {
+            "id": "mc:sw_icecream_kinako",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:kinako": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_anko": {
+        "name": "mc:sw_icecream_anko",
+        "result": {
+            "id": "mc:sw_icecream_anko",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:koshian": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_milk": {
+        "name": "mc:sw_icecream_milk",
+        "result": {
+            "id": "mc:sw_icecream_milk",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:condensed_milk": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_cheese": {
+        "name": "mc:sw_icecream_cheese",
+        "result": {
+            "id": "mc:sw_icecream_cheese",
+            "count": 2
+        },
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cream_cheese": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_mint": {
+        "name": "mc:sw_icecream_mint",
+        "result": {
+            "id": "mc:sw_icecream_mint",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:mint": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_earl_grey": {
+        "name": "mc:sw_icecream_earl_grey",
+        "result": {
+            "id": "mc:sw_icecream_earl_grey",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:black_tea_leaves": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_sweet_potato": {
+        "name": "mc:sw_icecream_sweet_potato",
+        "result": {
+            "id": "mc:sw_icecream_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_pumpkin": {
+        "name": "mc:sw_icecream_pumpkin",
+        "result": {
+            "id": "mc:sw_icecream_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_honey": {
+        "name": "mc:sw_icecream_honey",
+        "result": {
+            "id": "mc:sw_icecream_honey",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_salt": {
+        "name": "mc:sw_icecream_salt",
+        "result": {
+            "id": "mc:sw_icecream_salt",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:salt": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_brown_sugar": {
+        "name": "mc:sw_icecream_brown_sugar",
+        "result": {
+            "id": "mc:sw_icecream_brown_sugar",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:brown_sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_walnut": {
+        "name": "mc:sw_icecream_walnut",
+        "result": {
+            "id": "mc:sw_icecream_walnut",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:chopped_walnuts": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_almond": {
+        "name": "mc:sw_icecream_almond",
+        "result": {
+            "id": "mc:sw_icecream_almond",
+            "count": 2
+        },
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:sliced_almonds": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_white_choco": {
+        "name": "mc:sw_icecream_white_choco",
+        "result": {
+            "id": "mc:sw_icecream_white_choco",
+            "count": 2
+        },
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:cocoa_butter": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_icecream_miso": {
+        "name": "mc:sw_icecream_miso",
+        "result": {
+            "id": "mc:sw_icecream_miso",
+            "count": 2
+        },
+        "requiredLevel": 250,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:egg": 1,
+            "mc:sweet_miso": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_softcream_vanilla": {
+        "name": "mc:sw_softcream_vanilla",
+        "result": "mc:sw_softcream_vanilla",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:vanilla": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_choco": {
+        "name": "mc:sw_softcream_choco",
+        "result": "mc:sw_softcream_choco",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:cocoa_powder": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_matcha": {
+        "name": "mc:sw_softcream_matcha",
+        "result": "mc:sw_softcream_matcha",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:matcha": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_hojicha": {
+        "name": "mc:sw_softcream_hojicha",
+        "result": "mc:sw_softcream_hojicha",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_milk": {
+        "name": "mc:sw_softcream_milk",
+        "result": "mc:sw_softcream_milk",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:condensed_milk": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_black_sesame": {
+        "name": "mc:sw_softcream_black_sesame",
+        "result": "mc:sw_softcream_black_sesame",
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:sesame_seed_powder": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_coffee": {
+        "name": "mc:sw_softcream_coffee",
+        "result": "mc:sw_softcream_coffee",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:roasted_coffee_beans": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_caramel": {
+        "name": "mc:sw_softcream_caramel",
+        "result": "mc:sw_softcream_caramel",
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:caramel_sauce": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_sweet_potato": {
+        "name": "mc:sw_softcream_sweet_potato",
+        "result": "mc:sw_softcream_sweet_potato",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:mashed_sweet_potato": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_salt": {
+        "name": "mc:sw_softcream_salt",
+        "result": "mc:sw_softcream_salt",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:salt": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_chestnut": {
+        "name": "mc:sw_softcream_chestnut",
+        "result": "mc:sw_softcream_chestnut",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:chestnut_paste": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_kinako": {
+        "name": "mc:sw_softcream_kinako",
+        "result": "mc:sw_softcream_kinako",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:kinako": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_yuzu": {
+        "name": "mc:sw_softcream_yuzu",
+        "result": "mc:sw_softcream_yuzu",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:yuzu_peel": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_pumpkin": {
+        "name": "mc:sw_softcream_pumpkin",
+        "result": "mc:sw_softcream_pumpkin",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "mc:pumpkin_dice": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_softcream_honey": {
+        "name": "mc:sw_softcream_honey",
+        "result": "mc:sw_softcream_honey",
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cone": 1,
+            "minecraft:honey_bottle": 1,
+            "minecraft:stick": 1
+        }
+    },
+    "sw_kakigori_matcha": {
+        "name": "mc:sw_kakigori_matcha",
+        "result": "mc:sw_kakigori_matcha",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:matcha": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_milk": {
+        "name": "mc:sw_kakigori_milk",
+        "result": "mc:sw_kakigori_milk",
+        "requiredLevel": 44,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_anko": {
+        "name": "mc:sw_kakigori_anko",
+        "result": "mc:sw_kakigori_anko",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:koshian": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_hojicha": {
+        "name": "mc:sw_kakigori_hojicha",
+        "result": "mc:sw_kakigori_hojicha",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_kinako": {
+        "name": "mc:sw_kakigori_kinako",
+        "result": "mc:sw_kakigori_kinako",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:kinako": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_brown_sugar": {
+        "name": "mc:sw_kakigori_brown_sugar",
+        "result": "mc:sw_kakigori_brown_sugar",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:brown_sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_coffee": {
+        "name": "mc:sw_kakigori_coffee",
+        "result": "mc:sw_kakigori_coffee",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:roasted_coffee_beans": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_caramel": {
+        "name": "mc:sw_kakigori_caramel",
+        "result": "mc:sw_kakigori_caramel",
+        "requiredLevel": 104,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:caramel_sauce": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_black_sesame": {
+        "name": "mc:sw_kakigori_black_sesame",
+        "result": "mc:sw_kakigori_black_sesame",
+        "requiredLevel": 104,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:sesame_seed_powder": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_yuzu": {
+        "name": "mc:sw_kakigori_yuzu",
+        "result": "mc:sw_kakigori_yuzu",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:yuzu_peel": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_earl_grey": {
+        "name": "mc:sw_kakigori_earl_grey",
+        "result": "mc:sw_kakigori_earl_grey",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:black_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_chestnut": {
+        "name": "mc:sw_kakigori_chestnut",
+        "result": "mc:sw_kakigori_chestnut",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:chestnut_paste": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_sweet_potato": {
+        "name": "mc:sw_kakigori_sweet_potato",
+        "result": "mc:sw_kakigori_sweet_potato",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:mashed_sweet_potato": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_pumpkin": {
+        "name": "mc:sw_kakigori_pumpkin",
+        "result": "mc:sw_kakigori_pumpkin",
+        "requiredLevel": 53,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:pumpkin_dice": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sw_kakigori_cheese": {
+        "name": "mc:sw_kakigori_cheese",
+        "result": "mc:sw_kakigori_cheese",
+        "requiredLevel": 104,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:cream_cheese": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "bingsu": {
+        "name": "mc:bingsu",
+        "result": "mc:bingsu",
+        "requiredLevel": 130,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:koshian": 1,
+            "mc:condensed_milk": 1,
+            "mc:rice_cake": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "injeolmi_bingsu": {
+        "name": "mc:injeolmi_bingsu",
+        "result": "mc:injeolmi_bingsu",
+        "requiredLevel": 153,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "minecraft:milk_bucket": 1,
+            "mc:kinako": 1,
+            "mc:rice_cake": 1,
+            "mc:condensed_milk": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "halo_halo": {
+        "name": "mc:halo_halo",
+        "result": "mc:halo_halo",
+        "requiredLevel": 171,
+        "ingredients": {
+            "minecraft:ice": 1,
+            "mc:condensed_milk": 1,
+            "mc:ube_jam": 1,
+            "mc:mango_dice": 1,
+            "mc:banana_slice": 1,
+            "mc:adzuki_beans": 1,
+            "mc:cup": 1
+        }
+    },
+    "gelato_pistachio": {
+        "name": "mc:gelato_pistachio",
+        "result": {
+            "id": "mc:gelato_pistachio",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:chopped_walnuts": 1,
+            "mc:sliced_almonds": 1,
+            "mc:cup": 1
+        }
     }
-    // Generated food expansion end
+    // Food catalog end
 };

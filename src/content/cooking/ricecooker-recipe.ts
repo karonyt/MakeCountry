@@ -11,1965 +11,282 @@ export const RiceCookerRecipes = {
         requiredLevel: 100,
         ingredients: { "minecraft:potion": 1, "mc:rice": 1 },
     },
-    // Generated food expansion start
-    "ricecooker_bell_pepper_bento_rice": {
-            "name": "mc:ricecooker_bell_pepper_bento_rice",
-            "result": "mc:ricecooker_bell_pepper_bento_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_bell_pepper_omusubi": {
-            "name": "mc:ricecooker_bell_pepper_omusubi",
-            "result": "mc:ricecooker_bell_pepper_omusubi",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_cabbage_rice_gratin": {
-            "name": "mc:ricecooker_cabbage_rice_gratin",
-            "result": "mc:ricecooker_cabbage_rice_gratin",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_cabbage_sweet_rice": {
-            "name": "mc:ricecooker_cabbage_sweet_rice",
-            "result": "mc:ricecooker_cabbage_sweet_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_chicken_porridge": {
-            "name": "mc:ricecooker_chicken_porridge",
-            "result": "mc:ricecooker_chicken_porridge",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_chicken_takikomi": {
-            "name": "mc:ricecooker_chicken_takikomi",
-            "result": "mc:ricecooker_chicken_takikomi",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_chili_pilaf": {
-            "name": "mc:ricecooker_chili_pilaf",
-            "result": "mc:ricecooker_chili_pilaf",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_chili_porridge": {
-            "name": "mc:ricecooker_chili_porridge",
-            "result": "mc:ricecooker_chili_porridge",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_curry_takikomi": {
-            "name": "mc:ricecooker_curry_takikomi",
-            "result": "mc:ricecooker_curry_takikomi",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_eggplant_bento_rice": {
-            "name": "mc:ricecooker_eggplant_bento_rice",
-            "result": "mc:ricecooker_eggplant_bento_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_eggplant_seasoned_rice": {
-            "name": "mc:ricecooker_eggplant_seasoned_rice",
-            "result": "mc:ricecooker_eggplant_seasoned_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_garlic_pilaf": {
-            "name": "mc:ricecooker_garlic_pilaf",
-            "result": "mc:ricecooker_garlic_pilaf",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_garlic_risotto": {
-            "name": "mc:ricecooker_garlic_risotto",
-            "result": "mc:ricecooker_garlic_risotto",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_ginger_risotto": {
-            "name": "mc:ricecooker_ginger_risotto",
-            "result": "mc:ricecooker_ginger_risotto",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_leek_donabe": {
-            "name": "mc:ricecooker_leek_donabe",
-            "result": "mc:ricecooker_leek_donabe",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_onion_sweet_rice": {
-            "name": "mc:ricecooker_onion_sweet_rice",
-            "result": "mc:ricecooker_onion_sweet_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_pork_takikomi": {
-            "name": "mc:ricecooker_pork_takikomi",
-            "result": "mc:ricecooker_pork_takikomi",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_spinach_seasoned_rice": {
-            "name": "mc:ricecooker_spinach_seasoned_rice",
-            "result": "mc:ricecooker_spinach_seasoned_rice",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_tomato_takikomi": {
-            "name": "mc:ricecooker_tomato_takikomi",
-            "result": "mc:ricecooker_tomato_takikomi",
-            "requiredLevel": 273,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_bacon_takikomi": {
-            "name": "mc:ricecooker_bacon_takikomi",
-            "result": "mc:ricecooker_bacon_takikomi",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_beef_takikomi": {
-            "name": "mc:ricecooker_beef_takikomi",
-            "result": "mc:ricecooker_beef_takikomi",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_bell_pepper_seasoned_rice": {
-            "name": "mc:ricecooker_bell_pepper_seasoned_rice",
-            "result": "mc:ricecooker_bell_pepper_seasoned_rice",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_chicken_pilaf": {
-            "name": "mc:ricecooker_chicken_pilaf",
-            "result": "mc:ricecooker_chicken_pilaf",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_chili_risotto": {
-            "name": "mc:ricecooker_chili_risotto",
-            "result": "mc:ricecooker_chili_risotto",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_curry_porridge": {
-            "name": "mc:ricecooker_curry_porridge",
-            "result": "mc:ricecooker_curry_porridge",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_eggplant_rice_gratin": {
-            "name": "mc:ricecooker_eggplant_rice_gratin",
-            "result": "mc:ricecooker_eggplant_rice_gratin",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_garlic_donabe": {
-            "name": "mc:ricecooker_garlic_donabe",
-            "result": "mc:ricecooker_garlic_donabe",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_ginger_bento_rice": {
-            "name": "mc:ricecooker_ginger_bento_rice",
-            "result": "mc:ricecooker_ginger_bento_rice",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_ginger_donabe": {
-            "name": "mc:ricecooker_ginger_donabe",
-            "result": "mc:ricecooker_ginger_donabe",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_ginger_omusubi": {
-            "name": "mc:ricecooker_ginger_omusubi",
-            "result": "mc:ricecooker_ginger_omusubi",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_leek_bento_rice": {
-            "name": "mc:ricecooker_leek_bento_rice",
-            "result": "mc:ricecooker_leek_bento_rice",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_leek_omusubi": {
-            "name": "mc:ricecooker_leek_omusubi",
-            "result": "mc:ricecooker_leek_omusubi",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_pork_porridge": {
-            "name": "mc:ricecooker_pork_porridge",
-            "result": "mc:ricecooker_pork_porridge",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_spinach_rice_gratin": {
-            "name": "mc:ricecooker_spinach_rice_gratin",
-            "result": "mc:ricecooker_spinach_rice_gratin",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_spinach_sweet_rice": {
-            "name": "mc:ricecooker_spinach_sweet_rice",
-            "result": "mc:ricecooker_spinach_sweet_rice",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_tomato_pilaf": {
-            "name": "mc:ricecooker_tomato_pilaf",
-            "result": "mc:ricecooker_tomato_pilaf",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_tomato_porridge": {
-            "name": "mc:ricecooker_tomato_porridge",
-            "result": "mc:ricecooker_tomato_porridge",
-            "requiredLevel": 274,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_bacon_porridge": {
-            "name": "mc:ricecooker_bacon_porridge",
-            "result": "mc:ricecooker_bacon_porridge",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_beef_pilaf": {
-            "name": "mc:ricecooker_beef_pilaf",
-            "result": "mc:ricecooker_beef_pilaf",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_beef_porridge": {
-            "name": "mc:ricecooker_beef_porridge",
-            "result": "mc:ricecooker_beef_porridge",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_bell_pepper_rice_gratin": {
-            "name": "mc:ricecooker_bell_pepper_rice_gratin",
-            "result": "mc:ricecooker_bell_pepper_rice_gratin",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_bell_pepper_sweet_rice": {
-            "name": "mc:ricecooker_bell_pepper_sweet_rice",
-            "result": "mc:ricecooker_bell_pepper_sweet_rice",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_chicken_donabe": {
-            "name": "mc:ricecooker_chicken_donabe",
-            "result": "mc:ricecooker_chicken_donabe",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_chicken_risotto": {
-            "name": "mc:ricecooker_chicken_risotto",
-            "result": "mc:ricecooker_chicken_risotto",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_chili_donabe": {
-            "name": "mc:ricecooker_chili_donabe",
-            "result": "mc:ricecooker_chili_donabe",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_chili_omusubi": {
-            "name": "mc:ricecooker_chili_omusubi",
-            "result": "mc:ricecooker_chili_omusubi",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_curry_pilaf": {
-            "name": "mc:ricecooker_curry_pilaf",
-            "result": "mc:ricecooker_curry_pilaf",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_curry_risotto": {
-            "name": "mc:ricecooker_curry_risotto",
-            "result": "mc:ricecooker_curry_risotto",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_egg_takikomi": {
-            "name": "mc:ricecooker_egg_takikomi",
-            "result": "mc:ricecooker_egg_takikomi",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_eggplant_sweet_rice": {
-            "name": "mc:ricecooker_eggplant_sweet_rice",
-            "result": "mc:ricecooker_eggplant_sweet_rice",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_garlic_bento_rice": {
-            "name": "mc:ricecooker_garlic_bento_rice",
-            "result": "mc:ricecooker_garlic_bento_rice",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_garlic_omusubi": {
-            "name": "mc:ricecooker_garlic_omusubi",
-            "result": "mc:ricecooker_garlic_omusubi",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_leek_seasoned_rice": {
-            "name": "mc:ricecooker_leek_seasoned_rice",
-            "result": "mc:ricecooker_leek_seasoned_rice",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_pork_pilaf": {
-            "name": "mc:ricecooker_pork_pilaf",
-            "result": "mc:ricecooker_pork_pilaf",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_tomato_risotto": {
-            "name": "mc:ricecooker_tomato_risotto",
-            "result": "mc:ricecooker_tomato_risotto",
-            "requiredLevel": 275,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_bacon_risotto": {
-            "name": "mc:ricecooker_bacon_risotto",
-            "result": "mc:ricecooker_bacon_risotto",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_beef_donabe": {
-            "name": "mc:ricecooker_beef_donabe",
-            "result": "mc:ricecooker_beef_donabe",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_cheese_porridge": {
-            "name": "mc:ricecooker_cheese_porridge",
-            "result": "mc:ricecooker_cheese_porridge",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_cheese_takikomi": {
-            "name": "mc:ricecooker_cheese_takikomi",
-            "result": "mc:ricecooker_cheese_takikomi",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_chicken_bento_rice": {
-            "name": "mc:ricecooker_chicken_bento_rice",
-            "result": "mc:ricecooker_chicken_bento_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_chili_bento_rice": {
-            "name": "mc:ricecooker_chili_bento_rice",
-            "result": "mc:ricecooker_chili_bento_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_chili_seasoned_rice": {
-            "name": "mc:ricecooker_chili_seasoned_rice",
-            "result": "mc:ricecooker_chili_seasoned_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_curry_omusubi": {
-            "name": "mc:ricecooker_curry_omusubi",
-            "result": "mc:ricecooker_curry_omusubi",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_egg_pilaf": {
-            "name": "mc:ricecooker_egg_pilaf",
-            "result": "mc:ricecooker_egg_pilaf",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_garlic_rice_gratin": {
-            "name": "mc:ricecooker_garlic_rice_gratin",
-            "result": "mc:ricecooker_garlic_rice_gratin",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_ginger_seasoned_rice": {
-            "name": "mc:ricecooker_ginger_seasoned_rice",
-            "result": "mc:ricecooker_ginger_seasoned_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_ginger_sweet_rice": {
-            "name": "mc:ricecooker_ginger_sweet_rice",
-            "result": "mc:ricecooker_ginger_sweet_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_leek_rice_gratin": {
-            "name": "mc:ricecooker_leek_rice_gratin",
-            "result": "mc:ricecooker_leek_rice_gratin",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_mushroom_takikomi": {
-            "name": "mc:ricecooker_mushroom_takikomi",
-            "result": "mc:ricecooker_mushroom_takikomi",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_pork_omusubi": {
-            "name": "mc:ricecooker_pork_omusubi",
-            "result": "mc:ricecooker_pork_omusubi",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_pork_risotto": {
-            "name": "mc:ricecooker_pork_risotto",
-            "result": "mc:ricecooker_pork_risotto",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_tomato_bento_rice": {
-            "name": "mc:ricecooker_tomato_bento_rice",
-            "result": "mc:ricecooker_tomato_bento_rice",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_tomato_donabe": {
-            "name": "mc:ricecooker_tomato_donabe",
-            "result": "mc:ricecooker_tomato_donabe",
-            "requiredLevel": 276,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_bacon_donabe": {
-            "name": "mc:ricecooker_bacon_donabe",
-            "result": "mc:ricecooker_bacon_donabe",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_bacon_pilaf": {
-            "name": "mc:ricecooker_bacon_pilaf",
-            "result": "mc:ricecooker_bacon_pilaf",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_beef_omusubi": {
-            "name": "mc:ricecooker_beef_omusubi",
-            "result": "mc:ricecooker_beef_omusubi",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_beef_risotto": {
-            "name": "mc:ricecooker_beef_risotto",
-            "result": "mc:ricecooker_beef_risotto",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_cheese_pilaf": {
-            "name": "mc:ricecooker_cheese_pilaf",
-            "result": "mc:ricecooker_cheese_pilaf",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_chicken_omusubi": {
-            "name": "mc:ricecooker_chicken_omusubi",
-            "result": "mc:ricecooker_chicken_omusubi",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_chicken_seasoned_rice": {
-            "name": "mc:ricecooker_chicken_seasoned_rice",
-            "result": "mc:ricecooker_chicken_seasoned_rice",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_chili_rice_gratin": {
-            "name": "mc:ricecooker_chili_rice_gratin",
-            "result": "mc:ricecooker_chili_rice_gratin",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_curry_bento_rice": {
-            "name": "mc:ricecooker_curry_bento_rice",
-            "result": "mc:ricecooker_curry_bento_rice",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_curry_donabe": {
-            "name": "mc:ricecooker_curry_donabe",
-            "result": "mc:ricecooker_curry_donabe",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_egg_porridge": {
-            "name": "mc:ricecooker_egg_porridge",
-            "result": "mc:ricecooker_egg_porridge",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_garlic_seasoned_rice": {
-            "name": "mc:ricecooker_garlic_seasoned_rice",
-            "result": "mc:ricecooker_garlic_seasoned_rice",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_ginger_rice_gratin": {
-            "name": "mc:ricecooker_ginger_rice_gratin",
-            "result": "mc:ricecooker_ginger_rice_gratin",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_leek_sweet_rice": {
-            "name": "mc:ricecooker_leek_sweet_rice",
-            "result": "mc:ricecooker_leek_sweet_rice",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_pork_bento_rice": {
-            "name": "mc:ricecooker_pork_bento_rice",
-            "result": "mc:ricecooker_pork_bento_rice",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_pork_donabe": {
-            "name": "mc:ricecooker_pork_donabe",
-            "result": "mc:ricecooker_pork_donabe",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_potato_takikomi": {
-            "name": "mc:ricecooker_potato_takikomi",
-            "result": "mc:ricecooker_potato_takikomi",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_tomato_omusubi": {
-            "name": "mc:ricecooker_tomato_omusubi",
-            "result": "mc:ricecooker_tomato_omusubi",
-            "requiredLevel": 277,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_bacon_bento_rice": {
-            "name": "mc:ricecooker_bacon_bento_rice",
-            "result": "mc:ricecooker_bacon_bento_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_bacon_omusubi": {
-            "name": "mc:ricecooker_bacon_omusubi",
-            "result": "mc:ricecooker_bacon_omusubi",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_beef_bento_rice": {
-            "name": "mc:ricecooker_beef_bento_rice",
-            "result": "mc:ricecooker_beef_bento_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_beef_seasoned_rice": {
-            "name": "mc:ricecooker_beef_seasoned_rice",
-            "result": "mc:ricecooker_beef_seasoned_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_carrot_takikomi": {
-            "name": "mc:ricecooker_carrot_takikomi",
-            "result": "mc:ricecooker_carrot_takikomi",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_cheese_risotto": {
-            "name": "mc:ricecooker_cheese_risotto",
-            "result": "mc:ricecooker_cheese_risotto",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_chicken_rice_gratin": {
-            "name": "mc:ricecooker_chicken_rice_gratin",
-            "result": "mc:ricecooker_chicken_rice_gratin",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_chili_sweet_rice": {
-            "name": "mc:ricecooker_chili_sweet_rice",
-            "result": "mc:ricecooker_chili_sweet_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_curry_seasoned_rice": {
-            "name": "mc:ricecooker_curry_seasoned_rice",
-            "result": "mc:ricecooker_curry_seasoned_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_egg_donabe": {
-            "name": "mc:ricecooker_egg_donabe",
-            "result": "mc:ricecooker_egg_donabe",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_egg_risotto": {
-            "name": "mc:ricecooker_egg_risotto",
-            "result": "mc:ricecooker_egg_risotto",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_garlic_sweet_rice": {
-            "name": "mc:ricecooker_garlic_sweet_rice",
-            "result": "mc:ricecooker_garlic_sweet_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_mushroom_pilaf": {
-            "name": "mc:ricecooker_mushroom_pilaf",
-            "result": "mc:ricecooker_mushroom_pilaf",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_mushroom_porridge": {
-            "name": "mc:ricecooker_mushroom_porridge",
-            "result": "mc:ricecooker_mushroom_porridge",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_onion_takikomi": {
-            "name": "mc:ricecooker_onion_takikomi",
-            "result": "mc:ricecooker_onion_takikomi",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_pork_seasoned_rice": {
-            "name": "mc:ricecooker_pork_seasoned_rice",
-            "result": "mc:ricecooker_pork_seasoned_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_potato_porridge": {
-            "name": "mc:ricecooker_potato_porridge",
-            "result": "mc:ricecooker_potato_porridge",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_tomato_rice_gratin": {
-            "name": "mc:ricecooker_tomato_rice_gratin",
-            "result": "mc:ricecooker_tomato_rice_gratin",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_tomato_seasoned_rice": {
-            "name": "mc:ricecooker_tomato_seasoned_rice",
-            "result": "mc:ricecooker_tomato_seasoned_rice",
-            "requiredLevel": 278,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_bacon_seasoned_rice": {
-            "name": "mc:ricecooker_bacon_seasoned_rice",
-            "result": "mc:ricecooker_bacon_seasoned_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_beef_rice_gratin": {
-            "name": "mc:ricecooker_beef_rice_gratin",
-            "result": "mc:ricecooker_beef_rice_gratin",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_cabbage_takikomi": {
-            "name": "mc:ricecooker_cabbage_takikomi",
-            "result": "mc:ricecooker_cabbage_takikomi",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_carrot_pilaf": {
-            "name": "mc:ricecooker_carrot_pilaf",
-            "result": "mc:ricecooker_carrot_pilaf",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_carrot_porridge": {
-            "name": "mc:ricecooker_carrot_porridge",
-            "result": "mc:ricecooker_carrot_porridge",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_cheese_donabe": {
-            "name": "mc:ricecooker_cheese_donabe",
-            "result": "mc:ricecooker_cheese_donabe",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_cheese_omusubi": {
-            "name": "mc:ricecooker_cheese_omusubi",
-            "result": "mc:ricecooker_cheese_omusubi",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_chicken_sweet_rice": {
-            "name": "mc:ricecooker_chicken_sweet_rice",
-            "result": "mc:ricecooker_chicken_sweet_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_curry_rice_gratin": {
-            "name": "mc:ricecooker_curry_rice_gratin",
-            "result": "mc:ricecooker_curry_rice_gratin",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_curry_sweet_rice": {
-            "name": "mc:ricecooker_curry_sweet_rice",
-            "result": "mc:ricecooker_curry_sweet_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_egg_bento_rice": {
-            "name": "mc:ricecooker_egg_bento_rice",
-            "result": "mc:ricecooker_egg_bento_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_egg_omusubi": {
-            "name": "mc:ricecooker_egg_omusubi",
-            "result": "mc:ricecooker_egg_omusubi",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_mushroom_risotto": {
-            "name": "mc:ricecooker_mushroom_risotto",
-            "result": "mc:ricecooker_mushroom_risotto",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_onion_porridge": {
-            "name": "mc:ricecooker_onion_porridge",
-            "result": "mc:ricecooker_onion_porridge",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_pork_rice_gratin": {
-            "name": "mc:ricecooker_pork_rice_gratin",
-            "result": "mc:ricecooker_pork_rice_gratin",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_pork_sweet_rice": {
-            "name": "mc:ricecooker_pork_sweet_rice",
-            "result": "mc:ricecooker_pork_sweet_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_potato_pilaf": {
-            "name": "mc:ricecooker_potato_pilaf",
-            "result": "mc:ricecooker_potato_pilaf",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_tomato_sweet_rice": {
-            "name": "mc:ricecooker_tomato_sweet_rice",
-            "result": "mc:ricecooker_tomato_sweet_rice",
-            "requiredLevel": 279,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_bacon_rice_gratin": {
-            "name": "mc:ricecooker_bacon_rice_gratin",
-            "result": "mc:ricecooker_bacon_rice_gratin",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_bacon_sweet_rice": {
-            "name": "mc:ricecooker_bacon_sweet_rice",
-            "result": "mc:ricecooker_bacon_sweet_rice",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_beef_sweet_rice": {
-            "name": "mc:ricecooker_beef_sweet_rice",
-            "result": "mc:ricecooker_beef_sweet_rice",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_cabbage_pilaf": {
-            "name": "mc:ricecooker_cabbage_pilaf",
-            "result": "mc:ricecooker_cabbage_pilaf",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_cabbage_porridge": {
-            "name": "mc:ricecooker_cabbage_porridge",
-            "result": "mc:ricecooker_cabbage_porridge",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_carrot_donabe": {
-            "name": "mc:ricecooker_carrot_donabe",
-            "result": "mc:ricecooker_carrot_donabe",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_cheese_bento_rice": {
-            "name": "mc:ricecooker_cheese_bento_rice",
-            "result": "mc:ricecooker_cheese_bento_rice",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_cheese_seasoned_rice": {
-            "name": "mc:ricecooker_cheese_seasoned_rice",
-            "result": "mc:ricecooker_cheese_seasoned_rice",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_egg_rice_gratin": {
-            "name": "mc:ricecooker_egg_rice_gratin",
-            "result": "mc:ricecooker_egg_rice_gratin",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_eggplant_takikomi": {
-            "name": "mc:ricecooker_eggplant_takikomi",
-            "result": "mc:ricecooker_eggplant_takikomi",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_mushroom_bento_rice": {
-            "name": "mc:ricecooker_mushroom_bento_rice",
-            "result": "mc:ricecooker_mushroom_bento_rice",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_mushroom_donabe": {
-            "name": "mc:ricecooker_mushroom_donabe",
-            "result": "mc:ricecooker_mushroom_donabe",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_onion_pilaf": {
-            "name": "mc:ricecooker_onion_pilaf",
-            "result": "mc:ricecooker_onion_pilaf",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_onion_risotto": {
-            "name": "mc:ricecooker_onion_risotto",
-            "result": "mc:ricecooker_onion_risotto",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_potato_omusubi": {
-            "name": "mc:ricecooker_potato_omusubi",
-            "result": "mc:ricecooker_potato_omusubi",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_potato_risotto": {
-            "name": "mc:ricecooker_potato_risotto",
-            "result": "mc:ricecooker_potato_risotto",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_spinach_porridge": {
-            "name": "mc:ricecooker_spinach_porridge",
-            "result": "mc:ricecooker_spinach_porridge",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_spinach_takikomi": {
-            "name": "mc:ricecooker_spinach_takikomi",
-            "result": "mc:ricecooker_spinach_takikomi",
-            "requiredLevel": 280,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_bell_pepper_porridge": {
-            "name": "mc:ricecooker_bell_pepper_porridge",
-            "result": "mc:ricecooker_bell_pepper_porridge",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_bell_pepper_takikomi": {
-            "name": "mc:ricecooker_bell_pepper_takikomi",
-            "result": "mc:ricecooker_bell_pepper_takikomi",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_cabbage_donabe": {
-            "name": "mc:ricecooker_cabbage_donabe",
-            "result": "mc:ricecooker_cabbage_donabe",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_cabbage_risotto": {
-            "name": "mc:ricecooker_cabbage_risotto",
-            "result": "mc:ricecooker_cabbage_risotto",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_carrot_bento_rice": {
-            "name": "mc:ricecooker_carrot_bento_rice",
-            "result": "mc:ricecooker_carrot_bento_rice",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_carrot_omusubi": {
-            "name": "mc:ricecooker_carrot_omusubi",
-            "result": "mc:ricecooker_carrot_omusubi",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_carrot_risotto": {
-            "name": "mc:ricecooker_carrot_risotto",
-            "result": "mc:ricecooker_carrot_risotto",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_cheese_rice_gratin": {
-            "name": "mc:ricecooker_cheese_rice_gratin",
-            "result": "mc:ricecooker_cheese_rice_gratin",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:cheese": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_egg_seasoned_rice": {
-            "name": "mc:ricecooker_egg_seasoned_rice",
-            "result": "mc:ricecooker_egg_seasoned_rice",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_egg_sweet_rice": {
-            "name": "mc:ricecooker_egg_sweet_rice",
-            "result": "mc:ricecooker_egg_sweet_rice",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_eggplant_porridge": {
-            "name": "mc:ricecooker_eggplant_porridge",
-            "result": "mc:ricecooker_eggplant_porridge",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_leek_takikomi": {
-            "name": "mc:ricecooker_leek_takikomi",
-            "result": "mc:ricecooker_leek_takikomi",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_mushroom_omusubi": {
-            "name": "mc:ricecooker_mushroom_omusubi",
-            "result": "mc:ricecooker_mushroom_omusubi",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_mushroom_seasoned_rice": {
-            "name": "mc:ricecooker_mushroom_seasoned_rice",
-            "result": "mc:ricecooker_mushroom_seasoned_rice",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_onion_donabe": {
-            "name": "mc:ricecooker_onion_donabe",
-            "result": "mc:ricecooker_onion_donabe",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_potato_bento_rice": {
-            "name": "mc:ricecooker_potato_bento_rice",
-            "result": "mc:ricecooker_potato_bento_rice",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_potato_donabe": {
-            "name": "mc:ricecooker_potato_donabe",
-            "result": "mc:ricecooker_potato_donabe",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_spinach_pilaf": {
-            "name": "mc:ricecooker_spinach_pilaf",
-            "result": "mc:ricecooker_spinach_pilaf",
-            "requiredLevel": 281,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_bell_pepper_pilaf": {
-            "name": "mc:ricecooker_bell_pepper_pilaf",
-            "result": "mc:ricecooker_bell_pepper_pilaf",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_cabbage_bento_rice": {
-            "name": "mc:ricecooker_cabbage_bento_rice",
-            "result": "mc:ricecooker_cabbage_bento_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_cabbage_omusubi": {
-            "name": "mc:ricecooker_cabbage_omusubi",
-            "result": "mc:ricecooker_cabbage_omusubi",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_carrot_seasoned_rice": {
-            "name": "mc:ricecooker_carrot_seasoned_rice",
-            "result": "mc:ricecooker_carrot_seasoned_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_cheese_sweet_rice": {
-            "name": "mc:ricecooker_cheese_sweet_rice",
-            "result": "mc:ricecooker_cheese_sweet_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_eggplant_pilaf": {
-            "name": "mc:ricecooker_eggplant_pilaf",
-            "result": "mc:ricecooker_eggplant_pilaf",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_eggplant_risotto": {
-            "name": "mc:ricecooker_eggplant_risotto",
-            "result": "mc:ricecooker_eggplant_risotto",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_garlic_takikomi": {
-            "name": "mc:ricecooker_garlic_takikomi",
-            "result": "mc:ricecooker_garlic_takikomi",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_ginger_takikomi": {
-            "name": "mc:ricecooker_ginger_takikomi",
-            "result": "mc:ricecooker_ginger_takikomi",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_leek_porridge": {
-            "name": "mc:ricecooker_leek_porridge",
-            "result": "mc:ricecooker_leek_porridge",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_mushroom_rice_gratin": {
-            "name": "mc:ricecooker_mushroom_rice_gratin",
-            "result": "mc:ricecooker_mushroom_rice_gratin",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_mushroom_sweet_rice": {
-            "name": "mc:ricecooker_mushroom_sweet_rice",
-            "result": "mc:ricecooker_mushroom_sweet_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_onion_bento_rice": {
-            "name": "mc:ricecooker_onion_bento_rice",
-            "result": "mc:ricecooker_onion_bento_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_onion_omusubi": {
-            "name": "mc:ricecooker_onion_omusubi",
-            "result": "mc:ricecooker_onion_omusubi",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_potato_rice_gratin": {
-            "name": "mc:ricecooker_potato_rice_gratin",
-            "result": "mc:ricecooker_potato_rice_gratin",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_potato_seasoned_rice": {
-            "name": "mc:ricecooker_potato_seasoned_rice",
-            "result": "mc:ricecooker_potato_seasoned_rice",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_spinach_donabe": {
-            "name": "mc:ricecooker_spinach_donabe",
-            "result": "mc:ricecooker_spinach_donabe",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_spinach_risotto": {
-            "name": "mc:ricecooker_spinach_risotto",
-            "result": "mc:ricecooker_spinach_risotto",
-            "requiredLevel": 282,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_bell_pepper_donabe": {
-            "name": "mc:ricecooker_bell_pepper_donabe",
-            "result": "mc:ricecooker_bell_pepper_donabe",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_bell_pepper_risotto": {
-            "name": "mc:ricecooker_bell_pepper_risotto",
-            "result": "mc:ricecooker_bell_pepper_risotto",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_cabbage_seasoned_rice": {
-            "name": "mc:ricecooker_cabbage_seasoned_rice",
-            "result": "mc:ricecooker_cabbage_seasoned_rice",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_carrot_rice_gratin": {
-            "name": "mc:ricecooker_carrot_rice_gratin",
-            "result": "mc:ricecooker_carrot_rice_gratin",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_carrot_sweet_rice": {
-            "name": "mc:ricecooker_carrot_sweet_rice",
-            "result": "mc:ricecooker_carrot_sweet_rice",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_chili_takikomi": {
-            "name": "mc:ricecooker_chili_takikomi",
-            "result": "mc:ricecooker_chili_takikomi",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_eggplant_donabe": {
-            "name": "mc:ricecooker_eggplant_donabe",
-            "result": "mc:ricecooker_eggplant_donabe",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "ricecooker_eggplant_omusubi": {
-            "name": "mc:ricecooker_eggplant_omusubi",
-            "result": "mc:ricecooker_eggplant_omusubi",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
-    },
-    "ricecooker_garlic_porridge": {
-            "name": "mc:ricecooker_garlic_porridge",
-            "result": "mc:ricecooker_garlic_porridge",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_ginger_pilaf": {
-            "name": "mc:ricecooker_ginger_pilaf",
-            "result": "mc:ricecooker_ginger_pilaf",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_ginger_porridge": {
-            "name": "mc:ricecooker_ginger_porridge",
-            "result": "mc:ricecooker_ginger_porridge",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "ricecooker_leek_pilaf": {
-            "name": "mc:ricecooker_leek_pilaf",
-            "result": "mc:ricecooker_leek_pilaf",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:butter": 1
-            }
-    },
-    "ricecooker_leek_risotto": {
-            "name": "mc:ricecooker_leek_risotto",
-            "result": "mc:ricecooker_leek_risotto",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice": 1,
-                    "mc:cream_sauce": 1
-            }
-    },
-    "ricecooker_onion_rice_gratin": {
-            "name": "mc:ricecooker_onion_rice_gratin",
-            "result": "mc:ricecooker_onion_rice_gratin",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:cheese": 1
-            }
-    },
-    "ricecooker_onion_seasoned_rice": {
-            "name": "mc:ricecooker_onion_seasoned_rice",
-            "result": "mc:ricecooker_onion_seasoned_rice",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice": 1,
-                    "mc:salt": 1
-            }
-    },
-    "ricecooker_potato_sweet_rice": {
-            "name": "mc:ricecooker_potato_sweet_rice",
-            "result": "mc:ricecooker_potato_sweet_rice",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "ricecooker_spinach_bento_rice": {
-            "name": "mc:ricecooker_spinach_bento_rice",
-            "result": "mc:ricecooker_spinach_bento_rice",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1
-            }
-    },
-    "ricecooker_spinach_omusubi": {
-            "name": "mc:ricecooker_spinach_omusubi",
-            "result": "mc:ricecooker_spinach_omusubi",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice": 1,
-                    "minecraft:kelp": 1
-            }
+    // Food catalog start
+    "takikomi_gohan_kinoko": {
+        "name": "mc:takikomi_gohan_kinoko",
+        "result": {
+            "id": "mc:takikomi_gohan_kinoko",
+            "count": 3
+        },
+        "requiredLevel": 222,
+        "ingredients": {
+            "mc:rice_polished": 2,
+            "mc:shiitake": 1,
+            "mc:shimeji": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "kuri_gohan": {
+        "name": "mc:kuri_gohan",
+        "result": {
+            "id": "mc:kuri_gohan",
+            "count": 3
+        },
+        "requiredLevel": 100,
+        "ingredients": {
+            "mc:rice_polished": 2,
+            "mc:glutinous_rice": 1,
+            "mc:chestnut": 2,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mame_gohan": {
+        "name": "mc:mame_gohan",
+        "result": {
+            "id": "mc:mame_gohan",
+            "count": 3
+        },
+        "requiredLevel": 82,
+        "ingredients": {
+            "mc:rice_polished": 2,
+            "mc:snow_peas": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "takenoko_gohan": {
+        "name": "mc:takenoko_gohan",
+        "result": {
+            "id": "mc:takenoko_gohan",
+            "count": 3
+        },
+        "requiredLevel": 222,
+        "ingredients": {
+            "mc:rice_polished": 2,
+            "mc:bamboo_shoot": 1,
+            "mc:aburaage": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "takikomi_gohan": {
+        "name": "mc:takikomi_gohan",
+        "result": {
+            "id": "mc:takikomi_gohan",
+            "count": 3
+        },
+        "requiredLevel": 247,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:chicken_thigh": 1,
+            "mc:carrot_julienne": 1,
+            "mc:burdock_shaved": 1,
+            "mc:shiitake": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tai_kamameshi": {
+        "name": "mc:tai_kamameshi",
+        "result": {
+            "id": "mc:tai_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 233,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:tai": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "saury_kamameshi": {
+        "name": "mc:saury_kamameshi",
+        "result": {
+            "id": "mc:saury_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:saury": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "ayu_kamameshi": {
+        "name": "mc:ayu_kamameshi",
+        "result": {
+            "id": "mc:ayu_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:ayu": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "cherry_salmon_kamameshi": {
+        "name": "mc:cherry_salmon_kamameshi",
+        "result": {
+            "id": "mc:cherry_salmon_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:cherry_salmon": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "octopus_kamameshi": {
+        "name": "mc:octopus_kamameshi",
+        "result": {
+            "id": "mc:octopus_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:octopus": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "crab_kamameshi": {
+        "name": "mc:crab_kamameshi",
+        "result": {
+            "id": "mc:crab_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:crab": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "clam_kamameshi": {
+        "name": "mc:clam_kamameshi",
+        "result": {
+            "id": "mc:clam_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:clam": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "oyster_kamameshi": {
+        "name": "mc:oyster_kamameshi",
+        "result": {
+            "id": "mc:oyster_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:oyster": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "scallop_kamameshi": {
+        "name": "mc:scallop_kamameshi",
+        "result": {
+            "id": "mc:scallop_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:scallop": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "abalone_kamameshi": {
+        "name": "mc:abalone_kamameshi",
+        "result": {
+            "id": "mc:abalone_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:abalone": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "nasi_lemak": {
+        "name": "mc:nasi_lemak",
+        "result": "mc:nasi_lemak",
+        "requiredLevel": 184,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:coconut_milk": 1,
+            "mc:anchovy_fillet": 1,
+            "mc:peanut": 1,
+            "mc:boiled_egg": 1,
+            "mc:sambal": 1,
+            "mc:plate": 1
+        }
+    },
+    "chicken_biryani": {
+        "name": "mc:chicken_biryani",
+        "result": {
+            "id": "mc:chicken_biryani",
+            "count": 2
+        },
+        "requiredLevel": 201,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:chicken_thigh": 1,
+            "mc:yogurt": 1,
+            "mc:garam_masala": 1,
+            "mc:onion_slice": 1,
+            "mc:turmeric_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "mutton_biryani": {
+        "name": "mc:mutton_biryani",
+        "result": {
+            "id": "mc:mutton_biryani",
+            "count": 2
+        },
+        "requiredLevel": 169,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:lamb": 1,
+            "mc:yogurt": 1,
+            "mc:garam_masala": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
     }
-    // Generated food expansion end
+    // Food catalog end
 };

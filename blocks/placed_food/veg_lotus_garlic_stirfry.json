@@ -1,0 +1,59 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mc:placed_veg_lotus_garlic_stirfry",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": true
+      }
+    },
+    "components": {
+      "minecraft:block_entity": {
+        "dynamic_properties": true
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.1
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:flammable": false,
+      "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
+      "minecraft:collision_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          4.0,
+          12
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -6,
+          0,
+          -6
+        ],
+        "size": [
+          12,
+          4.0,
+          12
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.placed_food_plate",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "placed_food_veg_lotus_garlic_stirfry",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      }
+    }
+  }
+}

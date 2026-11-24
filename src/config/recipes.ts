@@ -89,7 +89,6 @@ export const recipe_config = [
     { id: 'mc:karaage_curry_recipe', lv: 100 },
     { id: 'mc:katsudon_recipe', lv: 100 },
     { id: 'mc:katsu_curry_recipe', lv: 100 },
-    { id: 'mc:kelp_shavedice_recipe', lv: 100 },
     { id: 'mc:anko_recipe', lv: 100 },
     { id: 'mc:butter_recipe', lv: 3 },
     { id: 'mc:bacon_recipe', lv: 100 },

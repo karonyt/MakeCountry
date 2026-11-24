@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:coconut",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "catalog_coconut"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:coconut_crop",
+        "use_on": [
+          "farmland"
+        ]
+      }
+    }
+  }
+}

@@ -19,77 +19,17 @@ export const CuttingBoardRecipes = {
         requiredLevel: 100,
         ingredients: { "mc:circle_bread": 1 },
     },
-    "cheese_gyudon": {
-        name: "mc:cheese_gyudon",
-        result: "mc:cheese_gyudon",
-        requiredLevel: 100,
-        ingredients: { "mc:rice": 1, "mc:cheese_bucket": 1, "minecraft:beef": 1 },
-    },
     "cheese": {
         name: "mc:cheese",
         result: [{ id: "mc:cheese", count: 3 }, { id: "minecraft:bucket", count: 1 }],
         requiredLevel: 100,
         ingredients: { "mc:cheese_bucket": 1 },
     },
-    "chocolate_banana": {
-        name: "mc:chocolate_banana",
-        result: "mc:chocolate_banana",
-        requiredLevel: 100,
-        ingredients: { "mc:milk_chocolate": 1, "minecraft:dye": 1, "minecraft:stick": 1 },
-    },
-    "caprese": {
-        name: "mc:caprese",
-        result: "mc:caprese",
-        requiredLevel: 100,
-        ingredients: { "mc:basil": 1, "mc:tomato_slice": 1, "mc:ovlive_oil": 1, "mc:cheese": 1 },
-    },
     "cut_raw_squid": {
         name: "mc:cut_raw_squid",
         result: "mc:cut_raw_squid",
         requiredLevel: 100,
         ingredients: { "mc:squid": 1 },
-    },
-    "gyudon_egg": {
-        name: "mc:gyudon_egg",
-        result: "mc:gyudon_egg",
-        requiredLevel: 100,
-        ingredients: { "mc:gyudon": 1, "minecraft:egg": 1 },
-    },
-    "gyudon": {
-        name: "mc:gyudon",
-        result: "mc:gyudon",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice": 1, "minecraft:beef": 1 },
-    },
-    "hamburger": {
-        name: "mc:hamburger",
-        result: "mc:hamburger",
-        requiredLevel: 100,
-        ingredients: { "mc:buns": 2, "mc:cheese_bucket": 1, "minecraft:cooked_beef": 1, "minecraft:beetroot": 1 },
-    },
-    "ikura_sushi": {
-        name: "mc:ikura_sushi",
-        result: "mc:ikura_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice_vinegared": 1, "minecraft:dried_kelp_block": 1, "minecraft:salmon": 1 },
-    },
-    "karaage_chahan": {
-        name: "mc:karaage_chahan",
-        result: "mc:karaage_chahan",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice": 1, "mc:karaage": 1, "minecraft:egg": 1, "mc:food_oil": 1 },
-    },
-    "karaagedon": {
-        name: "mc:karaagedon",
-        result: "mc:karaagedon",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice": 1, "mc:karaage": 1 },
-    },
-    "katsudon": {
-        name: "mc:katsudon",
-        result: "mc:katsudon",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice": 1, "minecraft:porkchop": 1, "mc:food_oil": 1, "minecraft:egg": 1 },
     },
     "beef_leg": {
         name: "mc:beef_leg",
@@ -169,36 +109,6 @@ export const CuttingBoardRecipes = {
         requiredLevel: 100,
         ingredients: { "mc:bread_material": 3 },
     },
-    "salmon_sushi": {
-        name: "mc:salmon_sushi",
-        result: "mc:salmon_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice_vinegared": 1, "minecraft:salmon": 1 },
-    },
-    "shrimp_tempra_sushi": {
-        name: "mc:shrimp_tempra_sushi",
-        result: "mc:shrimp_tempra_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:shrimp_tempra": 1, "mc:cooked_rice_vinegared": 1 },
-    },
-    "tai_sushi": {
-        name: "mc:tai_sushi",
-        result: "mc:tai_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice_vinegared": 1, "mc:tai": 1 },
-    },
-    "tekka_sushi": {
-        name: "mc:tekka_sushi",
-        result: "mc:tekka_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice_vinegared": 1, "minecraft:dried_kelp_block": 1, "mc:tuna": 1 },
-    },
-    "toffee_apple": {
-        name: "mc:toffee_apple",
-        result: "mc:toffee_apple",
-        requiredLevel: 100,
-        ingredients: { "minecraft:apple": 1, "minecraft:stick": 1 },
-    },
     "tomato_cut": {
         name: "mc:tomato_cut",
         result: { id: "mc:tomato_cut", count: 6 },
@@ -211,14560 +121,12219 @@ export const CuttingBoardRecipes = {
         requiredLevel: 3,
         ingredients: { "mc:tomato": 1 },
     },
+    // Food catalog start
+    "chicken_thigh": {
+        "name": "mc:chicken_thigh",
+        "result": {
+            "id": "mc:chicken_thigh",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:chicken": 1
+        }
+    },
+    "chicken_breast": {
+        "name": "mc:chicken_breast",
+        "result": {
+            "id": "mc:chicken_breast",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:chicken": 1
+        }
+    },
+    "chicken_wing": {
+        "name": "mc:chicken_wing",
+        "result": {
+            "id": "mc:chicken_wing",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "minecraft:chicken": 1
+        }
+    },
+    "chicken_minced": {
+        "name": "mc:chicken_minced",
+        "result": "mc:chicken_minced",
+        "requiredLevel": 9,
+        "ingredients": {
+            "mc:chicken_breast": 1
+        }
+    },
+    "pork_minced": {
+        "name": "mc:pork_minced",
+        "result": "mc:pork_minced",
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:pork_shoulder_loin": 1
+        }
+    },
+    "pork_thin_slices": {
+        "name": "mc:pork_thin_slices",
+        "result": {
+            "id": "mc:pork_thin_slices",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:pork_loin": 1
+        }
+    },
+    "beef_thin_slices": {
+        "name": "mc:beef_thin_slices",
+        "result": {
+            "id": "mc:beef_thin_slices",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:beef_loin": 1
+        }
+    },
+    "beef_short_rib": {
+        "name": "mc:beef_short_rib",
+        "result": "mc:beef_short_rib",
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:beef": 1
+        }
+    },
+    "beef_tongue": {
+        "name": "mc:beef_tongue",
+        "result": "mc:beef_tongue",
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:beef": 2
+        }
+    },
+    "liver": {
+        "name": "mc:liver",
+        "result": "mc:liver",
+        "requiredLevel": 3,
+        "ingredients": {
+            "minecraft:porkchop": 2
+        }
+    },
+    "lamb": {
+        "name": "mc:lamb",
+        "result": {
+            "id": "mc:lamb",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "minecraft:mutton": 1
+        }
+    },
+    "okara": {
+        "name": "mc:okara",
+        "result": "mc:okara",
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:soybeans": 1
+        }
+    },
+    "shirataki": {
+        "name": "mc:shirataki",
+        "result": "mc:shirataki",
+        "requiredLevel": 11,
+        "ingredients": {
+            "mc:konnyaku": 1
+        }
+    },
+    "wakame": {
+        "name": "mc:wakame",
+        "result": {
+            "id": "mc:wakame",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "minecraft:kelp": 2
+        }
+    },
+    "salmon_roe": {
+        "name": "mc:salmon_roe",
+        "result": "mc:salmon_roe",
+        "requiredLevel": 6,
+        "ingredients": {
+            "minecraft:salmon": 2,
+            "mc:syoyu": 1
+        }
+    },
+    "white_fish_fillet__mc_aholehole": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:aholehole": 1
+        }
+    },
+    "white_fish_fillet__mc_alaska_blackfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:alaska_blackfish": 1
+        }
+    },
+    "white_fish_fillet__mc_albacore": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:albacore": 1
+        }
+    },
+    "white_fish_fillet__mc_alewife": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:alewife": 1
+        }
+    },
+    "white_fish_fillet__mc_alfonsino": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:alfonsino": 1
+        }
+    },
+    "white_fish_fillet__mc_alligatorfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:alligatorfish": 1
+        }
+    },
+    "white_fish_fillet__mc_american_sole": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:american_sole": 1
+        }
+    },
+    "white_fish_fillet__mc_angler": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:angler": 1
+        }
+    },
+    "white_fish_fillet__mc_anglerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:anglerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_antarctic_cod": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:antarctic_cod": 1
+        }
+    },
+    "white_fish_fillet__mc_antarctic_icefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:antarctic_icefish": 1
+        }
+    },
+    "white_fish_fillet__mc_antenna_codlet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:antenna_codlet": 1
+        }
+    },
+    "white_fish_fillet__mc_armored_gurnard": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:armored_gurnard": 1
+        }
+    },
+    "white_fish_fillet__mc_armored_searobin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:armored_searobin": 1
+        }
+    },
+    "white_fish_fillet__mc_armorhead": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:armorhead": 1
+        }
+    },
+    "white_fish_fillet__mc_arrowtooth_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:arrowtooth_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_atlantic_cod": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:atlantic_cod": 1
+        }
+    },
+    "white_fish_fillet__mc_atlantic_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:atlantic_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_atlantic_sharpnose_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:atlantic_sharpnose_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_australasian_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:australasian_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_australian_prowfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:australian_prowfish": 1
+        }
+    },
+    "white_fish_fillet__mc_ayu": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ayu": 1
+        }
+    },
+    "white_fish_fillet__mc_baikal_oilfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:baikal_oilfish": 1
+        }
+    },
+    "white_fish_fillet__mc_bala_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bala_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_ballan_wrasse": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ballan_wrasse": 1
+        }
+    },
+    "white_fish_fillet__mc_bamboo_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bamboo_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_bandfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bandfish": 1
+        }
+    },
+    "white_fish_fillet__mc_banjo": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:banjo": 1
+        }
+    },
+    "white_fish_fillet__mc_barfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barfish": 1
+        }
+    },
+    "white_fish_fillet__mc_barracuda": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barracuda": 1
+        }
+    },
+    "white_fish_fillet__mc_barracudina": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barracudina": 1
+        }
+    },
+    "white_fish_fillet__mc_beachsalmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:beachsalmon": 1
+        }
+    },
+    "white_fish_fillet__mc_beaked_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:beaked_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_beaked_sandfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:beaked_sandfish": 1
+        }
+    },
+    "white_fish_fillet__mc_beardfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:beardfish": 1
+        }
+    },
+    "white_fish_fillet__mc_bicolor_goat_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bicolor_goat_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_bigeye": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bigeye": 1
+        }
+    },
+    "white_fish_fillet__mc_bigeye_squaretail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bigeye_squaretail": 1
+        }
+    },
+    "white_fish_fillet__mc_bigscale": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bigscale": 1
+        }
+    },
+    "white_fish_fillet__mc_bitterling": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bitterling": 1
+        }
+    },
+    "white_fish_fillet__mc_black_scabbardfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:black_scabbardfish": 1
+        }
+    },
+    "white_fish_fillet__mc_black_scalyfin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:black_scalyfin": 1
+        }
+    },
+    "white_fish_fillet__mc_black_sea_bass": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:black_sea_bass": 1
+        }
+    },
+    "white_fish_fillet__mc_black_triggerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:black_triggerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_blackfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blackfish": 1
+        }
+    },
+    "white_fish_fillet__mc_blacktip_reef_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blacktip_reef_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_blenny": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blenny": 1
+        }
+    },
+    "white_fish_fillet__mc_blind_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blind_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_blowfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blowfish": 1
+        }
+    },
+    "white_fish_fillet__mc_blue_eye_trevalla": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blue_eye_trevalla": 1
+        }
+    },
+    "white_fish_fillet__mc_blue_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blue_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_blue_triggerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blue_triggerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_blue_whiting": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blue_whiting": 1
+        }
+    },
+    "white_fish_fillet__mc_boafish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:boafish": 1
+        }
+    },
+    "white_fish_fillet__mc_boarfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:boarfish": 1
+        }
+    },
+    "white_fish_fillet__mc_bobtail_snipe_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bobtail_snipe_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_bocaccio": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bocaccio": 1
+        }
+    },
+    "white_fish_fillet__mc_boga": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:boga": 1
+        }
+    },
+    "white_fish_fillet__mc_bombay_duck": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bombay_duck": 1
+        }
+    },
+    "white_fish_fillet__mc_bonefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bonefish": 1
+        }
+    },
+    "white_fish_fillet__mc_bonnethead_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bonnethead_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_bonnetmouth": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bonnetmouth": 1
+        }
+    },
+    "white_fish_fillet__mc_bonytongue": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bonytongue": 1
+        }
+    },
+    "white_fish_fillet__mc_bramble_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bramble_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_brill": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brill": 1
+        }
+    },
+    "white_fish_fillet__mc_broadband_dogfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:broadband_dogfish": 1
+        }
+    },
+    "white_fish_fillet__mc_brotula": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brotula": 1
+        }
+    },
+    "white_fish_fillet__mc_bull_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bull_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_buri": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:buri": 1
+        }
+    },
+    "white_fish_fillet__mc_burrowing_goby": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:burrowing_goby": 1
+        }
+    },
+    "white_fish_fillet__mc_butterfly_ray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:butterfly_ray": 1
+        }
+    },
+    "white_fish_fillet__mc_california_halibut": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:california_halibut": 1
+        }
+    },
+    "white_fish_fillet__mc_canary_rockfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:canary_rockfish": 1
+        }
+    },
+    "white_fish_fillet__mc_cardinalfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cardinalfish": 1
+        }
+    },
+    "white_fish_fillet__mc_cat_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cat_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_catalufa": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:catalufa": 1
+        }
+    },
+    "white_fish_fillet__mc_channel_bass": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:channel_bass": 1
+        }
+    },
+    "white_fish_fillet__mc_cherry_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cherry_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_chimaera": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chimaera": 1
+        }
+    },
+    "white_fish_fillet__mc_chinook_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chinook_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_chum_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chum_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_cichlid": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cichlid": 1
+        }
+    },
+    "white_fish_fillet__mc_clingfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:clingfish": 1
+        }
+    },
+    "white_fish_fillet__mc_cobbler": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cobbler": 1
+        }
+    },
+    "white_fish_fillet__mc_cobia": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cobia": 1
+        }
+    },
+    "white_fish_fillet__mc_codlet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:codlet": 1
+        }
+    },
+    "white_fish_fillet__mc_codling": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:codling": 1
+        }
+    },
+    "white_fish_fillet__mc_coho_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:coho_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_coley": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:coley": 1
+        }
+    },
+    "white_fish_fillet__mc_collared_dogfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:collared_dogfish": 1
+        }
+    },
+    "white_fish_fillet__mc_combfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:combfish": 1
+        }
+    },
+    "white_fish_fillet__mc_combtooth_blenny": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:combtooth_blenny": 1
+        }
+    },
+    "white_fish_fillet__mc_conger_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:conger_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_convict_blenny": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:convict_blenny": 1
+        }
+    },
+    "white_fish_fillet__mc_cornetfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cornetfish": 1
+        }
+    },
+    "white_fish_fillet__mc_cow_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cow_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_cownose_ray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cownose_ray": 1
+        }
+    },
+    "white_fish_fillet__mc_crestfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crestfish": 1
+        }
+    },
+    "white_fish_fillet__mc_crevice_kelpfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crevice_kelpfish": 1
+        }
+    },
+    "white_fish_fillet__mc_croaker": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:croaker": 1
+        }
+    },
+    "white_fish_fillet__mc_crocodile_icefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crocodile_icefish": 1
+        }
+    },
+    "white_fish_fillet__mc_crocodile_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crocodile_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_cuckoo_wrasse": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cuckoo_wrasse": 1
+        }
+    },
+    "white_fish_fillet__mc_cusk": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cusk": 1
+        }
+    },
+    "white_fish_fillet__mc_cusk_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cusk_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_cutlassfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cutlassfish": 1
+        }
+    },
+    "white_fish_fillet__mc_cutthroat_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cutthroat_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_dab": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dab": 1
+        }
+    },
+    "white_fish_fillet__mc_dartfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dartfish": 1
+        }
+    },
+    "white_fish_fillet__mc_dealfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dealfish": 1
+        }
+    },
+    "white_fish_fillet__mc_deep_sea_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:deep_sea_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_deepwater_cardinalfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:deepwater_cardinalfish": 1
+        }
+    },
+    "white_fish_fillet__mc_deepwater_flathead": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:deepwater_flathead": 1
+        }
+    },
+    "white_fish_fillet__mc_deepwater_stingray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:deepwater_stingray": 1
+        }
+    },
+    "white_fish_fillet__mc_demoiselle": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:demoiselle": 1
+        }
+    },
+    "white_fish_fillet__mc_dhufish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dhufish": 1
+        }
+    },
+    "white_fish_fillet__mc_dogfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dogfish": 1
+        }
+    },
+    "white_fish_fillet__mc_dogfish_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dogfish_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_dolphin_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dolphin_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_dorado": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dorado": 1
+        }
+    },
+    "white_fish_fillet__mc_dory": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dory": 1
+        }
+    },
+    "white_fish_fillet__mc_dragon_goby": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dragon_goby": 1
+        }
+    },
+    "white_fish_fillet__mc_dragonet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dragonet": 1
+        }
+    },
+    "white_fish_fillet__mc_driftfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:driftfish": 1
+        }
+    },
+    "white_fish_fillet__mc_drum": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:drum": 1
+        }
+    },
+    "white_fish_fillet__mc_duckbill": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:duckbill": 1
+        }
+    },
+    "white_fish_fillet__mc_duckbill_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:duckbill_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_dusky_grouper": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dusky_grouper": 1
+        }
+    },
+    "white_fish_fillet__mc_dusky_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dusky_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_eagle_ray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eagle_ray": 1
+        }
+    },
+    "white_fish_fillet__mc_earthworm_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:earthworm_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eel": 1
+        }
+    },
+    "white_fish_fillet__mc_eel_cod": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eel_cod": 1
+        }
+    },
+    "white_fish_fillet__mc_eel_goby": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eel_goby": 1
+        }
+    },
+    "white_fish_fillet__mc_eelpout": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eelpout": 1
+        }
+    },
+    "white_fish_fillet__mc_elasmobranch": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:elasmobranch": 1
+        }
+    },
+    "white_fish_fillet__mc_elephant_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:elephant_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_ember_parrotfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ember_parrotfish": 1
+        }
+    },
+    "white_fish_fillet__mc_emperor": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:emperor": 1
+        }
+    },
+    "white_fish_fillet__mc_escolar": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:escolar": 1
+        }
+    },
+    "white_fish_fillet__mc_eucla_cod": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eucla_cod": 1
+        }
+    },
+    "white_fish_fillet__mc_european_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:european_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_european_flounder": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:european_flounder": 1
+        }
+    },
+    "white_fish_fillet__mc_false_brotula": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:false_brotula": 1
+        }
+    },
+    "white_fish_fillet__mc_false_cat_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:false_cat_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_false_moray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:false_moray": 1
+        }
+    },
+    "white_fish_fillet__mc_fathead_sculpin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:fathead_sculpin": 1
+        }
+    },
+    "white_fish_fillet__mc_featherback": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:featherback": 1
+        }
+    },
+    "white_fish_fillet__mc_fierasfer": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:fierasfer": 1
+        }
+    },
+    "white_fish_fillet__mc_filefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:filefish": 1
+        }
+    },
+    "white_fish_fillet__mc_finback_cat_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:finback_cat_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_fingerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:fingerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_flagblenny": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flagblenny": 1
+        }
+    },
+    "white_fish_fillet__mc_flagfin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flagfin": 1
+        }
+    },
+    "white_fish_fillet__mc_flagfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flagfish": 1
+        }
+    },
+    "white_fish_fillet__mc_flagtail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flagtail": 1
+        }
+    },
+    "white_fish_fillet__mc_flatfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flatfish": 1
+        }
+    },
+    "white_fish_fillet__mc_flathead": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flathead": 1
+        }
+    },
+    "white_fish_fillet__mc_flier": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flier": 1
+        }
+    },
+    "white_fish_fillet__mc_flounder": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flounder": 1
+        }
+    },
+    "white_fish_fillet__mc_flying_gurnard": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flying_gurnard": 1
+        }
+    },
+    "white_fish_fillet__mc_forehead_brooder": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:forehead_brooder": 1
+        }
+    },
+    "white_fish_fillet__mc_freshwater_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:freshwater_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_freshwater_goby": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:freshwater_goby": 1
+        }
+    },
+    "white_fish_fillet__mc_freshwater_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:freshwater_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_frogfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:frogfish": 1
+        }
+    },
+    "white_fish_fillet__mc_fusilier_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:fusilier_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_galjoen_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:galjoen_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_ganges_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ganges_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_ghost_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ghost_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_ghost_flathead": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ghost_flathead": 1
+        }
+    },
+    "white_fish_fillet__mc_ghost_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ghost_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_giant_sea_bass": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:giant_sea_bass": 1
+        }
+    },
+    "white_fish_fillet__mc_gibberfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gibberfish": 1
+        }
+    },
+    "white_fish_fillet__mc_goatfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:goatfish": 1
+        }
+    },
+    "white_fish_fillet__mc_goby": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:goby": 1
+        }
+    },
+    "white_fish_fillet__mc_goosefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:goosefish": 1
+        }
+    },
+    "white_fish_fillet__mc_gopher_rockfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gopher_rockfish": 1
+        }
+    },
+    "white_fish_fillet__mc_graveldiver": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:graveldiver": 1
+        }
+    },
+    "white_fish_fillet__mc_gray_mullet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gray_mullet": 1
+        }
+    },
+    "white_fish_fillet__mc_gray_reef_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gray_reef_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_greeneye": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:greeneye": 1
+        }
+    },
+    "white_fish_fillet__mc_greenling": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:greenling": 1
+        }
+    },
+    "white_fish_fillet__mc_grenadier": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grenadier": 1
+        }
+    },
+    "white_fish_fillet__mc_ground_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ground_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_grouper": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grouper": 1
+        }
+    },
+    "white_fish_fillet__mc_grunion": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grunion": 1
+        }
+    },
+    "white_fish_fillet__mc_grunt": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grunt": 1
+        }
+    },
+    "white_fish_fillet__mc_grunt_sculpin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grunt_sculpin": 1
+        }
+    },
+    "white_fish_fillet__mc_grunter": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grunter": 1
+        }
+    },
+    "white_fish_fillet__mc_guitarfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:guitarfish": 1
+        }
+    },
+    "white_fish_fillet__mc_gunnel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gunnel": 1
+        }
+    },
+    "white_fish_fillet__mc_gurnard": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gurnard": 1
+        }
+    },
+    "white_fish_fillet__mc_haddock": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:haddock": 1
+        }
+    },
+    "white_fish_fillet__mc_hagfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hagfish": 1
+        }
+    },
+    "white_fish_fillet__mc_hairtail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hairtail": 1
+        }
+    },
+    "white_fish_fillet__mc_hake": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hake": 1
+        }
+    },
+    "white_fish_fillet__mc_halfmoon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:halfmoon": 1
+        }
+    },
+    "white_fish_fillet__mc_halibut": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:halibut": 1
+        }
+    },
+    "white_fish_fillet__mc_halosaur": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:halosaur": 1
+        }
+    },
+    "white_fish_fillet__mc_hamlet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hamlet": 1
+        }
+    },
+    "white_fish_fillet__mc_hammerhead_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hammerhead_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_hammerjaw": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hammerjaw": 1
+        }
+    },
+    "white_fish_fillet__mc_hoki": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hoki": 1
+        }
+    },
+    "white_fish_fillet__mc_horn_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:horn_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_horsefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:horsefish": 1
+        }
+    },
+    "white_fish_fillet__mc_houndshark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:houndshark": 1
+        }
+    },
+    "white_fish_fillet__mc_hussar": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hussar": 1
+        }
+    },
+    "white_fish_fillet__mc_icefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:icefish": 1
+        }
+    },
+    "white_fish_fillet__mc_japanese_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:japanese_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_javelin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:javelin": 1
+        }
+    },
+    "white_fish_fillet__mc_jawfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:jawfish": 1
+        }
+    },
+    "white_fish_fillet__mc_jellynose_fish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:jellynose_fish": 1
+        }
+    },
+    "white_fish_fillet__mc_john_dory": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:john_dory": 1
+        }
+    },
+    "white_fish_fillet__mc_king_of_the_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:king_of_the_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_king_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:king_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_ling": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ling": 1
+        }
+    },
+    "white_fish_fillet__mc_mahi_mahi": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mahi_mahi": 1
+        }
+    },
+    "white_fish_fillet__mc_manefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:manefish": 1
+        }
+    },
+    "white_fish_fillet__mc_masu_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:masu_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_moray_eel": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:moray_eel": 1
+        }
+    },
+    "white_fish_fillet__mc_mudskipper": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mudskipper": 1
+        }
+    },
+    "white_fish_fillet__mc_mullet": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mullet": 1
+        }
+    },
+    "white_fish_fillet__mc_mummichog": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mummichog": 1
+        }
+    },
+    "white_fish_fillet__mc_new_world_rivuline": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:new_world_rivuline": 1
+        }
+    },
+    "white_fish_fillet__mc_oarfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:oarfish": 1
+        }
+    },
+    "white_fish_fillet__mc_oilfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:oilfish": 1
+        }
+    },
+    "white_fish_fillet__mc_pacific_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pacific_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_parrotfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:parrotfish": 1
+        }
+    },
+    "white_fish_fillet__mc_pollock": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pollock": 1
+        }
+    },
+    "white_fish_fillet__mc_rattail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rattail": 1
+        }
+    },
+    "white_fish_fillet__mc_remora": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:remora": 1
+        }
+    },
+    "white_fish_fillet__mc_rockfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rockfish": 1
+        }
+    },
+    "white_fish_fillet__mc_roosterfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:roosterfish": 1
+        }
+    },
+    "white_fish_fillet__mc_ruffe": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ruffe": 1
+        }
+    },
+    "white_fish_fillet__mc_sand_lance": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sand_lance": 1
+        }
+    },
+    "white_fish_fillet__mc_scat": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:scat": 1
+        }
+    },
+    "white_fish_fillet__mc_scorpionfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:scorpionfish": 1
+        }
+    },
+    "white_fish_fillet__mc_sea_bass": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sea_bass": 1
+        }
+    },
+    "white_fish_fillet__mc_sea_catfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sea_catfish": 1
+        }
+    },
+    "white_fish_fillet__mc_searobin": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:searobin": 1
+        }
+    },
+    "white_fish_fillet__mc_skilfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:skilfish": 1
+        }
+    },
+    "white_fish_fillet__mc_slickhead": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:slickhead": 1
+        }
+    },
+    "white_fish_fillet__mc_snapper": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:snapper": 1
+        }
+    },
+    "white_fish_fillet__mc_sockeye_salmon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sockeye_salmon": 1
+        }
+    },
+    "white_fish_fillet__mc_stingray": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:stingray": 1
+        }
+    },
+    "white_fish_fillet__mc_sunfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sunfish": 1
+        }
+    },
+    "white_fish_fillet__mc_surgeonfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:surgeonfish": 1
+        }
+    },
+    "white_fish_fillet__mc_sweetfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sweetfish": 1
+        }
+    },
+    "white_fish_fillet__mc_tai": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tai": 1
+        }
+    },
+    "white_fish_fillet__mc_tarpon": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tarpon": 1
+        }
+    },
+    "white_fish_fillet__mc_tiger_shark": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tiger_shark": 1
+        }
+    },
+    "white_fish_fillet__mc_tigerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tigerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_tilefish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tilefish": 1
+        }
+    },
+    "white_fish_fillet__mc_triggerfish": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:triggerfish": 1
+        }
+    },
+    "white_fish_fillet__mc_tripletail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tripletail": 1
+        }
+    },
+    "white_fish_fillet__mc_wrasse": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:wrasse": 1
+        }
+    },
+    "white_fish_fillet__mc_yellowtail": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:yellowtail": 1
+        }
+    },
+    "white_fish_fillet__mc_yellowtail_barracuda": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:yellowtail_barracuda": 1
+        }
+    },
+    "white_fish_fillet__minecraft_cod": {
+        "name": "mc:white_fish_fillet",
+        "result": {
+            "id": "mc:white_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "minecraft:cod": 1
+        }
+    },
+    "blue_fish_fillet__mc_amberjack": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:amberjack": 1
+        }
+    },
+    "blue_fish_fillet__mc_anchovy": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:anchovy": 1
+        }
+    },
+    "blue_fish_fillet__mc_atka_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:atka_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_atlantic_bonito": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:atlantic_bonito": 1
+        }
+    },
+    "blue_fish_fillet__mc_atlantic_herring": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:atlantic_herring": 1
+        }
+    },
+    "blue_fish_fillet__mc_atlantic_saury": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:atlantic_saury": 1
+        }
+    },
+    "blue_fish_fillet__mc_atlantic_silverside": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:atlantic_silverside": 1
+        }
+    },
+    "blue_fish_fillet__mc_australian_herring": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:australian_herring": 1
+        }
+    },
+    "blue_fish_fillet__mc_bangus": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bangus": 1
+        }
+    },
+    "blue_fish_fillet__mc_bigeye_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bigeye_tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_bigscale_pomfret": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bigscale_pomfret": 1
+        }
+    },
+    "blue_fish_fillet__mc_black_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:black_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_blackfin_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:blackfin_tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_bluefin_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bluefin_tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_bluefish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bluefish": 1
+        }
+    },
+    "blue_fish_fillet__mc_bonito": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bonito": 1
+        }
+    },
+    "blue_fish_fillet__mc_butterfish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:butterfish": 1
+        }
+    },
+    "blue_fish_fillet__mc_california_flyingfish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:california_flyingfish": 1
+        }
+    },
+    "blue_fish_fillet__mc_candlefish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:candlefish": 1
+        }
+    },
+    "blue_fish_fillet__mc_capelin": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:capelin": 1
+        }
+    },
+    "blue_fish_fillet__mc_common_tunny": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:common_tunny": 1
+        }
+    },
+    "blue_fish_fillet__mc_denticle_herring": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:denticle_herring": 1
+        }
+    },
+    "blue_fish_fillet__mc_dorab_wolf_herring": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:dorab_wolf_herring": 1
+        }
+    },
+    "blue_fish_fillet__mc_eulachon": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:eulachon": 1
+        }
+    },
+    "blue_fish_fillet__mc_false_trevally": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:false_trevally": 1
+        }
+    },
+    "blue_fish_fillet__mc_flying_fish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:flying_fish": 1
+        }
+    },
+    "blue_fish_fillet__mc_frigate_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:frigate_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_gizzard_shad": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:gizzard_shad": 1
+        }
+    },
+    "blue_fish_fillet__mc_gulf_menhaden": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:gulf_menhaden": 1
+        }
+    },
+    "blue_fish_fillet__mc_halfbeak": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:halfbeak": 1
+        }
+    },
+    "blue_fish_fillet__mc_herring": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:herring": 1
+        }
+    },
+    "blue_fish_fillet__mc_herring_smelt": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:herring_smelt": 1
+        }
+    },
+    "blue_fish_fillet__mc_hickory_shad": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:hickory_shad": 1
+        }
+    },
+    "blue_fish_fillet__mc_horse_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:horse_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_ilish_hilsha": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:ilish_hilsha": 1
+        }
+    },
+    "blue_fish_fillet__mc_jack": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:jack": 1
+        }
+    },
+    "blue_fish_fillet__mc_jackfish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:jackfish": 1
+        }
+    },
+    "blue_fish_fillet__mc_kingfish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:kingfish": 1
+        }
+    },
+    "blue_fish_fillet__mc_leatherjacket": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:leatherjacket": 1
+        }
+    },
+    "blue_fish_fillet__mc_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_milkfish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:milkfish": 1
+        }
+    },
+    "blue_fish_fillet__mc_needlefish": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:needlefish": 1
+        }
+    },
+    "blue_fish_fillet__mc_pilchard": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:pilchard": 1
+        }
+    },
+    "blue_fish_fillet__mc_pomfret": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:pomfret": 1
+        }
+    },
+    "blue_fish_fillet__mc_sardine": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:sardine": 1
+        }
+    },
+    "blue_fish_fillet__mc_saury": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:saury": 1
+        }
+    },
+    "blue_fish_fillet__mc_skipjack_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:skipjack_tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_slimy_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:slimy_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_snake_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:snake_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_spanish_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:spanish_mackerel": 1
+        }
+    },
+    "blue_fish_fillet__mc_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_wahoo": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:wahoo": 1
+        }
+    },
+    "blue_fish_fillet__mc_yellow_jack": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:yellow_jack": 1
+        }
+    },
+    "blue_fish_fillet__mc_yellowfin_tuna": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:yellowfin_tuna": 1
+        }
+    },
+    "blue_fish_fillet__mc_yellowtail_amberjack": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:yellowtail_amberjack": 1
+        }
+    },
+    "blue_fish_fillet__mc_yellowtail_horse_mackerel": {
+        "name": "mc:blue_fish_fillet",
+        "result": {
+            "id": "mc:blue_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:yellowtail_horse_mackerel": 1
+        }
+    },
+    "river_fish_fillet__mc_african_lungfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:african_lungfish": 1
+        }
+    },
+    "river_fish_fillet__mc_airbreathing_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:airbreathing_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_airsac_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:airsac_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_alligator_gar": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:alligator_gar": 1
+        }
+    },
+    "river_fish_fillet__mc_amur_pike": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:amur_pike": 1
+        }
+    },
+    "river_fish_fillet__mc_angler_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:angler_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_arapaima": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:arapaima": 1
+        }
+    },
+    "river_fish_fillet__mc_arctic_char": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:arctic_char": 1
+        }
+    },
+    "river_fish_fillet__mc_armorhead_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:armorhead_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_armoured_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:armoured_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_asian_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:asian_carp": 1
+        }
+    },
+    "river_fish_fillet__mc_australian_grayling": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:australian_grayling": 1
+        }
+    },
+    "river_fish_fillet__mc_australian_lungfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:australian_lungfish": 1
+        }
+    },
+    "river_fish_fillet__mc_banjo_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:banjo_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_barb": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barb": 1
+        }
+    },
+    "river_fish_fillet__mc_barbel": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barbel": 1
+        }
+    },
+    "river_fish_fillet__mc_barbel_less_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barbel_less_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_barbeled_houndshark": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barbeled_houndshark": 1
+        }
+    },
+    "river_fish_fillet__mc_barramundi": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:barramundi": 1
+        }
+    },
+    "river_fish_fillet__mc_bass": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bass": 1
+        }
+    },
+    "river_fish_fillet__mc_basslet": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:basslet": 1
+        }
+    },
+    "river_fish_fillet__mc_beluga_sturgeon": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:beluga_sturgeon": 1
+        }
+    },
+    "river_fish_fillet__mc_bighead_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bighead_carp": 1
+        }
+    },
+    "river_fish_fillet__mc_bigmouth_buffalo": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bigmouth_buffalo": 1
+        }
+    },
+    "river_fish_fillet__mc_black_bass": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:black_bass": 1
+        }
+    },
+    "river_fish_fillet__mc_bleak": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bleak": 1
+        }
+    },
+    "river_fish_fillet__mc_blue_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blue_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_bluegill": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bluegill": 1
+        }
+    },
+    "river_fish_fillet__mc_bluntnose_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bluntnose_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_bluntnose_minnow": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bluntnose_minnow": 1
+        }
+    },
+    "river_fish_fillet__mc_bonytail": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bonytail": 1
+        }
+    },
+    "river_fish_fillet__mc_bowfin": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bowfin": 1
+        }
+    },
+    "river_fish_fillet__mc_bream": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bream": 1
+        }
+    },
+    "river_fish_fillet__mc_bristlenose_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bristlenose_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_brook_lamprey": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brook_lamprey": 1
+        }
+    },
+    "river_fish_fillet__mc_brook_stickleback": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brook_stickleback": 1
+        }
+    },
+    "river_fish_fillet__mc_brook_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brook_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_brown_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:brown_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_buffalo_fish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:buffalo_fish": 1
+        }
+    },
+    "river_fish_fillet__mc_bull_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bull_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_bullhead": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bullhead": 1
+        }
+    },
+    "river_fish_fillet__mc_bullhead_shark": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bullhead_shark": 1
+        }
+    },
+    "river_fish_fillet__mc_burbot": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:burbot": 1
+        }
+    },
+    "river_fish_fillet__mc_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:carp": 1
+        }
+    },
+    "river_fish_fillet__mc_carpetshark": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:carpetshark": 1
+        }
+    },
+    "river_fish_fillet__mc_carpsucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:carpsucker": 1
+        }
+    },
+    "river_fish_fillet__mc_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_catla": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:catla": 1
+        }
+    },
+    "river_fish_fillet__mc_central_mudminnow": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:central_mudminnow": 1
+        }
+    },
+    "river_fish_fillet__mc_chain_pickerel": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chain_pickerel": 1
+        }
+    },
+    "river_fish_fillet__mc_channel_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:channel_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_char": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:char": 1
+        }
+    },
+    "river_fish_fillet__mc_charr": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:charr": 1
+        }
+    },
+    "river_fish_fillet__mc_chub": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chub": 1
+        }
+    },
+    "river_fish_fillet__mc_chubsucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chubsucker": 1
+        }
+    },
+    "river_fish_fillet__mc_cisco": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cisco": 1
+        }
+    },
+    "river_fish_fillet__mc_climbing_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:climbing_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_climbing_gourami": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:climbing_gourami": 1
+        }
+    },
+    "river_fish_fillet__mc_climbing_perch": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:climbing_perch": 1
+        }
+    },
+    "river_fish_fillet__mc_collared_carpetshark": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:collared_carpetshark": 1
+        }
+    },
+    "river_fish_fillet__mc_colorado_squawfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:colorado_squawfish": 1
+        }
+    },
+    "river_fish_fillet__mc_combtail_gourami": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:combtail_gourami": 1
+        }
+    },
+    "river_fish_fillet__mc_common_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:common_carp": 1
+        }
+    },
+    "river_fish_fillet__mc_crappie": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crappie": 1
+        }
+    },
+    "river_fish_fillet__mc_creek_chub": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:creek_chub": 1
+        }
+    },
+    "river_fish_fillet__mc_crucian_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:crucian_carp": 1
+        }
+    },
+    "river_fish_fillet__mc_cutthroat_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:cutthroat_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_dace": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dace": 1
+        }
+    },
+    "river_fish_fillet__mc_daggertooth_pike_conger": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:daggertooth_pike_conger": 1
+        }
+    },
+    "river_fish_fillet__mc_deep_sea_smelt": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:deep_sea_smelt": 1
+        }
+    },
+    "river_fish_fillet__mc_delta_smelt": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:delta_smelt": 1
+        }
+    },
+    "river_fish_fillet__mc_dojo_loach": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dojo_loach": 1
+        }
+    },
+    "river_fish_fillet__mc_dolly_varden_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:dolly_varden_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_driftwood_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:driftwood_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_eeltail_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:eeltail_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_electric_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:electric_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_electric_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:electric_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_elver": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:elver": 1
+        }
+    },
+    "river_fish_fillet__mc_emerald_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:emerald_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_emperor_bream": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:emperor_bream": 1
+        }
+    },
+    "river_fish_fillet__mc_european_chub": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:european_chub": 1
+        }
+    },
+    "river_fish_fillet__mc_european_minnow": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:european_minnow": 1
+        }
+    },
+    "river_fish_fillet__mc_european_perch": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:european_perch": 1
+        }
+    },
+    "river_fish_fillet__mc_flathead_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:flathead_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_frogmouth_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:frogmouth_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_gar": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gar": 1
+        }
+    },
+    "river_fish_fillet__mc_garden_eel": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:garden_eel": 1
+        }
+    },
+    "river_fish_fillet__mc_garpike": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:garpike": 1
+        }
+    },
+    "river_fish_fillet__mc_ghost_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ghost_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_giant_gourami": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:giant_gourami": 1
+        }
+    },
+    "river_fish_fillet__mc_gila_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gila_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_golden_shiner": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:golden_shiner": 1
+        }
+    },
+    "river_fish_fillet__mc_golden_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:golden_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_goldeye": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:goldeye": 1
+        }
+    },
+    "river_fish_fillet__mc_gourami": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gourami": 1
+        }
+    },
+    "river_fish_fillet__mc_grass_carp": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grass_carp": 1
+        }
+    },
+    "river_fish_fillet__mc_grayling": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:grayling": 1
+        }
+    },
+    "river_fish_fillet__mc_gudgeon": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:gudgeon": 1
+        }
+    },
+    "river_fish_fillet__mc_hardhead_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hardhead_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_harelip_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:harelip_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_hillstream_loach": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hillstream_loach": 1
+        }
+    },
+    "river_fish_fillet__mc_hog_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:hog_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_huchen": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:huchen": 1
+        }
+    },
+    "river_fish_fillet__mc_ide": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:ide": 1
+        }
+    },
+    "river_fish_fillet__mc_inanga": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:inanga": 1
+        }
+    },
+    "river_fish_fillet__mc_inconnu": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:inconnu": 1
+        }
+    },
+    "river_fish_fillet__mc_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_lake_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:lake_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_lake_whitefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:lake_whitefish": 1
+        }
+    },
+    "river_fish_fillet__mc_lamprey": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:lamprey": 1
+        }
+    },
+    "river_fish_fillet__mc_loach": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:loach": 1
+        }
+    },
+    "river_fish_fillet__mc_loach_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:loach_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_long_finned_char": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:long_finned_char": 1
+        }
+    },
+    "river_fish_fillet__mc_long_whiskered_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:long_whiskered_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_longnose_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:longnose_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_longnose_whiptail_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:longnose_whiptail_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_lost_river_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:lost_river_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_loweye_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:loweye_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_lungfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:lungfish": 1
+        }
+    },
+    "river_fish_fillet__mc_madtom": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:madtom": 1
+        }
+    },
+    "river_fish_fillet__mc_mexican_golden_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mexican_golden_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_modoc_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:modoc_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_mooneye": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mooneye": 1
+        }
+    },
+    "river_fish_fillet__mc_mozambique_tilapia": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mozambique_tilapia": 1
+        }
+    },
+    "river_fish_fillet__mc_mud_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:mud_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_muskellunge": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:muskellunge": 1
+        }
+    },
+    "river_fish_fillet__mc_muskie": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:muskie": 1
+        }
+    },
+    "river_fish_fillet__mc_naked_back_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:naked_back_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_north_american_freshwater_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:north_american_freshwater_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_old_world_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:old_world_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_pacific_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pacific_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_paddlefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:paddlefish": 1
+        }
+    },
+    "river_fish_fillet__mc_peamouth": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:peamouth": 1
+        }
+    },
+    "river_fish_fillet__mc_pencil_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pencil_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_perch": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:perch": 1
+        }
+    },
+    "river_fish_fillet__mc_pike": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pike": 1
+        }
+    },
+    "river_fish_fillet__mc_rainbow_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rainbow_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_roach": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:roach": 1
+        }
+    },
+    "river_fish_fillet__mc_rudd": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rudd": 1
+        }
+    },
+    "river_fish_fillet__mc_russian_sturgeon": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:russian_sturgeon": 1
+        }
+    },
+    "river_fish_fillet__mc_sand_knifefish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sand_knifefish": 1
+        }
+    },
+    "river_fish_fillet__mc_sea_lamprey": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sea_lamprey": 1
+        }
+    },
+    "river_fish_fillet__mc_sheatfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sheatfish": 1
+        }
+    },
+    "river_fish_fillet__mc_shortnose_sucker": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:shortnose_sucker": 1
+        }
+    },
+    "river_fish_fillet__mc_shovelnose_sturgeon": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:shovelnose_sturgeon": 1
+        }
+    },
+    "river_fish_fillet__mc_smallmouth_bass": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:smallmouth_bass": 1
+        }
+    },
+    "river_fish_fillet__mc_snakehead": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:snakehead": 1
+        }
+    },
+    "river_fish_fillet__mc_snook": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:snook": 1
+        }
+    },
+    "river_fish_fillet__mc_south_american_lungfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:south_american_lungfish": 1
+        }
+    },
+    "river_fish_fillet__mc_spiny_dwarf_catfish": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:spiny_dwarf_catfish": 1
+        }
+    },
+    "river_fish_fillet__mc_sturgeon": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sturgeon": 1
+        }
+    },
+    "river_fish_fillet__mc_tench": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tench": 1
+        }
+    },
+    "river_fish_fillet__mc_tilapia": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tilapia": 1
+        }
+    },
+    "river_fish_fillet__mc_walleye": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:walleye": 1
+        }
+    },
+    "river_fish_fillet__mc_yamame_trout": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:yamame_trout": 1
+        }
+    },
+    "river_fish_fillet__mc_zebra_tilapia": {
+        "name": "mc:river_fish_fillet",
+        "result": {
+            "id": "mc:river_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:zebra_tilapia": 1
+        }
+    },
+    "red_fish_fillet__mc_billfish": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:billfish": 1
+        }
+    },
+    "red_fish_fillet__mc_marlin": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:marlin": 1
+        }
+    },
+    "red_fish_fillet__mc_opah": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:opah": 1
+        }
+    },
+    "red_fish_fillet__mc_sailfish": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:sailfish": 1
+        }
+    },
+    "red_fish_fillet__mc_spearfish": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:spearfish": 1
+        }
+    },
+    "red_fish_fillet__mc_swordfish": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:swordfish": 1
+        }
+    },
+    "red_fish_fillet__mc_white_marlin": {
+        "name": "mc:red_fish_fillet",
+        "result": {
+            "id": "mc:red_fish_fillet",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:white_marlin": 1
+        }
+    },
+    "skipjack_fillet": {
+        "name": "mc:skipjack_fillet",
+        "result": {
+            "id": "mc:skipjack_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:skipjack_tuna": 1
+        }
+    },
+    "tuna_fillet__mc_tuna": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:tuna": 1
+        }
+    },
+    "tuna_fillet__mc_bluefin_tuna": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bluefin_tuna": 1
+        }
+    },
+    "tuna_fillet__mc_bigeye_tuna": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:bigeye_tuna": 1
+        }
+    },
+    "tuna_fillet__mc_yellowfin_tuna": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:yellowfin_tuna": 1
+        }
+    },
+    "tuna_fillet__mc_blackfin_tuna": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:blackfin_tuna": 1
+        }
+    },
+    "tuna_fillet__mc_albacore": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:albacore": 1
+        }
+    },
+    "tuna_fillet__mc_common_tunny": {
+        "name": "mc:tuna_fillet",
+        "result": {
+            "id": "mc:tuna_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:common_tunny": 1
+        }
+    },
+    "salmon_fillet__minecraft_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "minecraft:salmon": 1
+        }
+    },
+    "salmon_fillet__mc_chum_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chum_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_atlantic_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:atlantic_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_coho_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:coho_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_sockeye_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sockeye_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_king_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:king_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_chinook_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:chinook_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_pacific_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:pacific_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_masu_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:masu_salmon": 1
+        }
+    },
+    "salmon_fillet__mc_australasian_salmon": {
+        "name": "mc:salmon_fillet",
+        "result": {
+            "id": "mc:salmon_fillet",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:australasian_salmon": 1
+        }
+    },
+    "cod_fillet__minecraft_cod": {
+        "name": "mc:cod_fillet",
+        "result": {
+            "id": "mc:cod_fillet",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "minecraft:cod": 1
+        }
+    },
+    "cod_fillet__mc_atlantic_cod": {
+        "name": "mc:cod_fillet",
+        "result": {
+            "id": "mc:cod_fillet",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:atlantic_cod": 1
+        }
+    },
+    "cod_fillet__mc_antarctic_cod": {
+        "name": "mc:cod_fillet",
+        "result": {
+            "id": "mc:cod_fillet",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:antarctic_cod": 1
+        }
+    },
+    "cod_fillet__mc_eucla_cod": {
+        "name": "mc:cod_fillet",
+        "result": {
+            "id": "mc:cod_fillet",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:eucla_cod": 1
+        }
+    },
+    "eel_fillet__mc_eel": {
+        "name": "mc:eel_fillet",
+        "result": "mc:eel_fillet",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:eel": 1
+        }
+    },
+    "eel_fillet__mc_japanese_eel": {
+        "name": "mc:eel_fillet",
+        "result": "mc:eel_fillet",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:japanese_eel": 1
+        }
+    },
+    "eel_fillet__mc_european_eel": {
+        "name": "mc:eel_fillet",
+        "result": "mc:eel_fillet",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:european_eel": 1
+        }
+    },
+    "eel_fillet__mc_freshwater_eel": {
+        "name": "mc:eel_fillet",
+        "result": "mc:eel_fillet",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:freshwater_eel": 1
+        }
+    },
+    "conger_fillet": {
+        "name": "mc:conger_fillet",
+        "result": "mc:conger_fillet",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:conger_eel": 1
+        }
+    },
+    "squid_rings": {
+        "name": "mc:squid_rings",
+        "result": {
+            "id": "mc:squid_rings",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:squid": 1
+        }
+    },
+    "peeled_shrimp": {
+        "name": "mc:peeled_shrimp",
+        "result": {
+            "id": "mc:peeled_shrimp",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:shrimp": 1
+        }
+    },
+    "onion_slice": {
+        "name": "mc:onion_slice",
+        "result": {
+            "id": "mc:onion_slice",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:onion": 1
+        }
+    },
+    "carrot_julienne": {
+        "name": "mc:carrot_julienne",
+        "result": {
+            "id": "mc:carrot_julienne",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:carrot": 1
+        }
+    },
+    "potato_dice": {
+        "name": "mc:potato_dice",
+        "result": {
+            "id": "mc:potato_dice",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "minecraft:potato": 1
+        }
+    },
+    "cabbage_shredded": {
+        "name": "mc:cabbage_shredded",
+        "result": {
+            "id": "mc:cabbage_shredded",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:cabbage": 1
+        }
+    },
+    "broccoli_florets": {
+        "name": "mc:broccoli_florets",
+        "result": {
+            "id": "mc:broccoli_florets",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:broccoli": 1
+        }
+    },
+    "mushroom_slice": {
+        "name": "mc:mushroom_slice",
+        "result": {
+            "id": "mc:mushroom_slice",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "minecraft:brown_mushroom": 2
+        }
+    },
+    "rice_bran": {
+        "name": "mc:rice_bran",
+        "result": [
+            {
+                "id": "mc:rice_bran",
+                "count": 1
+            },
+            {
+                "id": "mc:rice_polished",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rice": 2
+        }
+    },
+    "sweet_potato_dice": {
+        "name": "mc:sweet_potato_dice",
+        "result": {
+            "id": "mc:sweet_potato_dice",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:sweet_potato": 1
+        }
+    },
+    "pumpkin_dice": {
+        "name": "mc:pumpkin_dice",
+        "result": {
+            "id": "mc:pumpkin_dice",
+            "count": 4
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "minecraft:pumpkin": 1
+        }
+    },
+    "taro_peeled": {
+        "name": "mc:taro_peeled",
+        "result": "mc:taro_peeled",
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:taro": 1
+        }
+    },
+    "grated_nagaimo": {
+        "name": "mc:grated_nagaimo",
+        "result": {
+            "id": "mc:grated_nagaimo",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:nagaimo": 1
+        }
+    },
+    "grated_wasabi": {
+        "name": "mc:grated_wasabi",
+        "result": {
+            "id": "mc:grated_wasabi",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:wasabi": 1
+        }
+    },
+    "lemon_juice": {
+        "name": "mc:lemon_juice",
+        "result": "mc:lemon_juice",
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:lemon": 1
+        }
+    },
+    "yuzu_peel": {
+        "name": "mc:yuzu_peel",
+        "result": {
+            "id": "mc:yuzu_peel",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:yuzu": 1
+        }
+    },
+    "avocado_slice": {
+        "name": "mc:avocado_slice",
+        "result": {
+            "id": "mc:avocado_slice",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:avocado": 1
+        }
+    },
+    "apple_slice": {
+        "name": "mc:apple_slice",
+        "result": {
+            "id": "mc:apple_slice",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "minecraft:apple": 1
+        }
+    },
+    "banana_slice": {
+        "name": "mc:banana_slice",
+        "result": {
+            "id": "mc:banana_slice",
+            "count": 2
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:banana": 1
+        }
+    },
+    "peach_slice": {
+        "name": "mc:peach_slice",
+        "result": {
+            "id": "mc:peach_slice",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:peach": 1
+        }
+    },
+    "mango_dice": {
+        "name": "mc:mango_dice",
+        "result": {
+            "id": "mc:mango_dice",
+            "count": 2
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:mango": 1
+        }
+    },
+    "chopped_walnuts": {
+        "name": "mc:chopped_walnuts",
+        "result": {
+            "id": "mc:chopped_walnuts",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:walnut": 2
+        }
+    },
+    "sliced_almonds": {
+        "name": "mc:sliced_almonds",
+        "result": {
+            "id": "mc:sliced_almonds",
+            "count": 2
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:almond": 2
+        }
+    },
+    "salsa": {
+        "name": "mc:salsa",
+        "result": {
+            "id": "mc:salsa",
+            "count": 2
+        },
+        "requiredLevel": 9,
+        "ingredients": {
+            "mc:tomato": 1,
+            "mc:onion": 1,
+            "mc:chili_pepper": 1,
+            "mc:cilantro": 1
+        }
+    },
+    "rice_polished": {
+        "name": "mc:rice_polished",
+        "result": "mc:rice_polished",
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:rice": 1
+        }
+    },
+    "cucumber_slice": {
+        "name": "mc:cucumber_slice",
+        "result": {
+            "id": "mc:cucumber_slice",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cucumber": 1
+        }
+    },
+    "cabbage_chopped": {
+        "name": "mc:cabbage_chopped",
+        "result": {
+            "id": "mc:cabbage_chopped",
+            "count": 3
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:cabbage": 1
+        }
+    },
+    "lettuce_leaf": {
+        "name": "mc:lettuce_leaf",
+        "result": {
+            "id": "mc:lettuce_leaf",
+            "count": 3
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:lettuce": 1
+        }
+    },
+    "eggplant_slice": {
+        "name": "mc:eggplant_slice",
+        "result": {
+            "id": "mc:eggplant_slice",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:eggplant": 1
+        }
+    },
+    "bell_pepper_slice": {
+        "name": "mc:bell_pepper_slice",
+        "result": {
+            "id": "mc:bell_pepper_slice",
+            "count": 3
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:bell_pepper": 1
+        }
+    },
+    "leek_chopped": {
+        "name": "mc:leek_chopped",
+        "result": {
+            "id": "mc:leek_chopped",
+            "count": 4
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:leek": 1
+        }
+    },
+    "grated_ginger": {
+        "name": "mc:grated_ginger",
+        "result": {
+            "id": "mc:grated_ginger",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:ginger": 1
+        }
+    },
+    "lotus_root_slice": {
+        "name": "mc:lotus_root_slice",
+        "result": {
+            "id": "mc:lotus_root_slice",
+            "count": 3
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:lotus_root": 1
+        }
+    },
+    "burdock_shaved": {
+        "name": "mc:burdock_shaved",
+        "result": {
+            "id": "mc:burdock_shaved",
+            "count": 3
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:burdock": 1
+        }
+    },
+    "daikon_grated": {
+        "name": "mc:daikon_grated",
+        "result": {
+            "id": "mc:daikon_grated",
+            "count": 3
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:daikon": 1
+        }
+    },
+    "napa_cabbage_chopped": {
+        "name": "mc:napa_cabbage_chopped",
+        "result": {
+            "id": "mc:napa_cabbage_chopped",
+            "count": 3
+        },
+        "requiredLevel": 3,
+        "ingredients": {
+            "mc:napa_cabbage": 1
+        }
+    },
+    "shiso_leaf": {
+        "name": "mc:shiso_leaf",
+        "result": {
+            "id": "mc:shiso_leaf",
+            "count": 4
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:shiso": 1
+        }
+    },
+    "zucchini_slice": {
+        "name": "mc:zucchini_slice",
+        "result": {
+            "id": "mc:zucchini_slice",
+            "count": 3
+        },
+        "requiredLevel": 4,
+        "ingredients": {
+            "mc:zucchini": 1
+        }
+    },
+    "asparagus_cut": {
+        "name": "mc:asparagus_cut",
+        "result": {
+            "id": "mc:asparagus_cut",
+            "count": 3
+        },
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:asparagus": 1
+        }
+    },
+    "breadcrumbs": {
+        "name": "mc:breadcrumbs",
+        "result": {
+            "id": "mc:breadcrumbs",
+            "count": 3
+        },
+        "requiredLevel": 9,
+        "ingredients": {
+            "mc:shokupan": 1
+        }
+    },
+    "fish_meal__mc_algae_eater": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:algae_eater": 1
+        }
+    },
+    "fish_meal__mc_anemonefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:anemonefish": 1
+        }
+    },
+    "fish_meal__mc_angelfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:angelfish": 1
+        }
+    },
+    "fish_meal__mc_archerfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:archerfish": 1
+        }
+    },
+    "fish_meal__mc_arowana": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:arowana": 1
+        }
+    },
+    "fish_meal__mc_asiatic_glassfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:asiatic_glassfish": 1
+        }
+    },
+    "fish_meal__mc_banded_killifish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:banded_killifish": 1
+        }
+    },
+    "fish_meal__mc_barbeled_dragonfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:barbeled_dragonfish": 1
+        }
+    },
+    "fish_meal__mc_barred_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:barred_danio": 1
+        }
+    },
+    "fish_meal__mc_barreleye": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:barreleye": 1
+        }
+    },
+    "fish_meal__mc_basking_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:basking_shark": 1
+        }
+    },
+    "fish_meal__mc_bat_ray": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bat_ray": 1
+        }
+    },
+    "fish_meal__mc_batfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:batfish": 1
+        }
+    },
+    "fish_meal__mc_bengal_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bengal_danio": 1
+        }
+    },
+    "fish_meal__mc_betta": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:betta": 1
+        }
+    },
+    "fish_meal__mc_bichir": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bichir": 1
+        }
+    },
+    "fish_meal__mc_black_angelfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:black_angelfish": 1
+        }
+    },
+    "fish_meal__mc_black_dragonfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:black_dragonfish": 1
+        }
+    },
+    "fish_meal__mc_black_neon_tetra": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:black_neon_tetra": 1
+        }
+    },
+    "fish_meal__mc_black_swallower": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:black_swallower": 1
+        }
+    },
+    "fish_meal__mc_black_tetra": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:black_tetra": 1
+        }
+    },
+    "fish_meal__mc_blackchin": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blackchin": 1
+        }
+    },
+    "fish_meal__mc_blind_goby": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blind_goby": 1
+        }
+    },
+    "fish_meal__mc_blobfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blobfish": 1
+        }
+    },
+    "fish_meal__mc_blue_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blue_danio": 1
+        }
+    },
+    "fish_meal__mc_blue_gourami": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blue_gourami": 1
+        }
+    },
+    "fish_meal__mc_blue_redstripe_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:blue_redstripe_danio": 1
+        }
+    },
+    "fish_meal__mc_boxfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:boxfish": 1
+        }
+    },
+    "fish_meal__mc_bristlemouth": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bristlemouth": 1
+        }
+    },
+    "fish_meal__mc_bronze_corydoras": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bronze_corydoras": 1
+        }
+    },
+    "fish_meal__mc_bumblebee_goby": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:bumblebee_goby": 1
+        }
+    },
+    "fish_meal__mc_burma_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:burma_danio": 1
+        }
+    },
+    "fish_meal__mc_butterflyfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:butterflyfish": 1
+        }
+    },
+    "fish_meal__mc_candiru": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:candiru": 1
+        }
+    },
+    "fish_meal__mc_cardinal_tetra": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cardinal_tetra": 1
+        }
+    },
+    "fish_meal__mc_cavefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cavefish": 1
+        }
+    },
+    "fish_meal__mc_celebes_rainbowfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:celebes_rainbowfish": 1
+        }
+    },
+    "fish_meal__mc_cherubfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cherubfish": 1
+        }
+    },
+    "fish_meal__mc_clown_loach": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:clown_loach": 1
+        }
+    },
+    "fish_meal__mc_clown_triggerfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:clown_triggerfish": 1
+        }
+    },
+    "fish_meal__mc_clownfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:clownfish": 1
+        }
+    },
+    "fish_meal__mc_coelacanth": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:coelacanth": 1
+        }
+    },
+    "fish_meal__mc_coffinfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:coffinfish": 1
+        }
+    },
+    "fish_meal__mc_convict_cichlid": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:convict_cichlid": 1
+        }
+    },
+    "fish_meal__mc_cookiecutter_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cookiecutter_shark": 1
+        }
+    },
+    "fish_meal__mc_coolie_loach": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:coolie_loach": 1
+        }
+    },
+    "fish_meal__mc_cowfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:cowfish": 1
+        }
+    },
+    "fish_meal__mc_damselfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:damselfish": 1
+        }
+    },
+    "fish_meal__mc_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:danio": 1
+        }
+    },
+    "fish_meal__mc_death_valley_pupfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:death_valley_pupfish": 1
+        }
+    },
+    "fish_meal__mc_desert_pupfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:desert_pupfish": 1
+        }
+    },
+    "fish_meal__mc_devario": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:devario": 1
+        }
+    },
+    "fish_meal__mc_devil_ray": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:devil_ray": 1
+        }
+    },
+    "fish_meal__mc_discus": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:discus": 1
+        }
+    },
+    "fish_meal__mc_dogteeth_tetra": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:dogteeth_tetra": 1
+        }
+    },
+    "fish_meal__mc_dottyback": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:dottyback": 1
+        }
+    },
+    "fish_meal__mc_dragonfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:dragonfish": 1
+        }
+    },
+    "fish_meal__mc_dwarf_gourami": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:dwarf_gourami": 1
+        }
+    },
+    "fish_meal__mc_dwarf_loach": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:dwarf_loach": 1
+        }
+    },
+    "fish_meal__mc_electric_eel": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:electric_eel": 1
+        }
+    },
+    "fish_meal__mc_electric_ray": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:electric_ray": 1
+        }
+    },
+    "fish_meal__mc_elephantnose_fish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:elephantnose_fish": 1
+        }
+    },
+    "fish_meal__mc_emperor_angelfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:emperor_angelfish": 1
+        }
+    },
+    "fish_meal__mc_fangtooth": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:fangtooth": 1
+        }
+    },
+    "fish_meal__mc_fire_bar_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:fire_bar_danio": 1
+        }
+    },
+    "fish_meal__mc_fire_goby": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:fire_goby": 1
+        }
+    },
+    "fish_meal__mc_firefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:firefish": 1
+        }
+    },
+    "fish_meal__mc_flabby_whale_fish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:flabby_whale_fish": 1
+        }
+    },
+    "fish_meal__mc_flashlight_fish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:flashlight_fish": 1
+        }
+    },
+    "fish_meal__mc_footballfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:footballfish": 1
+        }
+    },
+    "fish_meal__mc_four_eyed_fish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:four_eyed_fish": 1
+        }
+    },
+    "fish_meal__mc_french_angelfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:french_angelfish": 1
+        }
+    },
+    "fish_meal__mc_freshwater_hatchetfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:freshwater_hatchetfish": 1
+        }
+    },
+    "fish_meal__mc_frilled_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:frilled_shark": 1
+        }
+    },
+    "fish_meal__mc_garibaldi": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:garibaldi": 1
+        }
+    },
+    "fish_meal__mc_ghost_pipefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:ghost_pipefish": 1
+        }
+    },
+    "fish_meal__mc_ghoul": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:ghoul": 1
+        }
+    },
+    "fish_meal__mc_giant_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:giant_danio": 1
+        }
+    },
+    "fish_meal__mc_giant_squid": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:giant_squid": 1
+        }
+    },
+    "fish_meal__mc_glass_catfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:glass_catfish": 1
+        }
+    },
+    "fish_meal__mc_glass_knifefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:glass_knifefish": 1
+        }
+    },
+    "fish_meal__mc_glassfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:glassfish": 1
+        }
+    },
+    "fish_meal__mc_glowlight_danio": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:glowlight_danio": 1
+        }
+    },
+    "fish_meal__mc_goblin_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:goblin_shark": 1
+        }
+    },
+    "fish_meal__mc_golden_dojo": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:golden_dojo": 1
+        }
+    },
+    "fish_meal__mc_golden_loach": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:golden_loach": 1
+        }
+    },
+    "fish_meal__mc_goldfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:goldfish": 1
+        }
+    },
+    "fish_meal__mc_gombessa": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:gombessa": 1
+        }
+    },
+    "fish_meal__mc_great_white_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:great_white_shark": 1
+        }
+    },
+    "fish_meal__mc_green_spotted_puffer": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:green_spotted_puffer": 1
+        }
+    },
+    "fish_meal__mc_green_swordtail": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:green_swordtail": 1
+        }
+    },
+    "fish_meal__mc_gulper": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:gulper": 1
+        }
+    },
+    "fish_meal__mc_gulper_eel": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:gulper_eel": 1
+        }
+    },
+    "fish_meal__mc_guppy": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:guppy": 1
+        }
+    },
+    "fish_meal__mc_handfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:handfish": 1
+        }
+    },
+    "fish_meal__mc_hatchetfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:hatchetfish": 1
+        }
+    },
+    "fish_meal__mc_hawkfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:hawkfish": 1
+        }
+    },
+    "fish_meal__mc_hermit_crab": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:hermit_crab": 1
+        }
+    },
+    "fish_meal__mc_horseshoe_crab": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:horseshoe_crab": 1
+        }
+    },
+    "fish_meal__mc_humuhumunukunukuapua_a": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:humuhumunukunukuapua_a": 1
+        }
+    },
+    "fish_meal__mc_jack_dempsey": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:jack_dempsey": 1
+        }
+    },
+    "fish_meal__mc_jellyfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:jellyfish": 1
+        }
+    },
+    "fish_meal__mc_jewel_tetra": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:jewel_tetra": 1
+        }
+    },
+    "fish_meal__mc_jewelfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:jewelfish": 1
+        }
+    },
+    "fish_meal__mc_koi": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:koi": 1
+        }
+    },
+    "fish_meal__mc_lanternfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:lanternfish": 1
+        }
+    },
+    "fish_meal__mc_leaffish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:leaffish": 1
+        }
+    },
+    "fish_meal__mc_lionfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:lionfish": 1
+        }
+    },
+    "fish_meal__mc_longfin_dragonfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:longfin_dragonfish": 1
+        }
+    },
+    "fish_meal__mc_loosejaw": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:loosejaw": 1
+        }
+    },
+    "fish_meal__mc_manta_ray": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:manta_ray": 1
+        }
+    },
+    "fish_meal__mc_marine_hatchetfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:marine_hatchetfish": 1
+        }
+    },
+    "fish_meal__mc_medaka": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:medaka": 1
+        }
+    },
+    "fish_meal__mc_moorish_idol": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:moorish_idol": 1
+        }
+    },
+    "fish_meal__mc_nautilus": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:nautilus": 1
+        }
+    },
+    "fish_meal__mc_oscar": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:oscar": 1
+        }
+    },
+    "fish_meal__mc_pacific_viperfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:pacific_viperfish": 1
+        }
+    },
+    "fish_meal__mc_pancake_batfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:pancake_batfish": 1
+        }
+    },
+    "fish_meal__mc_paradise_fish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:paradise_fish": 1
+        }
+    },
+    "fish_meal__mc_parasitic_catfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:parasitic_catfish": 1
+        }
+    },
+    "fish_meal__mc_pelican_gulper": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:pelican_gulper": 1
+        }
+    },
+    "fish_meal__mc_peppered_corydoras": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:peppered_corydoras": 1
+        }
+    },
+    "fish_meal__mc_piranha": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:piranha": 1
+        }
+    },
+    "fish_meal__mc_pleco": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:pleco": 1
+        }
+    },
+    "fish_meal__mc_pupfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:pupfish": 1
+        }
+    },
+    "fish_meal__mc_ropefish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:ropefish": 1
+        }
+    },
+    "fish_meal__mc_sand_stargazer": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:sand_stargazer": 1
+        }
+    },
+    "fish_meal__mc_sawfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:sawfish": 1
+        }
+    },
+    "fish_meal__mc_scaly_dragonfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:scaly_dragonfish": 1
+        }
+    },
+    "fish_meal__mc_sea_dragon": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:sea_dragon": 1
+        }
+    },
+    "fish_meal__mc_starfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:starfish": 1
+        }
+    },
+    "fish_meal__mc_viperfish": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:viperfish": 1
+        }
+    },
+    "fish_meal__mc_warty_angler": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:warty_angler": 1
+        }
+    },
+    "fish_meal__mc_whale_shark": {
+        "name": "mc:fish_meal",
+        "result": {
+            "id": "mc:fish_meal",
+            "count": 2
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:whale_shark": 1
+        }
+    },
+    "hamburger_patty": {
+        "name": "mc:hamburger_patty",
+        "result": {
+            "id": "mc:hamburger_patty",
+            "count": 3
+        },
+        "requiredLevel": 70,
+        "ingredients": {
+            "mc:mixed_minced": 2,
+            "mc:onion_mizin": 1,
+            "mc:breadcrumbs": 1,
+            "minecraft:egg": 1
+        }
+    },
+    "beef_patty": {
+        "name": "mc:beef_patty",
+        "result": {
+            "id": "mc:beef_patty",
+            "count": 3
+        },
+        "requiredLevel": 7,
+        "ingredients": {
+            "mc:beef_minced_meat": 2,
+            "mc:salt": 1,
+            "mc:pepper": 1
+        }
+    },
+    "fried_chicken_fillet": {
+        "name": "mc:fried_chicken_fillet",
+        "result": "mc:fried_chicken_fillet",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:chicken_thigh": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1
+        }
+    },
+    "daikon_strip": {
+        "name": "mc:daikon_strip",
+        "result": {
+            "id": "mc:daikon_strip",
+            "count": 4
+        },
+        "requiredLevel": 2,
+        "ingredients": {
+            "mc:daikon": 1
+        }
+    },
+    "hiyayakko": {
+        "name": "mc:hiyayakko",
+        "result": "mc:hiyayakko",
+        "requiredLevel": 107,
+        "ingredients": {
+            "mc:tofu": 1,
+            "mc:syoyu": 1,
+            "mc:green_onion": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "natto_gohan": {
+        "name": "mc:natto_gohan",
+        "result": "mc:natto_gohan",
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:natto": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tamago_kake_gohan": {
+        "name": "mc:tamago_kake_gohan",
+        "result": "mc:tamago_kake_gohan",
+        "requiredLevel": 38,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "minecraft:egg": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "horenso_ohitashi": {
+        "name": "mc:horenso_ohitashi",
+        "result": {
+            "id": "mc:horenso_ohitashi",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "ingredients": {
+            "mc:spinach_chopped": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "daikon_salad": {
+        "name": "mc:daikon_salad",
+        "result": {
+            "id": "mc:daikon_salad",
+            "count": 2
+        },
+        "requiredLevel": 242,
+        "ingredients": {
+            "mc:daikon": 1,
+            "mc:mizuna": 1,
+            "mc:ponzu": 1,
+            "mc:plate": 1
+        }
+    },
+    "yamaimo_tanzaku": {
+        "name": "mc:yamaimo_tanzaku",
+        "result": {
+            "id": "mc:yamaimo_tanzaku",
+            "count": 2
+        },
+        "requiredLevel": 15,
+        "ingredients": {
+            "mc:nagaimo": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_ume": {
+        "name": "mc:onigiri_ume",
+        "result": "mc:onigiri_ume",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1,
+            "mc:nori": 1,
+            "mc:salt": 1
+        }
+    },
+    "onigiri_sake": {
+        "name": "mc:onigiri_sake",
+        "result": {
+            "id": "mc:onigiri_sake",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:sake_shioyaki": 1,
+            "mc:nori": 1,
+            "mc:salt": 1
+        }
+    },
+    "onigiri_konbu": {
+        "name": "mc:onigiri_konbu",
+        "result": {
+            "id": "mc:onigiri_konbu",
+            "count": 2
+        },
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:kombu": 1,
+            "mc:syoyu": 1,
+            "mc:nori": 1
+        }
+    },
+    "onigiri_okaka": {
+        "name": "mc:onigiri_okaka",
+        "result": {
+            "id": "mc:onigiri_okaka",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:katsuobushi": 1,
+            "mc:syoyu": 1,
+            "mc:nori": 1
+        }
+    },
+    "onigiri_tuna_mayo": {
+        "name": "mc:onigiri_tuna_mayo",
+        "result": {
+            "id": "mc:onigiri_tuna_mayo",
+            "count": 2
+        },
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tuna_fillet": 1,
+            "mc:mayonnaise": 1,
+            "mc:nori": 1
+        }
+    },
+    "onigiri_mentaiko": {
+        "name": "mc:onigiri_mentaiko",
+        "result": {
+            "id": "mc:onigiri_mentaiko",
+            "count": 2
+        },
+        "requiredLevel": 101,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:mentaiko": 1,
+            "mc:nori": 1
+        }
+    },
+    "onigiri_tarako": {
+        "name": "mc:onigiri_tarako",
+        "result": {
+            "id": "mc:onigiri_tarako",
+            "count": 2
+        },
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tarako": 1,
+            "mc:nori": 1
+        }
+    },
+    "shio_musubi": {
+        "name": "mc:shio_musubi",
+        "result": "mc:shio_musubi",
+        "requiredLevel": 15,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:salt": 1
+        }
+    },
+    "tenmusu": {
+        "name": "mc:tenmusu",
+        "result": "mc:tenmusu",
+        "requiredLevel": 109,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:shrimp_tempra": 1,
+            "mc:nori": 1
+        }
+    },
+    "chazuke_sake": {
+        "name": "mc:chazuke_sake",
+        "result": [
+            {
+                "id": "mc:chazuke_sake",
+                "count": 1
+            },
+            {
+                "id": "mc:cup",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 126,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:sake_shioyaki": 1,
+            "mc:green_tea": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "chazuke_ume": {
+        "name": "mc:chazuke_ume",
+        "result": [
+            {
+                "id": "mc:chazuke_ume",
+                "count": 1
+            },
+            {
+                "id": "mc:cup",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 56,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1,
+            "mc:green_tea": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "inari_sushi": {
+        "name": "mc:inari_sushi",
+        "result": {
+            "id": "mc:inari_sushi",
+            "count": 3
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:aburaage": 1,
+            "mc:syoyu": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "chirashi_sushi": {
+        "name": "mc:chirashi_sushi",
+        "result": {
+            "id": "mc:chirashi_sushi",
+            "count": 2
+        },
+        "requiredLevel": 279,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:egg_beaten": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:salmon_roe": 1,
+            "mc:snow_peas": 1,
+            "mc:lotus_root_slice": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "saba_bozushi": {
+        "name": "mc:saba_bozushi",
+        "result": {
+            "id": "mc:saba_bozushi",
+            "count": 3
+        },
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:blue_fish_fillet": 1,
+            "mc:rice_vinegar": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "masu_zushi": {
+        "name": "mc:masu_zushi",
+        "result": {
+            "id": "mc:masu_zushi",
+            "count": 3
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:cherry_salmon": 1,
+            "mc:rice_vinegar": 1,
+            "mc:plate": 1
+        }
+    },
+    "temari_sushi": {
+        "name": "mc:temari_sushi",
+        "result": {
+            "id": "mc:temari_sushi",
+            "count": 3
+        },
+        "requiredLevel": 266,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:salmon_fillet": 1,
+            "mc:tuna_fillet": 1,
+            "mc:egg_beaten": 1,
+            "mc:plate": 1
+        }
+    },
+    "sasa_sushi": {
+        "name": "mc:sasa_sushi",
+        "result": {
+            "id": "mc:sasa_sushi",
+            "count": 3
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:salmon_fillet": 1,
+            "mc:shiitake": 1,
+            "mc:bamboo_shoot": 1,
+            "mc:plate": 1
+        }
+    },
+    "kakinoha_sushi": {
+        "name": "mc:kakinoha_sushi",
+        "result": {
+            "id": "mc:kakinoha_sushi",
+            "count": 3
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:blue_fish_fillet": 1,
+            "mc:persimmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "tako_wasa": {
+        "name": "mc:tako_wasa",
+        "result": {
+            "id": "mc:tako_wasa",
+            "count": 2
+        },
+        "requiredLevel": 42,
+        "ingredients": {
+            "mc:boiled_octopus": 1,
+            "mc:grated_wasabi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "hiyashi_tomato": {
+        "name": "mc:hiyashi_tomato",
+        "result": "mc:hiyashi_tomato",
+        "requiredLevel": 8,
+        "ingredients": {
+            "mc:tomato": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "moro_kyu": {
+        "name": "mc:moro_kyu",
+        "result": "mc:moro_kyu",
+        "requiredLevel": 9,
+        "ingredients": {
+            "mc:cucumber": 1,
+            "mc:miso": 1,
+            "mc:plate": 1
+        }
+    },
+    "kohaku_namasu": {
+        "name": "mc:kohaku_namasu",
+        "result": {
+            "id": "mc:kohaku_namasu",
+            "count": 3
+        },
+        "requiredLevel": 226,
+        "ingredients": {
+            "mc:daikon": 1,
+            "minecraft:carrot": 1,
+            "mc:sweet_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "chirashi_hinamatsuri": {
+        "name": "mc:chirashi_hinamatsuri",
+        "result": {
+            "id": "mc:chirashi_hinamatsuri",
+            "count": 2
+        },
+        "requiredLevel": 277,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:egg_beaten": 1,
+            "mc:salmon_roe": 1,
+            "mc:snow_peas": 1,
+            "mc:boiled_octopus": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "yakisoba_bread": {
+        "name": "mc:yakisoba_bread",
+        "result": "mc:yakisoba_bread",
+        "requiredLevel": 120,
+        "ingredients": {
+            "mc:circle_bread": 1,
+            "mc:yakisoba": 1
+        }
+    },
+    "caprese": {
+        "name": "mc:caprese",
+        "result": {
+            "id": "mc:caprese",
+            "count": 2
+        },
+        "requiredLevel": 74,
+        "ingredients": {
+            "mc:tomato_slice": 1,
+            "mc:mozzarella": 1,
+            "mc:basil": 1,
+            "mc:ovlive_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "caesar_salad": {
+        "name": "mc:caesar_salad",
+        "result": {
+            "id": "mc:caesar_salad",
+            "count": 2
+        },
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:lettuce_leaf": 2,
+            "mc:parmesan": 1,
+            "mc:bacon": 1,
+            "mc:mayonnaise": 1,
+            "mc:bread_crouton": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "cucumber_salad": {
+        "name": "mc:cucumber_salad",
+        "result": {
+            "id": "mc:cucumber_salad",
+            "count": 2
+        },
+        "requiredLevel": 221,
+        "ingredients": {
+            "mc:cucumber_slice": 1,
+            "mc:tomato_cut": 1,
+            "mc:onion_slice": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "gyudon_egg": {
+        "name": "mc:gyudon_egg",
+        "result": "mc:gyudon_egg",
+        "requiredLevel": 253,
+        "ingredients": {
+            "mc:gyudon": 1,
+            "minecraft:egg": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "karaagedon": {
+        "name": "mc:karaagedon",
+        "result": "mc:karaagedon",
+        "requiredLevel": 262,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:karaage": 1,
+            "mc:teriyaki_sauce": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "shiso_onigiri": {
+        "name": "mc:shiso_onigiri",
+        "result": {
+            "id": "mc:shiso_onigiri",
+            "count": 2
+        },
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:shiso_leaf": 1,
+            "mc:salt": 1
+        }
+    },
     "tuna_sushi": {
-        name: "mc:tuna_sushi",
-        result: "mc:tuna_sushi",
-        requiredLevel: 100,
-        ingredients: { "mc:cooked_rice_vinegared": 1, "mc:tuna": 1 },
-    },
-    // Generated food expansion start
-    "fish_fillet_abalone": {
-            "name": "mc:fish_fillet_abalone",
-            "result": {
-                    "id": "mc:fish_fillet_abalone",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:abalone": 1
-            }
-    },
-    "fish_fillet_airsac_catfish": {
-            "name": "mc:fish_fillet_airsac_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_airsac_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:airsac_catfish": 1
-            }
-    },
-    "fish_fillet_alfonsino": {
-            "name": "mc:fish_fillet_alfonsino",
-            "result": {
-                    "id": "mc:fish_fillet_alfonsino",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:alfonsino": 1
-            }
-    },
-    "fish_fillet_amberjack": {
-            "name": "mc:fish_fillet_amberjack",
-            "result": {
-                    "id": "mc:fish_fillet_amberjack",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:amberjack": 1
-            }
-    },
-    "fish_fillet_anemonefish": {
-            "name": "mc:fish_fillet_anemonefish",
-            "result": {
-                    "id": "mc:fish_fillet_anemonefish",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:anemonefish": 1
-            }
-    },
-    "fish_fillet_anglerfish": {
-            "name": "mc:fish_fillet_anglerfish",
-            "result": {
-                    "id": "mc:fish_fillet_anglerfish",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:anglerfish": 1
-            }
-    },
-    "fish_fillet_arapaima": {
-            "name": "mc:fish_fillet_arapaima",
-            "result": {
-                    "id": "mc:fish_fillet_arapaima",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:arapaima": 1
-            }
-    },
-    "fish_fillet_armored_searobin": {
-            "name": "mc:fish_fillet_armored_searobin",
-            "result": {
-                    "id": "mc:fish_fillet_armored_searobin",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:armored_searobin": 1
-            }
-    },
-    "fish_fillet_arowana": {
-            "name": "mc:fish_fillet_arowana",
-            "result": {
-                    "id": "mc:fish_fillet_arowana",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:arowana": 1
-            }
-    },
-    "homeprep_chicken_diced": {
-            "name": "mc:homeprep_chicken_diced",
-            "result": {
-                    "id": "mc:homeprep_chicken_diced",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "minecraft:chicken": 1
-            }
-    },
-    "homeprep_mushroom_garnish": {
-            "name": "mc:homeprep_mushroom_garnish",
-            "result": {
-                    "id": "mc:homeprep_mushroom_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2
-            }
-    },
-    "homeprep_tortilla_garnish": {
-            "name": "mc:homeprep_tortilla_garnish",
-            "result": {
-                    "id": "mc:homeprep_tortilla_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:tortilla_dough": 1
-            }
-    },
-    "homeprep_udon_diced": {
-            "name": "mc:homeprep_udon_diced",
-            "result": {
-                    "id": "mc:homeprep_udon_diced",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:udon_noodle": 1
-            }
-    },
-    "homeprep_vinegared_rice_sliced": {
-            "name": "mc:homeprep_vinegared_rice_sliced",
-            "result": {
-                    "id": "mc:homeprep_vinegared_rice_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 3,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1
-            }
-    },
-    "fish_fillet_atka_mackerel": {
-            "name": "mc:fish_fillet_atka_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_atka_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:atka_mackerel": 1
-            }
-    },
-    "fish_fillet_atlantic_salmon": {
-            "name": "mc:fish_fillet_atlantic_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:atlantic_salmon": 1
-            }
-    },
-    "fish_fillet_australasian_salmon": {
-            "name": "mc:fish_fillet_australasian_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_australasian_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:australasian_salmon": 1
-            }
-    },
-    "fish_fillet_australian_prowfish": {
-            "name": "mc:fish_fillet_australian_prowfish",
-            "result": {
-                    "id": "mc:fish_fillet_australian_prowfish",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:australian_prowfish": 1
-            }
-    },
-    "fish_fillet_ballan_wrasse": {
-            "name": "mc:fish_fillet_ballan_wrasse",
-            "result": {
-                    "id": "mc:fish_fillet_ballan_wrasse",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:ballan_wrasse": 1
-            }
-    },
-    "fish_fillet_bangus": {
-            "name": "mc:fish_fillet_bangus",
-            "result": {
-                    "id": "mc:fish_fillet_bangus",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:bangus": 1
-            }
-    },
-    "fish_fillet_barbel": {
-            "name": "mc:fish_fillet_barbel",
-            "result": {
-                    "id": "mc:fish_fillet_barbel",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:barbel": 1
-            }
-    },
-    "fish_fillet_barfish": {
-            "name": "mc:fish_fillet_barfish",
-            "result": {
-                    "id": "mc:fish_fillet_barfish",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:barfish": 1
-            }
-    },
-    "fish_fillet_barred_danio": {
-            "name": "mc:fish_fillet_barred_danio",
-            "result": {
-                    "id": "mc:fish_fillet_barred_danio",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:barred_danio": 1
-            }
-    },
-    "fish_fillet_basslet": {
-            "name": "mc:fish_fillet_basslet",
-            "result": {
-                    "id": "mc:fish_fillet_basslet",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:basslet": 1
-            }
-    },
-    "fish_fillet_beaked_salmon": {
-            "name": "mc:fish_fillet_beaked_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_beaked_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:beaked_salmon": 1
-            }
-    },
-    "fish_fillet_bengal_danio": {
-            "name": "mc:fish_fillet_bengal_danio",
-            "result": {
-                    "id": "mc:fish_fillet_bengal_danio",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:bengal_danio": 1
-            }
-    },
-    "fish_fillet_bigeye": {
-            "name": "mc:fish_fillet_bigeye",
-            "result": {
-                    "id": "mc:fish_fillet_bigeye",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:bigeye": 1
-            }
-    },
-    "fish_fillet_bigmouth_buffalo": {
-            "name": "mc:fish_fillet_bigmouth_buffalo",
-            "result": {
-                    "id": "mc:fish_fillet_bigmouth_buffalo",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:bigmouth_buffalo": 1
-            }
-    },
-    "fish_fillet_bitterling": {
-            "name": "mc:fish_fillet_bitterling",
-            "result": {
-                    "id": "mc:fish_fillet_bitterling",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:bitterling": 1
-            }
-    },
-    "fish_fillet_black_mackerel": {
-            "name": "mc:fish_fillet_black_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_black_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:black_mackerel": 1
-            }
-    },
-    "fish_fillet_black_sea_bass": {
-            "name": "mc:fish_fillet_black_sea_bass",
-            "result": {
-                    "id": "mc:fish_fillet_black_sea_bass",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:black_sea_bass": 1
-            }
-    },
-    "fish_fillet_blackchin": {
-            "name": "mc:fish_fillet_blackchin",
-            "result": {
-                    "id": "mc:fish_fillet_blackchin",
-                    "count": 2
-            },
-            "requiredLevel": 4,
-            "ingredients": {
-                    "mc:blackchin": 1
-            }
-    },
-    "fish_fillet_bleak": {
-            "name": "mc:fish_fillet_bleak",
-            "result": {
-                    "id": "mc:fish_fillet_bleak",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bleak": 1
-            }
-    },
-    "fish_fillet_blobfish": {
-            "name": "mc:fish_fillet_blobfish",
-            "result": {
-                    "id": "mc:fish_fillet_blobfish",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:blobfish": 1
-            }
-    },
-    "fish_fillet_blue_eye_trevalla": {
-            "name": "mc:fish_fillet_blue_eye_trevalla",
-            "result": {
-                    "id": "mc:fish_fillet_blue_eye_trevalla",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:blue_eye_trevalla": 1
-            }
-    },
-    "fish_fillet_blue_triggerfish": {
-            "name": "mc:fish_fillet_blue_triggerfish",
-            "result": {
-                    "id": "mc:fish_fillet_blue_triggerfish",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:blue_triggerfish": 1
-            }
-    },
-    "fish_fillet_bluegill": {
-            "name": "mc:fish_fillet_bluegill",
-            "result": {
-                    "id": "mc:fish_fillet_bluegill",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bluegill": 1
-            }
-    },
-    "fish_fillet_boarfish": {
-            "name": "mc:fish_fillet_boarfish",
-            "result": {
-                    "id": "mc:fish_fillet_boarfish",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:boarfish": 1
-            }
-    },
-    "fish_fillet_bombay_duck": {
-            "name": "mc:fish_fillet_bombay_duck",
-            "result": {
-                    "id": "mc:fish_fillet_bombay_duck",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bombay_duck": 1
-            }
-    },
-    "fish_fillet_bonnetmouth": {
-            "name": "mc:fish_fillet_bonnetmouth",
-            "result": {
-                    "id": "mc:fish_fillet_bonnetmouth",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bonnetmouth": 1
-            }
-    },
-    "fish_fillet_boxfish": {
-            "name": "mc:fish_fillet_boxfish",
-            "result": {
-                    "id": "mc:fish_fillet_boxfish",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:boxfish": 1
-            }
-    },
-    "fish_fillet_bristlemouth": {
-            "name": "mc:fish_fillet_bristlemouth",
-            "result": {
-                    "id": "mc:fish_fillet_bristlemouth",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bristlemouth": 1
-            }
-    },
-    "fish_fillet_brook_lamprey": {
-            "name": "mc:fish_fillet_brook_lamprey",
-            "result": {
-                    "id": "mc:fish_fillet_brook_lamprey",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:brook_lamprey": 1
-            }
-    },
-    "fish_fillet_brown_trout": {
-            "name": "mc:fish_fillet_brown_trout",
-            "result": {
-                    "id": "mc:fish_fillet_brown_trout",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:brown_trout": 1
-            }
-    },
-    "fish_fillet_bullhead": {
-            "name": "mc:fish_fillet_bullhead",
-            "result": {
-                    "id": "mc:fish_fillet_bullhead",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:bullhead": 1
-            }
-    },
-    "fish_fillet_buri": {
-            "name": "mc:fish_fillet_buri",
-            "result": {
-                    "id": "mc:fish_fillet_buri",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:buri": 1
-            }
-    },
-    "fish_fillet_butterfly_ray": {
-            "name": "mc:fish_fillet_butterfly_ray",
-            "result": {
-                    "id": "mc:fish_fillet_butterfly_ray",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:butterfly_ray": 1
-            }
-    },
-    "fish_fillet_canary_rockfish": {
-            "name": "mc:fish_fillet_canary_rockfish",
-            "result": {
-                    "id": "mc:fish_fillet_canary_rockfish",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:canary_rockfish": 1
-            }
-    },
-    "fish_fillet_cardinal_tetra": {
-            "name": "mc:fish_fillet_cardinal_tetra",
-            "result": {
-                    "id": "mc:fish_fillet_cardinal_tetra",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:cardinal_tetra": 1
-            }
-    },
-    "fish_fillet_carpsucker": {
-            "name": "mc:fish_fillet_carpsucker",
-            "result": {
-                    "id": "mc:fish_fillet_carpsucker",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:carpsucker": 1
-            }
-    },
-    "fish_fillet_catla": {
-            "name": "mc:fish_fillet_catla",
-            "result": {
-                    "id": "mc:fish_fillet_catla",
-                    "count": 2
-            },
-            "requiredLevel": 5,
-            "ingredients": {
-                    "mc:catla": 1
-            }
-    },
-    "fish_fillet_chain_pickerel": {
-            "name": "mc:fish_fillet_chain_pickerel",
-            "result": {
-                    "id": "mc:fish_fillet_chain_pickerel",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:chain_pickerel": 1
-            }
-    },
-    "fish_fillet_charr": {
-            "name": "mc:fish_fillet_charr",
-            "result": {
-                    "id": "mc:fish_fillet_charr",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:charr": 1
-            }
-    },
-    "fish_fillet_chinook_salmon": {
-            "name": "mc:fish_fillet_chinook_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_chinook_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:chinook_salmon": 1
-            }
-    },
-    "fish_fillet_cichlid": {
-            "name": "mc:fish_fillet_cichlid",
-            "result": {
-                    "id": "mc:fish_fillet_cichlid",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:cichlid": 1
-            }
-    },
-    "fish_fillet_climbing_gourami": {
-            "name": "mc:fish_fillet_climbing_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_climbing_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:climbing_gourami": 1
-            }
-    },
-    "fish_fillet_clown_triggerfish": {
-            "name": "mc:fish_fillet_clown_triggerfish",
-            "result": {
-                    "id": "mc:fish_fillet_clown_triggerfish",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:clown_triggerfish": 1
-            }
-    },
-    "fish_fillet_codlet": {
-            "name": "mc:fish_fillet_codlet",
-            "result": {
-                    "id": "mc:fish_fillet_codlet",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:codlet": 1
-            }
-    },
-    "fish_fillet_coho_salmon": {
-            "name": "mc:fish_fillet_coho_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_coho_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:coho_salmon": 1
-            }
-    },
-    "fish_fillet_colorado_squawfish": {
-            "name": "mc:fish_fillet_colorado_squawfish",
-            "result": {
-                    "id": "mc:fish_fillet_colorado_squawfish",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:colorado_squawfish": 1
-            }
-    },
-    "fish_fillet_common_carp": {
-            "name": "mc:fish_fillet_common_carp",
-            "result": {
-                    "id": "mc:fish_fillet_common_carp",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:common_carp": 1
-            }
-    },
-    "fish_fillet_convict_cichlid": {
-            "name": "mc:fish_fillet_convict_cichlid",
-            "result": {
-                    "id": "mc:fish_fillet_convict_cichlid",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:convict_cichlid": 1
-            }
-    },
-    "fish_fillet_cow_shark": {
-            "name": "mc:fish_fillet_cow_shark",
-            "result": {
-                    "id": "mc:fish_fillet_cow_shark",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:cow_shark": 1
-            }
-    },
-    "fish_fillet_crappie": {
-            "name": "mc:fish_fillet_crappie",
-            "result": {
-                    "id": "mc:fish_fillet_crappie",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:crappie": 1
-            }
-    },
-    "fish_fillet_crevice_kelpfish": {
-            "name": "mc:fish_fillet_crevice_kelpfish",
-            "result": {
-                    "id": "mc:fish_fillet_crevice_kelpfish",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:crevice_kelpfish": 1
-            }
-    },
-    "fish_fillet_crucian_carp": {
-            "name": "mc:fish_fillet_crucian_carp",
-            "result": {
-                    "id": "mc:fish_fillet_crucian_carp",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:crucian_carp": 1
-            }
-    },
-    "fish_fillet_cutlassfish": {
-            "name": "mc:fish_fillet_cutlassfish",
-            "result": {
-                    "id": "mc:fish_fillet_cutlassfish",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:cutlassfish": 1
-            }
-    },
-    "fish_fillet_dace": {
-            "name": "mc:fish_fillet_dace",
-            "result": {
-                    "id": "mc:fish_fillet_dace",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:dace": 1
-            }
-    },
-    "fish_fillet_dartfish": {
-            "name": "mc:fish_fillet_dartfish",
-            "result": {
-                    "id": "mc:fish_fillet_dartfish",
-                    "count": 2
-            },
-            "requiredLevel": 6,
-            "ingredients": {
-                    "mc:dartfish": 1
-            }
-    },
-    "fish_fillet_deep_sea_smelt": {
-            "name": "mc:fish_fillet_deep_sea_smelt",
-            "result": {
-                    "id": "mc:fish_fillet_deep_sea_smelt",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:deep_sea_smelt": 1
-            }
-    },
-    "fish_fillet_delta_smelt": {
-            "name": "mc:fish_fillet_delta_smelt",
-            "result": {
-                    "id": "mc:fish_fillet_delta_smelt",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:delta_smelt": 1
-            }
-    },
-    "fish_fillet_devario": {
-            "name": "mc:fish_fillet_devario",
-            "result": {
-                    "id": "mc:fish_fillet_devario",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:devario": 1
-            }
-    },
-    "fish_fillet_dogfish": {
-            "name": "mc:fish_fillet_dogfish",
-            "result": {
-                    "id": "mc:fish_fillet_dogfish",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:dogfish": 1
-            }
-    },
-    "fish_fillet_dolly_varden_trout": {
-            "name": "mc:fish_fillet_dolly_varden_trout",
-            "result": {
-                    "id": "mc:fish_fillet_dolly_varden_trout",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:dolly_varden_trout": 1
-            }
-    },
-    "fish_fillet_dory": {
-            "name": "mc:fish_fillet_dory",
-            "result": {
-                    "id": "mc:fish_fillet_dory",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:dory": 1
-            }
-    },
-    "fish_fillet_dragonfish": {
-            "name": "mc:fish_fillet_dragonfish",
-            "result": {
-                    "id": "mc:fish_fillet_dragonfish",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:dragonfish": 1
-            }
-    },
-    "fish_fillet_duckbill": {
-            "name": "mc:fish_fillet_duckbill",
-            "result": {
-                    "id": "mc:fish_fillet_duckbill",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:duckbill": 1
-            }
-    },
-    "fish_fillet_dwarf_gourami": {
-            "name": "mc:fish_fillet_dwarf_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_dwarf_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:dwarf_gourami": 1
-            }
-    },
-    "fish_fillet_eel": {
-            "name": "mc:fish_fillet_eel",
-            "result": {
-                    "id": "mc:fish_fillet_eel",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:eel": 1
-            }
-    },
-    "fish_fillet_eeltail_catfish": {
-            "name": "mc:fish_fillet_eeltail_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_eeltail_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:eeltail_catfish": 1
-            }
-    },
-    "fish_fillet_electric_knifefish": {
-            "name": "mc:fish_fillet_electric_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_electric_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:electric_knifefish": 1
-            }
-    },
-    "fish_fillet_elver": {
-            "name": "mc:fish_fillet_elver",
-            "result": {
-                    "id": "mc:fish_fillet_elver",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:elver": 1
-            }
-    },
-    "fish_fillet_emperor_angelfish": {
-            "name": "mc:fish_fillet_emperor_angelfish",
-            "result": {
-                    "id": "mc:fish_fillet_emperor_angelfish",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:emperor_angelfish": 1
-            }
-    },
-    "fish_fillet_eulachon": {
-            "name": "mc:fish_fillet_eulachon",
-            "result": {
-                    "id": "mc:fish_fillet_eulachon",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:eulachon": 1
-            }
-    },
-    "fish_fillet_european_minnow": {
-            "name": "mc:fish_fillet_european_minnow",
-            "result": {
-                    "id": "mc:fish_fillet_european_minnow",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:european_minnow": 1
-            }
-    },
-    "fish_fillet_false_moray": {
-            "name": "mc:fish_fillet_false_moray",
-            "result": {
-                    "id": "mc:fish_fillet_false_moray",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:false_moray": 1
-            }
-    },
-    "fish_fillet_featherback": {
-            "name": "mc:fish_fillet_featherback",
-            "result": {
-                    "id": "mc:fish_fillet_featherback",
-                    "count": 2
-            },
-            "requiredLevel": 7,
-            "ingredients": {
-                    "mc:featherback": 1
-            }
-    },
-    "fish_fillet_fingerfish": {
-            "name": "mc:fish_fillet_fingerfish",
-            "result": {
-                    "id": "mc:fish_fillet_fingerfish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:fingerfish": 1
-            }
-    },
-    "fish_fillet_flabby_whale_fish": {
-            "name": "mc:fish_fillet_flabby_whale_fish",
-            "result": {
-                    "id": "mc:fish_fillet_flabby_whale_fish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:flabby_whale_fish": 1
-            }
-    },
-    "fish_fillet_flagtail": {
-            "name": "mc:fish_fillet_flagtail",
-            "result": {
-                    "id": "mc:fish_fillet_flagtail",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:flagtail": 1
-            }
-    },
-    "fish_fillet_flathead_catfish": {
-            "name": "mc:fish_fillet_flathead_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_flathead_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:flathead_catfish": 1
-            }
-    },
-    "fish_fillet_flying_gurnard": {
-            "name": "mc:fish_fillet_flying_gurnard",
-            "result": {
-                    "id": "mc:fish_fillet_flying_gurnard",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:flying_gurnard": 1
-            }
-    },
-    "fish_fillet_french_angelfish": {
-            "name": "mc:fish_fillet_french_angelfish",
-            "result": {
-                    "id": "mc:fish_fillet_french_angelfish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:french_angelfish": 1
-            }
-    },
-    "fish_fillet_freshwater_shark": {
-            "name": "mc:fish_fillet_freshwater_shark",
-            "result": {
-                    "id": "mc:fish_fillet_freshwater_shark",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:freshwater_shark": 1
-            }
-    },
-    "fish_fillet_frogmouth_catfish": {
-            "name": "mc:fish_fillet_frogmouth_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_frogmouth_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:frogmouth_catfish": 1
-            }
-    },
-    "fish_fillet_gar": {
-            "name": "mc:fish_fillet_gar",
-            "result": {
-                    "id": "mc:fish_fillet_gar",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:gar": 1
-            }
-    },
-    "fish_fillet_ghost_fish": {
-            "name": "mc:fish_fillet_ghost_fish",
-            "result": {
-                    "id": "mc:fish_fillet_ghost_fish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:ghost_fish": 1
-            }
-    },
-    "fish_fillet_ghost_shark": {
-            "name": "mc:fish_fillet_ghost_shark",
-            "result": {
-                    "id": "mc:fish_fillet_ghost_shark",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:ghost_shark": 1
-            }
-    },
-    "fish_fillet_giant_sea_bass": {
-            "name": "mc:fish_fillet_giant_sea_bass",
-            "result": {
-                    "id": "mc:fish_fillet_giant_sea_bass",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:giant_sea_bass": 1
-            }
-    },
-    "fish_fillet_gizzard_shad": {
-            "name": "mc:fish_fillet_gizzard_shad",
-            "result": {
-                    "id": "mc:fish_fillet_gizzard_shad",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:gizzard_shad": 1
-            }
-    },
-    "fish_fillet_glowlight_danio": {
-            "name": "mc:fish_fillet_glowlight_danio",
-            "result": {
-                    "id": "mc:fish_fillet_glowlight_danio",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:glowlight_danio": 1
-            }
-    },
-    "fish_fillet_golden_dojo": {
-            "name": "mc:fish_fillet_golden_dojo",
-            "result": {
-                    "id": "mc:fish_fillet_golden_dojo",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:golden_dojo": 1
-            }
-    },
-    "fish_fillet_goldeye": {
-            "name": "mc:fish_fillet_goldeye",
-            "result": {
-                    "id": "mc:fish_fillet_goldeye",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:goldeye": 1
-            }
-    },
-    "fish_fillet_gopher_rockfish": {
-            "name": "mc:fish_fillet_gopher_rockfish",
-            "result": {
-                    "id": "mc:fish_fillet_gopher_rockfish",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:gopher_rockfish": 1
-            }
-    },
-    "fish_fillet_gray_mullet": {
-            "name": "mc:fish_fillet_gray_mullet",
-            "result": {
-                    "id": "mc:fish_fillet_gray_mullet",
-                    "count": 2
-            },
-            "requiredLevel": 8,
-            "ingredients": {
-                    "mc:gray_mullet": 1
-            }
-    },
-    "fish_fillet_green_spotted_puffer": {
-            "name": "mc:fish_fillet_green_spotted_puffer",
-            "result": {
-                    "id": "mc:fish_fillet_green_spotted_puffer",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:green_spotted_puffer": 1
-            }
-    },
-    "fish_fillet_grenadier": {
-            "name": "mc:fish_fillet_grenadier",
-            "result": {
-                    "id": "mc:fish_fillet_grenadier",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:grenadier": 1
-            }
-    },
-    "fish_fillet_grunt": {
-            "name": "mc:fish_fillet_grunt",
-            "result": {
-                    "id": "mc:fish_fillet_grunt",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:grunt": 1
-            }
-    },
-    "fish_fillet_guitarfish": {
-            "name": "mc:fish_fillet_guitarfish",
-            "result": {
-                    "id": "mc:fish_fillet_guitarfish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:guitarfish": 1
-            }
-    },
-    "fish_fillet_gunnel": {
-            "name": "mc:fish_fillet_gunnel",
-            "result": {
-                    "id": "mc:fish_fillet_gunnel",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:gunnel": 1
-            }
-    },
-    "fish_fillet_hagfish": {
-            "name": "mc:fish_fillet_hagfish",
-            "result": {
-                    "id": "mc:fish_fillet_hagfish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:hagfish": 1
-            }
-    },
-    "fish_fillet_halfmoon": {
-            "name": "mc:fish_fillet_halfmoon",
-            "result": {
-                    "id": "mc:fish_fillet_halfmoon",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:halfmoon": 1
-            }
-    },
-    "fish_fillet_hammerhead_shark": {
-            "name": "mc:fish_fillet_hammerhead_shark",
-            "result": {
-                    "id": "mc:fish_fillet_hammerhead_shark",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:hammerhead_shark": 1
-            }
-    },
-    "fish_fillet_harelip_sucker": {
-            "name": "mc:fish_fillet_harelip_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_harelip_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:harelip_sucker": 1
-            }
-    },
-    "fish_fillet_herring": {
-            "name": "mc:fish_fillet_herring",
-            "result": {
-                    "id": "mc:fish_fillet_herring",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:herring": 1
-            }
-    },
-    "fish_fillet_hog_sucker": {
-            "name": "mc:fish_fillet_hog_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_hog_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:hog_sucker": 1
-            }
-    },
-    "fish_fillet_horsefish": {
-            "name": "mc:fish_fillet_horsefish",
-            "result": {
-                    "id": "mc:fish_fillet_horsefish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:horsefish": 1
-            }
-    },
-    "fish_fillet_humuhumunukunukuapua_a": {
-            "name": "mc:fish_fillet_humuhumunukunukuapua_a",
-            "result": {
-                    "id": "mc:fish_fillet_humuhumunukunukuapua_a",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:humuhumunukunukuapua_a": 1
-            }
-    },
-    "fish_fillet_ilish_hilsha": {
-            "name": "mc:fish_fillet_ilish_hilsha",
-            "result": {
-                    "id": "mc:fish_fillet_ilish_hilsha",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:ilish_hilsha": 1
-            }
-    },
-    "fish_fillet_jack_dempsey": {
-            "name": "mc:fish_fillet_jack_dempsey",
-            "result": {
-                    "id": "mc:fish_fillet_jack_dempsey",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:jack_dempsey": 1
-            }
-    },
-    "fish_fillet_jawfish": {
-            "name": "mc:fish_fillet_jawfish",
-            "result": {
-                    "id": "mc:fish_fillet_jawfish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:jawfish": 1
-            }
-    },
-    "fish_fillet_jewelfish": {
-            "name": "mc:fish_fillet_jewelfish",
-            "result": {
-                    "id": "mc:fish_fillet_jewelfish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:jewelfish": 1
-            }
-    },
-    "fish_fillet_kingfish": {
-            "name": "mc:fish_fillet_kingfish",
-            "result": {
-                    "id": "mc:fish_fillet_kingfish",
-                    "count": 2
-            },
-            "requiredLevel": 9,
-            "ingredients": {
-                    "mc:kingfish": 1
-            }
-    },
-    "fish_fillet_lake_whitefish": {
-            "name": "mc:fish_fillet_lake_whitefish",
-            "result": {
-                    "id": "mc:fish_fillet_lake_whitefish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:lake_whitefish": 1
-            }
-    },
-    "fish_fillet_leatherjacket": {
-            "name": "mc:fish_fillet_leatherjacket",
-            "result": {
-                    "id": "mc:fish_fillet_leatherjacket",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:leatherjacket": 1
-            }
-    },
-    "fish_fillet_loach_catfish": {
-            "name": "mc:fish_fillet_loach_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_loach_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:loach_catfish": 1
-            }
-    },
-    "fish_fillet_longfin_dragonfish": {
-            "name": "mc:fish_fillet_longfin_dragonfish",
-            "result": {
-                    "id": "mc:fish_fillet_longfin_dragonfish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:longfin_dragonfish": 1
-            }
-    },
-    "fish_fillet_lost_river_sucker": {
-            "name": "mc:fish_fillet_lost_river_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_lost_river_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:lost_river_sucker": 1
-            }
-    },
-    "fish_fillet_madtom": {
-            "name": "mc:fish_fillet_madtom",
-            "result": {
-                    "id": "mc:fish_fillet_madtom",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:madtom": 1
-            }
-    },
-    "fish_fillet_mantis_shrimp": {
-            "name": "mc:fish_fillet_mantis_shrimp",
-            "result": {
-                    "id": "mc:fish_fillet_mantis_shrimp",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:mantis_shrimp": 1
-            }
-    },
-    "fish_fillet_medaka": {
-            "name": "mc:fish_fillet_medaka",
-            "result": {
-                    "id": "mc:fish_fillet_medaka",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:medaka": 1
-            }
-    },
-    "fish_fillet_mooneye": {
-            "name": "mc:fish_fillet_mooneye",
-            "result": {
-                    "id": "mc:fish_fillet_mooneye",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:mooneye": 1
-            }
-    },
-    "fish_fillet_mud_catfish": {
-            "name": "mc:fish_fillet_mud_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_mud_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:mud_catfish": 1
-            }
-    },
-    "fish_fillet_muskellunge": {
-            "name": "mc:fish_fillet_muskellunge",
-            "result": {
-                    "id": "mc:fish_fillet_muskellunge",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:muskellunge": 1
-            }
-    },
-    "fish_fillet_nautilus": {
-            "name": "mc:fish_fillet_nautilus",
-            "result": {
-                    "id": "mc:fish_fillet_nautilus",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:nautilus": 1
-            }
-    },
-    "fish_fillet_oarfish": {
-            "name": "mc:fish_fillet_oarfish",
-            "result": {
-                    "id": "mc:fish_fillet_oarfish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:oarfish": 1
-            }
-    },
-    "fish_fillet_opah": {
-            "name": "mc:fish_fillet_opah",
-            "result": {
-                    "id": "mc:fish_fillet_opah",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:opah": 1
-            }
-    },
-    "fish_fillet_pacific_trout": {
-            "name": "mc:fish_fillet_pacific_trout",
-            "result": {
-                    "id": "mc:fish_fillet_pacific_trout",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:pacific_trout": 1
-            }
-    },
-    "fish_fillet_paradise_fish": {
-            "name": "mc:fish_fillet_paradise_fish",
-            "result": {
-                    "id": "mc:fish_fillet_paradise_fish",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:paradise_fish": 1
-            }
-    },
-    "fish_fillet_pelican_gulper": {
-            "name": "mc:fish_fillet_pelican_gulper",
-            "result": {
-                    "id": "mc:fish_fillet_pelican_gulper",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:pelican_gulper": 1
-            }
-    },
-    "fish_fillet_pike": {
-            "name": "mc:fish_fillet_pike",
-            "result": {
-                    "id": "mc:fish_fillet_pike",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:pike": 1
-            }
-    },
-    "fish_fillet_pollock": {
-            "name": "mc:fish_fillet_pollock",
-            "result": {
-                    "id": "mc:fish_fillet_pollock",
-                    "count": 2
-            },
-            "requiredLevel": 10,
-            "ingredients": {
-                    "mc:pollock": 1
-            }
-    },
-    "fish_fillet_rattail": {
-            "name": "mc:fish_fillet_rattail",
-            "result": {
-                    "id": "mc:fish_fillet_rattail",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:rattail": 1
-            }
-    },
-    "fish_fillet_roosterfish": {
-            "name": "mc:fish_fillet_roosterfish",
-            "result": {
-                    "id": "mc:fish_fillet_roosterfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:roosterfish": 1
-            }
-    },
-    "fish_fillet_russian_sturgeon": {
-            "name": "mc:fish_fillet_russian_sturgeon",
-            "result": {
-                    "id": "mc:fish_fillet_russian_sturgeon",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:russian_sturgeon": 1
-            }
-    },
-    "fish_fillet_sand_stargazer": {
-            "name": "mc:fish_fillet_sand_stargazer",
-            "result": {
-                    "id": "mc:fish_fillet_sand_stargazer",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:sand_stargazer": 1
-            }
-    },
-    "fish_fillet_scallop": {
-            "name": "mc:fish_fillet_scallop",
-            "result": {
-                    "id": "mc:fish_fillet_scallop",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:scallop": 1
-            }
-    },
-    "fish_fillet_sea_bass": {
-            "name": "mc:fish_fillet_sea_bass",
-            "result": {
-                    "id": "mc:fish_fillet_sea_bass",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:sea_bass": 1
-            }
-    },
-    "fish_fillet_sea_lamprey": {
-            "name": "mc:fish_fillet_sea_lamprey",
-            "result": {
-                    "id": "mc:fish_fillet_sea_lamprey",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:sea_lamprey": 1
-            }
-    },
-    "fish_fillet_sheatfish": {
-            "name": "mc:fish_fillet_sheatfish",
-            "result": {
-                    "id": "mc:fish_fillet_sheatfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:sheatfish": 1
-            }
-    },
-    "fish_fillet_skilfish": {
-            "name": "mc:fish_fillet_skilfish",
-            "result": {
-                    "id": "mc:fish_fillet_skilfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:skilfish": 1
-            }
-    },
-    "fish_fillet_smallmouth_bass": {
-            "name": "mc:fish_fillet_smallmouth_bass",
-            "result": {
-                    "id": "mc:fish_fillet_smallmouth_bass",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:smallmouth_bass": 1
-            }
-    },
-    "fish_fillet_snook": {
-            "name": "mc:fish_fillet_snook",
-            "result": {
-                    "id": "mc:fish_fillet_snook",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:snook": 1
-            }
-    },
-    "fish_fillet_spearfish": {
-            "name": "mc:fish_fillet_spearfish",
-            "result": {
-                    "id": "mc:fish_fillet_spearfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:spearfish": 1
-            }
-    },
-    "fish_fillet_sturgeon": {
-            "name": "mc:fish_fillet_sturgeon",
-            "result": {
-                    "id": "mc:fish_fillet_sturgeon",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:sturgeon": 1
-            }
-    },
-    "fish_fillet_swordfish": {
-            "name": "mc:fish_fillet_swordfish",
-            "result": {
-                    "id": "mc:fish_fillet_swordfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:swordfish": 1
-            }
-    },
-    "fish_fillet_tiger_shark": {
-            "name": "mc:fish_fillet_tiger_shark",
-            "result": {
-                    "id": "mc:fish_fillet_tiger_shark",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:tiger_shark": 1
-            }
-    },
-    "fish_fillet_triggerfish": {
-            "name": "mc:fish_fillet_triggerfish",
-            "result": {
-                    "id": "mc:fish_fillet_triggerfish",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:triggerfish": 1
-            }
-    },
-    "fish_fillet_wahoo": {
-            "name": "mc:fish_fillet_wahoo",
-            "result": {
-                    "id": "mc:fish_fillet_wahoo",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:wahoo": 1
-            }
-    },
-    "fish_fillet_white_marlin": {
-            "name": "mc:fish_fillet_white_marlin",
-            "result": {
-                    "id": "mc:fish_fillet_white_marlin",
-                    "count": 2
-            },
-            "requiredLevel": 11,
-            "ingredients": {
-                    "mc:white_marlin": 1
-            }
-    },
-    "fish_fillet_yellowfin_tuna": {
-            "name": "mc:fish_fillet_yellowfin_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_yellowfin_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:yellowfin_tuna": 1
-            }
-    },
-    "fish_fillet_yellowtail_horse_mackerel": {
-            "name": "mc:fish_fillet_yellowtail_horse_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_yellowtail_horse_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:yellowtail_horse_mackerel": 1
-            }
-    },
-    "homeprep_asparagus_garnish": {
-            "name": "mc:homeprep_asparagus_garnish",
-            "result": {
-                    "id": "mc:homeprep_asparagus_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:asparagus_cut": 1
-            }
-    },
-    "homeprep_asparagus_sliced": {
-            "name": "mc:homeprep_asparagus_sliced",
-            "result": {
-                    "id": "mc:homeprep_asparagus_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:asparagus_cut": 1
-            }
-    },
-    "homeprep_beetroot_garnish": {
-            "name": "mc:homeprep_beetroot_garnish",
-            "result": {
-                    "id": "mc:homeprep_beetroot_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "minecraft:beetroot": 2
-            }
-    },
-    "homeprep_carrot_diced": {
-            "name": "mc:homeprep_carrot_diced",
-            "result": {
-                    "id": "mc:homeprep_carrot_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "minecraft:carrot": 2
-            }
-    },
-    "homeprep_cream_diced": {
-            "name": "mc:homeprep_cream_diced",
-            "result": {
-                    "id": "mc:homeprep_cream_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:cream_sauce": 1
-            }
-    },
-    "homeprep_custard_diced": {
-            "name": "mc:homeprep_custard_diced",
-            "result": {
-                    "id": "mc:homeprep_custard_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:custard_cream": 1
-            }
-    },
-    "homeprep_garlic_diced": {
-            "name": "mc:homeprep_garlic_diced",
-            "result": {
-                    "id": "mc:homeprep_garlic_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:garlic_mizin": 1
-            }
-    },
-    "homeprep_ginger_sliced": {
-            "name": "mc:homeprep_ginger_sliced",
-            "result": {
-                    "id": "mc:homeprep_ginger_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:grated_ginger": 1
-            }
-    },
-    "homeprep_honey_diced": {
-            "name": "mc:homeprep_honey_diced",
-            "result": {
-                    "id": "mc:homeprep_honey_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "homeprep_kelp_sliced": {
-            "name": "mc:homeprep_kelp_sliced",
-            "result": {
-                    "id": "mc:homeprep_kelp_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "minecraft:kelp": 2
-            }
-    },
-    "homeprep_leek_garnish": {
-            "name": "mc:homeprep_leek_garnish",
-            "result": {
-                    "id": "mc:homeprep_leek_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:leek_chopped": 1
-            }
-    },
-    "homeprep_pie_dough_sliced": {
-            "name": "mc:homeprep_pie_dough_sliced",
-            "result": {
-                    "id": "mc:homeprep_pie_dough_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:pie_dough": 1
-            }
-    },
-    "homeprep_potato_sliced": {
-            "name": "mc:homeprep_potato_sliced",
-            "result": {
-                    "id": "mc:homeprep_potato_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "minecraft:potato": 2
-            }
-    },
-    "homeprep_rice_garnish": {
-            "name": "mc:homeprep_rice_garnish",
-            "result": {
-                    "id": "mc:homeprep_rice_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:cooked_rice": 1
-            }
-    },
-    "homeprep_teriyaki_garnish": {
-            "name": "mc:homeprep_teriyaki_garnish",
-            "result": {
-                    "id": "mc:homeprep_teriyaki_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:teriyaki_sauce": 1
-            }
-    },
-    "homeprep_zucchini_diced": {
-            "name": "mc:homeprep_zucchini_diced",
-            "result": {
-                    "id": "mc:homeprep_zucchini_diced",
-                    "count": 2
-            },
-            "requiredLevel": 12,
-            "ingredients": {
-                    "mc:zucchini_slice": 1
-            }
-    },
-    "fish_fillet_african_lungfish": {
-            "name": "mc:fish_fillet_african_lungfish",
-            "result": {
-                    "id": "mc:fish_fillet_african_lungfish",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:african_lungfish": 1
-            }
-    },
-    "fish_fillet_alaska_blackfish": {
-            "name": "mc:fish_fillet_alaska_blackfish",
-            "result": {
-                    "id": "mc:fish_fillet_alaska_blackfish",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:alaska_blackfish": 1
-            }
-    },
-    "fish_fillet_algae_eater": {
-            "name": "mc:fish_fillet_algae_eater",
-            "result": {
-                    "id": "mc:fish_fillet_algae_eater",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:algae_eater": 1
-            }
-    },
-    "fish_fillet_american_sole": {
-            "name": "mc:fish_fillet_american_sole",
-            "result": {
-                    "id": "mc:fish_fillet_american_sole",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:american_sole": 1
-            }
-    },
-    "fish_fillet_angelfish": {
-            "name": "mc:fish_fillet_angelfish",
-            "result": {
-                    "id": "mc:fish_fillet_angelfish",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:angelfish": 1
-            }
-    },
-    "fish_fillet_antarctic_cod": {
-            "name": "mc:fish_fillet_antarctic_cod",
-            "result": {
-                    "id": "mc:fish_fillet_antarctic_cod",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:antarctic_cod": 1
-            }
-    },
-    "fish_fillet_archerfish": {
-            "name": "mc:fish_fillet_archerfish",
-            "result": {
-                    "id": "mc:fish_fillet_archerfish",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:archerfish": 1
-            }
-    },
-    "fish_fillet_armorhead": {
-            "name": "mc:fish_fillet_armorhead",
-            "result": {
-                    "id": "mc:fish_fillet_armorhead",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:armorhead": 1
-            }
-    },
-    "fish_fillet_arrowtooth_eel": {
-            "name": "mc:fish_fillet_arrowtooth_eel",
-            "result": {
-                    "id": "mc:fish_fillet_arrowtooth_eel",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:arrowtooth_eel": 1
-            }
-    },
-    "fish_fillet_atlantic_bonito": {
-            "name": "mc:fish_fillet_atlantic_bonito",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_bonito",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:atlantic_bonito": 1
-            }
-    },
-    "fish_fillet_atlantic_saury": {
-            "name": "mc:fish_fillet_atlantic_saury",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_saury",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:atlantic_saury": 1
-            }
-    },
-    "fish_fillet_australian_grayling": {
-            "name": "mc:fish_fillet_australian_grayling",
-            "result": {
-                    "id": "mc:fish_fillet_australian_grayling",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:australian_grayling": 1
-            }
-    },
-    "fish_fillet_ayu": {
-            "name": "mc:fish_fillet_ayu",
-            "result": {
-                    "id": "mc:fish_fillet_ayu",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:ayu": 1
-            }
-    },
-    "fish_fillet_bamboo_shark": {
-            "name": "mc:fish_fillet_bamboo_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bamboo_shark",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:bamboo_shark": 1
-            }
-    },
-    "homeprep_lotus_root_garnish": {
-            "name": "mc:homeprep_lotus_root_garnish",
-            "result": {
-                    "id": "mc:homeprep_lotus_root_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:lotus_root_slice": 1
-            }
-    },
-    "homeprep_peanut_diced": {
-            "name": "mc:homeprep_peanut_diced",
-            "result": {
-                    "id": "mc:homeprep_peanut_diced",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:peanut_butter": 1
-            }
-    },
-    "homeprep_peanut_sliced": {
-            "name": "mc:homeprep_peanut_sliced",
-            "result": {
-                    "id": "mc:homeprep_peanut_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:peanut_butter": 1
-            }
-    },
-    "homeprep_sesame_sliced": {
-            "name": "mc:homeprep_sesame_sliced",
-            "result": {
-                    "id": "mc:homeprep_sesame_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 13,
-            "ingredients": {
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "fish_fillet_banjo": {
-            "name": "mc:fish_fillet_banjo",
-            "result": {
-                    "id": "mc:fish_fillet_banjo",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:banjo": 1
-            }
-    },
-    "fish_fillet_barbel_less_catfish": {
-            "name": "mc:fish_fillet_barbel_less_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_barbel_less_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:barbel_less_catfish": 1
-            }
-    },
-    "fish_fillet_barracuda": {
-            "name": "mc:fish_fillet_barracuda",
-            "result": {
-                    "id": "mc:fish_fillet_barracuda",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:barracuda": 1
-            }
-    },
-    "fish_fillet_barreleye": {
-            "name": "mc:fish_fillet_barreleye",
-            "result": {
-                    "id": "mc:fish_fillet_barreleye",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:barreleye": 1
-            }
-    },
-    "fish_fillet_bat_ray": {
-            "name": "mc:fish_fillet_bat_ray",
-            "result": {
-                    "id": "mc:fish_fillet_bat_ray",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:bat_ray": 1
-            }
-    },
-    "fish_fillet_beaked_sandfish": {
-            "name": "mc:fish_fillet_beaked_sandfish",
-            "result": {
-                    "id": "mc:fish_fillet_beaked_sandfish",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:beaked_sandfish": 1
-            }
-    },
-    "fish_fillet_betta": {
-            "name": "mc:fish_fillet_betta",
-            "result": {
-                    "id": "mc:fish_fillet_betta",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:betta": 1
-            }
-    },
-    "fish_fillet_bigeye_squaretail": {
-            "name": "mc:fish_fillet_bigeye_squaretail",
-            "result": {
-                    "id": "mc:fish_fillet_bigeye_squaretail",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:bigeye_squaretail": 1
-            }
-    },
-    "fish_fillet_bigscale": {
-            "name": "mc:fish_fillet_bigscale",
-            "result": {
-                    "id": "mc:fish_fillet_bigscale",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:bigscale": 1
-            }
-    },
-    "fish_fillet_black_angelfish": {
-            "name": "mc:fish_fillet_black_angelfish",
-            "result": {
-                    "id": "mc:fish_fillet_black_angelfish",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:black_angelfish": 1
-            }
-    },
-    "fish_fillet_black_neon_tetra": {
-            "name": "mc:fish_fillet_black_neon_tetra",
-            "result": {
-                    "id": "mc:fish_fillet_black_neon_tetra",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:black_neon_tetra": 1
-            }
-    },
-    "fish_fillet_black_swallower": {
-            "name": "mc:fish_fillet_black_swallower",
-            "result": {
-                    "id": "mc:fish_fillet_black_swallower",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:black_swallower": 1
-            }
-    },
-    "fish_fillet_blackfin_tuna": {
-            "name": "mc:fish_fillet_blackfin_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_blackfin_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:blackfin_tuna": 1
-            }
-    },
-    "fish_fillet_blenny": {
-            "name": "mc:fish_fillet_blenny",
-            "result": {
-                    "id": "mc:fish_fillet_blenny",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:blenny": 1
-            }
-    },
-    "fish_fillet_blowfish": {
-            "name": "mc:fish_fillet_blowfish",
-            "result": {
-                    "id": "mc:fish_fillet_blowfish",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:blowfish": 1
-            }
-    },
-    "fish_fillet_blue_gourami": {
-            "name": "mc:fish_fillet_blue_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_blue_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:blue_gourami": 1
-            }
-    },
-    "fish_fillet_blue_whiting": {
-            "name": "mc:fish_fillet_blue_whiting",
-            "result": {
-                    "id": "mc:fish_fillet_blue_whiting",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:blue_whiting": 1
-            }
-    },
-    "fish_fillet_bluntnose_knifefish": {
-            "name": "mc:fish_fillet_bluntnose_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_bluntnose_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 14,
-            "ingredients": {
-                    "mc:bluntnose_knifefish": 1
-            }
-    },
-    "fish_fillet_bobtail_snipe_eel": {
-            "name": "mc:fish_fillet_bobtail_snipe_eel",
-            "result": {
-                    "id": "mc:fish_fillet_bobtail_snipe_eel",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bobtail_snipe_eel": 1
-            }
-    },
-    "fish_fillet_bonefish": {
-            "name": "mc:fish_fillet_bonefish",
-            "result": {
-                    "id": "mc:fish_fillet_bonefish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bonefish": 1
-            }
-    },
-    "fish_fillet_bonytail": {
-            "name": "mc:fish_fillet_bonytail",
-            "result": {
-                    "id": "mc:fish_fillet_bonytail",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bonytail": 1
-            }
-    },
-    "fish_fillet_bramble_shark": {
-            "name": "mc:fish_fillet_bramble_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bramble_shark",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bramble_shark": 1
-            }
-    },
-    "fish_fillet_bristlenose_catfish": {
-            "name": "mc:fish_fillet_bristlenose_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_bristlenose_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bristlenose_catfish": 1
-            }
-    },
-    "fish_fillet_brook_stickleback": {
-            "name": "mc:fish_fillet_brook_stickleback",
-            "result": {
-                    "id": "mc:fish_fillet_brook_stickleback",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:brook_stickleback": 1
-            }
-    },
-    "fish_fillet_buffalo_fish": {
-            "name": "mc:fish_fillet_buffalo_fish",
-            "result": {
-                    "id": "mc:fish_fillet_buffalo_fish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:buffalo_fish": 1
-            }
-    },
-    "fish_fillet_bullhead_shark": {
-            "name": "mc:fish_fillet_bullhead_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bullhead_shark",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:bullhead_shark": 1
-            }
-    },
-    "fish_fillet_burma_danio": {
-            "name": "mc:fish_fillet_burma_danio",
-            "result": {
-                    "id": "mc:fish_fillet_burma_danio",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:burma_danio": 1
-            }
-    },
-    "fish_fillet_butterflyfish": {
-            "name": "mc:fish_fillet_butterflyfish",
-            "result": {
-                    "id": "mc:fish_fillet_butterflyfish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:butterflyfish": 1
-            }
-    },
-    "fish_fillet_candiru": {
-            "name": "mc:fish_fillet_candiru",
-            "result": {
-                    "id": "mc:fish_fillet_candiru",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:candiru": 1
-            }
-    },
-    "fish_fillet_cardinalfish": {
-            "name": "mc:fish_fillet_cardinalfish",
-            "result": {
-                    "id": "mc:fish_fillet_cardinalfish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:cardinalfish": 1
-            }
-    },
-    "fish_fillet_cat_shark": {
-            "name": "mc:fish_fillet_cat_shark",
-            "result": {
-                    "id": "mc:fish_fillet_cat_shark",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:cat_shark": 1
-            }
-    },
-    "fish_fillet_cavefish": {
-            "name": "mc:fish_fillet_cavefish",
-            "result": {
-                    "id": "mc:fish_fillet_cavefish",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:cavefish": 1
-            }
-    },
-    "fish_fillet_channel_bass": {
-            "name": "mc:fish_fillet_channel_bass",
-            "result": {
-                    "id": "mc:fish_fillet_channel_bass",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:channel_bass": 1
-            }
-    },
-    "fish_fillet_cherry_salmon": {
-            "name": "mc:fish_fillet_cherry_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_cherry_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:cherry_salmon": 1
-            }
-    },
-    "fish_fillet_chub": {
-            "name": "mc:fish_fillet_chub",
-            "result": {
-                    "id": "mc:fish_fillet_chub",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:chub": 1
-            }
-    },
-    "fish_fillet_cisco": {
-            "name": "mc:fish_fillet_cisco",
-            "result": {
-                    "id": "mc:fish_fillet_cisco",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:cisco": 1
-            }
-    },
-    "fish_fillet_climbing_perch": {
-            "name": "mc:fish_fillet_climbing_perch",
-            "result": {
-                    "id": "mc:fish_fillet_climbing_perch",
-                    "count": 2
-            },
-            "requiredLevel": 15,
-            "ingredients": {
-                    "mc:climbing_perch": 1
-            }
-    },
-    "fish_fillet_clownfish": {
-            "name": "mc:fish_fillet_clownfish",
-            "result": {
-                    "id": "mc:fish_fillet_clownfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:clownfish": 1
-            }
-    },
-    "fish_fillet_codling": {
-            "name": "mc:fish_fillet_codling",
-            "result": {
-                    "id": "mc:fish_fillet_codling",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:codling": 1
-            }
-    },
-    "fish_fillet_coley": {
-            "name": "mc:fish_fillet_coley",
-            "result": {
-                    "id": "mc:fish_fillet_coley",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:coley": 1
-            }
-    },
-    "fish_fillet_combfish": {
-            "name": "mc:fish_fillet_combfish",
-            "result": {
-                    "id": "mc:fish_fillet_combfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:combfish": 1
-            }
-    },
-    "fish_fillet_common_tunny": {
-            "name": "mc:fish_fillet_common_tunny",
-            "result": {
-                    "id": "mc:fish_fillet_common_tunny",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:common_tunny": 1
-            }
-    },
-    "fish_fillet_cookiecutter_shark": {
-            "name": "mc:fish_fillet_cookiecutter_shark",
-            "result": {
-                    "id": "mc:fish_fillet_cookiecutter_shark",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:cookiecutter_shark": 1
-            }
-    },
-    "fish_fillet_cowfish": {
-            "name": "mc:fish_fillet_cowfish",
-            "result": {
-                    "id": "mc:fish_fillet_cowfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:cowfish": 1
-            }
-    },
-    "fish_fillet_crayfish": {
-            "name": "mc:fish_fillet_crayfish",
-            "result": {
-                    "id": "mc:fish_fillet_crayfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:crayfish": 1
-            }
-    },
-    "fish_fillet_croaker": {
-            "name": "mc:fish_fillet_croaker",
-            "result": {
-                    "id": "mc:fish_fillet_croaker",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:croaker": 1
-            }
-    },
-    "fish_fillet_cuckoo_wrasse": {
-            "name": "mc:fish_fillet_cuckoo_wrasse",
-            "result": {
-                    "id": "mc:fish_fillet_cuckoo_wrasse",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:cuckoo_wrasse": 1
-            }
-    },
-    "fish_fillet_cutthroat_eel": {
-            "name": "mc:fish_fillet_cutthroat_eel",
-            "result": {
-                    "id": "mc:fish_fillet_cutthroat_eel",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:cutthroat_eel": 1
-            }
-    },
-    "fish_fillet_daggertooth_pike_conger": {
-            "name": "mc:fish_fillet_daggertooth_pike_conger",
-            "result": {
-                    "id": "mc:fish_fillet_daggertooth_pike_conger",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:daggertooth_pike_conger": 1
-            }
-    },
-    "fish_fillet_dealfish": {
-            "name": "mc:fish_fillet_dealfish",
-            "result": {
-                    "id": "mc:fish_fillet_dealfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:dealfish": 1
-            }
-    },
-    "fish_fillet_deepwater_cardinalfish": {
-            "name": "mc:fish_fillet_deepwater_cardinalfish",
-            "result": {
-                    "id": "mc:fish_fillet_deepwater_cardinalfish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:deepwater_cardinalfish": 1
-            }
-    },
-    "fish_fillet_demoiselle": {
-            "name": "mc:fish_fillet_demoiselle",
-            "result": {
-                    "id": "mc:fish_fillet_demoiselle",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:demoiselle": 1
-            }
-    },
-    "fish_fillet_devil_ray": {
-            "name": "mc:fish_fillet_devil_ray",
-            "result": {
-                    "id": "mc:fish_fillet_devil_ray",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:devil_ray": 1
-            }
-    },
-    "fish_fillet_dogfish_shark": {
-            "name": "mc:fish_fillet_dogfish_shark",
-            "result": {
-                    "id": "mc:fish_fillet_dogfish_shark",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:dogfish_shark": 1
-            }
-    },
-    "fish_fillet_dolphin_fish": {
-            "name": "mc:fish_fillet_dolphin_fish",
-            "result": {
-                    "id": "mc:fish_fillet_dolphin_fish",
-                    "count": 2
-            },
-            "requiredLevel": 16,
-            "ingredients": {
-                    "mc:dolphin_fish": 1
-            }
-    },
-    "fish_fillet_dottyback": {
-            "name": "mc:fish_fillet_dottyback",
-            "result": {
-                    "id": "mc:fish_fillet_dottyback",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:dottyback": 1
-            }
-    },
-    "fish_fillet_driftfish": {
-            "name": "mc:fish_fillet_driftfish",
-            "result": {
-                    "id": "mc:fish_fillet_driftfish",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:driftfish": 1
-            }
-    },
-    "fish_fillet_duckbill_eel": {
-            "name": "mc:fish_fillet_duckbill_eel",
-            "result": {
-                    "id": "mc:fish_fillet_duckbill_eel",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:duckbill_eel": 1
-            }
-    },
-    "fish_fillet_dwarf_loach": {
-            "name": "mc:fish_fillet_dwarf_loach",
-            "result": {
-                    "id": "mc:fish_fillet_dwarf_loach",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:dwarf_loach": 1
-            }
-    },
-    "fish_fillet_eel_cod": {
-            "name": "mc:fish_fillet_eel_cod",
-            "result": {
-                    "id": "mc:fish_fillet_eel_cod",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:eel_cod": 1
-            }
-    },
-    "fish_fillet_elasmobranch": {
-            "name": "mc:fish_fillet_elasmobranch",
-            "result": {
-                    "id": "mc:fish_fillet_elasmobranch",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:elasmobranch": 1
-            }
-    },
-    "fish_fillet_electric_ray": {
-            "name": "mc:fish_fillet_electric_ray",
-            "result": {
-                    "id": "mc:fish_fillet_electric_ray",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:electric_ray": 1
-            }
-    },
-    "fish_fillet_ember_parrotfish": {
-            "name": "mc:fish_fillet_ember_parrotfish",
-            "result": {
-                    "id": "mc:fish_fillet_ember_parrotfish",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:ember_parrotfish": 1
-            }
-    },
-    "fish_fillet_emperor_bream": {
-            "name": "mc:fish_fillet_emperor_bream",
-            "result": {
-                    "id": "mc:fish_fillet_emperor_bream",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:emperor_bream": 1
-            }
-    },
-    "fish_fillet_european_chub": {
-            "name": "mc:fish_fillet_european_chub",
-            "result": {
-                    "id": "mc:fish_fillet_european_chub",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:european_chub": 1
-            }
-    },
-    "fish_fillet_european_perch": {
-            "name": "mc:fish_fillet_european_perch",
-            "result": {
-                    "id": "mc:fish_fillet_european_perch",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:european_perch": 1
-            }
-    },
-    "fish_fillet_false_trevally": {
-            "name": "mc:fish_fillet_false_trevally",
-            "result": {
-                    "id": "mc:fish_fillet_false_trevally",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:false_trevally": 1
-            }
-    },
-    "fish_fillet_fierasfer": {
-            "name": "mc:fish_fillet_fierasfer",
-            "result": {
-                    "id": "mc:fish_fillet_fierasfer",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:fierasfer": 1
-            }
-    },
-    "fish_fillet_fire_bar_danio": {
-            "name": "mc:fish_fillet_fire_bar_danio",
-            "result": {
-                    "id": "mc:fish_fillet_fire_bar_danio",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:fire_bar_danio": 1
-            }
-    },
-    "fish_fillet_flagblenny": {
-            "name": "mc:fish_fillet_flagblenny",
-            "result": {
-                    "id": "mc:fish_fillet_flagblenny",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:flagblenny": 1
-            }
-    },
-    "fish_fillet_flashlight_fish": {
-            "name": "mc:fish_fillet_flashlight_fish",
-            "result": {
-                    "id": "mc:fish_fillet_flashlight_fish",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:flashlight_fish": 1
-            }
-    },
-    "fish_fillet_flier": {
-            "name": "mc:fish_fillet_flier",
-            "result": {
-                    "id": "mc:fish_fillet_flier",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:flier": 1
-            }
-    },
-    "fish_fillet_footballfish": {
-            "name": "mc:fish_fillet_footballfish",
-            "result": {
-                    "id": "mc:fish_fillet_footballfish",
-                    "count": 2
-            },
-            "requiredLevel": 17,
-            "ingredients": {
-                    "mc:footballfish": 1
-            }
-    },
-    "fish_fillet_freshwater_eel": {
-            "name": "mc:fish_fillet_freshwater_eel",
-            "result": {
-                    "id": "mc:fish_fillet_freshwater_eel",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:freshwater_eel": 1
-            }
-    },
-    "fish_fillet_frigate_mackerel": {
-            "name": "mc:fish_fillet_frigate_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_frigate_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:frigate_mackerel": 1
-            }
-    },
-    "fish_fillet_fusilier_fish": {
-            "name": "mc:fish_fillet_fusilier_fish",
-            "result": {
-                    "id": "mc:fish_fillet_fusilier_fish",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:fusilier_fish": 1
-            }
-    },
-    "fish_fillet_garden_eel": {
-            "name": "mc:fish_fillet_garden_eel",
-            "result": {
-                    "id": "mc:fish_fillet_garden_eel",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:garden_eel": 1
-            }
-    },
-    "fish_fillet_ghost_flathead": {
-            "name": "mc:fish_fillet_ghost_flathead",
-            "result": {
-                    "id": "mc:fish_fillet_ghost_flathead",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:ghost_flathead": 1
-            }
-    },
-    "fish_fillet_ghoul": {
-            "name": "mc:fish_fillet_ghoul",
-            "result": {
-                    "id": "mc:fish_fillet_ghoul",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:ghoul": 1
-            }
-    },
-    "fish_fillet_giant_squid": {
-            "name": "mc:fish_fillet_giant_squid",
-            "result": {
-                    "id": "mc:fish_fillet_giant_squid",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:giant_squid": 1
-            }
-    },
-    "fish_fillet_glass_catfish": {
-            "name": "mc:fish_fillet_glass_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_glass_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:glass_catfish": 1
-            }
-    },
-    "fish_fillet_goatfish": {
-            "name": "mc:fish_fillet_goatfish",
-            "result": {
-                    "id": "mc:fish_fillet_goatfish",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:goatfish": 1
-            }
-    },
-    "fish_fillet_golden_loach": {
-            "name": "mc:fish_fillet_golden_loach",
-            "result": {
-                    "id": "mc:fish_fillet_golden_loach",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:golden_loach": 1
-            }
-    },
-    "fish_fillet_goldfish": {
-            "name": "mc:fish_fillet_goldfish",
-            "result": {
-                    "id": "mc:fish_fillet_goldfish",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:goldfish": 1
-            }
-    },
-    "fish_fillet_gourami": {
-            "name": "mc:fish_fillet_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:gourami": 1
-            }
-    },
-    "fish_fillet_gray_reef_shark": {
-            "name": "mc:fish_fillet_gray_reef_shark",
-            "result": {
-                    "id": "mc:fish_fillet_gray_reef_shark",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:gray_reef_shark": 1
-            }
-    },
-    "fish_fillet_green_swordtail": {
-            "name": "mc:fish_fillet_green_swordtail",
-            "result": {
-                    "id": "mc:fish_fillet_green_swordtail",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:green_swordtail": 1
-            }
-    },
-    "fish_fillet_ground_shark": {
-            "name": "mc:fish_fillet_ground_shark",
-            "result": {
-                    "id": "mc:fish_fillet_ground_shark",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:ground_shark": 1
-            }
-    },
-    "fish_fillet_grunt_sculpin": {
-            "name": "mc:fish_fillet_grunt_sculpin",
-            "result": {
-                    "id": "mc:fish_fillet_grunt_sculpin",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:grunt_sculpin": 1
-            }
-    },
-    "fish_fillet_gulf_menhaden": {
-            "name": "mc:fish_fillet_gulf_menhaden",
-            "result": {
-                    "id": "mc:fish_fillet_gulf_menhaden",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:gulf_menhaden": 1
-            }
-    },
-    "fish_fillet_guppy": {
-            "name": "mc:fish_fillet_guppy",
-            "result": {
-                    "id": "mc:fish_fillet_guppy",
-                    "count": 2
-            },
-            "requiredLevel": 18,
-            "ingredients": {
-                    "mc:guppy": 1
-            }
-    },
-    "fish_fillet_hairtail": {
-            "name": "mc:fish_fillet_hairtail",
-            "result": {
-                    "id": "mc:fish_fillet_hairtail",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:hairtail": 1
-            }
-    },
-    "fish_fillet_halibut": {
-            "name": "mc:fish_fillet_halibut",
-            "result": {
-                    "id": "mc:fish_fillet_halibut",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:halibut": 1
-            }
-    },
-    "fish_fillet_hammerjaw": {
-            "name": "mc:fish_fillet_hammerjaw",
-            "result": {
-                    "id": "mc:fish_fillet_hammerjaw",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:hammerjaw": 1
-            }
-    },
-    "fish_fillet_hatchetfish": {
-            "name": "mc:fish_fillet_hatchetfish",
-            "result": {
-                    "id": "mc:fish_fillet_hatchetfish",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:hatchetfish": 1
-            }
-    },
-    "fish_fillet_herring_smelt": {
-            "name": "mc:fish_fillet_herring_smelt",
-            "result": {
-                    "id": "mc:fish_fillet_herring_smelt",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:herring_smelt": 1
-            }
-    },
-    "fish_fillet_hoki": {
-            "name": "mc:fish_fillet_hoki",
-            "result": {
-                    "id": "mc:fish_fillet_hoki",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:hoki": 1
-            }
-    },
-    "fish_fillet_horseshoe_crab": {
-            "name": "mc:fish_fillet_horseshoe_crab",
-            "result": {
-                    "id": "mc:fish_fillet_horseshoe_crab",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:horseshoe_crab": 1
-            }
-    },
-    "fish_fillet_hussar": {
-            "name": "mc:fish_fillet_hussar",
-            "result": {
-                    "id": "mc:fish_fillet_hussar",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:hussar": 1
-            }
-    },
-    "fish_fillet_inanga": {
-            "name": "mc:fish_fillet_inanga",
-            "result": {
-                    "id": "mc:fish_fillet_inanga",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:inanga": 1
-            }
-    },
-    "fish_fillet_jackfish": {
-            "name": "mc:fish_fillet_jackfish",
-            "result": {
-                    "id": "mc:fish_fillet_jackfish",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:jackfish": 1
-            }
-    },
-    "fish_fillet_jellyfish": {
-            "name": "mc:fish_fillet_jellyfish",
-            "result": {
-                    "id": "mc:fish_fillet_jellyfish",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:jellyfish": 1
-            }
-    },
-    "fish_fillet_john_dory": {
-            "name": "mc:fish_fillet_john_dory",
-            "result": {
-                    "id": "mc:fish_fillet_john_dory",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:john_dory": 1
-            }
-    },
-    "fish_fillet_knifefish": {
-            "name": "mc:fish_fillet_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:knifefish": 1
-            }
-    },
-    "fish_fillet_lamprey": {
-            "name": "mc:fish_fillet_lamprey",
-            "result": {
-                    "id": "mc:fish_fillet_lamprey",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:lamprey": 1
-            }
-    },
-    "fish_fillet_ling": {
-            "name": "mc:fish_fillet_ling",
-            "result": {
-                    "id": "mc:fish_fillet_ling",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:ling": 1
-            }
-    },
-    "fish_fillet_lobster": {
-            "name": "mc:fish_fillet_lobster",
-            "result": {
-                    "id": "mc:fish_fillet_lobster",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:lobster": 1
-            }
-    },
-    "fish_fillet_longnose_sucker": {
-            "name": "mc:fish_fillet_longnose_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_longnose_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:longnose_sucker": 1
-            }
-    },
-    "fish_fillet_loweye_catfish": {
-            "name": "mc:fish_fillet_loweye_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_loweye_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 19,
-            "ingredients": {
-                    "mc:loweye_catfish": 1
-            }
-    },
-    "fish_fillet_mahi_mahi": {
-            "name": "mc:fish_fillet_mahi_mahi",
-            "result": {
-                    "id": "mc:fish_fillet_mahi_mahi",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:mahi_mahi": 1
-            }
-    },
-    "fish_fillet_marine_hatchetfish": {
-            "name": "mc:fish_fillet_marine_hatchetfish",
-            "result": {
-                    "id": "mc:fish_fillet_marine_hatchetfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:marine_hatchetfish": 1
-            }
-    },
-    "fish_fillet_mexican_golden_trout": {
-            "name": "mc:fish_fillet_mexican_golden_trout",
-            "result": {
-                    "id": "mc:fish_fillet_mexican_golden_trout",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:mexican_golden_trout": 1
-            }
-    },
-    "fish_fillet_moorish_idol": {
-            "name": "mc:fish_fillet_moorish_idol",
-            "result": {
-                    "id": "mc:fish_fillet_moorish_idol",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:moorish_idol": 1
-            }
-    },
-    "fish_fillet_mudskipper": {
-            "name": "mc:fish_fillet_mudskipper",
-            "result": {
-                    "id": "mc:fish_fillet_mudskipper",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:mudskipper": 1
-            }
-    },
-    "fish_fillet_muskie": {
-            "name": "mc:fish_fillet_muskie",
-            "result": {
-                    "id": "mc:fish_fillet_muskie",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:muskie": 1
-            }
-    },
-    "fish_fillet_needlefish": {
-            "name": "mc:fish_fillet_needlefish",
-            "result": {
-                    "id": "mc:fish_fillet_needlefish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:needlefish": 1
-            }
-    },
-    "fish_fillet_octopus": {
-            "name": "mc:fish_fillet_octopus",
-            "result": {
-                    "id": "mc:fish_fillet_octopus",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:octopus": 1
-            }
-    },
-    "fish_fillet_oscar": {
-            "name": "mc:fish_fillet_oscar",
-            "result": {
-                    "id": "mc:fish_fillet_oscar",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:oscar": 1
-            }
-    },
-    "fish_fillet_pacific_viperfish": {
-            "name": "mc:fish_fillet_pacific_viperfish",
-            "result": {
-                    "id": "mc:fish_fillet_pacific_viperfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:pacific_viperfish": 1
-            }
-    },
-    "fish_fillet_parasitic_catfish": {
-            "name": "mc:fish_fillet_parasitic_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_parasitic_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:parasitic_catfish": 1
-            }
-    },
-    "fish_fillet_pencil_catfish": {
-            "name": "mc:fish_fillet_pencil_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_pencil_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:pencil_catfish": 1
-            }
-    },
-    "fish_fillet_pilchard": {
-            "name": "mc:fish_fillet_pilchard",
-            "result": {
-                    "id": "mc:fish_fillet_pilchard",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:pilchard": 1
-            }
-    },
-    "fish_fillet_pomfret": {
-            "name": "mc:fish_fillet_pomfret",
-            "result": {
-                    "id": "mc:fish_fillet_pomfret",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:pomfret": 1
-            }
-    },
-    "fish_fillet_remora": {
-            "name": "mc:fish_fillet_remora",
-            "result": {
-                    "id": "mc:fish_fillet_remora",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:remora": 1
-            }
-    },
-    "fish_fillet_ropefish": {
-            "name": "mc:fish_fillet_ropefish",
-            "result": {
-                    "id": "mc:fish_fillet_ropefish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:ropefish": 1
-            }
-    },
-    "fish_fillet_sailfish": {
-            "name": "mc:fish_fillet_sailfish",
-            "result": {
-                    "id": "mc:fish_fillet_sailfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:sailfish": 1
-            }
-    },
-    "fish_fillet_sardine": {
-            "name": "mc:fish_fillet_sardine",
-            "result": {
-                    "id": "mc:fish_fillet_sardine",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:sardine": 1
-            }
-    },
-    "fish_fillet_scaly_dragonfish": {
-            "name": "mc:fish_fillet_scaly_dragonfish",
-            "result": {
-                    "id": "mc:fish_fillet_scaly_dragonfish",
-                    "count": 2
-            },
-            "requiredLevel": 20,
-            "ingredients": {
-                    "mc:scaly_dragonfish": 1
-            }
-    },
-    "fish_fillet_sea_catfish": {
-            "name": "mc:fish_fillet_sea_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_sea_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:sea_catfish": 1
-            }
-    },
-    "fish_fillet_sea_snail": {
-            "name": "mc:fish_fillet_sea_snail",
-            "result": {
-                    "id": "mc:fish_fillet_sea_snail",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:sea_snail": 1
-            }
-    },
-    "fish_fillet_shortnose_sucker": {
-            "name": "mc:fish_fillet_shortnose_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_shortnose_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:shortnose_sucker": 1
-            }
-    },
-    "fish_fillet_skipjack_tuna": {
-            "name": "mc:fish_fillet_skipjack_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_skipjack_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:skipjack_tuna": 1
-            }
-    },
-    "fish_fillet_snake_mackerel": {
-            "name": "mc:fish_fillet_snake_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_snake_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:snake_mackerel": 1
-            }
-    },
-    "fish_fillet_sockeye_salmon": {
-            "name": "mc:fish_fillet_sockeye_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_sockeye_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:sockeye_salmon": 1
-            }
-    },
-    "fish_fillet_spiny_dwarf_catfish": {
-            "name": "mc:fish_fillet_spiny_dwarf_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_spiny_dwarf_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:spiny_dwarf_catfish": 1
-            }
-    },
-    "fish_fillet_sunfish": {
-            "name": "mc:fish_fillet_sunfish",
-            "result": {
-                    "id": "mc:fish_fillet_sunfish",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:sunfish": 1
-            }
-    },
-    "fish_fillet_tai": {
-            "name": "mc:fish_fillet_tai",
-            "result": {
-                    "id": "mc:fish_fillet_tai",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:tai": 1
-            }
-    },
-    "fish_fillet_tigerfish": {
-            "name": "mc:fish_fillet_tigerfish",
-            "result": {
-                    "id": "mc:fish_fillet_tigerfish",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:tigerfish": 1
-            }
-    },
-    "fish_fillet_tripletail": {
-            "name": "mc:fish_fillet_tripletail",
-            "result": {
-                    "id": "mc:fish_fillet_tripletail",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:tripletail": 1
-            }
-    },
-    "fish_fillet_walleye": {
-            "name": "mc:fish_fillet_walleye",
-            "result": {
-                    "id": "mc:fish_fillet_walleye",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:walleye": 1
-            }
-    },
-    "fish_fillet_wrasse": {
-            "name": "mc:fish_fillet_wrasse",
-            "result": {
-                    "id": "mc:fish_fillet_wrasse",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:wrasse": 1
-            }
-    },
-    "fish_fillet_yellowtail": {
-            "name": "mc:fish_fillet_yellowtail",
-            "result": {
-                    "id": "mc:fish_fillet_yellowtail",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:yellowtail": 1
-            }
-    },
-    "fish_fillet_zebra_tilapia": {
-            "name": "mc:fish_fillet_zebra_tilapia",
-            "result": {
-                    "id": "mc:fish_fillet_zebra_tilapia",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:zebra_tilapia": 1
-            }
-    },
-    "homeprep_chicken_sliced": {
-            "name": "mc:homeprep_chicken_sliced",
-            "result": {
-                    "id": "mc:homeprep_chicken_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "minecraft:chicken": 1
-            }
-    },
-    "homeprep_pie_dough_garnish": {
-            "name": "mc:homeprep_pie_dough_garnish",
-            "result": {
-                    "id": "mc:homeprep_pie_dough_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:pie_dough": 1
-            }
-    },
-    "homeprep_pork_diced": {
-            "name": "mc:homeprep_pork_diced",
-            "result": {
-                    "id": "mc:homeprep_pork_diced",
-                    "count": 2
-            },
-            "requiredLevel": 21,
-            "ingredients": {
-                    "mc:pork_chop": 1
-            }
-    },
-    "homeprep_anko_diced": {
-            "name": "mc:homeprep_anko_diced",
-            "result": {
-                    "id": "mc:homeprep_anko_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:anko": 1
-            }
-    },
-    "homeprep_cabbage_diced": {
-            "name": "mc:homeprep_cabbage_diced",
-            "result": {
-                    "id": "mc:homeprep_cabbage_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1
-            }
-    },
-    "homeprep_chili_diced": {
-            "name": "mc:homeprep_chili_diced",
-            "result": {
-                    "id": "mc:homeprep_chili_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:chili_powder": 1
-            }
-    },
-    "homeprep_chocolate_diced": {
-            "name": "mc:homeprep_chocolate_diced",
-            "result": {
-                    "id": "mc:homeprep_chocolate_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "homeprep_chocolate_sliced": {
-            "name": "mc:homeprep_chocolate_sliced",
-            "result": {
-                    "id": "mc:homeprep_chocolate_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "homeprep_coffee_diced": {
-            "name": "mc:homeprep_coffee_diced",
-            "result": {
-                    "id": "mc:homeprep_coffee_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:coffee": 1
-            }
-    },
-    "homeprep_garlic_garnish": {
-            "name": "mc:homeprep_garlic_garnish",
-            "result": {
-                    "id": "mc:homeprep_garlic_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:garlic_mizin": 1
-            }
-    },
-    "homeprep_garlic_sliced": {
-            "name": "mc:homeprep_garlic_sliced",
-            "result": {
-                    "id": "mc:homeprep_garlic_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:garlic_mizin": 1
-            }
-    },
-    "homeprep_honey_garnish": {
-            "name": "mc:homeprep_honey_garnish",
-            "result": {
-                    "id": "mc:homeprep_honey_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "homeprep_honey_sliced": {
-            "name": "mc:homeprep_honey_sliced",
-            "result": {
-                    "id": "mc:homeprep_honey_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "minecraft:honey_bottle": 1
-            }
-    },
-    "homeprep_onion_sliced": {
-            "name": "mc:homeprep_onion_sliced",
-            "result": {
-                    "id": "mc:homeprep_onion_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:onion": 1
-            }
-    },
-    "homeprep_pineapple_diced": {
-            "name": "mc:homeprep_pineapple_diced",
-            "result": {
-                    "id": "mc:homeprep_pineapple_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "homeprep_potato_garnish": {
-            "name": "mc:homeprep_potato_garnish",
-            "result": {
-                    "id": "mc:homeprep_potato_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "minecraft:potato": 2
-            }
-    },
-    "homeprep_sesame_garnish": {
-            "name": "mc:homeprep_sesame_garnish",
-            "result": {
-                    "id": "mc:homeprep_sesame_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "homeprep_soba_diced": {
-            "name": "mc:homeprep_soba_diced",
-            "result": {
-                    "id": "mc:homeprep_soba_diced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:soba_noodle": 1
-            }
-    },
-    "homeprep_udon_sliced": {
-            "name": "mc:homeprep_udon_sliced",
-            "result": {
-                    "id": "mc:homeprep_udon_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:udon_noodle": 1
-            }
-    },
-    "homeprep_vinegared_rice_garnish": {
-            "name": "mc:homeprep_vinegared_rice_garnish",
-            "result": {
-                    "id": "mc:homeprep_vinegared_rice_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1
-            }
-    },
-    "homeprep_zucchini_sliced": {
-            "name": "mc:homeprep_zucchini_sliced",
-            "result": {
-                    "id": "mc:homeprep_zucchini_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 22,
-            "ingredients": {
-                    "mc:zucchini_slice": 1
-            }
-    },
-    "fish_fillet_aholehole": {
-            "name": "mc:fish_fillet_aholehole",
-            "result": {
-                    "id": "mc:fish_fillet_aholehole",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:aholehole": 1
-            }
-    },
-    "fish_fillet_albacore": {
-            "name": "mc:fish_fillet_albacore",
-            "result": {
-                    "id": "mc:fish_fillet_albacore",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:albacore": 1
-            }
-    },
-    "fish_fillet_alligator_gar": {
-            "name": "mc:fish_fillet_alligator_gar",
-            "result": {
-                    "id": "mc:fish_fillet_alligator_gar",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:alligator_gar": 1
-            }
-    },
-    "fish_fillet_amur_pike": {
-            "name": "mc:fish_fillet_amur_pike",
-            "result": {
-                    "id": "mc:fish_fillet_amur_pike",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:amur_pike": 1
-            }
-    },
-    "fish_fillet_angler": {
-            "name": "mc:fish_fillet_angler",
-            "result": {
-                    "id": "mc:fish_fillet_angler",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:angler": 1
-            }
-    },
-    "fish_fillet_antarctic_icefish": {
-            "name": "mc:fish_fillet_antarctic_icefish",
-            "result": {
-                    "id": "mc:fish_fillet_antarctic_icefish",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:antarctic_icefish": 1
-            }
-    },
-    "fish_fillet_arctic_char": {
-            "name": "mc:fish_fillet_arctic_char",
-            "result": {
-                    "id": "mc:fish_fillet_arctic_char",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:arctic_char": 1
-            }
-    },
-    "fish_fillet_armorhead_catfish": {
-            "name": "mc:fish_fillet_armorhead_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_armorhead_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:armorhead_catfish": 1
-            }
-    },
-    "fish_fillet_asian_carp": {
-            "name": "mc:fish_fillet_asian_carp",
-            "result": {
-                    "id": "mc:fish_fillet_asian_carp",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:asian_carp": 1
-            }
-    },
-    "fish_fillet_atlantic_cod": {
-            "name": "mc:fish_fillet_atlantic_cod",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_cod",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:atlantic_cod": 1
-            }
-    },
-    "fish_fillet_atlantic_sharpnose_shark": {
-            "name": "mc:fish_fillet_atlantic_sharpnose_shark",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_sharpnose_shark",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:atlantic_sharpnose_shark": 1
-            }
-    },
-    "fish_fillet_australian_herring": {
-            "name": "mc:fish_fillet_australian_herring",
-            "result": {
-                    "id": "mc:fish_fillet_australian_herring",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:australian_herring": 1
-            }
-    },
-    "fish_fillet_baikal_oilfish": {
-            "name": "mc:fish_fillet_baikal_oilfish",
-            "result": {
-                    "id": "mc:fish_fillet_baikal_oilfish",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:baikal_oilfish": 1
-            }
-    },
-    "homeprep_carrot_sliced": {
-            "name": "mc:homeprep_carrot_sliced",
-            "result": {
-                    "id": "mc:homeprep_carrot_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "minecraft:carrot": 2
-            }
-    },
-    "homeprep_custard_sliced": {
-            "name": "mc:homeprep_custard_sliced",
-            "result": {
-                    "id": "mc:homeprep_custard_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:custard_cream": 1
-            }
-    },
-    "homeprep_ginger_garnish": {
-            "name": "mc:homeprep_ginger_garnish",
-            "result": {
-                    "id": "mc:homeprep_ginger_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:grated_ginger": 1
-            }
-    },
-    "homeprep_kelp_garnish": {
-            "name": "mc:homeprep_kelp_garnish",
-            "result": {
-                    "id": "mc:homeprep_kelp_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "minecraft:kelp": 2
-            }
-    },
-    "homeprep_onion_diced": {
-            "name": "mc:homeprep_onion_diced",
-            "result": {
-                    "id": "mc:homeprep_onion_diced",
-                    "count": 2
-            },
-            "requiredLevel": 23,
-            "ingredients": {
-                    "mc:onion": 1
-            }
-    },
-    "fish_fillet_banded_killifish": {
-            "name": "mc:fish_fillet_banded_killifish",
-            "result": {
-                    "id": "mc:fish_fillet_banded_killifish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:banded_killifish": 1
-            }
-    },
-    "fish_fillet_banjo_catfish": {
-            "name": "mc:fish_fillet_banjo_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_banjo_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:banjo_catfish": 1
-            }
-    },
-    "fish_fillet_barbeled_dragonfish": {
-            "name": "mc:fish_fillet_barbeled_dragonfish",
-            "result": {
-                    "id": "mc:fish_fillet_barbeled_dragonfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:barbeled_dragonfish": 1
-            }
-    },
-    "fish_fillet_barracudina": {
-            "name": "mc:fish_fillet_barracudina",
-            "result": {
-                    "id": "mc:fish_fillet_barracudina",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:barracudina": 1
-            }
-    },
-    "fish_fillet_basking_shark": {
-            "name": "mc:fish_fillet_basking_shark",
-            "result": {
-                    "id": "mc:fish_fillet_basking_shark",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:basking_shark": 1
-            }
-    },
-    "fish_fillet_batfish": {
-            "name": "mc:fish_fillet_batfish",
-            "result": {
-                    "id": "mc:fish_fillet_batfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:batfish": 1
-            }
-    },
-    "fish_fillet_beardfish": {
-            "name": "mc:fish_fillet_beardfish",
-            "result": {
-                    "id": "mc:fish_fillet_beardfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:beardfish": 1
-            }
-    },
-    "fish_fillet_bichir": {
-            "name": "mc:fish_fillet_bichir",
-            "result": {
-                    "id": "mc:fish_fillet_bichir",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:bichir": 1
-            }
-    },
-    "fish_fillet_bigeye_tuna": {
-            "name": "mc:fish_fillet_bigeye_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_bigeye_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:bigeye_tuna": 1
-            }
-    },
-    "fish_fillet_bigscale_pomfret": {
-            "name": "mc:fish_fillet_bigscale_pomfret",
-            "result": {
-                    "id": "mc:fish_fillet_bigscale_pomfret",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:bigscale_pomfret": 1
-            }
-    },
-    "fish_fillet_black_bass": {
-            "name": "mc:fish_fillet_black_bass",
-            "result": {
-                    "id": "mc:fish_fillet_black_bass",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:black_bass": 1
-            }
-    },
-    "fish_fillet_black_scabbardfish": {
-            "name": "mc:fish_fillet_black_scabbardfish",
-            "result": {
-                    "id": "mc:fish_fillet_black_scabbardfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:black_scabbardfish": 1
-            }
-    },
-    "fish_fillet_black_tetra": {
-            "name": "mc:fish_fillet_black_tetra",
-            "result": {
-                    "id": "mc:fish_fillet_black_tetra",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:black_tetra": 1
-            }
-    },
-    "fish_fillet_blackfish": {
-            "name": "mc:fish_fillet_blackfish",
-            "result": {
-                    "id": "mc:fish_fillet_blackfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:blackfish": 1
-            }
-    },
-    "fish_fillet_blind_goby": {
-            "name": "mc:fish_fillet_blind_goby",
-            "result": {
-                    "id": "mc:fish_fillet_blind_goby",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:blind_goby": 1
-            }
-    },
-    "fish_fillet_blue_catfish": {
-            "name": "mc:fish_fillet_blue_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_blue_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:blue_catfish": 1
-            }
-    },
-    "fish_fillet_blue_redstripe_danio": {
-            "name": "mc:fish_fillet_blue_redstripe_danio",
-            "result": {
-                    "id": "mc:fish_fillet_blue_redstripe_danio",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:blue_redstripe_danio": 1
-            }
-    },
-    "fish_fillet_bluefin_tuna": {
-            "name": "mc:fish_fillet_bluefin_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_bluefin_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 24,
-            "ingredients": {
-                    "mc:bluefin_tuna": 1
-            }
-    },
-    "fish_fillet_bluntnose_minnow": {
-            "name": "mc:fish_fillet_bluntnose_minnow",
-            "result": {
-                    "id": "mc:fish_fillet_bluntnose_minnow",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bluntnose_minnow": 1
-            }
-    },
-    "fish_fillet_bocaccio": {
-            "name": "mc:fish_fillet_bocaccio",
-            "result": {
-                    "id": "mc:fish_fillet_bocaccio",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bocaccio": 1
-            }
-    },
-    "fish_fillet_bonito": {
-            "name": "mc:fish_fillet_bonito",
-            "result": {
-                    "id": "mc:fish_fillet_bonito",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bonito": 1
-            }
-    },
-    "fish_fillet_bonytongue": {
-            "name": "mc:fish_fillet_bonytongue",
-            "result": {
-                    "id": "mc:fish_fillet_bonytongue",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bonytongue": 1
-            }
-    },
-    "fish_fillet_bream": {
-            "name": "mc:fish_fillet_bream",
-            "result": {
-                    "id": "mc:fish_fillet_bream",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bream": 1
-            }
-    },
-    "fish_fillet_broadband_dogfish": {
-            "name": "mc:fish_fillet_broadband_dogfish",
-            "result": {
-                    "id": "mc:fish_fillet_broadband_dogfish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:broadband_dogfish": 1
-            }
-    },
-    "fish_fillet_brook_trout": {
-            "name": "mc:fish_fillet_brook_trout",
-            "result": {
-                    "id": "mc:fish_fillet_brook_trout",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:brook_trout": 1
-            }
-    },
-    "fish_fillet_bull_shark": {
-            "name": "mc:fish_fillet_bull_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bull_shark",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bull_shark": 1
-            }
-    },
-    "fish_fillet_bumblebee_goby": {
-            "name": "mc:fish_fillet_bumblebee_goby",
-            "result": {
-                    "id": "mc:fish_fillet_bumblebee_goby",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:bumblebee_goby": 1
-            }
-    },
-    "fish_fillet_burrowing_goby": {
-            "name": "mc:fish_fillet_burrowing_goby",
-            "result": {
-                    "id": "mc:fish_fillet_burrowing_goby",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:burrowing_goby": 1
-            }
-    },
-    "fish_fillet_california_flyingfish": {
-            "name": "mc:fish_fillet_california_flyingfish",
-            "result": {
-                    "id": "mc:fish_fillet_california_flyingfish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:california_flyingfish": 1
-            }
-    },
-    "fish_fillet_candlefish": {
-            "name": "mc:fish_fillet_candlefish",
-            "result": {
-                    "id": "mc:fish_fillet_candlefish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:candlefish": 1
-            }
-    },
-    "fish_fillet_carp": {
-            "name": "mc:fish_fillet_carp",
-            "result": {
-                    "id": "mc:fish_fillet_carp",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:carp": 1
-            }
-    },
-    "fish_fillet_catalufa": {
-            "name": "mc:fish_fillet_catalufa",
-            "result": {
-                    "id": "mc:fish_fillet_catalufa",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:catalufa": 1
-            }
-    },
-    "fish_fillet_celebes_rainbowfish": {
-            "name": "mc:fish_fillet_celebes_rainbowfish",
-            "result": {
-                    "id": "mc:fish_fillet_celebes_rainbowfish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:celebes_rainbowfish": 1
-            }
-    },
-    "fish_fillet_channel_catfish": {
-            "name": "mc:fish_fillet_channel_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_channel_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:channel_catfish": 1
-            }
-    },
-    "fish_fillet_cherubfish": {
-            "name": "mc:fish_fillet_cherubfish",
-            "result": {
-                    "id": "mc:fish_fillet_cherubfish",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:cherubfish": 1
-            }
-    },
-    "fish_fillet_chubsucker": {
-            "name": "mc:fish_fillet_chubsucker",
-            "result": {
-                    "id": "mc:fish_fillet_chubsucker",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:chubsucker": 1
-            }
-    },
-    "fish_fillet_clam": {
-            "name": "mc:fish_fillet_clam",
-            "result": {
-                    "id": "mc:fish_fillet_clam",
-                    "count": 2
-            },
-            "requiredLevel": 25,
-            "ingredients": {
-                    "mc:clam": 1
-            }
-    },
-    "fish_fillet_clingfish": {
-            "name": "mc:fish_fillet_clingfish",
-            "result": {
-                    "id": "mc:fish_fillet_clingfish",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:clingfish": 1
-            }
-    },
-    "fish_fillet_cobbler": {
-            "name": "mc:fish_fillet_cobbler",
-            "result": {
-                    "id": "mc:fish_fillet_cobbler",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:cobbler": 1
-            }
-    },
-    "fish_fillet_coelacanth": {
-            "name": "mc:fish_fillet_coelacanth",
-            "result": {
-                    "id": "mc:fish_fillet_coelacanth",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:coelacanth": 1
-            }
-    },
-    "fish_fillet_collared_carpetshark": {
-            "name": "mc:fish_fillet_collared_carpetshark",
-            "result": {
-                    "id": "mc:fish_fillet_collared_carpetshark",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:collared_carpetshark": 1
-            }
-    },
-    "fish_fillet_combtail_gourami": {
-            "name": "mc:fish_fillet_combtail_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_combtail_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:combtail_gourami": 1
-            }
-    },
-    "fish_fillet_conger_eel": {
-            "name": "mc:fish_fillet_conger_eel",
-            "result": {
-                    "id": "mc:fish_fillet_conger_eel",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:conger_eel": 1
-            }
-    },
-    "fish_fillet_coolie_loach": {
-            "name": "mc:fish_fillet_coolie_loach",
-            "result": {
-                    "id": "mc:fish_fillet_coolie_loach",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:coolie_loach": 1
-            }
-    },
-    "fish_fillet_cownose_ray": {
-            "name": "mc:fish_fillet_cownose_ray",
-            "result": {
-                    "id": "mc:fish_fillet_cownose_ray",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:cownose_ray": 1
-            }
-    },
-    "fish_fillet_creek_chub": {
-            "name": "mc:fish_fillet_creek_chub",
-            "result": {
-                    "id": "mc:fish_fillet_creek_chub",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:creek_chub": 1
-            }
-    },
-    "fish_fillet_crocodile_icefish": {
-            "name": "mc:fish_fillet_crocodile_icefish",
-            "result": {
-                    "id": "mc:fish_fillet_crocodile_icefish",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:crocodile_icefish": 1
-            }
-    },
-    "fish_fillet_cusk": {
-            "name": "mc:fish_fillet_cusk",
-            "result": {
-                    "id": "mc:fish_fillet_cusk",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:cusk": 1
-            }
-    },
-    "fish_fillet_cutthroat_trout": {
-            "name": "mc:fish_fillet_cutthroat_trout",
-            "result": {
-                    "id": "mc:fish_fillet_cutthroat_trout",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:cutthroat_trout": 1
-            }
-    },
-    "fish_fillet_damselfish": {
-            "name": "mc:fish_fillet_damselfish",
-            "result": {
-                    "id": "mc:fish_fillet_damselfish",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:damselfish": 1
-            }
-    },
-    "fish_fillet_death_valley_pupfish": {
-            "name": "mc:fish_fillet_death_valley_pupfish",
-            "result": {
-                    "id": "mc:fish_fillet_death_valley_pupfish",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:death_valley_pupfish": 1
-            }
-    },
-    "fish_fillet_deepwater_flathead": {
-            "name": "mc:fish_fillet_deepwater_flathead",
-            "result": {
-                    "id": "mc:fish_fillet_deepwater_flathead",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:deepwater_flathead": 1
-            }
-    },
-    "fish_fillet_denticle_herring": {
-            "name": "mc:fish_fillet_denticle_herring",
-            "result": {
-                    "id": "mc:fish_fillet_denticle_herring",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:denticle_herring": 1
-            }
-    },
-    "fish_fillet_dhufish": {
-            "name": "mc:fish_fillet_dhufish",
-            "result": {
-                    "id": "mc:fish_fillet_dhufish",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:dhufish": 1
-            }
-    },
-    "fish_fillet_dogteeth_tetra": {
-            "name": "mc:fish_fillet_dogteeth_tetra",
-            "result": {
-                    "id": "mc:fish_fillet_dogteeth_tetra",
-                    "count": 2
-            },
-            "requiredLevel": 26,
-            "ingredients": {
-                    "mc:dogteeth_tetra": 1
-            }
-    },
-    "fish_fillet_dorab_wolf_herring": {
-            "name": "mc:fish_fillet_dorab_wolf_herring",
-            "result": {
-                    "id": "mc:fish_fillet_dorab_wolf_herring",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:dorab_wolf_herring": 1
-            }
-    },
-    "fish_fillet_dragon_goby": {
-            "name": "mc:fish_fillet_dragon_goby",
-            "result": {
-                    "id": "mc:fish_fillet_dragon_goby",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:dragon_goby": 1
-            }
-    },
-    "fish_fillet_driftwood_catfish": {
-            "name": "mc:fish_fillet_driftwood_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_driftwood_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:driftwood_catfish": 1
-            }
-    },
-    "fish_fillet_dusky_grouper": {
-            "name": "mc:fish_fillet_dusky_grouper",
-            "result": {
-                    "id": "mc:fish_fillet_dusky_grouper",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:dusky_grouper": 1
-            }
-    },
-    "fish_fillet_eagle_ray": {
-            "name": "mc:fish_fillet_eagle_ray",
-            "result": {
-                    "id": "mc:fish_fillet_eagle_ray",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:eagle_ray": 1
-            }
-    },
-    "fish_fillet_eel_goby": {
-            "name": "mc:fish_fillet_eel_goby",
-            "result": {
-                    "id": "mc:fish_fillet_eel_goby",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:eel_goby": 1
-            }
-    },
-    "fish_fillet_electric_catfish": {
-            "name": "mc:fish_fillet_electric_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_electric_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:electric_catfish": 1
-            }
-    },
-    "fish_fillet_elephant_fish": {
-            "name": "mc:fish_fillet_elephant_fish",
-            "result": {
-                    "id": "mc:fish_fillet_elephant_fish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:elephant_fish": 1
-            }
-    },
-    "fish_fillet_emerald_catfish": {
-            "name": "mc:fish_fillet_emerald_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_emerald_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:emerald_catfish": 1
-            }
-    },
-    "fish_fillet_escolar": {
-            "name": "mc:fish_fillet_escolar",
-            "result": {
-                    "id": "mc:fish_fillet_escolar",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:escolar": 1
-            }
-    },
-    "fish_fillet_european_eel": {
-            "name": "mc:fish_fillet_european_eel",
-            "result": {
-                    "id": "mc:fish_fillet_european_eel",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:european_eel": 1
-            }
-    },
-    "fish_fillet_false_brotula": {
-            "name": "mc:fish_fillet_false_brotula",
-            "result": {
-                    "id": "mc:fish_fillet_false_brotula",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:false_brotula": 1
-            }
-    },
-    "fish_fillet_fangtooth": {
-            "name": "mc:fish_fillet_fangtooth",
-            "result": {
-                    "id": "mc:fish_fillet_fangtooth",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:fangtooth": 1
-            }
-    },
-    "fish_fillet_filefish": {
-            "name": "mc:fish_fillet_filefish",
-            "result": {
-                    "id": "mc:fish_fillet_filefish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:filefish": 1
-            }
-    },
-    "fish_fillet_fire_goby": {
-            "name": "mc:fish_fillet_fire_goby",
-            "result": {
-                    "id": "mc:fish_fillet_fire_goby",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:fire_goby": 1
-            }
-    },
-    "fish_fillet_flagfin": {
-            "name": "mc:fish_fillet_flagfin",
-            "result": {
-                    "id": "mc:fish_fillet_flagfin",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:flagfin": 1
-            }
-    },
-    "fish_fillet_flatfish": {
-            "name": "mc:fish_fillet_flatfish",
-            "result": {
-                    "id": "mc:fish_fillet_flatfish",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:flatfish": 1
-            }
-    },
-    "fish_fillet_flounder": {
-            "name": "mc:fish_fillet_flounder",
-            "result": {
-                    "id": "mc:fish_fillet_flounder",
-                    "count": 2
-            },
-            "requiredLevel": 27,
-            "ingredients": {
-                    "mc:flounder": 1
-            }
-    },
-    "fish_fillet_forehead_brooder": {
-            "name": "mc:fish_fillet_forehead_brooder",
-            "result": {
-                    "id": "mc:fish_fillet_forehead_brooder",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:forehead_brooder": 1
-            }
-    },
-    "fish_fillet_freshwater_goby": {
-            "name": "mc:fish_fillet_freshwater_goby",
-            "result": {
-                    "id": "mc:fish_fillet_freshwater_goby",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:freshwater_goby": 1
-            }
-    },
-    "fish_fillet_frilled_shark": {
-            "name": "mc:fish_fillet_frilled_shark",
-            "result": {
-                    "id": "mc:fish_fillet_frilled_shark",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:frilled_shark": 1
-            }
-    },
-    "fish_fillet_galjoen_fish": {
-            "name": "mc:fish_fillet_galjoen_fish",
-            "result": {
-                    "id": "mc:fish_fillet_galjoen_fish",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:galjoen_fish": 1
-            }
-    },
-    "fish_fillet_garibaldi": {
-            "name": "mc:fish_fillet_garibaldi",
-            "result": {
-                    "id": "mc:fish_fillet_garibaldi",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:garibaldi": 1
-            }
-    },
-    "fish_fillet_ghost_knifefish": {
-            "name": "mc:fish_fillet_ghost_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_ghost_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:ghost_knifefish": 1
-            }
-    },
-    "fish_fillet_giant_danio": {
-            "name": "mc:fish_fillet_giant_danio",
-            "result": {
-                    "id": "mc:fish_fillet_giant_danio",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:giant_danio": 1
-            }
-    },
-    "fish_fillet_gibberfish": {
-            "name": "mc:fish_fillet_gibberfish",
-            "result": {
-                    "id": "mc:fish_fillet_gibberfish",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:gibberfish": 1
-            }
-    },
-    "fish_fillet_glass_knifefish": {
-            "name": "mc:fish_fillet_glass_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_glass_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:glass_knifefish": 1
-            }
-    },
-    "fish_fillet_goblin_shark": {
-            "name": "mc:fish_fillet_goblin_shark",
-            "result": {
-                    "id": "mc:fish_fillet_goblin_shark",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:goblin_shark": 1
-            }
-    },
-    "fish_fillet_golden_shiner": {
-            "name": "mc:fish_fillet_golden_shiner",
-            "result": {
-                    "id": "mc:fish_fillet_golden_shiner",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:golden_shiner": 1
-            }
-    },
-    "fish_fillet_gombessa": {
-            "name": "mc:fish_fillet_gombessa",
-            "result": {
-                    "id": "mc:fish_fillet_gombessa",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:gombessa": 1
-            }
-    },
-    "fish_fillet_grass_carp": {
-            "name": "mc:fish_fillet_grass_carp",
-            "result": {
-                    "id": "mc:fish_fillet_grass_carp",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:grass_carp": 1
-            }
-    },
-    "fish_fillet_grayling": {
-            "name": "mc:fish_fillet_grayling",
-            "result": {
-                    "id": "mc:fish_fillet_grayling",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:grayling": 1
-            }
-    },
-    "fish_fillet_greeneye": {
-            "name": "mc:fish_fillet_greeneye",
-            "result": {
-                    "id": "mc:fish_fillet_greeneye",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:greeneye": 1
-            }
-    },
-    "fish_fillet_grouper": {
-            "name": "mc:fish_fillet_grouper",
-            "result": {
-                    "id": "mc:fish_fillet_grouper",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:grouper": 1
-            }
-    },
-    "fish_fillet_grunter": {
-            "name": "mc:fish_fillet_grunter",
-            "result": {
-                    "id": "mc:fish_fillet_grunter",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:grunter": 1
-            }
-    },
-    "fish_fillet_gulper": {
-            "name": "mc:fish_fillet_gulper",
-            "result": {
-                    "id": "mc:fish_fillet_gulper",
-                    "count": 2
-            },
-            "requiredLevel": 28,
-            "ingredients": {
-                    "mc:gulper": 1
-            }
-    },
-    "fish_fillet_gurnard": {
-            "name": "mc:fish_fillet_gurnard",
-            "result": {
-                    "id": "mc:fish_fillet_gurnard",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:gurnard": 1
-            }
-    },
-    "fish_fillet_hake": {
-            "name": "mc:fish_fillet_hake",
-            "result": {
-                    "id": "mc:fish_fillet_hake",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:hake": 1
-            }
-    },
-    "fish_fillet_halosaur": {
-            "name": "mc:fish_fillet_halosaur",
-            "result": {
-                    "id": "mc:fish_fillet_halosaur",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:halosaur": 1
-            }
-    },
-    "fish_fillet_handfish": {
-            "name": "mc:fish_fillet_handfish",
-            "result": {
-                    "id": "mc:fish_fillet_handfish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:handfish": 1
-            }
-    },
-    "fish_fillet_hawkfish": {
-            "name": "mc:fish_fillet_hawkfish",
-            "result": {
-                    "id": "mc:fish_fillet_hawkfish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:hawkfish": 1
-            }
-    },
-    "fish_fillet_hickory_shad": {
-            "name": "mc:fish_fillet_hickory_shad",
-            "result": {
-                    "id": "mc:fish_fillet_hickory_shad",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:hickory_shad": 1
-            }
-    },
-    "fish_fillet_horn_shark": {
-            "name": "mc:fish_fillet_horn_shark",
-            "result": {
-                    "id": "mc:fish_fillet_horn_shark",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:horn_shark": 1
-            }
-    },
-    "fish_fillet_houndshark": {
-            "name": "mc:fish_fillet_houndshark",
-            "result": {
-                    "id": "mc:fish_fillet_houndshark",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:houndshark": 1
-            }
-    },
-    "fish_fillet_icefish": {
-            "name": "mc:fish_fillet_icefish",
-            "result": {
-                    "id": "mc:fish_fillet_icefish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:icefish": 1
-            }
-    },
-    "fish_fillet_inconnu": {
-            "name": "mc:fish_fillet_inconnu",
-            "result": {
-                    "id": "mc:fish_fillet_inconnu",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:inconnu": 1
-            }
-    },
-    "fish_fillet_japanese_eel": {
-            "name": "mc:fish_fillet_japanese_eel",
-            "result": {
-                    "id": "mc:fish_fillet_japanese_eel",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:japanese_eel": 1
-            }
-    },
-    "fish_fillet_jellynose_fish": {
-            "name": "mc:fish_fillet_jellynose_fish",
-            "result": {
-                    "id": "mc:fish_fillet_jellynose_fish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:jellynose_fish": 1
-            }
-    },
-    "fish_fillet_king_of_the_salmon": {
-            "name": "mc:fish_fillet_king_of_the_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_king_of_the_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:king_of_the_salmon": 1
-            }
-    },
-    "fish_fillet_koi": {
-            "name": "mc:fish_fillet_koi",
-            "result": {
-                    "id": "mc:fish_fillet_koi",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:koi": 1
-            }
-    },
-    "fish_fillet_lanternfish": {
-            "name": "mc:fish_fillet_lanternfish",
-            "result": {
-                    "id": "mc:fish_fillet_lanternfish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:lanternfish": 1
-            }
-    },
-    "fish_fillet_lionfish": {
-            "name": "mc:fish_fillet_lionfish",
-            "result": {
-                    "id": "mc:fish_fillet_lionfish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:lionfish": 1
-            }
-    },
-    "fish_fillet_long_finned_char": {
-            "name": "mc:fish_fillet_long_finned_char",
-            "result": {
-                    "id": "mc:fish_fillet_long_finned_char",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:long_finned_char": 1
-            }
-    },
-    "fish_fillet_longnose_whiptail_catfish": {
-            "name": "mc:fish_fillet_longnose_whiptail_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_longnose_whiptail_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 29,
-            "ingredients": {
-                    "mc:longnose_whiptail_catfish": 1
-            }
-    },
-    "fish_fillet_lungfish": {
-            "name": "mc:fish_fillet_lungfish",
-            "result": {
-                    "id": "mc:fish_fillet_lungfish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:lungfish": 1
-            }
-    },
-    "fish_fillet_manefish": {
-            "name": "mc:fish_fillet_manefish",
-            "result": {
-                    "id": "mc:fish_fillet_manefish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:manefish": 1
-            }
-    },
-    "fish_fillet_marlin": {
-            "name": "mc:fish_fillet_marlin",
-            "result": {
-                    "id": "mc:fish_fillet_marlin",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:marlin": 1
-            }
-    },
-    "fish_fillet_milkfish": {
-            "name": "mc:fish_fillet_milkfish",
-            "result": {
-                    "id": "mc:fish_fillet_milkfish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:milkfish": 1
-            }
-    },
-    "fish_fillet_moray_eel": {
-            "name": "mc:fish_fillet_moray_eel",
-            "result": {
-                    "id": "mc:fish_fillet_moray_eel",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:moray_eel": 1
-            }
-    },
-    "fish_fillet_mullet": {
-            "name": "mc:fish_fillet_mullet",
-            "result": {
-                    "id": "mc:fish_fillet_mullet",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:mullet": 1
-            }
-    },
-    "fish_fillet_mussel": {
-            "name": "mc:fish_fillet_mussel",
-            "result": {
-                    "id": "mc:fish_fillet_mussel",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:mussel": 1
-            }
-    },
-    "fish_fillet_new_world_rivuline": {
-            "name": "mc:fish_fillet_new_world_rivuline",
-            "result": {
-                    "id": "mc:fish_fillet_new_world_rivuline",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:new_world_rivuline": 1
-            }
-    },
-    "fish_fillet_oilfish": {
-            "name": "mc:fish_fillet_oilfish",
-            "result": {
-                    "id": "mc:fish_fillet_oilfish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:oilfish": 1
-            }
-    },
-    "fish_fillet_oyster": {
-            "name": "mc:fish_fillet_oyster",
-            "result": {
-                    "id": "mc:fish_fillet_oyster",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:oyster": 1
-            }
-    },
-    "fish_fillet_paddlefish": {
-            "name": "mc:fish_fillet_paddlefish",
-            "result": {
-                    "id": "mc:fish_fillet_paddlefish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:paddlefish": 1
-            }
-    },
-    "fish_fillet_parrotfish": {
-            "name": "mc:fish_fillet_parrotfish",
-            "result": {
-                    "id": "mc:fish_fillet_parrotfish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:parrotfish": 1
-            }
-    },
-    "fish_fillet_peppered_corydoras": {
-            "name": "mc:fish_fillet_peppered_corydoras",
-            "result": {
-                    "id": "mc:fish_fillet_peppered_corydoras",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:peppered_corydoras": 1
-            }
-    },
-    "fish_fillet_piranha": {
-            "name": "mc:fish_fillet_piranha",
-            "result": {
-                    "id": "mc:fish_fillet_piranha",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:piranha": 1
-            }
-    },
-    "fish_fillet_pupfish": {
-            "name": "mc:fish_fillet_pupfish",
-            "result": {
-                    "id": "mc:fish_fillet_pupfish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:pupfish": 1
-            }
-    },
-    "fish_fillet_roach": {
-            "name": "mc:fish_fillet_roach",
-            "result": {
-                    "id": "mc:fish_fillet_roach",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:roach": 1
-            }
-    },
-    "fish_fillet_rudd": {
-            "name": "mc:fish_fillet_rudd",
-            "result": {
-                    "id": "mc:fish_fillet_rudd",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:rudd": 1
-            }
-    },
-    "fish_fillet_sand_knifefish": {
-            "name": "mc:fish_fillet_sand_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_sand_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:sand_knifefish": 1
-            }
-    },
-    "fish_fillet_saury": {
-            "name": "mc:fish_fillet_saury",
-            "result": {
-                    "id": "mc:fish_fillet_saury",
-                    "count": 2
-            },
-            "requiredLevel": 30,
-            "ingredients": {
-                    "mc:saury": 1
-            }
-    },
-    "fish_fillet_scat": {
-            "name": "mc:fish_fillet_scat",
-            "result": {
-                    "id": "mc:fish_fillet_scat",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:scat": 1
-            }
-    },
-    "fish_fillet_sea_​​cucumber": {
-            "name": "mc:fish_fillet_sea_​​cucumber",
-            "result": {
-                    "id": "mc:fish_fillet_sea_​​cucumber",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:sea_​​cucumber": 1
-            }
-    },
-    "fish_fillet_sea_urchin": {
-            "name": "mc:fish_fillet_sea_urchin",
-            "result": {
-                    "id": "mc:fish_fillet_sea_urchin",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:sea_urchin": 1
-            }
-    },
-    "fish_fillet_shovelnose_sturgeon": {
-            "name": "mc:fish_fillet_shovelnose_sturgeon",
-            "result": {
-                    "id": "mc:fish_fillet_shovelnose_sturgeon",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:shovelnose_sturgeon": 1
-            }
-    },
-    "fish_fillet_slickhead": {
-            "name": "mc:fish_fillet_slickhead",
-            "result": {
-                    "id": "mc:fish_fillet_slickhead",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:slickhead": 1
-            }
-    },
-    "fish_fillet_snakehead": {
-            "name": "mc:fish_fillet_snakehead",
-            "result": {
-                    "id": "mc:fish_fillet_snakehead",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:snakehead": 1
-            }
-    },
-    "fish_fillet_south_american_lungfish": {
-            "name": "mc:fish_fillet_south_american_lungfish",
-            "result": {
-                    "id": "mc:fish_fillet_south_american_lungfish",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:south_american_lungfish": 1
-            }
-    },
-    "fish_fillet_starfish": {
-            "name": "mc:fish_fillet_starfish",
-            "result": {
-                    "id": "mc:fish_fillet_starfish",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:starfish": 1
-            }
-    },
-    "fish_fillet_surgeonfish": {
-            "name": "mc:fish_fillet_surgeonfish",
-            "result": {
-                    "id": "mc:fish_fillet_surgeonfish",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:surgeonfish": 1
-            }
-    },
-    "fish_fillet_tarpon": {
-            "name": "mc:fish_fillet_tarpon",
-            "result": {
-                    "id": "mc:fish_fillet_tarpon",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:tarpon": 1
-            }
-    },
-    "fish_fillet_tilapia": {
-            "name": "mc:fish_fillet_tilapia",
-            "result": {
-                    "id": "mc:fish_fillet_tilapia",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:tilapia": 1
-            }
-    },
-    "fish_fillet_tuna": {
-            "name": "mc:fish_fillet_tuna",
-            "result": {
-                    "id": "mc:fish_fillet_tuna",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:tuna": 1
-            }
-    },
-    "fish_fillet_warty_angler": {
-            "name": "mc:fish_fillet_warty_angler",
-            "result": {
-                    "id": "mc:fish_fillet_warty_angler",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:warty_angler": 1
-            }
-    },
-    "fish_fillet_yamame_trout": {
-            "name": "mc:fish_fillet_yamame_trout",
-            "result": {
-                    "id": "mc:fish_fillet_yamame_trout",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:yamame_trout": 1
-            }
-    },
-    "fish_fillet_yellowtail_amberjack": {
-            "name": "mc:fish_fillet_yellowtail_amberjack",
-            "result": {
-                    "id": "mc:fish_fillet_yellowtail_amberjack",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:yellowtail_amberjack": 1
-            }
-    },
-    "homeprep_butter_diced": {
-            "name": "mc:homeprep_butter_diced",
-            "result": {
-                    "id": "mc:homeprep_butter_diced",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:butter": 1
-            }
-    },
-    "homeprep_cream_sliced": {
-            "name": "mc:homeprep_cream_sliced",
-            "result": {
-                    "id": "mc:homeprep_cream_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:cream_sauce": 1
-            }
-    },
-    "homeprep_zucchini_garnish": {
-            "name": "mc:homeprep_zucchini_garnish",
-            "result": {
-                    "id": "mc:homeprep_zucchini_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 31,
-            "ingredients": {
-                    "mc:zucchini_slice": 1
-            }
-    },
-    "homeprep_anko_sliced": {
-            "name": "mc:homeprep_anko_sliced",
-            "result": {
-                    "id": "mc:homeprep_anko_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:anko": 1
-            }
-    },
-    "homeprep_apple_diced": {
-            "name": "mc:homeprep_apple_diced",
-            "result": {
-                    "id": "mc:homeprep_apple_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "minecraft:apple": 1
-            }
-    },
-    "homeprep_apple_sliced": {
-            "name": "mc:homeprep_apple_sliced",
-            "result": {
-                    "id": "mc:homeprep_apple_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "minecraft:apple": 1
-            }
-    },
-    "homeprep_beef_diced": {
-            "name": "mc:homeprep_beef_diced",
-            "result": {
-                    "id": "mc:homeprep_beef_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:beef_loin": 1
-            }
-    },
-    "homeprep_carrot_garnish": {
-            "name": "mc:homeprep_carrot_garnish",
-            "result": {
-                    "id": "mc:homeprep_carrot_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "minecraft:carrot": 2
-            }
-    },
-    "homeprep_chicken_garnish": {
-            "name": "mc:homeprep_chicken_garnish",
-            "result": {
-                    "id": "mc:homeprep_chicken_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "minecraft:chicken": 1
-            }
-    },
-    "homeprep_chili_sliced": {
-            "name": "mc:homeprep_chili_sliced",
-            "result": {
-                    "id": "mc:homeprep_chili_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:chili_powder": 1
-            }
-    },
-    "homeprep_custard_garnish": {
-            "name": "mc:homeprep_custard_garnish",
-            "result": {
-                    "id": "mc:homeprep_custard_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:custard_cream": 1
-            }
-    },
-    "homeprep_milk_diced": {
-            "name": "mc:homeprep_milk_diced",
-            "result": {
-                    "id": "mc:homeprep_milk_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:milk": 1
-            }
-    },
-    "homeprep_peanut_garnish": {
-            "name": "mc:homeprep_peanut_garnish",
-            "result": {
-                    "id": "mc:homeprep_peanut_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:peanut_butter": 1
-            }
-    },
-    "homeprep_pineapple_sliced": {
-            "name": "mc:homeprep_pineapple_sliced",
-            "result": {
-                    "id": "mc:homeprep_pineapple_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "homeprep_pork_garnish": {
-            "name": "mc:homeprep_pork_garnish",
-            "result": {
-                    "id": "mc:homeprep_pork_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:pork_chop": 1
-            }
-    },
-    "homeprep_pork_sliced": {
-            "name": "mc:homeprep_pork_sliced",
-            "result": {
-                    "id": "mc:homeprep_pork_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:pork_chop": 1
-            }
-    },
-    "homeprep_ramen_diced": {
-            "name": "mc:homeprep_ramen_diced",
-            "result": {
-                    "id": "mc:homeprep_ramen_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:noodle": 1
-            }
-    },
-    "homeprep_soba_garnish": {
-            "name": "mc:homeprep_soba_garnish",
-            "result": {
-                    "id": "mc:homeprep_soba_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:soba_noodle": 1
-            }
-    },
-    "homeprep_soba_sliced": {
-            "name": "mc:homeprep_soba_sliced",
-            "result": {
-                    "id": "mc:homeprep_soba_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:soba_noodle": 1
-            }
-    },
-    "homeprep_strawberry_diced": {
-            "name": "mc:homeprep_strawberry_diced",
-            "result": {
-                    "id": "mc:homeprep_strawberry_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:straw_berry": 1
-            }
-    },
-    "homeprep_tomato_diced": {
-            "name": "mc:homeprep_tomato_diced",
-            "result": {
-                    "id": "mc:homeprep_tomato_diced",
-                    "count": 2
-            },
-            "requiredLevel": 32,
-            "ingredients": {
-                    "mc:tomato_sauce": 1
-            }
-    },
-    "fish_fillet_airbreathing_catfish": {
-            "name": "mc:fish_fillet_airbreathing_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_airbreathing_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:airbreathing_catfish": 1
-            }
-    },
-    "fish_fillet_alewife": {
-            "name": "mc:fish_fillet_alewife",
-            "result": {
-                    "id": "mc:fish_fillet_alewife",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:alewife": 1
-            }
-    },
-    "fish_fillet_alligatorfish": {
-            "name": "mc:fish_fillet_alligatorfish",
-            "result": {
-                    "id": "mc:fish_fillet_alligatorfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:alligatorfish": 1
-            }
-    },
-    "fish_fillet_anchovy": {
-            "name": "mc:fish_fillet_anchovy",
-            "result": {
-                    "id": "mc:fish_fillet_anchovy",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:anchovy": 1
-            }
-    },
-    "fish_fillet_angler_catfish": {
-            "name": "mc:fish_fillet_angler_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_angler_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:angler_catfish": 1
-            }
-    },
-    "fish_fillet_antenna_codlet": {
-            "name": "mc:fish_fillet_antenna_codlet",
-            "result": {
-                    "id": "mc:fish_fillet_antenna_codlet",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:antenna_codlet": 1
-            }
-    },
-    "fish_fillet_armored_gurnard": {
-            "name": "mc:fish_fillet_armored_gurnard",
-            "result": {
-                    "id": "mc:fish_fillet_armored_gurnard",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:armored_gurnard": 1
-            }
-    },
-    "fish_fillet_armoured_catfish": {
-            "name": "mc:fish_fillet_armoured_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_armoured_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:armoured_catfish": 1
-            }
-    },
-    "fish_fillet_asiatic_glassfish": {
-            "name": "mc:fish_fillet_asiatic_glassfish",
-            "result": {
-                    "id": "mc:fish_fillet_asiatic_glassfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:asiatic_glassfish": 1
-            }
-    },
-    "fish_fillet_atlantic_herring": {
-            "name": "mc:fish_fillet_atlantic_herring",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_herring",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:atlantic_herring": 1
-            }
-    },
-    "fish_fillet_atlantic_silverside": {
-            "name": "mc:fish_fillet_atlantic_silverside",
-            "result": {
-                    "id": "mc:fish_fillet_atlantic_silverside",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:atlantic_silverside": 1
-            }
-    },
-    "fish_fillet_australian_lungfish": {
-            "name": "mc:fish_fillet_australian_lungfish",
-            "result": {
-                    "id": "mc:fish_fillet_australian_lungfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:australian_lungfish": 1
-            }
-    },
-    "fish_fillet_bala_shark": {
-            "name": "mc:fish_fillet_bala_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bala_shark",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:bala_shark": 1
-            }
-    },
-    "fish_fillet_bandfish": {
-            "name": "mc:fish_fillet_bandfish",
-            "result": {
-                    "id": "mc:fish_fillet_bandfish",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:bandfish": 1
-            }
-    },
-    "fish_fillet_barb": {
-            "name": "mc:fish_fillet_barb",
-            "result": {
-                    "id": "mc:fish_fillet_barb",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:barb": 1
-            }
-    },
-    "fish_fillet_barbeled_houndshark": {
-            "name": "mc:fish_fillet_barbeled_houndshark",
-            "result": {
-                    "id": "mc:fish_fillet_barbeled_houndshark",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:barbeled_houndshark": 1
-            }
-    },
-    "fish_fillet_barramundi": {
-            "name": "mc:fish_fillet_barramundi",
-            "result": {
-                    "id": "mc:fish_fillet_barramundi",
-                    "count": 2
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:barramundi": 1
-            }
-    },
-    "homeprep_udon_garnish": {
-            "name": "mc:homeprep_udon_garnish",
-            "result": {
-                    "id": "mc:homeprep_udon_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 33,
-            "ingredients": {
-                    "mc:udon_noodle": 1
-            }
-    },
-    "fish_fillet_bass": {
-            "name": "mc:fish_fillet_bass",
-            "result": {
-                    "id": "mc:fish_fillet_bass",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bass": 1
-            }
-    },
-    "fish_fillet_beachsalmon": {
-            "name": "mc:fish_fillet_beachsalmon",
-            "result": {
-                    "id": "mc:fish_fillet_beachsalmon",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:beachsalmon": 1
-            }
-    },
-    "fish_fillet_beluga_sturgeon": {
-            "name": "mc:fish_fillet_beluga_sturgeon",
-            "result": {
-                    "id": "mc:fish_fillet_beluga_sturgeon",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:beluga_sturgeon": 1
-            }
-    },
-    "fish_fillet_bicolor_goat_fish": {
-            "name": "mc:fish_fillet_bicolor_goat_fish",
-            "result": {
-                    "id": "mc:fish_fillet_bicolor_goat_fish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bicolor_goat_fish": 1
-            }
-    },
-    "fish_fillet_bighead_carp": {
-            "name": "mc:fish_fillet_bighead_carp",
-            "result": {
-                    "id": "mc:fish_fillet_bighead_carp",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bighead_carp": 1
-            }
-    },
-    "fish_fillet_billfish": {
-            "name": "mc:fish_fillet_billfish",
-            "result": {
-                    "id": "mc:fish_fillet_billfish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:billfish": 1
-            }
-    },
-    "fish_fillet_black_dragonfish": {
-            "name": "mc:fish_fillet_black_dragonfish",
-            "result": {
-                    "id": "mc:fish_fillet_black_dragonfish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:black_dragonfish": 1
-            }
-    },
-    "fish_fillet_black_scalyfin": {
-            "name": "mc:fish_fillet_black_scalyfin",
-            "result": {
-                    "id": "mc:fish_fillet_black_scalyfin",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:black_scalyfin": 1
-            }
-    },
-    "fish_fillet_black_triggerfish": {
-            "name": "mc:fish_fillet_black_triggerfish",
-            "result": {
-                    "id": "mc:fish_fillet_black_triggerfish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:black_triggerfish": 1
-            }
-    },
-    "fish_fillet_blacktip_reef_shark": {
-            "name": "mc:fish_fillet_blacktip_reef_shark",
-            "result": {
-                    "id": "mc:fish_fillet_blacktip_reef_shark",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:blacktip_reef_shark": 1
-            }
-    },
-    "fish_fillet_blind_shark": {
-            "name": "mc:fish_fillet_blind_shark",
-            "result": {
-                    "id": "mc:fish_fillet_blind_shark",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:blind_shark": 1
-            }
-    },
-    "fish_fillet_blue_danio": {
-            "name": "mc:fish_fillet_blue_danio",
-            "result": {
-                    "id": "mc:fish_fillet_blue_danio",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:blue_danio": 1
-            }
-    },
-    "fish_fillet_blue_shark": {
-            "name": "mc:fish_fillet_blue_shark",
-            "result": {
-                    "id": "mc:fish_fillet_blue_shark",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:blue_shark": 1
-            }
-    },
-    "fish_fillet_bluefish": {
-            "name": "mc:fish_fillet_bluefish",
-            "result": {
-                    "id": "mc:fish_fillet_bluefish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bluefish": 1
-            }
-    },
-    "fish_fillet_boafish": {
-            "name": "mc:fish_fillet_boafish",
-            "result": {
-                    "id": "mc:fish_fillet_boafish",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:boafish": 1
-            }
-    },
-    "fish_fillet_boga": {
-            "name": "mc:fish_fillet_boga",
-            "result": {
-                    "id": "mc:fish_fillet_boga",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:boga": 1
-            }
-    },
-    "fish_fillet_bonnethead_shark": {
-            "name": "mc:fish_fillet_bonnethead_shark",
-            "result": {
-                    "id": "mc:fish_fillet_bonnethead_shark",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bonnethead_shark": 1
-            }
-    },
-    "fish_fillet_bowfin": {
-            "name": "mc:fish_fillet_bowfin",
-            "result": {
-                    "id": "mc:fish_fillet_bowfin",
-                    "count": 2
-            },
-            "requiredLevel": 34,
-            "ingredients": {
-                    "mc:bowfin": 1
-            }
-    },
-    "fish_fillet_brill": {
-            "name": "mc:fish_fillet_brill",
-            "result": {
-                    "id": "mc:fish_fillet_brill",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:brill": 1
-            }
-    },
-    "fish_fillet_bronze_corydoras": {
-            "name": "mc:fish_fillet_bronze_corydoras",
-            "result": {
-                    "id": "mc:fish_fillet_bronze_corydoras",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:bronze_corydoras": 1
-            }
-    },
-    "fish_fillet_brotula": {
-            "name": "mc:fish_fillet_brotula",
-            "result": {
-                    "id": "mc:fish_fillet_brotula",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:brotula": 1
-            }
-    },
-    "fish_fillet_bull_trout": {
-            "name": "mc:fish_fillet_bull_trout",
-            "result": {
-                    "id": "mc:fish_fillet_bull_trout",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:bull_trout": 1
-            }
-    },
-    "fish_fillet_burbot": {
-            "name": "mc:fish_fillet_burbot",
-            "result": {
-                    "id": "mc:fish_fillet_burbot",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:burbot": 1
-            }
-    },
-    "fish_fillet_butterfish": {
-            "name": "mc:fish_fillet_butterfish",
-            "result": {
-                    "id": "mc:fish_fillet_butterfish",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:butterfish": 1
-            }
-    },
-    "fish_fillet_california_halibut": {
-            "name": "mc:fish_fillet_california_halibut",
-            "result": {
-                    "id": "mc:fish_fillet_california_halibut",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:california_halibut": 1
-            }
-    },
-    "fish_fillet_capelin": {
-            "name": "mc:fish_fillet_capelin",
-            "result": {
-                    "id": "mc:fish_fillet_capelin",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:capelin": 1
-            }
-    },
-    "fish_fillet_carpetshark": {
-            "name": "mc:fish_fillet_carpetshark",
-            "result": {
-                    "id": "mc:fish_fillet_carpetshark",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:carpetshark": 1
-            }
-    },
-    "fish_fillet_catfish": {
-            "name": "mc:fish_fillet_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:catfish": 1
-            }
-    },
-    "fish_fillet_central_mudminnow": {
-            "name": "mc:fish_fillet_central_mudminnow",
-            "result": {
-                    "id": "mc:fish_fillet_central_mudminnow",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:central_mudminnow": 1
-            }
-    },
-    "fish_fillet_char": {
-            "name": "mc:fish_fillet_char",
-            "result": {
-                    "id": "mc:fish_fillet_char",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:char": 1
-            }
-    },
-    "fish_fillet_chimaera": {
-            "name": "mc:fish_fillet_chimaera",
-            "result": {
-                    "id": "mc:fish_fillet_chimaera",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:chimaera": 1
-            }
-    },
-    "fish_fillet_chum_salmon": {
-            "name": "mc:fish_fillet_chum_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_chum_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:chum_salmon": 1
-            }
-    },
-    "fish_fillet_climbing_catfish": {
-            "name": "mc:fish_fillet_climbing_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_climbing_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:climbing_catfish": 1
-            }
-    },
-    "fish_fillet_clown_loach": {
-            "name": "mc:fish_fillet_clown_loach",
-            "result": {
-                    "id": "mc:fish_fillet_clown_loach",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:clown_loach": 1
-            }
-    },
-    "fish_fillet_cobia": {
-            "name": "mc:fish_fillet_cobia",
-            "result": {
-                    "id": "mc:fish_fillet_cobia",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:cobia": 1
-            }
-    },
-    "fish_fillet_coffinfish": {
-            "name": "mc:fish_fillet_coffinfish",
-            "result": {
-                    "id": "mc:fish_fillet_coffinfish",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:coffinfish": 1
-            }
-    },
-    "fish_fillet_collared_dogfish": {
-            "name": "mc:fish_fillet_collared_dogfish",
-            "result": {
-                    "id": "mc:fish_fillet_collared_dogfish",
-                    "count": 2
-            },
-            "requiredLevel": 35,
-            "ingredients": {
-                    "mc:collared_dogfish": 1
-            }
-    },
-    "fish_fillet_combtooth_blenny": {
-            "name": "mc:fish_fillet_combtooth_blenny",
-            "result": {
-                    "id": "mc:fish_fillet_combtooth_blenny",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:combtooth_blenny": 1
-            }
-    },
-    "fish_fillet_convict_blenny": {
-            "name": "mc:fish_fillet_convict_blenny",
-            "result": {
-                    "id": "mc:fish_fillet_convict_blenny",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:convict_blenny": 1
-            }
-    },
-    "fish_fillet_cornetfish": {
-            "name": "mc:fish_fillet_cornetfish",
-            "result": {
-                    "id": "mc:fish_fillet_cornetfish",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:cornetfish": 1
-            }
-    },
-    "fish_fillet_crab": {
-            "name": "mc:fish_fillet_crab",
-            "result": {
-                    "id": "mc:fish_fillet_crab",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:crab": 1
-            }
-    },
-    "fish_fillet_crestfish": {
-            "name": "mc:fish_fillet_crestfish",
-            "result": {
-                    "id": "mc:fish_fillet_crestfish",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:crestfish": 1
-            }
-    },
-    "fish_fillet_crocodile_shark": {
-            "name": "mc:fish_fillet_crocodile_shark",
-            "result": {
-                    "id": "mc:fish_fillet_crocodile_shark",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:crocodile_shark": 1
-            }
-    },
-    "fish_fillet_cusk_eel": {
-            "name": "mc:fish_fillet_cusk_eel",
-            "result": {
-                    "id": "mc:fish_fillet_cusk_eel",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:cusk_eel": 1
-            }
-    },
-    "fish_fillet_dab": {
-            "name": "mc:fish_fillet_dab",
-            "result": {
-                    "id": "mc:fish_fillet_dab",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:dab": 1
-            }
-    },
-    "fish_fillet_danio": {
-            "name": "mc:fish_fillet_danio",
-            "result": {
-                    "id": "mc:fish_fillet_danio",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:danio": 1
-            }
-    },
-    "fish_fillet_deep_sea_eel": {
-            "name": "mc:fish_fillet_deep_sea_eel",
-            "result": {
-                    "id": "mc:fish_fillet_deep_sea_eel",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:deep_sea_eel": 1
-            }
-    },
-    "fish_fillet_deepwater_stingray": {
-            "name": "mc:fish_fillet_deepwater_stingray",
-            "result": {
-                    "id": "mc:fish_fillet_deepwater_stingray",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:deepwater_stingray": 1
-            }
-    },
-    "fish_fillet_desert_pupfish": {
-            "name": "mc:fish_fillet_desert_pupfish",
-            "result": {
-                    "id": "mc:fish_fillet_desert_pupfish",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:desert_pupfish": 1
-            }
-    },
-    "fish_fillet_discus": {
-            "name": "mc:fish_fillet_discus",
-            "result": {
-                    "id": "mc:fish_fillet_discus",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:discus": 1
-            }
-    },
-    "fish_fillet_dojo_loach": {
-            "name": "mc:fish_fillet_dojo_loach",
-            "result": {
-                    "id": "mc:fish_fillet_dojo_loach",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:dojo_loach": 1
-            }
-    },
-    "fish_fillet_dorado": {
-            "name": "mc:fish_fillet_dorado",
-            "result": {
-                    "id": "mc:fish_fillet_dorado",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:dorado": 1
-            }
-    },
-    "fish_fillet_dragonet": {
-            "name": "mc:fish_fillet_dragonet",
-            "result": {
-                    "id": "mc:fish_fillet_dragonet",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:dragonet": 1
-            }
-    },
-    "fish_fillet_drum": {
-            "name": "mc:fish_fillet_drum",
-            "result": {
-                    "id": "mc:fish_fillet_drum",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:drum": 1
-            }
-    },
-    "fish_fillet_dusky_shark": {
-            "name": "mc:fish_fillet_dusky_shark",
-            "result": {
-                    "id": "mc:fish_fillet_dusky_shark",
-                    "count": 2
-            },
-            "requiredLevel": 36,
-            "ingredients": {
-                    "mc:dusky_shark": 1
-            }
-    },
-    "fish_fillet_earthworm_eel": {
-            "name": "mc:fish_fillet_earthworm_eel",
-            "result": {
-                    "id": "mc:fish_fillet_earthworm_eel",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:earthworm_eel": 1
-            }
-    },
-    "fish_fillet_eelpout": {
-            "name": "mc:fish_fillet_eelpout",
-            "result": {
-                    "id": "mc:fish_fillet_eelpout",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:eelpout": 1
-            }
-    },
-    "fish_fillet_electric_eel": {
-            "name": "mc:fish_fillet_electric_eel",
-            "result": {
-                    "id": "mc:fish_fillet_electric_eel",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:electric_eel": 1
-            }
-    },
-    "fish_fillet_elephantnose_fish": {
-            "name": "mc:fish_fillet_elephantnose_fish",
-            "result": {
-                    "id": "mc:fish_fillet_elephantnose_fish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:elephantnose_fish": 1
-            }
-    },
-    "fish_fillet_emperor": {
-            "name": "mc:fish_fillet_emperor",
-            "result": {
-                    "id": "mc:fish_fillet_emperor",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:emperor": 1
-            }
-    },
-    "fish_fillet_eucla_cod": {
-            "name": "mc:fish_fillet_eucla_cod",
-            "result": {
-                    "id": "mc:fish_fillet_eucla_cod",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:eucla_cod": 1
-            }
-    },
-    "fish_fillet_european_flounder": {
-            "name": "mc:fish_fillet_european_flounder",
-            "result": {
-                    "id": "mc:fish_fillet_european_flounder",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:european_flounder": 1
-            }
-    },
-    "fish_fillet_false_cat_shark": {
-            "name": "mc:fish_fillet_false_cat_shark",
-            "result": {
-                    "id": "mc:fish_fillet_false_cat_shark",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:false_cat_shark": 1
-            }
-    },
-    "fish_fillet_fathead_sculpin": {
-            "name": "mc:fish_fillet_fathead_sculpin",
-            "result": {
-                    "id": "mc:fish_fillet_fathead_sculpin",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:fathead_sculpin": 1
-            }
-    },
-    "fish_fillet_finback_cat_shark": {
-            "name": "mc:fish_fillet_finback_cat_shark",
-            "result": {
-                    "id": "mc:fish_fillet_finback_cat_shark",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:finback_cat_shark": 1
-            }
-    },
-    "fish_fillet_firefish": {
-            "name": "mc:fish_fillet_firefish",
-            "result": {
-                    "id": "mc:fish_fillet_firefish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:firefish": 1
-            }
-    },
-    "fish_fillet_flagfish": {
-            "name": "mc:fish_fillet_flagfish",
-            "result": {
-                    "id": "mc:fish_fillet_flagfish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:flagfish": 1
-            }
-    },
-    "fish_fillet_flathead": {
-            "name": "mc:fish_fillet_flathead",
-            "result": {
-                    "id": "mc:fish_fillet_flathead",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:flathead": 1
-            }
-    },
-    "fish_fillet_flying_fish": {
-            "name": "mc:fish_fillet_flying_fish",
-            "result": {
-                    "id": "mc:fish_fillet_flying_fish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:flying_fish": 1
-            }
-    },
-    "fish_fillet_four_eyed_fish": {
-            "name": "mc:fish_fillet_four_eyed_fish",
-            "result": {
-                    "id": "mc:fish_fillet_four_eyed_fish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:four_eyed_fish": 1
-            }
-    },
-    "fish_fillet_freshwater_hatchetfish": {
-            "name": "mc:fish_fillet_freshwater_hatchetfish",
-            "result": {
-                    "id": "mc:fish_fillet_freshwater_hatchetfish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:freshwater_hatchetfish": 1
-            }
-    },
-    "fish_fillet_frogfish": {
-            "name": "mc:fish_fillet_frogfish",
-            "result": {
-                    "id": "mc:fish_fillet_frogfish",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:frogfish": 1
-            }
-    },
-    "fish_fillet_ganges_shark": {
-            "name": "mc:fish_fillet_ganges_shark",
-            "result": {
-                    "id": "mc:fish_fillet_ganges_shark",
-                    "count": 2
-            },
-            "requiredLevel": 37,
-            "ingredients": {
-                    "mc:ganges_shark": 1
-            }
-    },
-    "fish_fillet_garpike": {
-            "name": "mc:fish_fillet_garpike",
-            "result": {
-                    "id": "mc:fish_fillet_garpike",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:garpike": 1
-            }
-    },
-    "fish_fillet_ghost_pipefish": {
-            "name": "mc:fish_fillet_ghost_pipefish",
-            "result": {
-                    "id": "mc:fish_fillet_ghost_pipefish",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:ghost_pipefish": 1
-            }
-    },
-    "fish_fillet_giant_gourami": {
-            "name": "mc:fish_fillet_giant_gourami",
-            "result": {
-                    "id": "mc:fish_fillet_giant_gourami",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:giant_gourami": 1
-            }
-    },
-    "fish_fillet_gila_trout": {
-            "name": "mc:fish_fillet_gila_trout",
-            "result": {
-                    "id": "mc:fish_fillet_gila_trout",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:gila_trout": 1
-            }
-    },
-    "fish_fillet_glassfish": {
-            "name": "mc:fish_fillet_glassfish",
-            "result": {
-                    "id": "mc:fish_fillet_glassfish",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:glassfish": 1
-            }
-    },
-    "fish_fillet_goby": {
-            "name": "mc:fish_fillet_goby",
-            "result": {
-                    "id": "mc:fish_fillet_goby",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:goby": 1
-            }
-    },
-    "fish_fillet_golden_trout": {
-            "name": "mc:fish_fillet_golden_trout",
-            "result": {
-                    "id": "mc:fish_fillet_golden_trout",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:golden_trout": 1
-            }
-    },
-    "fish_fillet_goosefish": {
-            "name": "mc:fish_fillet_goosefish",
-            "result": {
-                    "id": "mc:fish_fillet_goosefish",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:goosefish": 1
-            }
-    },
-    "fish_fillet_graveldiver": {
-            "name": "mc:fish_fillet_graveldiver",
-            "result": {
-                    "id": "mc:fish_fillet_graveldiver",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:graveldiver": 1
-            }
-    },
-    "fish_fillet_great_white_shark": {
-            "name": "mc:fish_fillet_great_white_shark",
-            "result": {
-                    "id": "mc:fish_fillet_great_white_shark",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:great_white_shark": 1
-            }
-    },
-    "fish_fillet_greenling": {
-            "name": "mc:fish_fillet_greenling",
-            "result": {
-                    "id": "mc:fish_fillet_greenling",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:greenling": 1
-            }
-    },
-    "fish_fillet_grunion": {
-            "name": "mc:fish_fillet_grunion",
-            "result": {
-                    "id": "mc:fish_fillet_grunion",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:grunion": 1
-            }
-    },
-    "fish_fillet_gudgeon": {
-            "name": "mc:fish_fillet_gudgeon",
-            "result": {
-                    "id": "mc:fish_fillet_gudgeon",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:gudgeon": 1
-            }
-    },
-    "fish_fillet_gulper_eel": {
-            "name": "mc:fish_fillet_gulper_eel",
-            "result": {
-                    "id": "mc:fish_fillet_gulper_eel",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:gulper_eel": 1
-            }
-    },
-    "fish_fillet_haddock": {
-            "name": "mc:fish_fillet_haddock",
-            "result": {
-                    "id": "mc:fish_fillet_haddock",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:haddock": 1
-            }
-    },
-    "fish_fillet_halfbeak": {
-            "name": "mc:fish_fillet_halfbeak",
-            "result": {
-                    "id": "mc:fish_fillet_halfbeak",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:halfbeak": 1
-            }
-    },
-    "fish_fillet_hamlet": {
-            "name": "mc:fish_fillet_hamlet",
-            "result": {
-                    "id": "mc:fish_fillet_hamlet",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:hamlet": 1
-            }
-    },
-    "fish_fillet_hardhead_catfish": {
-            "name": "mc:fish_fillet_hardhead_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_hardhead_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 38,
-            "ingredients": {
-                    "mc:hardhead_catfish": 1
-            }
-    },
-    "fish_fillet_hermit_crab": {
-            "name": "mc:fish_fillet_hermit_crab",
-            "result": {
-                    "id": "mc:fish_fillet_hermit_crab",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:hermit_crab": 1
-            }
-    },
-    "fish_fillet_hillstream_loach": {
-            "name": "mc:fish_fillet_hillstream_loach",
-            "result": {
-                    "id": "mc:fish_fillet_hillstream_loach",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:hillstream_loach": 1
-            }
-    },
-    "fish_fillet_horse_mackerel": {
-            "name": "mc:fish_fillet_horse_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_horse_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:horse_mackerel": 1
-            }
-    },
-    "fish_fillet_huchen": {
-            "name": "mc:fish_fillet_huchen",
-            "result": {
-                    "id": "mc:fish_fillet_huchen",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:huchen": 1
-            }
-    },
-    "fish_fillet_ide": {
-            "name": "mc:fish_fillet_ide",
-            "result": {
-                    "id": "mc:fish_fillet_ide",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:ide": 1
-            }
-    },
-    "fish_fillet_jack": {
-            "name": "mc:fish_fillet_jack",
-            "result": {
-                    "id": "mc:fish_fillet_jack",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:jack": 1
-            }
-    },
-    "fish_fillet_javelin": {
-            "name": "mc:fish_fillet_javelin",
-            "result": {
-                    "id": "mc:fish_fillet_javelin",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:javelin": 1
-            }
-    },
-    "fish_fillet_jewel_tetra": {
-            "name": "mc:fish_fillet_jewel_tetra",
-            "result": {
-                    "id": "mc:fish_fillet_jewel_tetra",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:jewel_tetra": 1
-            }
-    },
-    "fish_fillet_king_salmon": {
-            "name": "mc:fish_fillet_king_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_king_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:king_salmon": 1
-            }
-    },
-    "fish_fillet_lake_trout": {
-            "name": "mc:fish_fillet_lake_trout",
-            "result": {
-                    "id": "mc:fish_fillet_lake_trout",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:lake_trout": 1
-            }
-    },
-    "fish_fillet_leaffish": {
-            "name": "mc:fish_fillet_leaffish",
-            "result": {
-                    "id": "mc:fish_fillet_leaffish",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:leaffish": 1
-            }
-    },
-    "fish_fillet_loach": {
-            "name": "mc:fish_fillet_loach",
-            "result": {
-                    "id": "mc:fish_fillet_loach",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:loach": 1
-            }
-    },
-    "fish_fillet_long_whiskered_catfish": {
-            "name": "mc:fish_fillet_long_whiskered_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_long_whiskered_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:long_whiskered_catfish": 1
-            }
-    },
-    "fish_fillet_loosejaw": {
-            "name": "mc:fish_fillet_loosejaw",
-            "result": {
-                    "id": "mc:fish_fillet_loosejaw",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:loosejaw": 1
-            }
-    },
-    "fish_fillet_mackerel": {
-            "name": "mc:fish_fillet_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:mackerel": 1
-            }
-    },
-    "fish_fillet_manta_ray": {
-            "name": "mc:fish_fillet_manta_ray",
-            "result": {
-                    "id": "mc:fish_fillet_manta_ray",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:manta_ray": 1
-            }
-    },
-    "fish_fillet_masu_salmon": {
-            "name": "mc:fish_fillet_masu_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_masu_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:masu_salmon": 1
-            }
-    },
-    "fish_fillet_modoc_sucker": {
-            "name": "mc:fish_fillet_modoc_sucker",
-            "result": {
-                    "id": "mc:fish_fillet_modoc_sucker",
-                    "count": 2
-            },
-            "requiredLevel": 39,
-            "ingredients": {
-                    "mc:modoc_sucker": 1
-            }
-    },
-    "fish_fillet_mozambique_tilapia": {
-            "name": "mc:fish_fillet_mozambique_tilapia",
-            "result": {
-                    "id": "mc:fish_fillet_mozambique_tilapia",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:mozambique_tilapia": 1
-            }
-    },
-    "fish_fillet_mummichog": {
-            "name": "mc:fish_fillet_mummichog",
-            "result": {
-                    "id": "mc:fish_fillet_mummichog",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:mummichog": 1
-            }
-    },
-    "fish_fillet_naked_back_knifefish": {
-            "name": "mc:fish_fillet_naked_back_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_naked_back_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:naked_back_knifefish": 1
-            }
-    },
-    "fish_fillet_north_american_freshwater_catfish": {
-            "name": "mc:fish_fillet_north_american_freshwater_catfish",
-            "result": {
-                    "id": "mc:fish_fillet_north_american_freshwater_catfish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:north_american_freshwater_catfish": 1
-            }
-    },
-    "fish_fillet_old_world_knifefish": {
-            "name": "mc:fish_fillet_old_world_knifefish",
-            "result": {
-                    "id": "mc:fish_fillet_old_world_knifefish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:old_world_knifefish": 1
-            }
-    },
-    "fish_fillet_pacific_salmon": {
-            "name": "mc:fish_fillet_pacific_salmon",
-            "result": {
-                    "id": "mc:fish_fillet_pacific_salmon",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:pacific_salmon": 1
-            }
-    },
-    "fish_fillet_pancake_batfish": {
-            "name": "mc:fish_fillet_pancake_batfish",
-            "result": {
-                    "id": "mc:fish_fillet_pancake_batfish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:pancake_batfish": 1
-            }
-    },
-    "fish_fillet_peamouth": {
-            "name": "mc:fish_fillet_peamouth",
-            "result": {
-                    "id": "mc:fish_fillet_peamouth",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:peamouth": 1
-            }
-    },
-    "fish_fillet_perch": {
-            "name": "mc:fish_fillet_perch",
-            "result": {
-                    "id": "mc:fish_fillet_perch",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:perch": 1
-            }
-    },
-    "fish_fillet_pleco": {
-            "name": "mc:fish_fillet_pleco",
-            "result": {
-                    "id": "mc:fish_fillet_pleco",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:pleco": 1
-            }
-    },
-    "fish_fillet_rainbow_trout": {
-            "name": "mc:fish_fillet_rainbow_trout",
-            "result": {
-                    "id": "mc:fish_fillet_rainbow_trout",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:rainbow_trout": 1
-            }
-    },
-    "fish_fillet_rockfish": {
-            "name": "mc:fish_fillet_rockfish",
-            "result": {
-                    "id": "mc:fish_fillet_rockfish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:rockfish": 1
-            }
-    },
-    "fish_fillet_ruffe": {
-            "name": "mc:fish_fillet_ruffe",
-            "result": {
-                    "id": "mc:fish_fillet_ruffe",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:ruffe": 1
-            }
-    },
-    "fish_fillet_sand_lance": {
-            "name": "mc:fish_fillet_sand_lance",
-            "result": {
-                    "id": "mc:fish_fillet_sand_lance",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:sand_lance": 1
-            }
-    },
-    "fish_fillet_sawfish": {
-            "name": "mc:fish_fillet_sawfish",
-            "result": {
-                    "id": "mc:fish_fillet_sawfish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:sawfish": 1
-            }
-    },
-    "fish_fillet_scorpionfish": {
-            "name": "mc:fish_fillet_scorpionfish",
-            "result": {
-                    "id": "mc:fish_fillet_scorpionfish",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:scorpionfish": 1
-            }
-    },
-    "fish_fillet_sea_dragon": {
-            "name": "mc:fish_fillet_sea_dragon",
-            "result": {
-                    "id": "mc:fish_fillet_sea_dragon",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:sea_dragon": 1
-            }
-    },
-    "fish_fillet_searobin": {
-            "name": "mc:fish_fillet_searobin",
-            "result": {
-                    "id": "mc:fish_fillet_searobin",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:searobin": 1
-            }
-    },
-    "fish_fillet_shrimp": {
-            "name": "mc:fish_fillet_shrimp",
-            "result": {
-                    "id": "mc:fish_fillet_shrimp",
-                    "count": 2
-            },
-            "requiredLevel": 40,
-            "ingredients": {
-                    "mc:shrimp": 1
-            }
-    },
-    "fish_fillet_slimy_mackerel": {
-            "name": "mc:fish_fillet_slimy_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_slimy_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:slimy_mackerel": 1
-            }
-    },
-    "fish_fillet_snapper": {
-            "name": "mc:fish_fillet_snapper",
-            "result": {
-                    "id": "mc:fish_fillet_snapper",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:snapper": 1
-            }
-    },
-    "fish_fillet_spanish_mackerel": {
-            "name": "mc:fish_fillet_spanish_mackerel",
-            "result": {
-                    "id": "mc:fish_fillet_spanish_mackerel",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:spanish_mackerel": 1
-            }
-    },
-    "fish_fillet_stingray": {
-            "name": "mc:fish_fillet_stingray",
-            "result": {
-                    "id": "mc:fish_fillet_stingray",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:stingray": 1
-            }
-    },
-    "fish_fillet_sweetfish": {
-            "name": "mc:fish_fillet_sweetfish",
-            "result": {
-                    "id": "mc:fish_fillet_sweetfish",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:sweetfish": 1
-            }
-    },
-    "fish_fillet_tench": {
-            "name": "mc:fish_fillet_tench",
-            "result": {
-                    "id": "mc:fish_fillet_tench",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:tench": 1
-            }
-    },
-    "fish_fillet_tilefish": {
-            "name": "mc:fish_fillet_tilefish",
-            "result": {
-                    "id": "mc:fish_fillet_tilefish",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:tilefish": 1
-            }
-    },
-    "fish_fillet_viperfish": {
-            "name": "mc:fish_fillet_viperfish",
-            "result": {
-                    "id": "mc:fish_fillet_viperfish",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:viperfish": 1
-            }
-    },
-    "fish_fillet_whale_shark": {
-            "name": "mc:fish_fillet_whale_shark",
-            "result": {
-                    "id": "mc:fish_fillet_whale_shark",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:whale_shark": 1
-            }
-    },
-    "fish_fillet_yellow_jack": {
-            "name": "mc:fish_fillet_yellow_jack",
-            "result": {
-                    "id": "mc:fish_fillet_yellow_jack",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:yellow_jack": 1
-            }
-    },
-    "fish_fillet_yellowtail_barracuda": {
-            "name": "mc:fish_fillet_yellowtail_barracuda",
-            "result": {
-                    "id": "mc:fish_fillet_yellowtail_barracuda",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:yellowtail_barracuda": 1
-            }
-    },
-    "homeprep_anko_garnish": {
-            "name": "mc:homeprep_anko_garnish",
-            "result": {
-                    "id": "mc:homeprep_anko_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:anko": 1
-            }
-    },
-    "homeprep_barley_diced": {
-            "name": "mc:homeprep_barley_diced",
-            "result": {
-                    "id": "mc:homeprep_barley_diced",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:barley": 1
-            }
-    },
-    "homeprep_butter_sliced": {
-            "name": "mc:homeprep_butter_sliced",
-            "result": {
-                    "id": "mc:homeprep_butter_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:butter": 1
-            }
-    },
-    "homeprep_cabbage_sliced": {
-            "name": "mc:homeprep_cabbage_sliced",
-            "result": {
-                    "id": "mc:homeprep_cabbage_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1
-            }
-    },
-    "homeprep_chili_garnish": {
-            "name": "mc:homeprep_chili_garnish",
-            "result": {
-                    "id": "mc:homeprep_chili_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:chili_powder": 1
-            }
-    },
-    "homeprep_coffee_sliced": {
-            "name": "mc:homeprep_coffee_sliced",
-            "result": {
-                    "id": "mc:homeprep_coffee_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:coffee": 1
-            }
-    },
-    "homeprep_spinach_diced": {
-            "name": "mc:homeprep_spinach_diced",
-            "result": {
-                    "id": "mc:homeprep_spinach_diced",
-                    "count": 2
-            },
-            "requiredLevel": 41,
-            "ingredients": {
-                    "mc:spinach_chopped": 1
-            }
-    },
-    "homeprep_bacon_diced": {
-            "name": "mc:homeprep_bacon_diced",
-            "result": {
-                    "id": "mc:homeprep_bacon_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:bacon": 1
-            }
-    },
-    "homeprep_beef_garnish": {
-            "name": "mc:homeprep_beef_garnish",
-            "result": {
-                    "id": "mc:homeprep_beef_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:beef_loin": 1
-            }
-    },
-    "homeprep_beef_sliced": {
-            "name": "mc:homeprep_beef_sliced",
-            "result": {
-                    "id": "mc:homeprep_beef_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:beef_loin": 1
-            }
-    },
-    "homeprep_butter_garnish": {
-            "name": "mc:homeprep_butter_garnish",
-            "result": {
-                    "id": "mc:homeprep_butter_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:butter": 1
-            }
-    },
-    "homeprep_chocolate_garnish": {
-            "name": "mc:homeprep_chocolate_garnish",
-            "result": {
-                    "id": "mc:homeprep_chocolate_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:milk_chocolate": 1
-            }
-    },
-    "homeprep_cream_garnish": {
-            "name": "mc:homeprep_cream_garnish",
-            "result": {
-                    "id": "mc:homeprep_cream_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:cream_sauce": 1
-            }
-    },
-    "homeprep_curry_diced": {
-            "name": "mc:homeprep_curry_diced",
-            "result": {
-                    "id": "mc:homeprep_curry_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:curry_powder": 1
-            }
-    },
-    "homeprep_curry_sliced": {
-            "name": "mc:homeprep_curry_sliced",
-            "result": {
-                    "id": "mc:homeprep_curry_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:curry_powder": 1
-            }
-    },
-    "homeprep_flour_diced": {
-            "name": "mc:homeprep_flour_diced",
-            "result": {
-                    "id": "mc:homeprep_flour_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:flour": 1
-            }
-    },
-    "homeprep_flour_sliced": {
-            "name": "mc:homeprep_flour_sliced",
-            "result": {
-                    "id": "mc:homeprep_flour_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:flour": 1
-            }
-    },
-    "homeprep_herb_diced": {
-            "name": "mc:homeprep_herb_diced",
-            "result": {
-                    "id": "mc:homeprep_herb_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:basil": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "homeprep_macaroni_diced": {
-            "name": "mc:homeprep_macaroni_diced",
-            "result": {
-                    "id": "mc:homeprep_macaroni_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:macaroni": 1
-            }
-    },
-    "homeprep_milk_sliced": {
-            "name": "mc:homeprep_milk_sliced",
-            "result": {
-                    "id": "mc:homeprep_milk_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:milk": 1
-            }
-    },
-    "homeprep_miso_diced": {
-            "name": "mc:homeprep_miso_diced",
-            "result": {
-                    "id": "mc:homeprep_miso_diced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:miso": 1
-            }
-    },
-    "homeprep_onion_garnish": {
-            "name": "mc:homeprep_onion_garnish",
-            "result": {
-                    "id": "mc:homeprep_onion_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:onion": 1
-            }
-    },
-    "homeprep_pineapple_garnish": {
-            "name": "mc:homeprep_pineapple_garnish",
-            "result": {
-                    "id": "mc:homeprep_pineapple_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:pineapple_cut": 1
-            }
-    },
-    "homeprep_ramen_sliced": {
-            "name": "mc:homeprep_ramen_sliced",
-            "result": {
-                    "id": "mc:homeprep_ramen_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:noodle": 1
-            }
-    },
-    "homeprep_tomato_sliced": {
-            "name": "mc:homeprep_tomato_sliced",
-            "result": {
-                    "id": "mc:homeprep_tomato_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 42,
-            "ingredients": {
-                    "mc:tomato_sauce": 1
-            }
-    },
-    "homeprep_apple_garnish": {
-            "name": "mc:homeprep_apple_garnish",
-            "result": {
-                    "id": "mc:homeprep_apple_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "minecraft:apple": 1
-            }
-    },
-    "homeprep_barley_garnish": {
-            "name": "mc:homeprep_barley_garnish",
-            "result": {
-                    "id": "mc:homeprep_barley_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:barley": 1
-            }
-    },
-    "homeprep_barley_sliced": {
-            "name": "mc:homeprep_barley_sliced",
-            "result": {
-                    "id": "mc:homeprep_barley_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:barley": 1
-            }
-    },
-    "homeprep_bread_sliced": {
-            "name": "mc:homeprep_bread_sliced",
-            "result": {
-                    "id": "mc:homeprep_bread_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "minecraft:bread": 1
-            }
-    },
-    "homeprep_buns_diced": {
-            "name": "mc:homeprep_buns_diced",
-            "result": {
-                    "id": "mc:homeprep_buns_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:buns": 1
-            }
-    },
-    "homeprep_cheese_diced": {
-            "name": "mc:homeprep_cheese_diced",
-            "result": {
-                    "id": "mc:homeprep_cheese_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:cheese": 1
-            }
-    },
-    "homeprep_daikon_diced": {
-            "name": "mc:homeprep_daikon_diced",
-            "result": {
-                    "id": "mc:homeprep_daikon_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:daikon_grated": 1
-            }
-    },
-    "homeprep_egg_sliced": {
-            "name": "mc:homeprep_egg_sliced",
-            "result": {
-                    "id": "mc:homeprep_egg_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "minecraft:egg": 2
-            }
-    },
-    "homeprep_eggplant_diced": {
-            "name": "mc:homeprep_eggplant_diced",
-            "result": {
-                    "id": "mc:homeprep_eggplant_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:eggplant_slice": 1
-            }
-    },
-    "homeprep_herb_sliced": {
-            "name": "mc:homeprep_herb_sliced",
-            "result": {
-                    "id": "mc:homeprep_herb_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:basil": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "homeprep_matcha_diced": {
-            "name": "mc:homeprep_matcha_diced",
-            "result": {
-                    "id": "mc:homeprep_matcha_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:green_tea": 1
-            }
-    },
-    "homeprep_milk_garnish": {
-            "name": "mc:homeprep_milk_garnish",
-            "result": {
-                    "id": "mc:homeprep_milk_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:milk": 1
-            }
-    },
-    "homeprep_ramen_garnish": {
-            "name": "mc:homeprep_ramen_garnish",
-            "result": {
-                    "id": "mc:homeprep_ramen_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:noodle": 1
-            }
-    },
-    "homeprep_spinach_garnish": {
-            "name": "mc:homeprep_spinach_garnish",
-            "result": {
-                    "id": "mc:homeprep_spinach_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:spinach_chopped": 1
-            }
-    },
-    "homeprep_spinach_sliced": {
-            "name": "mc:homeprep_spinach_sliced",
-            "result": {
-                    "id": "mc:homeprep_spinach_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:spinach_chopped": 1
-            }
-    },
-    "homeprep_strawberry_sliced": {
-            "name": "mc:homeprep_strawberry_sliced",
-            "result": {
-                    "id": "mc:homeprep_strawberry_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:straw_berry": 1
-            }
-    },
-    "homeprep_sweet_corn_diced": {
-            "name": "mc:homeprep_sweet_corn_diced",
-            "result": {
-                    "id": "mc:homeprep_sweet_corn_diced",
-                    "count": 2
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:sweet_corn": 1
-            }
-    },
-    "homeprep_tomato_garnish": {
-            "name": "mc:homeprep_tomato_garnish",
-            "result": {
-                    "id": "mc:homeprep_tomato_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 43,
-            "ingredients": {
-                    "mc:tomato_sauce": 1
-            }
-    },
-    "homeprep_bacon_garnish": {
-            "name": "mc:homeprep_bacon_garnish",
-            "result": {
-                    "id": "mc:homeprep_bacon_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:bacon": 1
-            }
-    },
-    "homeprep_bacon_sliced": {
-            "name": "mc:homeprep_bacon_sliced",
-            "result": {
-                    "id": "mc:homeprep_bacon_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:bacon": 1
-            }
-    },
-    "homeprep_bell_pepper_diced": {
-            "name": "mc:homeprep_bell_pepper_diced",
-            "result": {
-                    "id": "mc:homeprep_bell_pepper_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1
-            }
-    },
-    "homeprep_bread_diced": {
-            "name": "mc:homeprep_bread_diced",
-            "result": {
-                    "id": "mc:homeprep_bread_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "minecraft:bread": 1
-            }
-    },
-    "homeprep_cabbage_garnish": {
-            "name": "mc:homeprep_cabbage_garnish",
-            "result": {
-                    "id": "mc:homeprep_cabbage_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1
-            }
-    },
-    "homeprep_coffee_garnish": {
-            "name": "mc:homeprep_coffee_garnish",
-            "result": {
-                    "id": "mc:homeprep_coffee_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:coffee": 1
-            }
-    },
-    "homeprep_curry_garnish": {
-            "name": "mc:homeprep_curry_garnish",
-            "result": {
-                    "id": "mc:homeprep_curry_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:curry_powder": 1
-            }
-    },
-    "homeprep_egg_diced": {
-            "name": "mc:homeprep_egg_diced",
-            "result": {
-                    "id": "mc:homeprep_egg_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "minecraft:egg": 2
-            }
-    },
-    "homeprep_eggplant_sliced": {
-            "name": "mc:homeprep_eggplant_sliced",
-            "result": {
-                    "id": "mc:homeprep_eggplant_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:eggplant_slice": 1
-            }
-    },
-    "homeprep_flour_garnish": {
-            "name": "mc:homeprep_flour_garnish",
-            "result": {
-                    "id": "mc:homeprep_flour_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:flour": 1
-            }
-    },
-    "homeprep_herb_garnish": {
-            "name": "mc:homeprep_herb_garnish",
-            "result": {
-                    "id": "mc:homeprep_herb_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:basil": 1,
-                    "mc:shiso_leaf": 1
-            }
-    },
-    "homeprep_macaroni_garnish": {
-            "name": "mc:homeprep_macaroni_garnish",
-            "result": {
-                    "id": "mc:homeprep_macaroni_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:macaroni": 1
-            }
-    },
-    "homeprep_macaroni_sliced": {
-            "name": "mc:homeprep_macaroni_sliced",
-            "result": {
-                    "id": "mc:homeprep_macaroni_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:macaroni": 1
-            }
-    },
-    "homeprep_matcha_sliced": {
-            "name": "mc:homeprep_matcha_sliced",
-            "result": {
-                    "id": "mc:homeprep_matcha_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:green_tea": 1
-            }
-    },
-    "homeprep_mikan_diced": {
-            "name": "mc:homeprep_mikan_diced",
-            "result": {
-                    "id": "mc:homeprep_mikan_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:mikan": 1
-            }
-    },
-    "homeprep_miso_sliced": {
-            "name": "mc:homeprep_miso_sliced",
-            "result": {
-                    "id": "mc:homeprep_miso_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:miso": 1
-            }
-    },
-    "homeprep_pumpkin_diced": {
-            "name": "mc:homeprep_pumpkin_diced",
-            "result": {
-                    "id": "mc:homeprep_pumpkin_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "homeprep_soy_sauce_diced": {
-            "name": "mc:homeprep_soy_sauce_diced",
-            "result": {
-                    "id": "mc:homeprep_soy_sauce_diced",
-                    "count": 2
-            },
-            "requiredLevel": 44,
-            "ingredients": {
-                    "mc:syoyu": 1
-            }
-    },
-    "homeprep_bread_garnish": {
-            "name": "mc:homeprep_bread_garnish",
-            "result": {
-                    "id": "mc:homeprep_bread_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "minecraft:bread": 1
-            }
-    },
-    "homeprep_buns_sliced": {
-            "name": "mc:homeprep_buns_sliced",
-            "result": {
-                    "id": "mc:homeprep_buns_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:buns": 1
-            }
-    },
-    "homeprep_burdock_diced": {
-            "name": "mc:homeprep_burdock_diced",
-            "result": {
-                    "id": "mc:homeprep_burdock_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:burdock_shaved": 1
-            }
-    },
-    "homeprep_burdock_sliced": {
-            "name": "mc:homeprep_burdock_sliced",
-            "result": {
-                    "id": "mc:homeprep_burdock_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:burdock_shaved": 1
-            }
-    },
-    "homeprep_cheese_sliced": {
-            "name": "mc:homeprep_cheese_sliced",
-            "result": {
-                    "id": "mc:homeprep_cheese_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:cheese": 1
-            }
-    },
-    "homeprep_daikon_garnish": {
-            "name": "mc:homeprep_daikon_garnish",
-            "result": {
-                    "id": "mc:homeprep_daikon_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:daikon_grated": 1
-            }
-    },
-    "homeprep_daikon_sliced": {
-            "name": "mc:homeprep_daikon_sliced",
-            "result": {
-                    "id": "mc:homeprep_daikon_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:daikon_grated": 1
-            }
-    },
-    "homeprep_eggplant_garnish": {
-            "name": "mc:homeprep_eggplant_garnish",
-            "result": {
-                    "id": "mc:homeprep_eggplant_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:eggplant_slice": 1
-            }
-    },
-    "homeprep_lotus_root_diced": {
-            "name": "mc:homeprep_lotus_root_diced",
-            "result": {
-                    "id": "mc:homeprep_lotus_root_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:lotus_root_slice": 1
-            }
-    },
-    "homeprep_matcha_garnish": {
-            "name": "mc:homeprep_matcha_garnish",
-            "result": {
-                    "id": "mc:homeprep_matcha_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:green_tea": 1
-            }
-    },
-    "homeprep_mikan_sliced": {
-            "name": "mc:homeprep_mikan_sliced",
-            "result": {
-                    "id": "mc:homeprep_mikan_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:mikan": 1
-            }
-    },
-    "homeprep_mushroom_diced": {
-            "name": "mc:homeprep_mushroom_diced",
-            "result": {
-                    "id": "mc:homeprep_mushroom_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2
-            }
-    },
-    "homeprep_rice_diced": {
-            "name": "mc:homeprep_rice_diced",
-            "result": {
-                    "id": "mc:homeprep_rice_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:cooked_rice": 1
-            }
-    },
-    "homeprep_soy_sauce_sliced": {
-            "name": "mc:homeprep_soy_sauce_sliced",
-            "result": {
-                    "id": "mc:homeprep_soy_sauce_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:syoyu": 1
-            }
-    },
-    "homeprep_strawberry_garnish": {
-            "name": "mc:homeprep_strawberry_garnish",
-            "result": {
-                    "id": "mc:homeprep_strawberry_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:straw_berry": 1
-            }
-    },
-    "homeprep_sweet_corn_garnish": {
-            "name": "mc:homeprep_sweet_corn_garnish",
-            "result": {
-                    "id": "mc:homeprep_sweet_corn_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:sweet_corn": 1
-            }
-    },
-    "homeprep_sweet_corn_sliced": {
-            "name": "mc:homeprep_sweet_corn_sliced",
-            "result": {
-                    "id": "mc:homeprep_sweet_corn_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:sweet_corn": 1
-            }
-    },
-    "homeprep_teriyaki_diced": {
-            "name": "mc:homeprep_teriyaki_diced",
-            "result": {
-                    "id": "mc:homeprep_teriyaki_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:teriyaki_sauce": 1
-            }
-    },
-    "homeprep_tortilla_diced": {
-            "name": "mc:homeprep_tortilla_diced",
-            "result": {
-                    "id": "mc:homeprep_tortilla_diced",
-                    "count": 2
-            },
-            "requiredLevel": 45,
-            "ingredients": {
-                    "mc:tortilla_dough": 1
-            }
-    },
-    "homeprep_asparagus_diced": {
-            "name": "mc:homeprep_asparagus_diced",
-            "result": {
-                    "id": "mc:homeprep_asparagus_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:asparagus_cut": 1
-            }
-    },
-    "homeprep_beetroot_diced": {
-            "name": "mc:homeprep_beetroot_diced",
-            "result": {
-                    "id": "mc:homeprep_beetroot_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:beetroot": 2
-            }
-    },
-    "homeprep_beetroot_sliced": {
-            "name": "mc:homeprep_beetroot_sliced",
-            "result": {
-                    "id": "mc:homeprep_beetroot_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:beetroot": 2
-            }
-    },
-    "homeprep_bell_pepper_garnish": {
-            "name": "mc:homeprep_bell_pepper_garnish",
-            "result": {
-                    "id": "mc:homeprep_bell_pepper_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1
-            }
-    },
-    "homeprep_bell_pepper_sliced": {
-            "name": "mc:homeprep_bell_pepper_sliced",
-            "result": {
-                    "id": "mc:homeprep_bell_pepper_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1
-            }
-    },
-    "homeprep_egg_garnish": {
-            "name": "mc:homeprep_egg_garnish",
-            "result": {
-                    "id": "mc:homeprep_egg_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:egg": 2
-            }
-    },
-    "homeprep_ginger_diced": {
-            "name": "mc:homeprep_ginger_diced",
-            "result": {
-                    "id": "mc:homeprep_ginger_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:grated_ginger": 1
-            }
-    },
-    "homeprep_kelp_diced": {
-            "name": "mc:homeprep_kelp_diced",
-            "result": {
-                    "id": "mc:homeprep_kelp_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:kelp": 2
-            }
-    },
-    "homeprep_leek_diced": {
-            "name": "mc:homeprep_leek_diced",
-            "result": {
-                    "id": "mc:homeprep_leek_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:leek_chopped": 1
-            }
-    },
-    "homeprep_leek_sliced": {
-            "name": "mc:homeprep_leek_sliced",
-            "result": {
-                    "id": "mc:homeprep_leek_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:leek_chopped": 1
-            }
-    },
-    "homeprep_lotus_root_sliced": {
-            "name": "mc:homeprep_lotus_root_sliced",
-            "result": {
-                    "id": "mc:homeprep_lotus_root_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:lotus_root_slice": 1
-            }
-    },
-    "homeprep_mikan_garnish": {
-            "name": "mc:homeprep_mikan_garnish",
-            "result": {
-                    "id": "mc:homeprep_mikan_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:mikan": 1
-            }
-    },
-    "homeprep_miso_garnish": {
-            "name": "mc:homeprep_miso_garnish",
-            "result": {
-                    "id": "mc:homeprep_miso_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:miso": 1
-            }
-    },
-    "homeprep_pie_dough_diced": {
-            "name": "mc:homeprep_pie_dough_diced",
-            "result": {
-                    "id": "mc:homeprep_pie_dough_diced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:pie_dough": 1
-            }
-    },
-    "homeprep_pumpkin_garnish": {
-            "name": "mc:homeprep_pumpkin_garnish",
-            "result": {
-                    "id": "mc:homeprep_pumpkin_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "homeprep_pumpkin_sliced": {
-            "name": "mc:homeprep_pumpkin_sliced",
-            "result": {
-                    "id": "mc:homeprep_pumpkin_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "minecraft:pumpkin": 1
-            }
-    },
-    "homeprep_soy_sauce_garnish": {
-            "name": "mc:homeprep_soy_sauce_garnish",
-            "result": {
-                    "id": "mc:homeprep_soy_sauce_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:syoyu": 1
-            }
-    },
-    "homeprep_tortilla_sliced": {
-            "name": "mc:homeprep_tortilla_sliced",
-            "result": {
-                    "id": "mc:homeprep_tortilla_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 46,
-            "ingredients": {
-                    "mc:tortilla_dough": 1
-            }
-    },
-    "homeprep_buns_garnish": {
-            "name": "mc:homeprep_buns_garnish",
-            "result": {
-                    "id": "mc:homeprep_buns_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:buns": 1
-            }
-    },
-    "homeprep_burdock_garnish": {
-            "name": "mc:homeprep_burdock_garnish",
-            "result": {
-                    "id": "mc:homeprep_burdock_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:burdock_shaved": 1
-            }
-    },
-    "homeprep_cheese_garnish": {
-            "name": "mc:homeprep_cheese_garnish",
-            "result": {
-                    "id": "mc:homeprep_cheese_garnish",
-                    "count": 3
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:cheese": 1
-            }
-    },
-    "homeprep_mushroom_sliced": {
-            "name": "mc:homeprep_mushroom_sliced",
-            "result": {
-                    "id": "mc:homeprep_mushroom_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2
-            }
-    },
-    "homeprep_potato_diced": {
-            "name": "mc:homeprep_potato_diced",
-            "result": {
-                    "id": "mc:homeprep_potato_diced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "minecraft:potato": 2
-            }
-    },
-    "homeprep_rice_sliced": {
-            "name": "mc:homeprep_rice_sliced",
-            "result": {
-                    "id": "mc:homeprep_rice_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:cooked_rice": 1
-            }
-    },
-    "homeprep_sesame_diced": {
-            "name": "mc:homeprep_sesame_diced",
-            "result": {
-                    "id": "mc:homeprep_sesame_diced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:sesame_seed_powder": 1
-            }
-    },
-    "homeprep_teriyaki_sliced": {
-            "name": "mc:homeprep_teriyaki_sliced",
-            "result": {
-                    "id": "mc:homeprep_teriyaki_sliced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:teriyaki_sauce": 1
-            }
-    },
-    "homeprep_vinegared_rice_diced": {
-            "name": "mc:homeprep_vinegared_rice_diced",
-            "result": {
-                    "id": "mc:homeprep_vinegared_rice_diced",
-                    "count": 2
-            },
-            "requiredLevel": 47,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1
-            }
-    },
-    "fish_nigiri_abalone": {
-            "name": "mc:fish_nigiri_abalone",
-            "result": "mc:fish_nigiri_abalone",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:abalone": 1
-            }
-    },
-    "fish_nigiri_alaska_blackfish": {
-            "name": "mc:fish_nigiri_alaska_blackfish",
-            "result": "mc:fish_nigiri_alaska_blackfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:alaska_blackfish": 1
-            }
-    },
-    "fish_nigiri_alligator_gar": {
-            "name": "mc:fish_nigiri_alligator_gar",
-            "result": "mc:fish_nigiri_alligator_gar",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:alligator_gar": 1
-            }
-    },
-    "fish_nigiri_anchovy": {
-            "name": "mc:fish_nigiri_anchovy",
-            "result": "mc:fish_nigiri_anchovy",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:anchovy": 1
-            }
-    },
-    "fish_nigiri_anglerfish": {
-            "name": "mc:fish_nigiri_anglerfish",
-            "result": "mc:fish_nigiri_anglerfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:anglerfish": 1
-            }
-    },
-    "fish_nigiri_archerfish": {
-            "name": "mc:fish_nigiri_archerfish",
-            "result": "mc:fish_nigiri_archerfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:archerfish": 1
-            }
-    },
-    "fish_nigiri_armorhead_catfish": {
-            "name": "mc:fish_nigiri_armorhead_catfish",
-            "result": "mc:fish_nigiri_armorhead_catfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:armorhead_catfish": 1
-            }
-    },
-    "fish_nigiri_asiatic_glassfish": {
-            "name": "mc:fish_nigiri_asiatic_glassfish",
-            "result": "mc:fish_nigiri_asiatic_glassfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:asiatic_glassfish": 1
-            }
-    },
-    "fish_nigiri_atlantic_salmon": {
-            "name": "mc:fish_nigiri_atlantic_salmon",
-            "result": "mc:fish_nigiri_atlantic_salmon",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_salmon": 1
-            }
-    },
-    "fish_nigiri_australian_grayling": {
-            "name": "mc:fish_nigiri_australian_grayling",
-            "result": "mc:fish_nigiri_australian_grayling",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:australian_grayling": 1
-            }
-    },
-    "fish_nigiri_baikal_oilfish": {
-            "name": "mc:fish_nigiri_baikal_oilfish",
-            "result": "mc:fish_nigiri_baikal_oilfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:baikal_oilfish": 1
-            }
-    },
-    "fish_nigiri_bandfish": {
-            "name": "mc:fish_nigiri_bandfish",
-            "result": "mc:fish_nigiri_bandfish",
-            "requiredLevel": 139,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bandfish": 1
-            }
-    },
-    "fish_nigiri_barbel": {
-            "name": "mc:fish_nigiri_barbel",
-            "result": "mc:fish_nigiri_barbel",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barbel": 1
-            }
-    },
-    "fish_nigiri_barracuda": {
-            "name": "mc:fish_nigiri_barracuda",
-            "result": "mc:fish_nigiri_barracuda",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barracuda": 1
-            }
-    },
-    "fish_nigiri_basking_shark": {
-            "name": "mc:fish_nigiri_basking_shark",
-            "result": "mc:fish_nigiri_basking_shark",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:basking_shark": 1
-            }
-    },
-    "fish_nigiri_beachsalmon": {
-            "name": "mc:fish_nigiri_beachsalmon",
-            "result": "mc:fish_nigiri_beachsalmon",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:beachsalmon": 1
-            }
-    },
-    "fish_nigiri_bengal_danio": {
-            "name": "mc:fish_nigiri_bengal_danio",
-            "result": "mc:fish_nigiri_bengal_danio",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bengal_danio": 1
-            }
-    },
-    "fish_nigiri_bigeye_squaretail": {
-            "name": "mc:fish_nigiri_bigeye_squaretail",
-            "result": "mc:fish_nigiri_bigeye_squaretail",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigeye_squaretail": 1
-            }
-    },
-    "fish_nigiri_bigscale_pomfret": {
-            "name": "mc:fish_nigiri_bigscale_pomfret",
-            "result": "mc:fish_nigiri_bigscale_pomfret",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigscale_pomfret": 1
-            }
-    },
-    "fish_nigiri_black_dragonfish": {
-            "name": "mc:fish_nigiri_black_dragonfish",
-            "result": "mc:fish_nigiri_black_dragonfish",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_dragonfish": 1
-            }
-    },
-    "fish_nigiri_black_sea_bass": {
-            "name": "mc:fish_nigiri_black_sea_bass",
-            "result": "mc:fish_nigiri_black_sea_bass",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_sea_bass": 1
-            }
-    },
-    "fish_nigiri_blackfin_tuna": {
-            "name": "mc:fish_nigiri_blackfin_tuna",
-            "result": "mc:fish_nigiri_blackfin_tuna",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blackfin_tuna": 1
-            }
-    },
-    "fish_nigiri_blind_goby": {
-            "name": "mc:fish_nigiri_blind_goby",
-            "result": "mc:fish_nigiri_blind_goby",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blind_goby": 1
-            }
-    },
-    "fish_nigiri_blue_danio": {
-            "name": "mc:fish_nigiri_blue_danio",
-            "result": "mc:fish_nigiri_blue_danio",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_danio": 1
-            }
-    },
-    "fish_nigiri_blue_triggerfish": {
-            "name": "mc:fish_nigiri_blue_triggerfish",
-            "result": "mc:fish_nigiri_blue_triggerfish",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_triggerfish": 1
-            }
-    },
-    "fish_nigiri_bluntnose_knifefish": {
-            "name": "mc:fish_nigiri_bluntnose_knifefish",
-            "result": "mc:fish_nigiri_bluntnose_knifefish",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bluntnose_knifefish": 1
-            }
-    },
-    "fish_nigiri_bocaccio": {
-            "name": "mc:fish_nigiri_bocaccio",
-            "result": "mc:fish_nigiri_bocaccio",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bocaccio": 1
-            }
-    },
-    "fish_nigiri_bonnethead_shark": {
-            "name": "mc:fish_nigiri_bonnethead_shark",
-            "result": "mc:fish_nigiri_bonnethead_shark",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonnethead_shark": 1
-            }
-    },
-    "fish_nigiri_boxfish": {
-            "name": "mc:fish_nigiri_boxfish",
-            "result": "mc:fish_nigiri_boxfish",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:boxfish": 1
-            }
-    },
-    "fish_nigiri_bristlenose_catfish": {
-            "name": "mc:fish_nigiri_bristlenose_catfish",
-            "result": "mc:fish_nigiri_bristlenose_catfish",
-            "requiredLevel": 140,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bristlenose_catfish": 1
-            }
-    },
-    "fish_nigiri_brook_trout": {
-            "name": "mc:fish_nigiri_brook_trout",
-            "result": "mc:fish_nigiri_brook_trout",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brook_trout": 1
-            }
-    },
-    "fish_nigiri_bull_trout": {
-            "name": "mc:fish_nigiri_bull_trout",
-            "result": "mc:fish_nigiri_bull_trout",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bull_trout": 1
-            }
-    },
-    "fish_nigiri_buri": {
-            "name": "mc:fish_nigiri_buri",
-            "result": "mc:fish_nigiri_buri",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:buri": 1
-            }
-    },
-    "fish_nigiri_butterflyfish": {
-            "name": "mc:fish_nigiri_butterflyfish",
-            "result": "mc:fish_nigiri_butterflyfish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:butterflyfish": 1
-            }
-    },
-    "fish_nigiri_candlefish": {
-            "name": "mc:fish_nigiri_candlefish",
-            "result": "mc:fish_nigiri_candlefish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:candlefish": 1
-            }
-    },
-    "fish_nigiri_carpetshark": {
-            "name": "mc:fish_nigiri_carpetshark",
-            "result": "mc:fish_nigiri_carpetshark",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:carpetshark": 1
-            }
-    },
-    "fish_nigiri_catla": {
-            "name": "mc:fish_nigiri_catla",
-            "result": "mc:fish_nigiri_catla",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:catla": 1
-            }
-    },
-    "fish_nigiri_channel_bass": {
-            "name": "mc:fish_nigiri_channel_bass",
-            "result": "mc:fish_nigiri_channel_bass",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:channel_bass": 1
-            }
-    },
-    "fish_nigiri_cherubfish": {
-            "name": "mc:fish_nigiri_cherubfish",
-            "result": "mc:fish_nigiri_cherubfish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cherubfish": 1
-            }
-    },
-    "fish_nigiri_chum_salmon": {
-            "name": "mc:fish_nigiri_chum_salmon",
-            "result": "mc:fish_nigiri_chum_salmon",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chum_salmon": 1
-            }
-    },
-    "fish_nigiri_climbing_gourami": {
-            "name": "mc:fish_nigiri_climbing_gourami",
-            "result": "mc:fish_nigiri_climbing_gourami",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:climbing_gourami": 1
-            }
-    },
-    "fish_nigiri_clownfish": {
-            "name": "mc:fish_nigiri_clownfish",
-            "result": "mc:fish_nigiri_clownfish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:clownfish": 1
-            }
-    },
-    "fish_nigiri_coelacanth": {
-            "name": "mc:fish_nigiri_coelacanth",
-            "result": "mc:fish_nigiri_coelacanth",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:coelacanth": 1
-            }
-    },
-    "fish_nigiri_collared_dogfish": {
-            "name": "mc:fish_nigiri_collared_dogfish",
-            "result": "mc:fish_nigiri_collared_dogfish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:collared_dogfish": 1
-            }
-    },
-    "fish_nigiri_common_carp": {
-            "name": "mc:fish_nigiri_common_carp",
-            "result": "mc:fish_nigiri_common_carp",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:common_carp": 1
-            }
-    },
-    "fish_nigiri_cookiecutter_shark": {
-            "name": "mc:fish_nigiri_cookiecutter_shark",
-            "result": "mc:fish_nigiri_cookiecutter_shark",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cookiecutter_shark": 1
-            }
-    },
-    "fish_nigiri_cownose_ray": {
-            "name": "mc:fish_nigiri_cownose_ray",
-            "result": "mc:fish_nigiri_cownose_ray",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cownose_ray": 1
-            }
-    },
-    "fish_nigiri_crestfish": {
-            "name": "mc:fish_nigiri_crestfish",
-            "result": "mc:fish_nigiri_crestfish",
-            "requiredLevel": 141,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crestfish": 1
-            }
-    },
-    "fish_nigiri_crucian_carp": {
-            "name": "mc:fish_nigiri_crucian_carp",
-            "result": "mc:fish_nigiri_crucian_carp",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crucian_carp": 1
-            }
-    },
-    "fish_nigiri_cutthroat_eel": {
-            "name": "mc:fish_nigiri_cutthroat_eel",
-            "result": "mc:fish_nigiri_cutthroat_eel",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cutthroat_eel": 1
-            }
-    },
-    "fish_nigiri_damselfish": {
-            "name": "mc:fish_nigiri_damselfish",
-            "result": "mc:fish_nigiri_damselfish",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:damselfish": 1
-            }
-    },
-    "fish_nigiri_deep_sea_eel": {
-            "name": "mc:fish_nigiri_deep_sea_eel",
-            "result": "mc:fish_nigiri_deep_sea_eel",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:deep_sea_eel": 1
-            }
-    },
-    "fish_nigiri_delta_smelt": {
-            "name": "mc:fish_nigiri_delta_smelt",
-            "result": "mc:fish_nigiri_delta_smelt",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:delta_smelt": 1
-            }
-    },
-    "fish_nigiri_devil_ray": {
-            "name": "mc:fish_nigiri_devil_ray",
-            "result": "mc:fish_nigiri_devil_ray",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:devil_ray": 1
-            }
-    },
-    "fish_nigiri_dogteeth_tetra": {
-            "name": "mc:fish_nigiri_dogteeth_tetra",
-            "result": "mc:fish_nigiri_dogteeth_tetra",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dogteeth_tetra": 1
-            }
-    },
-    "fish_nigiri_dorado": {
-            "name": "mc:fish_nigiri_dorado",
-            "result": "mc:fish_nigiri_dorado",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dorado": 1
-            }
-    },
-    "fish_nigiri_dragonfish": {
-            "name": "mc:fish_nigiri_dragonfish",
-            "result": "mc:fish_nigiri_dragonfish",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dragonfish": 1
-            }
-    },
-    "fish_nigiri_duckbill_eel": {
-            "name": "mc:fish_nigiri_duckbill_eel",
-            "result": "mc:fish_nigiri_duckbill_eel",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:duckbill_eel": 1
-            }
-    },
-    "fish_nigiri_eagle_ray": {
-            "name": "mc:fish_nigiri_eagle_ray",
-            "result": "mc:fish_nigiri_eagle_ray",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eagle_ray": 1
-            }
-    },
-    "fish_nigiri_eelpout": {
-            "name": "mc:fish_nigiri_eelpout",
-            "result": "mc:fish_nigiri_eelpout",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eelpout": 1
-            }
-    },
-    "fish_nigiri_electric_knifefish": {
-            "name": "mc:fish_nigiri_electric_knifefish",
-            "result": "mc:fish_nigiri_electric_knifefish",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:electric_knifefish": 1
-            }
-    },
-    "fish_nigiri_ember_parrotfish": {
-            "name": "mc:fish_nigiri_ember_parrotfish",
-            "result": "mc:fish_nigiri_ember_parrotfish",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ember_parrotfish": 1
-            }
-    },
-    "fish_nigiri_escolar": {
-            "name": "mc:fish_nigiri_escolar",
-            "result": "mc:fish_nigiri_escolar",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:escolar": 1
-            }
-    },
-    "fish_nigiri_european_flounder": {
-            "name": "mc:fish_nigiri_european_flounder",
-            "result": "mc:fish_nigiri_european_flounder",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:european_flounder": 1
-            }
-    },
-    "fish_nigiri_false_moray": {
-            "name": "mc:fish_nigiri_false_moray",
-            "result": "mc:fish_nigiri_false_moray",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:false_moray": 1
-            }
-    },
-    "fish_nigiri_fierasfer": {
-            "name": "mc:fish_nigiri_fierasfer",
-            "result": "mc:fish_nigiri_fierasfer",
-            "requiredLevel": 142,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fierasfer": 1
-            }
-    },
-    "fish_nigiri_fire_goby": {
-            "name": "mc:fish_nigiri_fire_goby",
-            "result": "mc:fish_nigiri_fire_goby",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fire_goby": 1
-            }
-    },
-    "fish_nigiri_flagfish": {
-            "name": "mc:fish_nigiri_flagfish",
-            "result": "mc:fish_nigiri_flagfish",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flagfish": 1
-            }
-    },
-    "fish_nigiri_flathead_catfish": {
-            "name": "mc:fish_nigiri_flathead_catfish",
-            "result": "mc:fish_nigiri_flathead_catfish",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flathead_catfish": 1
-            }
-    },
-    "fish_nigiri_footballfish": {
-            "name": "mc:fish_nigiri_footballfish",
-            "result": "mc:fish_nigiri_footballfish",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:footballfish": 1
-            }
-    },
-    "fish_nigiri_freshwater_goby": {
-            "name": "mc:fish_nigiri_freshwater_goby",
-            "result": "mc:fish_nigiri_freshwater_goby",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:freshwater_goby": 1
-            }
-    },
-    "fish_nigiri_frogfish": {
-            "name": "mc:fish_nigiri_frogfish",
-            "result": "mc:fish_nigiri_frogfish",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:frogfish": 1
-            }
-    },
-    "fish_nigiri_gar": {
-            "name": "mc:fish_nigiri_gar",
-            "result": "mc:fish_nigiri_gar",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gar": 1
-            }
-    },
-    "fish_nigiri_ghost_flathead": {
-            "name": "mc:fish_nigiri_ghost_flathead",
-            "result": "mc:fish_nigiri_ghost_flathead",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghost_flathead": 1
-            }
-    },
-    "fish_nigiri_giant_danio": {
-            "name": "mc:fish_nigiri_giant_danio",
-            "result": "mc:fish_nigiri_giant_danio",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:giant_danio": 1
-            }
-    },
-    "fish_nigiri_gila_trout": {
-            "name": "mc:fish_nigiri_gila_trout",
-            "result": "mc:fish_nigiri_gila_trout",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gila_trout": 1
-            }
-    },
-    "fish_nigiri_glowlight_danio": {
-            "name": "mc:fish_nigiri_glowlight_danio",
-            "result": "mc:fish_nigiri_glowlight_danio",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:glowlight_danio": 1
-            }
-    },
-    "fish_nigiri_golden_loach": {
-            "name": "mc:fish_nigiri_golden_loach",
-            "result": "mc:fish_nigiri_golden_loach",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:golden_loach": 1
-            }
-    },
-    "fish_nigiri_gombessa": {
-            "name": "mc:fish_nigiri_gombessa",
-            "result": "mc:fish_nigiri_gombessa",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gombessa": 1
-            }
-    },
-    "fish_nigiri_graveldiver": {
-            "name": "mc:fish_nigiri_graveldiver",
-            "result": "mc:fish_nigiri_graveldiver",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:graveldiver": 1
-            }
-    },
-    "fish_nigiri_green_spotted_puffer": {
-            "name": "mc:fish_nigiri_green_spotted_puffer",
-            "result": "mc:fish_nigiri_green_spotted_puffer",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:green_spotted_puffer": 1
-            }
-    },
-    "fish_nigiri_ground_shark": {
-            "name": "mc:fish_nigiri_ground_shark",
-            "result": "mc:fish_nigiri_ground_shark",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ground_shark": 1
-            }
-    },
-    "fish_nigiri_grunter": {
-            "name": "mc:fish_nigiri_grunter",
-            "result": "mc:fish_nigiri_grunter",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grunter": 1
-            }
-    },
-    "fish_nigiri_gulper_eel": {
-            "name": "mc:fish_nigiri_gulper_eel",
-            "result": "mc:fish_nigiri_gulper_eel",
-            "requiredLevel": 143,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gulper_eel": 1
-            }
-    },
-    "fish_nigiri_hagfish": {
-            "name": "mc:fish_nigiri_hagfish",
-            "result": "mc:fish_nigiri_hagfish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hagfish": 1
-            }
-    },
-    "fish_nigiri_halibut": {
-            "name": "mc:fish_nigiri_halibut",
-            "result": "mc:fish_nigiri_halibut",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:halibut": 1
-            }
-    },
-    "fish_nigiri_handfish": {
-            "name": "mc:fish_nigiri_handfish",
-            "result": "mc:fish_nigiri_handfish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:handfish": 1
-            }
-    },
-    "fish_nigiri_hermit_crab": {
-            "name": "mc:fish_nigiri_hermit_crab",
-            "result": "mc:fish_nigiri_hermit_crab",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hermit_crab": 1
-            }
-    },
-    "fish_nigiri_hog_sucker": {
-            "name": "mc:fish_nigiri_hog_sucker",
-            "result": "mc:fish_nigiri_hog_sucker",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hog_sucker": 1
-            }
-    },
-    "fish_nigiri_horseshoe_crab": {
-            "name": "mc:fish_nigiri_horseshoe_crab",
-            "result": "mc:fish_nigiri_horseshoe_crab",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:horseshoe_crab": 1
-            }
-    },
-    "fish_nigiri_icefish": {
-            "name": "mc:fish_nigiri_icefish",
-            "result": "mc:fish_nigiri_icefish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:icefish": 1
-            }
-    },
-    "fish_nigiri_jack": {
-            "name": "mc:fish_nigiri_jack",
-            "result": "mc:fish_nigiri_jack",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jack": 1
-            }
-    },
-    "fish_nigiri_jawfish": {
-            "name": "mc:fish_nigiri_jawfish",
-            "result": "mc:fish_nigiri_jawfish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jawfish": 1
-            }
-    },
-    "fish_nigiri_john_dory": {
-            "name": "mc:fish_nigiri_john_dory",
-            "result": "mc:fish_nigiri_john_dory",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:john_dory": 1
-            }
-    },
-    "fish_nigiri_koi": {
-            "name": "mc:fish_nigiri_koi",
-            "result": "mc:fish_nigiri_koi",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:koi": 1
-            }
-    },
-    "fish_nigiri_leaffish": {
-            "name": "mc:fish_nigiri_leaffish",
-            "result": "mc:fish_nigiri_leaffish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:leaffish": 1
-            }
-    },
-    "fish_nigiri_loach_catfish": {
-            "name": "mc:fish_nigiri_loach_catfish",
-            "result": "mc:fish_nigiri_loach_catfish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:loach_catfish": 1
-            }
-    },
-    "fish_nigiri_longnose_sucker": {
-            "name": "mc:fish_nigiri_longnose_sucker",
-            "result": "mc:fish_nigiri_longnose_sucker",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:longnose_sucker": 1
-            }
-    },
-    "fish_nigiri_lungfish": {
-            "name": "mc:fish_nigiri_lungfish",
-            "result": "mc:fish_nigiri_lungfish",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lungfish": 1
-            }
-    },
-    "fish_nigiri_manta_ray": {
-            "name": "mc:fish_nigiri_manta_ray",
-            "result": "mc:fish_nigiri_manta_ray",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:manta_ray": 1
-            }
-    },
-    "fish_nigiri_medaka": {
-            "name": "mc:fish_nigiri_medaka",
-            "result": "mc:fish_nigiri_medaka",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:medaka": 1
-            }
-    },
-    "fish_nigiri_moorish_idol": {
-            "name": "mc:fish_nigiri_moorish_idol",
-            "result": "mc:fish_nigiri_moorish_idol",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:moorish_idol": 1
-            }
-    },
-    "fish_nigiri_mullet": {
-            "name": "mc:fish_nigiri_mullet",
-            "result": "mc:fish_nigiri_mullet",
-            "requiredLevel": 144,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mullet": 1
-            }
-    },
-    "fish_nigiri_naked_back_knifefish": {
-            "name": "mc:fish_nigiri_naked_back_knifefish",
-            "result": "mc:fish_nigiri_naked_back_knifefish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:naked_back_knifefish": 1
-            }
-    },
-    "fish_nigiri_oarfish": {
-            "name": "mc:fish_nigiri_oarfish",
-            "result": "mc:fish_nigiri_oarfish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:oarfish": 1
-            }
-    },
-    "fish_nigiri_oscar": {
-            "name": "mc:fish_nigiri_oscar",
-            "result": "mc:fish_nigiri_oscar",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:oscar": 1
-            }
-    },
-    "fish_nigiri_paddlefish": {
-            "name": "mc:fish_nigiri_paddlefish",
-            "result": "mc:fish_nigiri_paddlefish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:paddlefish": 1
-            }
-    },
-    "fish_nigiri_peamouth": {
-            "name": "mc:fish_nigiri_peamouth",
-            "result": "mc:fish_nigiri_peamouth",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:peamouth": 1
-            }
-    },
-    "fish_nigiri_pike": {
-            "name": "mc:fish_nigiri_pike",
-            "result": "mc:fish_nigiri_pike",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pike": 1
-            }
-    },
-    "fish_nigiri_pomfret": {
-            "name": "mc:fish_nigiri_pomfret",
-            "result": "mc:fish_nigiri_pomfret",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pomfret": 1
-            }
-    },
-    "fish_nigiri_roach": {
-            "name": "mc:fish_nigiri_roach",
-            "result": "mc:fish_nigiri_roach",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:roach": 1
-            }
-    },
-    "fish_nigiri_ruffe": {
-            "name": "mc:fish_nigiri_ruffe",
-            "result": "mc:fish_nigiri_ruffe",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ruffe": 1
-            }
-    },
-    "fish_nigiri_salmon_roe": {
-            "name": "mc:fish_nigiri_salmon_roe",
-            "result": "mc:fish_nigiri_salmon_roe",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "minecraft:salmon": 1
-            }
-    },
-    "fish_nigiri_sand_stargazer": {
-            "name": "mc:fish_nigiri_sand_stargazer",
-            "result": "mc:fish_nigiri_sand_stargazer",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sand_stargazer": 1
-            }
-    },
-    "fish_nigiri_scaly_dragonfish": {
-            "name": "mc:fish_nigiri_scaly_dragonfish",
-            "result": "mc:fish_nigiri_scaly_dragonfish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:scaly_dragonfish": 1
-            }
-    },
-    "fish_nigiri_sea_​​cucumber": {
-            "name": "mc:fish_nigiri_sea_​​cucumber",
-            "result": "mc:fish_nigiri_sea_​​cucumber",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_​​cucumber": 1
-            }
-    },
-    "fish_nigiri_searobin": {
-            "name": "mc:fish_nigiri_searobin",
-            "result": "mc:fish_nigiri_searobin",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:searobin": 1
-            }
-    },
-    "fish_nigiri_skilfish": {
-            "name": "mc:fish_nigiri_skilfish",
-            "result": "mc:fish_nigiri_skilfish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:skilfish": 1
-            }
-    },
-    "fish_nigiri_snake_mackerel": {
-            "name": "mc:fish_nigiri_snake_mackerel",
-            "result": "mc:fish_nigiri_snake_mackerel",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:snake_mackerel": 1
-            }
-    },
-    "fish_nigiri_south_american_lungfish": {
-            "name": "mc:fish_nigiri_south_american_lungfish",
-            "result": "mc:fish_nigiri_south_american_lungfish",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:south_american_lungfish": 1
-            }
-    },
-    "fish_nigiri_stingray": {
-            "name": "mc:fish_nigiri_stingray",
-            "result": "mc:fish_nigiri_stingray",
-            "requiredLevel": 145,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:stingray": 1
-            }
-    },
-    "fish_nigiri_african_lungfish": {
-            "name": "mc:fish_nigiri_african_lungfish",
-            "result": "mc:fish_nigiri_african_lungfish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:african_lungfish": 1
-            }
-    },
-    "fish_nigiri_albacore": {
-            "name": "mc:fish_nigiri_albacore",
-            "result": "mc:fish_nigiri_albacore",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:albacore": 1
-            }
-    },
-    "fish_nigiri_alligatorfish": {
-            "name": "mc:fish_nigiri_alligatorfish",
-            "result": "mc:fish_nigiri_alligatorfish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:alligatorfish": 1
-            }
-    },
-    "fish_nigiri_anemonefish": {
-            "name": "mc:fish_nigiri_anemonefish",
-            "result": "mc:fish_nigiri_anemonefish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:anemonefish": 1
-            }
-    },
-    "fish_nigiri_antarctic_cod": {
-            "name": "mc:fish_nigiri_antarctic_cod",
-            "result": "mc:fish_nigiri_antarctic_cod",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:antarctic_cod": 1
-            }
-    },
-    "fish_nigiri_arctic_char": {
-            "name": "mc:fish_nigiri_arctic_char",
-            "result": "mc:fish_nigiri_arctic_char",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:arctic_char": 1
-            }
-    },
-    "fish_nigiri_armoured_catfish": {
-            "name": "mc:fish_nigiri_armoured_catfish",
-            "result": "mc:fish_nigiri_armoured_catfish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:armoured_catfish": 1
-            }
-    },
-    "fish_nigiri_atka_mackerel": {
-            "name": "mc:fish_nigiri_atka_mackerel",
-            "result": "mc:fish_nigiri_atka_mackerel",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atka_mackerel": 1
-            }
-    },
-    "fish_nigiri_atlantic_saury": {
-            "name": "mc:fish_nigiri_atlantic_saury",
-            "result": "mc:fish_nigiri_atlantic_saury",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_saury": 1
-            }
-    },
-    "fish_nigiri_australian_herring": {
-            "name": "mc:fish_nigiri_australian_herring",
-            "result": "mc:fish_nigiri_australian_herring",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:australian_herring": 1
-            }
-    },
-    "fish_nigiri_bala_shark": {
-            "name": "mc:fish_nigiri_bala_shark",
-            "result": "mc:fish_nigiri_bala_shark",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bala_shark": 1
-            }
-    },
-    "fish_nigiri_bangus": {
-            "name": "mc:fish_nigiri_bangus",
-            "result": "mc:fish_nigiri_bangus",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bangus": 1
-            }
-    },
-    "fish_nigiri_swordfish": {
-            "name": "mc:fish_nigiri_swordfish",
-            "result": "mc:fish_nigiri_swordfish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:swordfish": 1
-            }
-    },
-    "fish_nigiri_tigerfish": {
-            "name": "mc:fish_nigiri_tigerfish",
-            "result": "mc:fish_nigiri_tigerfish",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tigerfish": 1
-            }
-    },
-    "fish_nigiri_tuna": {
-            "name": "mc:fish_nigiri_tuna",
-            "result": "mc:fish_nigiri_tuna",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tuna": 1
-            }
-    },
-    "fish_nigiri_whale_shark": {
-            "name": "mc:fish_nigiri_whale_shark",
-            "result": "mc:fish_nigiri_whale_shark",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:whale_shark": 1
-            }
-    },
-    "fish_nigiri_yellowfin_tuna": {
-            "name": "mc:fish_nigiri_yellowfin_tuna",
-            "result": "mc:fish_nigiri_yellowfin_tuna",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellowfin_tuna": 1
-            }
-    },
-    "fish_nigiri_zebra_tilapia": {
-            "name": "mc:fish_nigiri_zebra_tilapia",
-            "result": "mc:fish_nigiri_zebra_tilapia",
-            "requiredLevel": 146,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:zebra_tilapia": 1
-            }
-    },
-    "fish_nigiri_barbel_less_catfish": {
-            "name": "mc:fish_nigiri_barbel_less_catfish",
-            "result": "mc:fish_nigiri_barbel_less_catfish",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barbel_less_catfish": 1
-            }
-    },
-    "fish_nigiri_barracudina": {
-            "name": "mc:fish_nigiri_barracudina",
-            "result": "mc:fish_nigiri_barracudina",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barracudina": 1
-            }
-    },
-    "fish_nigiri_bass": {
-            "name": "mc:fish_nigiri_bass",
-            "result": "mc:fish_nigiri_bass",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bass": 1
-            }
-    },
-    "fish_nigiri_beaked_salmon": {
-            "name": "mc:fish_nigiri_beaked_salmon",
-            "result": "mc:fish_nigiri_beaked_salmon",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:beaked_salmon": 1
-            }
-    },
-    "fish_nigiri_betta": {
-            "name": "mc:fish_nigiri_betta",
-            "result": "mc:fish_nigiri_betta",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:betta": 1
-            }
-    },
-    "fish_nigiri_bigeye_tuna": {
-            "name": "mc:fish_nigiri_bigeye_tuna",
-            "result": "mc:fish_nigiri_bigeye_tuna",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigeye_tuna": 1
-            }
-    },
-    "fish_nigiri_billfish": {
-            "name": "mc:fish_nigiri_billfish",
-            "result": "mc:fish_nigiri_billfish",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:billfish": 1
-            }
-    },
-    "fish_nigiri_black_mackerel": {
-            "name": "mc:fish_nigiri_black_mackerel",
-            "result": "mc:fish_nigiri_black_mackerel",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_mackerel": 1
-            }
-    },
-    "fish_nigiri_black_swallower": {
-            "name": "mc:fish_nigiri_black_swallower",
-            "result": "mc:fish_nigiri_black_swallower",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_swallower": 1
-            }
-    },
-    "fish_nigiri_blackfish": {
-            "name": "mc:fish_nigiri_blackfish",
-            "result": "mc:fish_nigiri_blackfish",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blackfish": 1
-            }
-    },
-    "fish_nigiri_blind_shark": {
-            "name": "mc:fish_nigiri_blind_shark",
-            "result": "mc:fish_nigiri_blind_shark",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blind_shark": 1
-            }
-    },
-    "fish_nigiri_blue_eye_trevalla": {
-            "name": "mc:fish_nigiri_blue_eye_trevalla",
-            "result": "mc:fish_nigiri_blue_eye_trevalla",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_eye_trevalla": 1
-            }
-    },
-    "fish_nigiri_blue_whiting": {
-            "name": "mc:fish_nigiri_blue_whiting",
-            "result": "mc:fish_nigiri_blue_whiting",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_whiting": 1
-            }
-    },
-    "fish_nigiri_bluntnose_minnow": {
-            "name": "mc:fish_nigiri_bluntnose_minnow",
-            "result": "mc:fish_nigiri_bluntnose_minnow",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bluntnose_minnow": 1
-            }
-    },
-    "fish_nigiri_boga": {
-            "name": "mc:fish_nigiri_boga",
-            "result": "mc:fish_nigiri_boga",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:boga": 1
-            }
-    },
-    "fish_nigiri_bonnetmouth": {
-            "name": "mc:fish_nigiri_bonnetmouth",
-            "result": "mc:fish_nigiri_bonnetmouth",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonnetmouth": 1
-            }
-    },
-    "fish_nigiri_bramble_shark": {
-            "name": "mc:fish_nigiri_bramble_shark",
-            "result": "mc:fish_nigiri_bramble_shark",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bramble_shark": 1
-            }
-    },
-    "fish_nigiri_broadband_dogfish": {
-            "name": "mc:fish_nigiri_broadband_dogfish",
-            "result": "mc:fish_nigiri_broadband_dogfish",
-            "requiredLevel": 147,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:broadband_dogfish": 1
-            }
-    },
-    "fish_nigiri_brotula": {
-            "name": "mc:fish_nigiri_brotula",
-            "result": "mc:fish_nigiri_brotula",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brotula": 1
-            }
-    },
-    "fish_nigiri_bullhead": {
-            "name": "mc:fish_nigiri_bullhead",
-            "result": "mc:fish_nigiri_bullhead",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bullhead": 1
-            }
-    },
-    "fish_nigiri_burma_danio": {
-            "name": "mc:fish_nigiri_burma_danio",
-            "result": "mc:fish_nigiri_burma_danio",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:burma_danio": 1
-            }
-    },
-    "fish_nigiri_california_flyingfish": {
-            "name": "mc:fish_nigiri_california_flyingfish",
-            "result": "mc:fish_nigiri_california_flyingfish",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:california_flyingfish": 1
-            }
-    },
-    "fish_nigiri_capelin": {
-            "name": "mc:fish_nigiri_capelin",
-            "result": "mc:fish_nigiri_capelin",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:capelin": 1
-            }
-    },
-    "fish_nigiri_carpsucker": {
-            "name": "mc:fish_nigiri_carpsucker",
-            "result": "mc:fish_nigiri_carpsucker",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:carpsucker": 1
-            }
-    },
-    "fish_nigiri_cavefish": {
-            "name": "mc:fish_nigiri_cavefish",
-            "result": "mc:fish_nigiri_cavefish",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cavefish": 1
-            }
-    },
-    "fish_nigiri_channel_catfish": {
-            "name": "mc:fish_nigiri_channel_catfish",
-            "result": "mc:fish_nigiri_channel_catfish",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:channel_catfish": 1
-            }
-    },
-    "fish_nigiri_chimaera": {
-            "name": "mc:fish_nigiri_chimaera",
-            "result": "mc:fish_nigiri_chimaera",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chimaera": 1
-            }
-    },
-    "fish_nigiri_cichlid": {
-            "name": "mc:fish_nigiri_cichlid",
-            "result": "mc:fish_nigiri_cichlid",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cichlid": 1
-            }
-    },
-    "fish_nigiri_climbing_perch": {
-            "name": "mc:fish_nigiri_climbing_perch",
-            "result": "mc:fish_nigiri_climbing_perch",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:climbing_perch": 1
-            }
-    },
-    "fish_nigiri_cobbler": {
-            "name": "mc:fish_nigiri_cobbler",
-            "result": "mc:fish_nigiri_cobbler",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cobbler": 1
-            }
-    },
-    "fish_nigiri_cod": {
-            "name": "mc:fish_nigiri_cod",
-            "result": "mc:fish_nigiri_cod",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "minecraft:cod": 1
-            }
-    },
-    "fish_nigiri_coffinfish": {
-            "name": "mc:fish_nigiri_coffinfish",
-            "result": "mc:fish_nigiri_coffinfish",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:coffinfish": 1
-            }
-    },
-    "fish_nigiri_colorado_squawfish": {
-            "name": "mc:fish_nigiri_colorado_squawfish",
-            "result": "mc:fish_nigiri_colorado_squawfish",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:colorado_squawfish": 1
-            }
-    },
-    "fish_nigiri_common_tunny": {
-            "name": "mc:fish_nigiri_common_tunny",
-            "result": "mc:fish_nigiri_common_tunny",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:common_tunny": 1
-            }
-    },
-    "fish_nigiri_coolie_loach": {
-            "name": "mc:fish_nigiri_coolie_loach",
-            "result": "mc:fish_nigiri_coolie_loach",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:coolie_loach": 1
-            }
-    },
-    "fish_nigiri_crab": {
-            "name": "mc:fish_nigiri_crab",
-            "result": "mc:fish_nigiri_crab",
-            "requiredLevel": 148,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crab": 1
-            }
-    },
-    "fish_nigiri_crevice_kelpfish": {
-            "name": "mc:fish_nigiri_crevice_kelpfish",
-            "result": "mc:fish_nigiri_crevice_kelpfish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crevice_kelpfish": 1
-            }
-    },
-    "fish_nigiri_cuckoo_wrasse": {
-            "name": "mc:fish_nigiri_cuckoo_wrasse",
-            "result": "mc:fish_nigiri_cuckoo_wrasse",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cuckoo_wrasse": 1
-            }
-    },
-    "fish_nigiri_cutthroat_trout": {
-            "name": "mc:fish_nigiri_cutthroat_trout",
-            "result": "mc:fish_nigiri_cutthroat_trout",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cutthroat_trout": 1
-            }
-    },
-    "fish_nigiri_danio": {
-            "name": "mc:fish_nigiri_danio",
-            "result": "mc:fish_nigiri_danio",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:danio": 1
-            }
-    },
-    "fish_nigiri_deep_sea_smelt": {
-            "name": "mc:fish_nigiri_deep_sea_smelt",
-            "result": "mc:fish_nigiri_deep_sea_smelt",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:deep_sea_smelt": 1
-            }
-    },
-    "fish_nigiri_demoiselle": {
-            "name": "mc:fish_nigiri_demoiselle",
-            "result": "mc:fish_nigiri_demoiselle",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:demoiselle": 1
-            }
-    },
-    "fish_nigiri_dhufish": {
-            "name": "mc:fish_nigiri_dhufish",
-            "result": "mc:fish_nigiri_dhufish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dhufish": 1
-            }
-    },
-    "fish_nigiri_dojo_loach": {
-            "name": "mc:fish_nigiri_dojo_loach",
-            "result": "mc:fish_nigiri_dojo_loach",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dojo_loach": 1
-            }
-    },
-    "fish_nigiri_dory": {
-            "name": "mc:fish_nigiri_dory",
-            "result": "mc:fish_nigiri_dory",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dory": 1
-            }
-    },
-    "fish_nigiri_driftfish": {
-            "name": "mc:fish_nigiri_driftfish",
-            "result": "mc:fish_nigiri_driftfish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:driftfish": 1
-            }
-    },
-    "fish_nigiri_dusky_grouper": {
-            "name": "mc:fish_nigiri_dusky_grouper",
-            "result": "mc:fish_nigiri_dusky_grouper",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dusky_grouper": 1
-            }
-    },
-    "fish_nigiri_earthworm_eel": {
-            "name": "mc:fish_nigiri_earthworm_eel",
-            "result": "mc:fish_nigiri_earthworm_eel",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:earthworm_eel": 1
-            }
-    },
-    "fish_nigiri_eeltail_catfish": {
-            "name": "mc:fish_nigiri_eeltail_catfish",
-            "result": "mc:fish_nigiri_eeltail_catfish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eeltail_catfish": 1
-            }
-    },
-    "fish_nigiri_electric_ray": {
-            "name": "mc:fish_nigiri_electric_ray",
-            "result": "mc:fish_nigiri_electric_ray",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:electric_ray": 1
-            }
-    },
-    "fish_nigiri_emerald_catfish": {
-            "name": "mc:fish_nigiri_emerald_catfish",
-            "result": "mc:fish_nigiri_emerald_catfish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:emerald_catfish": 1
-            }
-    },
-    "fish_nigiri_eucla_cod": {
-            "name": "mc:fish_nigiri_eucla_cod",
-            "result": "mc:fish_nigiri_eucla_cod",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eucla_cod": 1
-            }
-    },
-    "fish_nigiri_european_minnow": {
-            "name": "mc:fish_nigiri_european_minnow",
-            "result": "mc:fish_nigiri_european_minnow",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:european_minnow": 1
-            }
-    },
-    "fish_nigiri_false_trevally": {
-            "name": "mc:fish_nigiri_false_trevally",
-            "result": "mc:fish_nigiri_false_trevally",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:false_trevally": 1
-            }
-    },
-    "fish_nigiri_filefish": {
-            "name": "mc:fish_nigiri_filefish",
-            "result": "mc:fish_nigiri_filefish",
-            "requiredLevel": 149,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:filefish": 1
-            }
-    },
-    "fish_nigiri_firefish": {
-            "name": "mc:fish_nigiri_firefish",
-            "result": "mc:fish_nigiri_firefish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:firefish": 1
-            }
-    },
-    "fish_nigiri_flagtail": {
-            "name": "mc:fish_nigiri_flagtail",
-            "result": "mc:fish_nigiri_flagtail",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flagtail": 1
-            }
-    },
-    "fish_nigiri_flier": {
-            "name": "mc:fish_nigiri_flier",
-            "result": "mc:fish_nigiri_flier",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flier": 1
-            }
-    },
-    "fish_nigiri_forehead_brooder": {
-            "name": "mc:fish_nigiri_forehead_brooder",
-            "result": "mc:fish_nigiri_forehead_brooder",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:forehead_brooder": 1
-            }
-    },
-    "fish_nigiri_freshwater_hatchetfish": {
-            "name": "mc:fish_nigiri_freshwater_hatchetfish",
-            "result": "mc:fish_nigiri_freshwater_hatchetfish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:freshwater_hatchetfish": 1
-            }
-    },
-    "fish_nigiri_frogmouth_catfish": {
-            "name": "mc:fish_nigiri_frogmouth_catfish",
-            "result": "mc:fish_nigiri_frogmouth_catfish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:frogmouth_catfish": 1
-            }
-    },
-    "fish_nigiri_garden_eel": {
-            "name": "mc:fish_nigiri_garden_eel",
-            "result": "mc:fish_nigiri_garden_eel",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:garden_eel": 1
-            }
-    },
-    "fish_nigiri_ghost_knifefish": {
-            "name": "mc:fish_nigiri_ghost_knifefish",
-            "result": "mc:fish_nigiri_ghost_knifefish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghost_knifefish": 1
-            }
-    },
-    "fish_nigiri_giant_gourami": {
-            "name": "mc:fish_nigiri_giant_gourami",
-            "result": "mc:fish_nigiri_giant_gourami",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:giant_gourami": 1
-            }
-    },
-    "fish_nigiri_gizzard_shad": {
-            "name": "mc:fish_nigiri_gizzard_shad",
-            "result": "mc:fish_nigiri_gizzard_shad",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gizzard_shad": 1
-            }
-    },
-    "fish_nigiri_goatfish": {
-            "name": "mc:fish_nigiri_goatfish",
-            "result": "mc:fish_nigiri_goatfish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goatfish": 1
-            }
-    },
-    "fish_nigiri_golden_shiner": {
-            "name": "mc:fish_nigiri_golden_shiner",
-            "result": "mc:fish_nigiri_golden_shiner",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:golden_shiner": 1
-            }
-    },
-    "fish_nigiri_goosefish": {
-            "name": "mc:fish_nigiri_goosefish",
-            "result": "mc:fish_nigiri_goosefish",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goosefish": 1
-            }
-    },
-    "fish_nigiri_gray_mullet": {
-            "name": "mc:fish_nigiri_gray_mullet",
-            "result": "mc:fish_nigiri_gray_mullet",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gray_mullet": 1
-            }
-    },
-    "fish_nigiri_green_swordtail": {
-            "name": "mc:fish_nigiri_green_swordtail",
-            "result": "mc:fish_nigiri_green_swordtail",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:green_swordtail": 1
-            }
-    },
-    "fish_nigiri_grouper": {
-            "name": "mc:fish_nigiri_grouper",
-            "result": "mc:fish_nigiri_grouper",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grouper": 1
-            }
-    },
-    "fish_nigiri_gudgeon": {
-            "name": "mc:fish_nigiri_gudgeon",
-            "result": "mc:fish_nigiri_gudgeon",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gudgeon": 1
-            }
-    },
-    "fish_nigiri_gunnel": {
-            "name": "mc:fish_nigiri_gunnel",
-            "result": "mc:fish_nigiri_gunnel",
-            "requiredLevel": 150,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gunnel": 1
-            }
-    },
-    "fish_nigiri_hairtail": {
-            "name": "mc:fish_nigiri_hairtail",
-            "result": "mc:fish_nigiri_hairtail",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hairtail": 1
-            }
-    },
-    "fish_nigiri_halosaur": {
-            "name": "mc:fish_nigiri_halosaur",
-            "result": "mc:fish_nigiri_halosaur",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:halosaur": 1
-            }
-    },
-    "fish_nigiri_hardhead_catfish": {
-            "name": "mc:fish_nigiri_hardhead_catfish",
-            "result": "mc:fish_nigiri_hardhead_catfish",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hardhead_catfish": 1
-            }
-    },
-    "fish_nigiri_herring": {
-            "name": "mc:fish_nigiri_herring",
-            "result": "mc:fish_nigiri_herring",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:herring": 1
-            }
-    },
-    "fish_nigiri_hoki": {
-            "name": "mc:fish_nigiri_hoki",
-            "result": "mc:fish_nigiri_hoki",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hoki": 1
-            }
-    },
-    "fish_nigiri_houndshark": {
-            "name": "mc:fish_nigiri_houndshark",
-            "result": "mc:fish_nigiri_houndshark",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:houndshark": 1
-            }
-    },
-    "fish_nigiri_ide": {
-            "name": "mc:fish_nigiri_ide",
-            "result": "mc:fish_nigiri_ide",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ide": 1
-            }
-    },
-    "fish_nigiri_jack_dempsey": {
-            "name": "mc:fish_nigiri_jack_dempsey",
-            "result": "mc:fish_nigiri_jack_dempsey",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jack_dempsey": 1
-            }
-    },
-    "fish_nigiri_jellyfish": {
-            "name": "mc:fish_nigiri_jellyfish",
-            "result": "mc:fish_nigiri_jellyfish",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jellyfish": 1
-            }
-    },
-    "fish_nigiri_king_of_the_salmon": {
-            "name": "mc:fish_nigiri_king_of_the_salmon",
-            "result": "mc:fish_nigiri_king_of_the_salmon",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:king_of_the_salmon": 1
-            }
-    },
-    "fish_nigiri_lake_trout": {
-            "name": "mc:fish_nigiri_lake_trout",
-            "result": "mc:fish_nigiri_lake_trout",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lake_trout": 1
-            }
-    },
-    "fish_nigiri_leatherjacket": {
-            "name": "mc:fish_nigiri_leatherjacket",
-            "result": "mc:fish_nigiri_leatherjacket",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:leatherjacket": 1
-            }
-    },
-    "fish_nigiri_lobster": {
-            "name": "mc:fish_nigiri_lobster",
-            "result": "mc:fish_nigiri_lobster",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lobster": 1
-            }
-    },
-    "fish_nigiri_longnose_whiptail_catfish": {
-            "name": "mc:fish_nigiri_longnose_whiptail_catfish",
-            "result": "mc:fish_nigiri_longnose_whiptail_catfish",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:longnose_whiptail_catfish": 1
-            }
-    },
-    "fish_nigiri_mackerel": {
-            "name": "mc:fish_nigiri_mackerel",
-            "result": "mc:fish_nigiri_mackerel",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mackerel": 1
-            }
-    },
-    "fish_nigiri_mantis_shrimp": {
-            "name": "mc:fish_nigiri_mantis_shrimp",
-            "result": "mc:fish_nigiri_mantis_shrimp",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mantis_shrimp": 1
-            }
-    },
-    "fish_nigiri_mexican_golden_trout": {
-            "name": "mc:fish_nigiri_mexican_golden_trout",
-            "result": "mc:fish_nigiri_mexican_golden_trout",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mexican_golden_trout": 1
-            }
-    },
-    "fish_nigiri_moray_eel": {
-            "name": "mc:fish_nigiri_moray_eel",
-            "result": "mc:fish_nigiri_moray_eel",
-            "requiredLevel": 151,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:moray_eel": 1
-            }
-    },
-    "fish_nigiri_mummichog": {
-            "name": "mc:fish_nigiri_mummichog",
-            "result": "mc:fish_nigiri_mummichog",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mummichog": 1
-            }
-    },
-    "fish_nigiri_nautilus": {
-            "name": "mc:fish_nigiri_nautilus",
-            "result": "mc:fish_nigiri_nautilus",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:nautilus": 1
-            }
-    },
-    "fish_nigiri_octopus": {
-            "name": "mc:fish_nigiri_octopus",
-            "result": "mc:fish_nigiri_octopus",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:octopus": 1
-            }
-    },
-    "fish_nigiri_oyster": {
-            "name": "mc:fish_nigiri_oyster",
-            "result": "mc:fish_nigiri_oyster",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:oyster": 1
-            }
-    },
-    "fish_nigiri_pancake_batfish": {
-            "name": "mc:fish_nigiri_pancake_batfish",
-            "result": "mc:fish_nigiri_pancake_batfish",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pancake_batfish": 1
-            }
-    },
-    "fish_nigiri_pelican_gulper": {
-            "name": "mc:fish_nigiri_pelican_gulper",
-            "result": "mc:fish_nigiri_pelican_gulper",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pelican_gulper": 1
-            }
-    },
-    "fish_nigiri_pilchard": {
-            "name": "mc:fish_nigiri_pilchard",
-            "result": "mc:fish_nigiri_pilchard",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pilchard": 1
-            }
-    },
-    "fish_nigiri_pupfish": {
-            "name": "mc:fish_nigiri_pupfish",
-            "result": "mc:fish_nigiri_pupfish",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pupfish": 1
-            }
-    },
-    "fish_nigiri_rockfish": {
-            "name": "mc:fish_nigiri_rockfish",
-            "result": "mc:fish_nigiri_rockfish",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:rockfish": 1
-            }
-    },
-    "fish_nigiri_russian_sturgeon": {
-            "name": "mc:fish_nigiri_russian_sturgeon",
-            "result": "mc:fish_nigiri_russian_sturgeon",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:russian_sturgeon": 1
-            }
-    },
-    "fish_nigiri_sardine": {
-            "name": "mc:fish_nigiri_sardine",
-            "result": "mc:fish_nigiri_sardine",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sardine": 1
-            }
-    },
-    "fish_nigiri_scat": {
-            "name": "mc:fish_nigiri_scat",
-            "result": "mc:fish_nigiri_scat",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:scat": 1
-            }
-    },
-    "fish_nigiri_sea_dragon": {
-            "name": "mc:fish_nigiri_sea_dragon",
-            "result": "mc:fish_nigiri_sea_dragon",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_dragon": 1
-            }
-    },
-    "fish_nigiri_sheatfish": {
-            "name": "mc:fish_nigiri_sheatfish",
-            "result": "mc:fish_nigiri_sheatfish",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sheatfish": 1
-            }
-    },
-    "fish_nigiri_skipjack_tuna": {
-            "name": "mc:fish_nigiri_skipjack_tuna",
-            "result": "mc:fish_nigiri_skipjack_tuna",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:skipjack_tuna": 1
-            }
-    },
-    "fish_nigiri_snakehead": {
-            "name": "mc:fish_nigiri_snakehead",
-            "result": "mc:fish_nigiri_snakehead",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:snakehead": 1
-            }
-    },
-    "fish_nigiri_spanish_mackerel": {
-            "name": "mc:fish_nigiri_spanish_mackerel",
-            "result": "mc:fish_nigiri_spanish_mackerel",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:spanish_mackerel": 1
-            }
-    },
-    "fish_nigiri_sturgeon": {
-            "name": "mc:fish_nigiri_sturgeon",
-            "result": "mc:fish_nigiri_sturgeon",
-            "requiredLevel": 152,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sturgeon": 1
-            }
-    },
-    "fish_nigiri_aholehole": {
-            "name": "mc:fish_nigiri_aholehole",
-            "result": "mc:fish_nigiri_aholehole",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:aholehole": 1
-            }
-    },
-    "fish_nigiri_alewife": {
-            "name": "mc:fish_nigiri_alewife",
-            "result": "mc:fish_nigiri_alewife",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:alewife": 1
-            }
-    },
-    "fish_nigiri_amberjack": {
-            "name": "mc:fish_nigiri_amberjack",
-            "result": "mc:fish_nigiri_amberjack",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:amberjack": 1
-            }
-    },
-    "fish_nigiri_angelfish": {
-            "name": "mc:fish_nigiri_angelfish",
-            "result": "mc:fish_nigiri_angelfish",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:angelfish": 1
-            }
-    },
-    "fish_nigiri_antarctic_icefish": {
-            "name": "mc:fish_nigiri_antarctic_icefish",
-            "result": "mc:fish_nigiri_antarctic_icefish",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:antarctic_icefish": 1
-            }
-    },
-    "fish_nigiri_armored_gurnard": {
-            "name": "mc:fish_nigiri_armored_gurnard",
-            "result": "mc:fish_nigiri_armored_gurnard",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:armored_gurnard": 1
-            }
-    },
-    "fish_nigiri_arowana": {
-            "name": "mc:fish_nigiri_arowana",
-            "result": "mc:fish_nigiri_arowana",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:arowana": 1
-            }
-    },
-    "fish_nigiri_atlantic_bonito": {
-            "name": "mc:fish_nigiri_atlantic_bonito",
-            "result": "mc:fish_nigiri_atlantic_bonito",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_bonito": 1
-            }
-    },
-    "fish_nigiri_atlantic_sharpnose_shark": {
-            "name": "mc:fish_nigiri_atlantic_sharpnose_shark",
-            "result": "mc:fish_nigiri_atlantic_sharpnose_shark",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_sharpnose_shark": 1
-            }
-    },
-    "fish_nigiri_australian_lungfish": {
-            "name": "mc:fish_nigiri_australian_lungfish",
-            "result": "mc:fish_nigiri_australian_lungfish",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:australian_lungfish": 1
-            }
-    },
-    "fish_nigiri_ballan_wrasse": {
-            "name": "mc:fish_nigiri_ballan_wrasse",
-            "result": "mc:fish_nigiri_ballan_wrasse",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ballan_wrasse": 1
-            }
-    },
-    "fish_nigiri_banjo": {
-            "name": "mc:fish_nigiri_banjo",
-            "result": "mc:fish_nigiri_banjo",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:banjo": 1
-            }
-    },
-    "fish_nigiri_barbeled_dragonfish": {
-            "name": "mc:fish_nigiri_barbeled_dragonfish",
-            "result": "mc:fish_nigiri_barbeled_dragonfish",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barbeled_dragonfish": 1
-            }
-    },
-    "fish_nigiri_tai": {
-            "name": "mc:fish_nigiri_tai",
-            "result": "mc:fish_nigiri_tai",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tai": 1
-            }
-    },
-    "fish_nigiri_tilapia": {
-            "name": "mc:fish_nigiri_tilapia",
-            "result": "mc:fish_nigiri_tilapia",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tilapia": 1
-            }
-    },
-    "fish_nigiri_viperfish": {
-            "name": "mc:fish_nigiri_viperfish",
-            "result": "mc:fish_nigiri_viperfish",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:viperfish": 1
-            }
-    },
-    "fish_nigiri_white_marlin": {
-            "name": "mc:fish_nigiri_white_marlin",
-            "result": "mc:fish_nigiri_white_marlin",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:white_marlin": 1
-            }
-    },
-    "fish_nigiri_yellowtail": {
-            "name": "mc:fish_nigiri_yellowtail",
-            "result": "mc:fish_nigiri_yellowtail",
-            "requiredLevel": 153,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellowtail": 1
-            }
-    },
-    "fish_nigiri_barramundi": {
-            "name": "mc:fish_nigiri_barramundi",
-            "result": "mc:fish_nigiri_barramundi",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barramundi": 1
-            }
-    },
-    "fish_nigiri_basslet": {
-            "name": "mc:fish_nigiri_basslet",
-            "result": "mc:fish_nigiri_basslet",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:basslet": 1
-            }
-    },
-    "fish_nigiri_beaked_sandfish": {
-            "name": "mc:fish_nigiri_beaked_sandfish",
-            "result": "mc:fish_nigiri_beaked_sandfish",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:beaked_sandfish": 1
-            }
-    },
-    "fish_nigiri_bichir": {
-            "name": "mc:fish_nigiri_bichir",
-            "result": "mc:fish_nigiri_bichir",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bichir": 1
-            }
-    },
-    "fish_nigiri_bighead_carp": {
-            "name": "mc:fish_nigiri_bighead_carp",
-            "result": "mc:fish_nigiri_bighead_carp",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bighead_carp": 1
-            }
-    },
-    "fish_nigiri_bitterling": {
-            "name": "mc:fish_nigiri_bitterling",
-            "result": "mc:fish_nigiri_bitterling",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bitterling": 1
-            }
-    },
-    "fish_nigiri_black_neon_tetra": {
-            "name": "mc:fish_nigiri_black_neon_tetra",
-            "result": "mc:fish_nigiri_black_neon_tetra",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_neon_tetra": 1
-            }
-    },
-    "fish_nigiri_black_tetra": {
-            "name": "mc:fish_nigiri_black_tetra",
-            "result": "mc:fish_nigiri_black_tetra",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_tetra": 1
-            }
-    },
-    "fish_nigiri_blacktip_reef_shark": {
-            "name": "mc:fish_nigiri_blacktip_reef_shark",
-            "result": "mc:fish_nigiri_blacktip_reef_shark",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blacktip_reef_shark": 1
-            }
-    },
-    "fish_nigiri_blobfish": {
-            "name": "mc:fish_nigiri_blobfish",
-            "result": "mc:fish_nigiri_blobfish",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blobfish": 1
-            }
-    },
-    "fish_nigiri_blue_gourami": {
-            "name": "mc:fish_nigiri_blue_gourami",
-            "result": "mc:fish_nigiri_blue_gourami",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_gourami": 1
-            }
-    },
-    "fish_nigiri_bluefin_tuna": {
-            "name": "mc:fish_nigiri_bluefin_tuna",
-            "result": "mc:fish_nigiri_bluefin_tuna",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bluefin_tuna": 1
-            }
-    },
-    "fish_nigiri_boafish": {
-            "name": "mc:fish_nigiri_boafish",
-            "result": "mc:fish_nigiri_boafish",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:boafish": 1
-            }
-    },
-    "fish_nigiri_bombay_duck": {
-            "name": "mc:fish_nigiri_bombay_duck",
-            "result": "mc:fish_nigiri_bombay_duck",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bombay_duck": 1
-            }
-    },
-    "fish_nigiri_bonytail": {
-            "name": "mc:fish_nigiri_bonytail",
-            "result": "mc:fish_nigiri_bonytail",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonytail": 1
-            }
-    },
-    "fish_nigiri_bream": {
-            "name": "mc:fish_nigiri_bream",
-            "result": "mc:fish_nigiri_bream",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bream": 1
-            }
-    },
-    "fish_nigiri_bronze_corydoras": {
-            "name": "mc:fish_nigiri_bronze_corydoras",
-            "result": "mc:fish_nigiri_bronze_corydoras",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bronze_corydoras": 1
-            }
-    },
-    "fish_nigiri_brown_trout": {
-            "name": "mc:fish_nigiri_brown_trout",
-            "result": "mc:fish_nigiri_brown_trout",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brown_trout": 1
-            }
-    },
-    "fish_nigiri_bullhead_shark": {
-            "name": "mc:fish_nigiri_bullhead_shark",
-            "result": "mc:fish_nigiri_bullhead_shark",
-            "requiredLevel": 154,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bullhead_shark": 1
-            }
-    },
-    "fish_nigiri_burrowing_goby": {
-            "name": "mc:fish_nigiri_burrowing_goby",
-            "result": "mc:fish_nigiri_burrowing_goby",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:burrowing_goby": 1
-            }
-    },
-    "fish_nigiri_california_halibut": {
-            "name": "mc:fish_nigiri_california_halibut",
-            "result": "mc:fish_nigiri_california_halibut",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:california_halibut": 1
-            }
-    },
-    "fish_nigiri_cardinal_tetra": {
-            "name": "mc:fish_nigiri_cardinal_tetra",
-            "result": "mc:fish_nigiri_cardinal_tetra",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cardinal_tetra": 1
-            }
-    },
-    "fish_nigiri_cat_shark": {
-            "name": "mc:fish_nigiri_cat_shark",
-            "result": "mc:fish_nigiri_cat_shark",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cat_shark": 1
-            }
-    },
-    "fish_nigiri_celebes_rainbowfish": {
-            "name": "mc:fish_nigiri_celebes_rainbowfish",
-            "result": "mc:fish_nigiri_celebes_rainbowfish",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:celebes_rainbowfish": 1
-            }
-    },
-    "fish_nigiri_char": {
-            "name": "mc:fish_nigiri_char",
-            "result": "mc:fish_nigiri_char",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:char": 1
-            }
-    },
-    "fish_nigiri_chinook_salmon": {
-            "name": "mc:fish_nigiri_chinook_salmon",
-            "result": "mc:fish_nigiri_chinook_salmon",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chinook_salmon": 1
-            }
-    },
-    "fish_nigiri_cisco": {
-            "name": "mc:fish_nigiri_cisco",
-            "result": "mc:fish_nigiri_cisco",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cisco": 1
-            }
-    },
-    "fish_nigiri_clingfish": {
-            "name": "mc:fish_nigiri_clingfish",
-            "result": "mc:fish_nigiri_clingfish",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:clingfish": 1
-            }
-    },
-    "fish_nigiri_cobia": {
-            "name": "mc:fish_nigiri_cobia",
-            "result": "mc:fish_nigiri_cobia",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cobia": 1
-            }
-    },
-    "fish_nigiri_coho_salmon": {
-            "name": "mc:fish_nigiri_coho_salmon",
-            "result": "mc:fish_nigiri_coho_salmon",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:coho_salmon": 1
-            }
-    },
-    "fish_nigiri_combfish": {
-            "name": "mc:fish_nigiri_combfish",
-            "result": "mc:fish_nigiri_combfish",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:combfish": 1
-            }
-    },
-    "fish_nigiri_conger_eel": {
-            "name": "mc:fish_nigiri_conger_eel",
-            "result": "mc:fish_nigiri_conger_eel",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:conger_eel": 1
-            }
-    },
-    "fish_nigiri_cornetfish": {
-            "name": "mc:fish_nigiri_cornetfish",
-            "result": "mc:fish_nigiri_cornetfish",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cornetfish": 1
-            }
-    },
-    "fish_nigiri_crappie": {
-            "name": "mc:fish_nigiri_crappie",
-            "result": "mc:fish_nigiri_crappie",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crappie": 1
-            }
-    },
-    "fish_nigiri_croaker": {
-            "name": "mc:fish_nigiri_croaker",
-            "result": "mc:fish_nigiri_croaker",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:croaker": 1
-            }
-    },
-    "fish_nigiri_cusk": {
-            "name": "mc:fish_nigiri_cusk",
-            "result": "mc:fish_nigiri_cusk",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cusk": 1
-            }
-    },
-    "fish_nigiri_dab": {
-            "name": "mc:fish_nigiri_dab",
-            "result": "mc:fish_nigiri_dab",
-            "requiredLevel": 155,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dab": 1
-            }
-    },
-    "fish_nigiri_dartfish": {
-            "name": "mc:fish_nigiri_dartfish",
-            "result": "mc:fish_nigiri_dartfish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dartfish": 1
-            }
-    },
-    "fish_nigiri_deepwater_cardinalfish": {
-            "name": "mc:fish_nigiri_deepwater_cardinalfish",
-            "result": "mc:fish_nigiri_deepwater_cardinalfish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:deepwater_cardinalfish": 1
-            }
-    },
-    "fish_nigiri_denticle_herring": {
-            "name": "mc:fish_nigiri_denticle_herring",
-            "result": "mc:fish_nigiri_denticle_herring",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:denticle_herring": 1
-            }
-    },
-    "fish_nigiri_discus": {
-            "name": "mc:fish_nigiri_discus",
-            "result": "mc:fish_nigiri_discus",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:discus": 1
-            }
-    },
-    "fish_nigiri_dolly_varden_trout": {
-            "name": "mc:fish_nigiri_dolly_varden_trout",
-            "result": "mc:fish_nigiri_dolly_varden_trout",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dolly_varden_trout": 1
-            }
-    },
-    "fish_nigiri_dottyback": {
-            "name": "mc:fish_nigiri_dottyback",
-            "result": "mc:fish_nigiri_dottyback",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dottyback": 1
-            }
-    },
-    "fish_nigiri_driftwood_catfish": {
-            "name": "mc:fish_nigiri_driftwood_catfish",
-            "result": "mc:fish_nigiri_driftwood_catfish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:driftwood_catfish": 1
-            }
-    },
-    "fish_nigiri_dusky_shark": {
-            "name": "mc:fish_nigiri_dusky_shark",
-            "result": "mc:fish_nigiri_dusky_shark",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dusky_shark": 1
-            }
-    },
-    "fish_nigiri_eel": {
-            "name": "mc:fish_nigiri_eel",
-            "result": "mc:fish_nigiri_eel",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eel": 1
-            }
-    },
-    "fish_nigiri_elasmobranch": {
-            "name": "mc:fish_nigiri_elasmobranch",
-            "result": "mc:fish_nigiri_elasmobranch",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:elasmobranch": 1
-            }
-    },
-    "fish_nigiri_elephant_fish": {
-            "name": "mc:fish_nigiri_elephant_fish",
-            "result": "mc:fish_nigiri_elephant_fish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:elephant_fish": 1
-            }
-    },
-    "fish_nigiri_emperor": {
-            "name": "mc:fish_nigiri_emperor",
-            "result": "mc:fish_nigiri_emperor",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:emperor": 1
-            }
-    },
-    "fish_nigiri_eulachon": {
-            "name": "mc:fish_nigiri_eulachon",
-            "result": "mc:fish_nigiri_eulachon",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eulachon": 1
-            }
-    },
-    "fish_nigiri_european_perch": {
-            "name": "mc:fish_nigiri_european_perch",
-            "result": "mc:fish_nigiri_european_perch",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:european_perch": 1
-            }
-    },
-    "fish_nigiri_fangtooth": {
-            "name": "mc:fish_nigiri_fangtooth",
-            "result": "mc:fish_nigiri_fangtooth",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fangtooth": 1
-            }
-    },
-    "fish_nigiri_finback_cat_shark": {
-            "name": "mc:fish_nigiri_finback_cat_shark",
-            "result": "mc:fish_nigiri_finback_cat_shark",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:finback_cat_shark": 1
-            }
-    },
-    "fish_nigiri_flabby_whale_fish": {
-            "name": "mc:fish_nigiri_flabby_whale_fish",
-            "result": "mc:fish_nigiri_flabby_whale_fish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flabby_whale_fish": 1
-            }
-    },
-    "fish_nigiri_flashlight_fish": {
-            "name": "mc:fish_nigiri_flashlight_fish",
-            "result": "mc:fish_nigiri_flashlight_fish",
-            "requiredLevel": 156,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flashlight_fish": 1
-            }
-    },
-    "fish_nigiri_flounder": {
-            "name": "mc:fish_nigiri_flounder",
-            "result": "mc:fish_nigiri_flounder",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flounder": 1
-            }
-    },
-    "fish_nigiri_four_eyed_fish": {
-            "name": "mc:fish_nigiri_four_eyed_fish",
-            "result": "mc:fish_nigiri_four_eyed_fish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:four_eyed_fish": 1
-            }
-    },
-    "fish_nigiri_freshwater_shark": {
-            "name": "mc:fish_nigiri_freshwater_shark",
-            "result": "mc:fish_nigiri_freshwater_shark",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:freshwater_shark": 1
-            }
-    },
-    "fish_nigiri_fusilier_fish": {
-            "name": "mc:fish_nigiri_fusilier_fish",
-            "result": "mc:fish_nigiri_fusilier_fish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fusilier_fish": 1
-            }
-    },
-    "fish_nigiri_garibaldi": {
-            "name": "mc:fish_nigiri_garibaldi",
-            "result": "mc:fish_nigiri_garibaldi",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:garibaldi": 1
-            }
-    },
-    "fish_nigiri_ghost_pipefish": {
-            "name": "mc:fish_nigiri_ghost_pipefish",
-            "result": "mc:fish_nigiri_ghost_pipefish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghost_pipefish": 1
-            }
-    },
-    "fish_nigiri_giant_sea_bass": {
-            "name": "mc:fish_nigiri_giant_sea_bass",
-            "result": "mc:fish_nigiri_giant_sea_bass",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:giant_sea_bass": 1
-            }
-    },
-    "fish_nigiri_glass_catfish": {
-            "name": "mc:fish_nigiri_glass_catfish",
-            "result": "mc:fish_nigiri_glass_catfish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:glass_catfish": 1
-            }
-    },
-    "fish_nigiri_goblin_shark": {
-            "name": "mc:fish_nigiri_goblin_shark",
-            "result": "mc:fish_nigiri_goblin_shark",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goblin_shark": 1
-            }
-    },
-    "fish_nigiri_golden_trout": {
-            "name": "mc:fish_nigiri_golden_trout",
-            "result": "mc:fish_nigiri_golden_trout",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:golden_trout": 1
-            }
-    },
-    "fish_nigiri_gopher_rockfish": {
-            "name": "mc:fish_nigiri_gopher_rockfish",
-            "result": "mc:fish_nigiri_gopher_rockfish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gopher_rockfish": 1
-            }
-    },
-    "fish_nigiri_gray_reef_shark": {
-            "name": "mc:fish_nigiri_gray_reef_shark",
-            "result": "mc:fish_nigiri_gray_reef_shark",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gray_reef_shark": 1
-            }
-    },
-    "fish_nigiri_greeneye": {
-            "name": "mc:fish_nigiri_greeneye",
-            "result": "mc:fish_nigiri_greeneye",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:greeneye": 1
-            }
-    },
-    "fish_nigiri_grunion": {
-            "name": "mc:fish_nigiri_grunion",
-            "result": "mc:fish_nigiri_grunion",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grunion": 1
-            }
-    },
-    "fish_nigiri_guitarfish": {
-            "name": "mc:fish_nigiri_guitarfish",
-            "result": "mc:fish_nigiri_guitarfish",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:guitarfish": 1
-            }
-    },
-    "fish_nigiri_guppy": {
-            "name": "mc:fish_nigiri_guppy",
-            "result": "mc:fish_nigiri_guppy",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:guppy": 1
-            }
-    },
-    "fish_nigiri_hake": {
-            "name": "mc:fish_nigiri_hake",
-            "result": "mc:fish_nigiri_hake",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hake": 1
-            }
-    },
-    "fish_nigiri_hamlet": {
-            "name": "mc:fish_nigiri_hamlet",
-            "result": "mc:fish_nigiri_hamlet",
-            "requiredLevel": 157,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hamlet": 1
-            }
-    },
-    "fish_nigiri_harelip_sucker": {
-            "name": "mc:fish_nigiri_harelip_sucker",
-            "result": "mc:fish_nigiri_harelip_sucker",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:harelip_sucker": 1
-            }
-    },
-    "fish_nigiri_herring_smelt": {
-            "name": "mc:fish_nigiri_herring_smelt",
-            "result": "mc:fish_nigiri_herring_smelt",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:herring_smelt": 1
-            }
-    },
-    "fish_nigiri_horn_shark": {
-            "name": "mc:fish_nigiri_horn_shark",
-            "result": "mc:fish_nigiri_horn_shark",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:horn_shark": 1
-            }
-    },
-    "fish_nigiri_huchen": {
-            "name": "mc:fish_nigiri_huchen",
-            "result": "mc:fish_nigiri_huchen",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:huchen": 1
-            }
-    },
-    "fish_nigiri_ilish_hilsha": {
-            "name": "mc:fish_nigiri_ilish_hilsha",
-            "result": "mc:fish_nigiri_ilish_hilsha",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ilish_hilsha": 1
-            }
-    },
-    "fish_nigiri_jackfish": {
-            "name": "mc:fish_nigiri_jackfish",
-            "result": "mc:fish_nigiri_jackfish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jackfish": 1
-            }
-    },
-    "fish_nigiri_jellynose_fish": {
-            "name": "mc:fish_nigiri_jellynose_fish",
-            "result": "mc:fish_nigiri_jellynose_fish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jellynose_fish": 1
-            }
-    },
-    "fish_nigiri_king_salmon": {
-            "name": "mc:fish_nigiri_king_salmon",
-            "result": "mc:fish_nigiri_king_salmon",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:king_salmon": 1
-            }
-    },
-    "fish_nigiri_lake_whitefish": {
-            "name": "mc:fish_nigiri_lake_whitefish",
-            "result": "mc:fish_nigiri_lake_whitefish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lake_whitefish": 1
-            }
-    },
-    "fish_nigiri_ling": {
-            "name": "mc:fish_nigiri_ling",
-            "result": "mc:fish_nigiri_ling",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ling": 1
-            }
-    },
-    "fish_nigiri_long_finned_char": {
-            "name": "mc:fish_nigiri_long_finned_char",
-            "result": "mc:fish_nigiri_long_finned_char",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:long_finned_char": 1
-            }
-    },
-    "fish_nigiri_loosejaw": {
-            "name": "mc:fish_nigiri_loosejaw",
-            "result": "mc:fish_nigiri_loosejaw",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:loosejaw": 1
-            }
-    },
-    "fish_nigiri_madtom": {
-            "name": "mc:fish_nigiri_madtom",
-            "result": "mc:fish_nigiri_madtom",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:madtom": 1
-            }
-    },
-    "fish_nigiri_marine_hatchetfish": {
-            "name": "mc:fish_nigiri_marine_hatchetfish",
-            "result": "mc:fish_nigiri_marine_hatchetfish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:marine_hatchetfish": 1
-            }
-    },
-    "fish_nigiri_milkfish": {
-            "name": "mc:fish_nigiri_milkfish",
-            "result": "mc:fish_nigiri_milkfish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:milkfish": 1
-            }
-    },
-    "fish_nigiri_mozambique_tilapia": {
-            "name": "mc:fish_nigiri_mozambique_tilapia",
-            "result": "mc:fish_nigiri_mozambique_tilapia",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mozambique_tilapia": 1
-            }
-    },
-    "fish_nigiri_muskellunge": {
-            "name": "mc:fish_nigiri_muskellunge",
-            "result": "mc:fish_nigiri_muskellunge",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:muskellunge": 1
-            }
-    },
-    "fish_nigiri_needlefish": {
-            "name": "mc:fish_nigiri_needlefish",
-            "result": "mc:fish_nigiri_needlefish",
-            "requiredLevel": 158,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:needlefish": 1
-            }
-    },
-    "fish_nigiri_oilfish": {
-            "name": "mc:fish_nigiri_oilfish",
-            "result": "mc:fish_nigiri_oilfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:oilfish": 1
-            }
-    },
-    "fish_nigiri_pacific_salmon": {
-            "name": "mc:fish_nigiri_pacific_salmon",
-            "result": "mc:fish_nigiri_pacific_salmon",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pacific_salmon": 1
-            }
-    },
-    "fish_nigiri_paradise_fish": {
-            "name": "mc:fish_nigiri_paradise_fish",
-            "result": "mc:fish_nigiri_paradise_fish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:paradise_fish": 1
-            }
-    },
-    "fish_nigiri_pencil_catfish": {
-            "name": "mc:fish_nigiri_pencil_catfish",
-            "result": "mc:fish_nigiri_pencil_catfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pencil_catfish": 1
-            }
-    },
-    "fish_nigiri_piranha": {
-            "name": "mc:fish_nigiri_piranha",
-            "result": "mc:fish_nigiri_piranha",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:piranha": 1
-            }
-    },
-    "fish_nigiri_rainbow_trout": {
-            "name": "mc:fish_nigiri_rainbow_trout",
-            "result": "mc:fish_nigiri_rainbow_trout",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:rainbow_trout": 1
-            }
-    },
-    "fish_nigiri_roosterfish": {
-            "name": "mc:fish_nigiri_roosterfish",
-            "result": "mc:fish_nigiri_roosterfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:roosterfish": 1
-            }
-    },
-    "fish_nigiri_sailfish": {
-            "name": "mc:fish_nigiri_sailfish",
-            "result": "mc:fish_nigiri_sailfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sailfish": 1
-            }
-    },
-    "fish_nigiri_salmon": {
-            "name": "mc:fish_nigiri_salmon",
-            "result": "mc:fish_nigiri_salmon",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "minecraft:salmon": 1
-            }
-    },
-    "fish_nigiri_saury": {
-            "name": "mc:fish_nigiri_saury",
-            "result": "mc:fish_nigiri_saury",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:saury": 1
-            }
-    },
-    "fish_nigiri_scorpionfish": {
-            "name": "mc:fish_nigiri_scorpionfish",
-            "result": "mc:fish_nigiri_scorpionfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:scorpionfish": 1
-            }
-    },
-    "fish_nigiri_sea_lamprey": {
-            "name": "mc:fish_nigiri_sea_lamprey",
-            "result": "mc:fish_nigiri_sea_lamprey",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_lamprey": 1
-            }
-    },
-    "fish_nigiri_shortnose_sucker": {
-            "name": "mc:fish_nigiri_shortnose_sucker",
-            "result": "mc:fish_nigiri_shortnose_sucker",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:shortnose_sucker": 1
-            }
-    },
-    "fish_nigiri_slickhead": {
-            "name": "mc:fish_nigiri_slickhead",
-            "result": "mc:fish_nigiri_slickhead",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:slickhead": 1
-            }
-    },
-    "fish_nigiri_snapper": {
-            "name": "mc:fish_nigiri_snapper",
-            "result": "mc:fish_nigiri_snapper",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:snapper": 1
-            }
-    },
-    "fish_nigiri_spearfish": {
-            "name": "mc:fish_nigiri_spearfish",
-            "result": "mc:fish_nigiri_spearfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:spearfish": 1
-            }
-    },
-    "fish_nigiri_sunfish": {
-            "name": "mc:fish_nigiri_sunfish",
-            "result": "mc:fish_nigiri_sunfish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sunfish": 1
-            }
-    },
-    "fish_nigiri_tarpon": {
-            "name": "mc:fish_nigiri_tarpon",
-            "result": "mc:fish_nigiri_tarpon",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tarpon": 1
-            }
-    },
-    "fish_nigiri_tilefish": {
-            "name": "mc:fish_nigiri_tilefish",
-            "result": "mc:fish_nigiri_tilefish",
-            "requiredLevel": 159,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tilefish": 1
-            }
-    },
-    "fish_nigiri_airbreathing_catfish": {
-            "name": "mc:fish_nigiri_airbreathing_catfish",
-            "result": "mc:fish_nigiri_airbreathing_catfish",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:airbreathing_catfish": 1
-            }
-    },
-    "fish_nigiri_alfonsino": {
-            "name": "mc:fish_nigiri_alfonsino",
-            "result": "mc:fish_nigiri_alfonsino",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:alfonsino": 1
-            }
-    },
-    "fish_nigiri_american_sole": {
-            "name": "mc:fish_nigiri_american_sole",
-            "result": "mc:fish_nigiri_american_sole",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:american_sole": 1
-            }
-    },
-    "fish_nigiri_angler": {
-            "name": "mc:fish_nigiri_angler",
-            "result": "mc:fish_nigiri_angler",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:angler": 1
-            }
-    },
-    "fish_nigiri_antenna_codlet": {
-            "name": "mc:fish_nigiri_antenna_codlet",
-            "result": "mc:fish_nigiri_antenna_codlet",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:antenna_codlet": 1
-            }
-    },
-    "fish_nigiri_armored_searobin": {
-            "name": "mc:fish_nigiri_armored_searobin",
-            "result": "mc:fish_nigiri_armored_searobin",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:armored_searobin": 1
-            }
-    },
-    "fish_nigiri_arrowtooth_eel": {
-            "name": "mc:fish_nigiri_arrowtooth_eel",
-            "result": "mc:fish_nigiri_arrowtooth_eel",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:arrowtooth_eel": 1
-            }
-    },
-    "fish_nigiri_atlantic_cod": {
-            "name": "mc:fish_nigiri_atlantic_cod",
-            "result": "mc:fish_nigiri_atlantic_cod",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_cod": 1
-            }
-    },
-    "fish_nigiri_atlantic_silverside": {
-            "name": "mc:fish_nigiri_atlantic_silverside",
-            "result": "mc:fish_nigiri_atlantic_silverside",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_silverside": 1
-            }
-    },
-    "fish_nigiri_australian_prowfish": {
-            "name": "mc:fish_nigiri_australian_prowfish",
-            "result": "mc:fish_nigiri_australian_prowfish",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:australian_prowfish": 1
-            }
-    },
-    "fish_nigiri_bamboo_shark": {
-            "name": "mc:fish_nigiri_bamboo_shark",
-            "result": "mc:fish_nigiri_bamboo_shark",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bamboo_shark": 1
-            }
-    },
-    "fish_nigiri_banjo_catfish": {
-            "name": "mc:fish_nigiri_banjo_catfish",
-            "result": "mc:fish_nigiri_banjo_catfish",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:banjo_catfish": 1
-            }
-    },
-    "fish_nigiri_barbeled_houndshark": {
-            "name": "mc:fish_nigiri_barbeled_houndshark",
-            "result": "mc:fish_nigiri_barbeled_houndshark",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barbeled_houndshark": 1
-            }
-    },
-    "fish_nigiri_barred_danio": {
-            "name": "mc:fish_nigiri_barred_danio",
-            "result": "mc:fish_nigiri_barred_danio",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barred_danio": 1
-            }
-    },
-    "fish_nigiri_bat_ray": {
-            "name": "mc:fish_nigiri_bat_ray",
-            "result": "mc:fish_nigiri_bat_ray",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bat_ray": 1
-            }
-    },
-    "fish_nigiri_wahoo": {
-            "name": "mc:fish_nigiri_wahoo",
-            "result": "mc:fish_nigiri_wahoo",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:wahoo": 1
-            }
-    },
-    "fish_nigiri_wrasse": {
-            "name": "mc:fish_nigiri_wrasse",
-            "result": "mc:fish_nigiri_wrasse",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:wrasse": 1
-            }
-    },
-    "fish_nigiri_yellowtail_amberjack": {
-            "name": "mc:fish_nigiri_yellowtail_amberjack",
-            "result": "mc:fish_nigiri_yellowtail_amberjack",
-            "requiredLevel": 160,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellowtail_amberjack": 1
-            }
-    },
-    "fish_nigiri_beardfish": {
-            "name": "mc:fish_nigiri_beardfish",
-            "result": "mc:fish_nigiri_beardfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:beardfish": 1
-            }
-    },
-    "fish_nigiri_bicolor_goat_fish": {
-            "name": "mc:fish_nigiri_bicolor_goat_fish",
-            "result": "mc:fish_nigiri_bicolor_goat_fish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bicolor_goat_fish": 1
-            }
-    },
-    "fish_nigiri_bigmouth_buffalo": {
-            "name": "mc:fish_nigiri_bigmouth_buffalo",
-            "result": "mc:fish_nigiri_bigmouth_buffalo",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigmouth_buffalo": 1
-            }
-    },
-    "fish_nigiri_black_angelfish": {
-            "name": "mc:fish_nigiri_black_angelfish",
-            "result": "mc:fish_nigiri_black_angelfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_angelfish": 1
-            }
-    },
-    "fish_nigiri_black_scabbardfish": {
-            "name": "mc:fish_nigiri_black_scabbardfish",
-            "result": "mc:fish_nigiri_black_scabbardfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_scabbardfish": 1
-            }
-    },
-    "fish_nigiri_black_triggerfish": {
-            "name": "mc:fish_nigiri_black_triggerfish",
-            "result": "mc:fish_nigiri_black_triggerfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_triggerfish": 1
-            }
-    },
-    "fish_nigiri_bleak": {
-            "name": "mc:fish_nigiri_bleak",
-            "result": "mc:fish_nigiri_bleak",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bleak": 1
-            }
-    },
-    "fish_nigiri_blowfish": {
-            "name": "mc:fish_nigiri_blowfish",
-            "result": "mc:fish_nigiri_blowfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blowfish": 1
-            }
-    },
-    "fish_nigiri_blue_redstripe_danio": {
-            "name": "mc:fish_nigiri_blue_redstripe_danio",
-            "result": "mc:fish_nigiri_blue_redstripe_danio",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_redstripe_danio": 1
-            }
-    },
-    "fish_nigiri_bluefish": {
-            "name": "mc:fish_nigiri_bluefish",
-            "result": "mc:fish_nigiri_bluefish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bluefish": 1
-            }
-    },
-    "fish_nigiri_boarfish": {
-            "name": "mc:fish_nigiri_boarfish",
-            "result": "mc:fish_nigiri_boarfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:boarfish": 1
-            }
-    },
-    "fish_nigiri_bonefish": {
-            "name": "mc:fish_nigiri_bonefish",
-            "result": "mc:fish_nigiri_bonefish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonefish": 1
-            }
-    },
-    "fish_nigiri_bonytongue": {
-            "name": "mc:fish_nigiri_bonytongue",
-            "result": "mc:fish_nigiri_bonytongue",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonytongue": 1
-            }
-    },
-    "fish_nigiri_brill": {
-            "name": "mc:fish_nigiri_brill",
-            "result": "mc:fish_nigiri_brill",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brill": 1
-            }
-    },
-    "fish_nigiri_brook_lamprey": {
-            "name": "mc:fish_nigiri_brook_lamprey",
-            "result": "mc:fish_nigiri_brook_lamprey",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brook_lamprey": 1
-            }
-    },
-    "fish_nigiri_buffalo_fish": {
-            "name": "mc:fish_nigiri_buffalo_fish",
-            "result": "mc:fish_nigiri_buffalo_fish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:buffalo_fish": 1
-            }
-    },
-    "fish_nigiri_bumblebee_goby": {
-            "name": "mc:fish_nigiri_bumblebee_goby",
-            "result": "mc:fish_nigiri_bumblebee_goby",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bumblebee_goby": 1
-            }
-    },
-    "fish_nigiri_butterfish": {
-            "name": "mc:fish_nigiri_butterfish",
-            "result": "mc:fish_nigiri_butterfish",
-            "requiredLevel": 161,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:butterfish": 1
-            }
-    },
-    "fish_nigiri_canary_rockfish": {
-            "name": "mc:fish_nigiri_canary_rockfish",
-            "result": "mc:fish_nigiri_canary_rockfish",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:canary_rockfish": 1
-            }
-    },
-    "fish_nigiri_cardinalfish": {
-            "name": "mc:fish_nigiri_cardinalfish",
-            "result": "mc:fish_nigiri_cardinalfish",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cardinalfish": 1
-            }
-    },
-    "fish_nigiri_catalufa": {
-            "name": "mc:fish_nigiri_catalufa",
-            "result": "mc:fish_nigiri_catalufa",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:catalufa": 1
-            }
-    },
-    "fish_nigiri_central_mudminnow": {
-            "name": "mc:fish_nigiri_central_mudminnow",
-            "result": "mc:fish_nigiri_central_mudminnow",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:central_mudminnow": 1
-            }
-    },
-    "fish_nigiri_charr": {
-            "name": "mc:fish_nigiri_charr",
-            "result": "mc:fish_nigiri_charr",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:charr": 1
-            }
-    },
-    "fish_nigiri_chub": {
-            "name": "mc:fish_nigiri_chub",
-            "result": "mc:fish_nigiri_chub",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chub": 1
-            }
-    },
-    "fish_nigiri_clam": {
-            "name": "mc:fish_nigiri_clam",
-            "result": "mc:fish_nigiri_clam",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:clam": 1
-            }
-    },
-    "fish_nigiri_clown_loach": {
-            "name": "mc:fish_nigiri_clown_loach",
-            "result": "mc:fish_nigiri_clown_loach",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:clown_loach": 1
-            }
-    },
-    "fish_nigiri_codlet": {
-            "name": "mc:fish_nigiri_codlet",
-            "result": "mc:fish_nigiri_codlet",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:codlet": 1
-            }
-    },
-    "fish_nigiri_coley": {
-            "name": "mc:fish_nigiri_coley",
-            "result": "mc:fish_nigiri_coley",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:coley": 1
-            }
-    },
-    "fish_nigiri_combtail_gourami": {
-            "name": "mc:fish_nigiri_combtail_gourami",
-            "result": "mc:fish_nigiri_combtail_gourami",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:combtail_gourami": 1
-            }
-    },
-    "fish_nigiri_convict_blenny": {
-            "name": "mc:fish_nigiri_convict_blenny",
-            "result": "mc:fish_nigiri_convict_blenny",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:convict_blenny": 1
-            }
-    },
-    "fish_nigiri_cow_shark": {
-            "name": "mc:fish_nigiri_cow_shark",
-            "result": "mc:fish_nigiri_cow_shark",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cow_shark": 1
-            }
-    },
-    "fish_nigiri_crayfish": {
-            "name": "mc:fish_nigiri_crayfish",
-            "result": "mc:fish_nigiri_crayfish",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crayfish": 1
-            }
-    },
-    "fish_nigiri_crocodile_icefish": {
-            "name": "mc:fish_nigiri_crocodile_icefish",
-            "result": "mc:fish_nigiri_crocodile_icefish",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crocodile_icefish": 1
-            }
-    },
-    "fish_nigiri_cusk_eel": {
-            "name": "mc:fish_nigiri_cusk_eel",
-            "result": "mc:fish_nigiri_cusk_eel",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cusk_eel": 1
-            }
-    },
-    "fish_nigiri_dace": {
-            "name": "mc:fish_nigiri_dace",
-            "result": "mc:fish_nigiri_dace",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dace": 1
-            }
-    },
-    "fish_nigiri_dealfish": {
-            "name": "mc:fish_nigiri_dealfish",
-            "result": "mc:fish_nigiri_dealfish",
-            "requiredLevel": 162,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dealfish": 1
-            }
-    },
-    "fish_nigiri_deepwater_flathead": {
-            "name": "mc:fish_nigiri_deepwater_flathead",
-            "result": "mc:fish_nigiri_deepwater_flathead",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:deepwater_flathead": 1
-            }
-    },
-    "fish_nigiri_desert_pupfish": {
-            "name": "mc:fish_nigiri_desert_pupfish",
-            "result": "mc:fish_nigiri_desert_pupfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:desert_pupfish": 1
-            }
-    },
-    "fish_nigiri_dogfish": {
-            "name": "mc:fish_nigiri_dogfish",
-            "result": "mc:fish_nigiri_dogfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dogfish": 1
-            }
-    },
-    "fish_nigiri_dolphin_fish": {
-            "name": "mc:fish_nigiri_dolphin_fish",
-            "result": "mc:fish_nigiri_dolphin_fish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dolphin_fish": 1
-            }
-    },
-    "fish_nigiri_dragon_goby": {
-            "name": "mc:fish_nigiri_dragon_goby",
-            "result": "mc:fish_nigiri_dragon_goby",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dragon_goby": 1
-            }
-    },
-    "fish_nigiri_drum": {
-            "name": "mc:fish_nigiri_drum",
-            "result": "mc:fish_nigiri_drum",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:drum": 1
-            }
-    },
-    "fish_nigiri_dwarf_gourami": {
-            "name": "mc:fish_nigiri_dwarf_gourami",
-            "result": "mc:fish_nigiri_dwarf_gourami",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dwarf_gourami": 1
-            }
-    },
-    "fish_nigiri_eel_cod": {
-            "name": "mc:fish_nigiri_eel_cod",
-            "result": "mc:fish_nigiri_eel_cod",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eel_cod": 1
-            }
-    },
-    "fish_nigiri_electric_catfish": {
-            "name": "mc:fish_nigiri_electric_catfish",
-            "result": "mc:fish_nigiri_electric_catfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:electric_catfish": 1
-            }
-    },
-    "fish_nigiri_elephantnose_fish": {
-            "name": "mc:fish_nigiri_elephantnose_fish",
-            "result": "mc:fish_nigiri_elephantnose_fish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:elephantnose_fish": 1
-            }
-    },
-    "fish_nigiri_emperor_angelfish": {
-            "name": "mc:fish_nigiri_emperor_angelfish",
-            "result": "mc:fish_nigiri_emperor_angelfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:emperor_angelfish": 1
-            }
-    },
-    "fish_nigiri_european_chub": {
-            "name": "mc:fish_nigiri_european_chub",
-            "result": "mc:fish_nigiri_european_chub",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:european_chub": 1
-            }
-    },
-    "fish_nigiri_false_brotula": {
-            "name": "mc:fish_nigiri_false_brotula",
-            "result": "mc:fish_nigiri_false_brotula",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:false_brotula": 1
-            }
-    },
-    "fish_nigiri_fathead_sculpin": {
-            "name": "mc:fish_nigiri_fathead_sculpin",
-            "result": "mc:fish_nigiri_fathead_sculpin",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fathead_sculpin": 1
-            }
-    },
-    "fish_nigiri_fingerfish": {
-            "name": "mc:fish_nigiri_fingerfish",
-            "result": "mc:fish_nigiri_fingerfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fingerfish": 1
-            }
-    },
-    "fish_nigiri_flagblenny": {
-            "name": "mc:fish_nigiri_flagblenny",
-            "result": "mc:fish_nigiri_flagblenny",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flagblenny": 1
-            }
-    },
-    "fish_nigiri_flatfish": {
-            "name": "mc:fish_nigiri_flatfish",
-            "result": "mc:fish_nigiri_flatfish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flatfish": 1
-            }
-    },
-    "fish_nigiri_flying_fish": {
-            "name": "mc:fish_nigiri_flying_fish",
-            "result": "mc:fish_nigiri_flying_fish",
-            "requiredLevel": 163,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flying_fish": 1
-            }
-    },
-    "fish_nigiri_french_angelfish": {
-            "name": "mc:fish_nigiri_french_angelfish",
-            "result": "mc:fish_nigiri_french_angelfish",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:french_angelfish": 1
-            }
-    },
-    "fish_nigiri_frigate_mackerel": {
-            "name": "mc:fish_nigiri_frigate_mackerel",
-            "result": "mc:fish_nigiri_frigate_mackerel",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:frigate_mackerel": 1
-            }
-    },
-    "fish_nigiri_galjoen_fish": {
-            "name": "mc:fish_nigiri_galjoen_fish",
-            "result": "mc:fish_nigiri_galjoen_fish",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:galjoen_fish": 1
-            }
-    },
-    "fish_nigiri_garpike": {
-            "name": "mc:fish_nigiri_garpike",
-            "result": "mc:fish_nigiri_garpike",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:garpike": 1
-            }
-    },
-    "fish_nigiri_ghost_shark": {
-            "name": "mc:fish_nigiri_ghost_shark",
-            "result": "mc:fish_nigiri_ghost_shark",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghost_shark": 1
-            }
-    },
-    "fish_nigiri_giant_squid": {
-            "name": "mc:fish_nigiri_giant_squid",
-            "result": "mc:fish_nigiri_giant_squid",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:giant_squid": 1
-            }
-    },
-    "fish_nigiri_glass_knifefish": {
-            "name": "mc:fish_nigiri_glass_knifefish",
-            "result": "mc:fish_nigiri_glass_knifefish",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:glass_knifefish": 1
-            }
-    },
-    "fish_nigiri_goby": {
-            "name": "mc:fish_nigiri_goby",
-            "result": "mc:fish_nigiri_goby",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goby": 1
-            }
-    },
-    "fish_nigiri_goldeye": {
-            "name": "mc:fish_nigiri_goldeye",
-            "result": "mc:fish_nigiri_goldeye",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goldeye": 1
-            }
-    },
-    "fish_nigiri_gourami": {
-            "name": "mc:fish_nigiri_gourami",
-            "result": "mc:fish_nigiri_gourami",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gourami": 1
-            }
-    },
-    "fish_nigiri_grayling": {
-            "name": "mc:fish_nigiri_grayling",
-            "result": "mc:fish_nigiri_grayling",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grayling": 1
-            }
-    },
-    "fish_nigiri_greenling": {
-            "name": "mc:fish_nigiri_greenling",
-            "result": "mc:fish_nigiri_greenling",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:greenling": 1
-            }
-    },
-    "fish_nigiri_grunt": {
-            "name": "mc:fish_nigiri_grunt",
-            "result": "mc:fish_nigiri_grunt",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grunt": 1
-            }
-    },
-    "fish_nigiri_gulf_menhaden": {
-            "name": "mc:fish_nigiri_gulf_menhaden",
-            "result": "mc:fish_nigiri_gulf_menhaden",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gulf_menhaden": 1
-            }
-    },
-    "fish_nigiri_gurnard": {
-            "name": "mc:fish_nigiri_gurnard",
-            "result": "mc:fish_nigiri_gurnard",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gurnard": 1
-            }
-    },
-    "fish_nigiri_halfbeak": {
-            "name": "mc:fish_nigiri_halfbeak",
-            "result": "mc:fish_nigiri_halfbeak",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:halfbeak": 1
-            }
-    },
-    "fish_nigiri_hammerhead_shark": {
-            "name": "mc:fish_nigiri_hammerhead_shark",
-            "result": "mc:fish_nigiri_hammerhead_shark",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hammerhead_shark": 1
-            }
-    },
-    "fish_nigiri_hatchetfish": {
-            "name": "mc:fish_nigiri_hatchetfish",
-            "result": "mc:fish_nigiri_hatchetfish",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hatchetfish": 1
-            }
-    },
-    "fish_nigiri_hickory_shad": {
-            "name": "mc:fish_nigiri_hickory_shad",
-            "result": "mc:fish_nigiri_hickory_shad",
-            "requiredLevel": 164,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hickory_shad": 1
-            }
-    },
-    "fish_nigiri_horse_mackerel": {
-            "name": "mc:fish_nigiri_horse_mackerel",
-            "result": "mc:fish_nigiri_horse_mackerel",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:horse_mackerel": 1
-            }
-    },
-    "fish_nigiri_humuhumunukunukuapua_a": {
-            "name": "mc:fish_nigiri_humuhumunukunukuapua_a",
-            "result": "mc:fish_nigiri_humuhumunukunukuapua_a",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:humuhumunukunukuapua_a": 1
-            }
-    },
-    "fish_nigiri_inanga": {
-            "name": "mc:fish_nigiri_inanga",
-            "result": "mc:fish_nigiri_inanga",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:inanga": 1
-            }
-    },
-    "fish_nigiri_japanese_eel": {
-            "name": "mc:fish_nigiri_japanese_eel",
-            "result": "mc:fish_nigiri_japanese_eel",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:japanese_eel": 1
-            }
-    },
-    "fish_nigiri_jewel_tetra": {
-            "name": "mc:fish_nigiri_jewel_tetra",
-            "result": "mc:fish_nigiri_jewel_tetra",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jewel_tetra": 1
-            }
-    },
-    "fish_nigiri_kingfish": {
-            "name": "mc:fish_nigiri_kingfish",
-            "result": "mc:fish_nigiri_kingfish",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:kingfish": 1
-            }
-    },
-    "fish_nigiri_lamprey": {
-            "name": "mc:fish_nigiri_lamprey",
-            "result": "mc:fish_nigiri_lamprey",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lamprey": 1
-            }
-    },
-    "fish_nigiri_lionfish": {
-            "name": "mc:fish_nigiri_lionfish",
-            "result": "mc:fish_nigiri_lionfish",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lionfish": 1
-            }
-    },
-    "fish_nigiri_long_whiskered_catfish": {
-            "name": "mc:fish_nigiri_long_whiskered_catfish",
-            "result": "mc:fish_nigiri_long_whiskered_catfish",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:long_whiskered_catfish": 1
-            }
-    },
-    "fish_nigiri_lost_river_sucker": {
-            "name": "mc:fish_nigiri_lost_river_sucker",
-            "result": "mc:fish_nigiri_lost_river_sucker",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lost_river_sucker": 1
-            }
-    },
-    "fish_nigiri_mahi_mahi": {
-            "name": "mc:fish_nigiri_mahi_mahi",
-            "result": "mc:fish_nigiri_mahi_mahi",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mahi_mahi": 1
-            }
-    },
-    "fish_nigiri_marlin": {
-            "name": "mc:fish_nigiri_marlin",
-            "result": "mc:fish_nigiri_marlin",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:marlin": 1
-            }
-    },
-    "fish_nigiri_modoc_sucker": {
-            "name": "mc:fish_nigiri_modoc_sucker",
-            "result": "mc:fish_nigiri_modoc_sucker",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:modoc_sucker": 1
-            }
-    },
-    "fish_nigiri_mud_catfish": {
-            "name": "mc:fish_nigiri_mud_catfish",
-            "result": "mc:fish_nigiri_mud_catfish",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mud_catfish": 1
-            }
-    },
-    "fish_nigiri_muskie": {
-            "name": "mc:fish_nigiri_muskie",
-            "result": "mc:fish_nigiri_muskie",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:muskie": 1
-            }
-    },
-    "fish_nigiri_new_world_rivuline": {
-            "name": "mc:fish_nigiri_new_world_rivuline",
-            "result": "mc:fish_nigiri_new_world_rivuline",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:new_world_rivuline": 1
-            }
-    },
-    "fish_nigiri_old_world_knifefish": {
-            "name": "mc:fish_nigiri_old_world_knifefish",
-            "result": "mc:fish_nigiri_old_world_knifefish",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:old_world_knifefish": 1
-            }
-    },
-    "fish_nigiri_pacific_trout": {
-            "name": "mc:fish_nigiri_pacific_trout",
-            "result": "mc:fish_nigiri_pacific_trout",
-            "requiredLevel": 165,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pacific_trout": 1
-            }
-    },
-    "fish_nigiri_parasitic_catfish": {
-            "name": "mc:fish_nigiri_parasitic_catfish",
-            "result": "mc:fish_nigiri_parasitic_catfish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:parasitic_catfish": 1
-            }
-    },
-    "fish_nigiri_peppered_corydoras": {
-            "name": "mc:fish_nigiri_peppered_corydoras",
-            "result": "mc:fish_nigiri_peppered_corydoras",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:peppered_corydoras": 1
-            }
-    },
-    "fish_nigiri_pleco": {
-            "name": "mc:fish_nigiri_pleco",
-            "result": "mc:fish_nigiri_pleco",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pleco": 1
-            }
-    },
-    "fish_nigiri_rattail": {
-            "name": "mc:fish_nigiri_rattail",
-            "result": "mc:fish_nigiri_rattail",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:rattail": 1
-            }
-    },
-    "fish_nigiri_ropefish": {
-            "name": "mc:fish_nigiri_ropefish",
-            "result": "mc:fish_nigiri_ropefish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ropefish": 1
-            }
-    },
-    "fish_nigiri_sand_knifefish": {
-            "name": "mc:fish_nigiri_sand_knifefish",
-            "result": "mc:fish_nigiri_sand_knifefish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sand_knifefish": 1
-            }
-    },
-    "fish_nigiri_sawfish": {
-            "name": "mc:fish_nigiri_sawfish",
-            "result": "mc:fish_nigiri_sawfish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sawfish": 1
-            }
-    },
-    "fish_nigiri_sea_bass": {
-            "name": "mc:fish_nigiri_sea_bass",
-            "result": "mc:fish_nigiri_sea_bass",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_bass": 1
-            }
-    },
-    "fish_nigiri_sea_snail": {
-            "name": "mc:fish_nigiri_sea_snail",
-            "result": "mc:fish_nigiri_sea_snail",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_snail": 1
-            }
-    },
-    "fish_nigiri_shovelnose_sturgeon": {
-            "name": "mc:fish_nigiri_shovelnose_sturgeon",
-            "result": "mc:fish_nigiri_shovelnose_sturgeon",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:shovelnose_sturgeon": 1
-            }
-    },
-    "fish_nigiri_slimy_mackerel": {
-            "name": "mc:fish_nigiri_slimy_mackerel",
-            "result": "mc:fish_nigiri_slimy_mackerel",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:slimy_mackerel": 1
-            }
-    },
-    "fish_nigiri_snook": {
-            "name": "mc:fish_nigiri_snook",
-            "result": "mc:fish_nigiri_snook",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:snook": 1
-            }
-    },
-    "fish_nigiri_spiny_dwarf_catfish": {
-            "name": "mc:fish_nigiri_spiny_dwarf_catfish",
-            "result": "mc:fish_nigiri_spiny_dwarf_catfish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:spiny_dwarf_catfish": 1
-            }
-    },
-    "fish_nigiri_surgeonfish": {
-            "name": "mc:fish_nigiri_surgeonfish",
-            "result": "mc:fish_nigiri_surgeonfish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:surgeonfish": 1
-            }
-    },
-    "fish_nigiri_tench": {
-            "name": "mc:fish_nigiri_tench",
-            "result": "mc:fish_nigiri_tench",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tench": 1
-            }
-    },
-    "fish_nigiri_triggerfish": {
-            "name": "mc:fish_nigiri_triggerfish",
-            "result": "mc:fish_nigiri_triggerfish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:triggerfish": 1
-            }
-    },
-    "fish_nigiri_tropical_fish": {
-            "name": "mc:fish_nigiri_tropical_fish",
-            "result": "mc:fish_nigiri_tropical_fish",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "minecraft:tropical_fish": 1
-            }
-    },
-    "fish_nigiri_walleye": {
-            "name": "mc:fish_nigiri_walleye",
-            "result": "mc:fish_nigiri_walleye",
-            "requiredLevel": 166,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:walleye": 1
-            }
-    },
-    "fish_nigiri_airsac_catfish": {
-            "name": "mc:fish_nigiri_airsac_catfish",
-            "result": "mc:fish_nigiri_airsac_catfish",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:airsac_catfish": 1
-            }
-    },
-    "fish_nigiri_algae_eater": {
-            "name": "mc:fish_nigiri_algae_eater",
-            "result": "mc:fish_nigiri_algae_eater",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:algae_eater": 1
-            }
-    },
-    "fish_nigiri_amur_pike": {
-            "name": "mc:fish_nigiri_amur_pike",
-            "result": "mc:fish_nigiri_amur_pike",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:amur_pike": 1
-            }
-    },
-    "fish_nigiri_angler_catfish": {
-            "name": "mc:fish_nigiri_angler_catfish",
-            "result": "mc:fish_nigiri_angler_catfish",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:angler_catfish": 1
-            }
-    },
-    "fish_nigiri_arapaima": {
-            "name": "mc:fish_nigiri_arapaima",
-            "result": "mc:fish_nigiri_arapaima",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:arapaima": 1
-            }
-    },
-    "fish_nigiri_armorhead": {
-            "name": "mc:fish_nigiri_armorhead",
-            "result": "mc:fish_nigiri_armorhead",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:armorhead": 1
-            }
-    },
-    "fish_nigiri_asian_carp": {
-            "name": "mc:fish_nigiri_asian_carp",
-            "result": "mc:fish_nigiri_asian_carp",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:asian_carp": 1
-            }
-    },
-    "fish_nigiri_atlantic_herring": {
-            "name": "mc:fish_nigiri_atlantic_herring",
-            "result": "mc:fish_nigiri_atlantic_herring",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:atlantic_herring": 1
-            }
-    },
-    "fish_nigiri_australasian_salmon": {
-            "name": "mc:fish_nigiri_australasian_salmon",
-            "result": "mc:fish_nigiri_australasian_salmon",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:australasian_salmon": 1
-            }
-    },
-    "fish_nigiri_ayu": {
-            "name": "mc:fish_nigiri_ayu",
-            "result": "mc:fish_nigiri_ayu",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ayu": 1
-            }
-    },
-    "fish_nigiri_banded_killifish": {
-            "name": "mc:fish_nigiri_banded_killifish",
-            "result": "mc:fish_nigiri_banded_killifish",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:banded_killifish": 1
-            }
-    },
-    "fish_nigiri_barb": {
-            "name": "mc:fish_nigiri_barb",
-            "result": "mc:fish_nigiri_barb",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barb": 1
-            }
-    },
-    "fish_nigiri_barfish": {
-            "name": "mc:fish_nigiri_barfish",
-            "result": "mc:fish_nigiri_barfish",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barfish": 1
-            }
-    },
-    "fish_nigiri_barreleye": {
-            "name": "mc:fish_nigiri_barreleye",
-            "result": "mc:fish_nigiri_barreleye",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:barreleye": 1
-            }
-    },
-    "fish_nigiri_batfish": {
-            "name": "mc:fish_nigiri_batfish",
-            "result": "mc:fish_nigiri_batfish",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:batfish": 1
-            }
-    },
-    "fish_nigiri_beluga_sturgeon": {
-            "name": "mc:fish_nigiri_beluga_sturgeon",
-            "result": "mc:fish_nigiri_beluga_sturgeon",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:beluga_sturgeon": 1
-            }
-    },
-    "fish_nigiri_yamame_trout": {
-            "name": "mc:fish_nigiri_yamame_trout",
-            "result": "mc:fish_nigiri_yamame_trout",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yamame_trout": 1
-            }
-    },
-    "fish_nigiri_yellowtail_barracuda": {
-            "name": "mc:fish_nigiri_yellowtail_barracuda",
-            "result": "mc:fish_nigiri_yellowtail_barracuda",
-            "requiredLevel": 167,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellowtail_barracuda": 1
-            }
-    },
-    "fish_nigiri_bigeye": {
-            "name": "mc:fish_nigiri_bigeye",
-            "result": "mc:fish_nigiri_bigeye",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigeye": 1
-            }
-    },
-    "fish_nigiri_bigscale": {
-            "name": "mc:fish_nigiri_bigscale",
-            "result": "mc:fish_nigiri_bigscale",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bigscale": 1
-            }
-    },
-    "fish_nigiri_black_bass": {
-            "name": "mc:fish_nigiri_black_bass",
-            "result": "mc:fish_nigiri_black_bass",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_bass": 1
-            }
-    },
-    "fish_nigiri_black_scalyfin": {
-            "name": "mc:fish_nigiri_black_scalyfin",
-            "result": "mc:fish_nigiri_black_scalyfin",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:black_scalyfin": 1
-            }
-    },
-    "fish_nigiri_blackchin": {
-            "name": "mc:fish_nigiri_blackchin",
-            "result": "mc:fish_nigiri_blackchin",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blackchin": 1
-            }
-    },
-    "fish_nigiri_blenny": {
-            "name": "mc:fish_nigiri_blenny",
-            "result": "mc:fish_nigiri_blenny",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blenny": 1
-            }
-    },
-    "fish_nigiri_blue_catfish": {
-            "name": "mc:fish_nigiri_blue_catfish",
-            "result": "mc:fish_nigiri_blue_catfish",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_catfish": 1
-            }
-    },
-    "fish_nigiri_blue_shark": {
-            "name": "mc:fish_nigiri_blue_shark",
-            "result": "mc:fish_nigiri_blue_shark",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:blue_shark": 1
-            }
-    },
-    "fish_nigiri_bluegill": {
-            "name": "mc:fish_nigiri_bluegill",
-            "result": "mc:fish_nigiri_bluegill",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bluegill": 1
-            }
-    },
-    "fish_nigiri_bobtail_snipe_eel": {
-            "name": "mc:fish_nigiri_bobtail_snipe_eel",
-            "result": "mc:fish_nigiri_bobtail_snipe_eel",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bobtail_snipe_eel": 1
-            }
-    },
-    "fish_nigiri_bonito": {
-            "name": "mc:fish_nigiri_bonito",
-            "result": "mc:fish_nigiri_bonito",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bonito": 1
-            }
-    },
-    "fish_nigiri_bowfin": {
-            "name": "mc:fish_nigiri_bowfin",
-            "result": "mc:fish_nigiri_bowfin",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bowfin": 1
-            }
-    },
-    "fish_nigiri_bristlemouth": {
-            "name": "mc:fish_nigiri_bristlemouth",
-            "result": "mc:fish_nigiri_bristlemouth",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bristlemouth": 1
-            }
-    },
-    "fish_nigiri_brook_stickleback": {
-            "name": "mc:fish_nigiri_brook_stickleback",
-            "result": "mc:fish_nigiri_brook_stickleback",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:brook_stickleback": 1
-            }
-    },
-    "fish_nigiri_bull_shark": {
-            "name": "mc:fish_nigiri_bull_shark",
-            "result": "mc:fish_nigiri_bull_shark",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:bull_shark": 1
-            }
-    },
-    "fish_nigiri_burbot": {
-            "name": "mc:fish_nigiri_burbot",
-            "result": "mc:fish_nigiri_burbot",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:burbot": 1
-            }
-    },
-    "fish_nigiri_butterfly_ray": {
-            "name": "mc:fish_nigiri_butterfly_ray",
-            "result": "mc:fish_nigiri_butterfly_ray",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:butterfly_ray": 1
-            }
-    },
-    "fish_nigiri_candiru": {
-            "name": "mc:fish_nigiri_candiru",
-            "result": "mc:fish_nigiri_candiru",
-            "requiredLevel": 168,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:candiru": 1
-            }
-    },
-    "fish_nigiri_carp": {
-            "name": "mc:fish_nigiri_carp",
-            "result": "mc:fish_nigiri_carp",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:carp": 1
-            }
-    },
-    "fish_nigiri_catfish": {
-            "name": "mc:fish_nigiri_catfish",
-            "result": "mc:fish_nigiri_catfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:catfish": 1
-            }
-    },
-    "fish_nigiri_chain_pickerel": {
-            "name": "mc:fish_nigiri_chain_pickerel",
-            "result": "mc:fish_nigiri_chain_pickerel",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chain_pickerel": 1
-            }
-    },
-    "fish_nigiri_cherry_salmon": {
-            "name": "mc:fish_nigiri_cherry_salmon",
-            "result": "mc:fish_nigiri_cherry_salmon",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cherry_salmon": 1
-            }
-    },
-    "fish_nigiri_chubsucker": {
-            "name": "mc:fish_nigiri_chubsucker",
-            "result": "mc:fish_nigiri_chubsucker",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:chubsucker": 1
-            }
-    },
-    "fish_nigiri_climbing_catfish": {
-            "name": "mc:fish_nigiri_climbing_catfish",
-            "result": "mc:fish_nigiri_climbing_catfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:climbing_catfish": 1
-            }
-    },
-    "fish_nigiri_clown_triggerfish": {
-            "name": "mc:fish_nigiri_clown_triggerfish",
-            "result": "mc:fish_nigiri_clown_triggerfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:clown_triggerfish": 1
-            }
-    },
-    "fish_nigiri_codling": {
-            "name": "mc:fish_nigiri_codling",
-            "result": "mc:fish_nigiri_codling",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:codling": 1
-            }
-    },
-    "fish_nigiri_collared_carpetshark": {
-            "name": "mc:fish_nigiri_collared_carpetshark",
-            "result": "mc:fish_nigiri_collared_carpetshark",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:collared_carpetshark": 1
-            }
-    },
-    "fish_nigiri_combtooth_blenny": {
-            "name": "mc:fish_nigiri_combtooth_blenny",
-            "result": "mc:fish_nigiri_combtooth_blenny",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:combtooth_blenny": 1
-            }
-    },
-    "fish_nigiri_convict_cichlid": {
-            "name": "mc:fish_nigiri_convict_cichlid",
-            "result": "mc:fish_nigiri_convict_cichlid",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:convict_cichlid": 1
-            }
-    },
-    "fish_nigiri_cowfish": {
-            "name": "mc:fish_nigiri_cowfish",
-            "result": "mc:fish_nigiri_cowfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cowfish": 1
-            }
-    },
-    "fish_nigiri_creek_chub": {
-            "name": "mc:fish_nigiri_creek_chub",
-            "result": "mc:fish_nigiri_creek_chub",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:creek_chub": 1
-            }
-    },
-    "fish_nigiri_crocodile_shark": {
-            "name": "mc:fish_nigiri_crocodile_shark",
-            "result": "mc:fish_nigiri_crocodile_shark",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:crocodile_shark": 1
-            }
-    },
-    "fish_nigiri_cutlassfish": {
-            "name": "mc:fish_nigiri_cutlassfish",
-            "result": "mc:fish_nigiri_cutlassfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:cutlassfish": 1
-            }
-    },
-    "fish_nigiri_daggertooth_pike_conger": {
-            "name": "mc:fish_nigiri_daggertooth_pike_conger",
-            "result": "mc:fish_nigiri_daggertooth_pike_conger",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:daggertooth_pike_conger": 1
-            }
-    },
-    "fish_nigiri_death_valley_pupfish": {
-            "name": "mc:fish_nigiri_death_valley_pupfish",
-            "result": "mc:fish_nigiri_death_valley_pupfish",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:death_valley_pupfish": 1
-            }
-    },
-    "fish_nigiri_deepwater_stingray": {
-            "name": "mc:fish_nigiri_deepwater_stingray",
-            "result": "mc:fish_nigiri_deepwater_stingray",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:deepwater_stingray": 1
-            }
-    },
-    "fish_nigiri_devario": {
-            "name": "mc:fish_nigiri_devario",
-            "result": "mc:fish_nigiri_devario",
-            "requiredLevel": 169,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:devario": 1
-            }
-    },
-    "fish_nigiri_dogfish_shark": {
-            "name": "mc:fish_nigiri_dogfish_shark",
-            "result": "mc:fish_nigiri_dogfish_shark",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dogfish_shark": 1
-            }
-    },
-    "fish_nigiri_dorab_wolf_herring": {
-            "name": "mc:fish_nigiri_dorab_wolf_herring",
-            "result": "mc:fish_nigiri_dorab_wolf_herring",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dorab_wolf_herring": 1
-            }
-    },
-    "fish_nigiri_dragonet": {
-            "name": "mc:fish_nigiri_dragonet",
-            "result": "mc:fish_nigiri_dragonet",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dragonet": 1
-            }
-    },
-    "fish_nigiri_duckbill": {
-            "name": "mc:fish_nigiri_duckbill",
-            "result": "mc:fish_nigiri_duckbill",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:duckbill": 1
-            }
-    },
-    "fish_nigiri_dwarf_loach": {
-            "name": "mc:fish_nigiri_dwarf_loach",
-            "result": "mc:fish_nigiri_dwarf_loach",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:dwarf_loach": 1
-            }
-    },
-    "fish_nigiri_eel_goby": {
-            "name": "mc:fish_nigiri_eel_goby",
-            "result": "mc:fish_nigiri_eel_goby",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:eel_goby": 1
-            }
-    },
-    "fish_nigiri_electric_eel": {
-            "name": "mc:fish_nigiri_electric_eel",
-            "result": "mc:fish_nigiri_electric_eel",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:electric_eel": 1
-            }
-    },
-    "fish_nigiri_elver": {
-            "name": "mc:fish_nigiri_elver",
-            "result": "mc:fish_nigiri_elver",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:elver": 1
-            }
-    },
-    "fish_nigiri_emperor_bream": {
-            "name": "mc:fish_nigiri_emperor_bream",
-            "result": "mc:fish_nigiri_emperor_bream",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:emperor_bream": 1
-            }
-    },
-    "fish_nigiri_european_eel": {
-            "name": "mc:fish_nigiri_european_eel",
-            "result": "mc:fish_nigiri_european_eel",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:european_eel": 1
-            }
-    },
-    "fish_nigiri_false_cat_shark": {
-            "name": "mc:fish_nigiri_false_cat_shark",
-            "result": "mc:fish_nigiri_false_cat_shark",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:false_cat_shark": 1
-            }
-    },
-    "fish_nigiri_featherback": {
-            "name": "mc:fish_nigiri_featherback",
-            "result": "mc:fish_nigiri_featherback",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:featherback": 1
-            }
-    },
-    "fish_nigiri_fire_bar_danio": {
-            "name": "mc:fish_nigiri_fire_bar_danio",
-            "result": "mc:fish_nigiri_fire_bar_danio",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:fire_bar_danio": 1
-            }
-    },
-    "fish_nigiri_flagfin": {
-            "name": "mc:fish_nigiri_flagfin",
-            "result": "mc:fish_nigiri_flagfin",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flagfin": 1
-            }
-    },
-    "fish_nigiri_flathead": {
-            "name": "mc:fish_nigiri_flathead",
-            "result": "mc:fish_nigiri_flathead",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flathead": 1
-            }
-    },
-    "fish_nigiri_flying_gurnard": {
-            "name": "mc:fish_nigiri_flying_gurnard",
-            "result": "mc:fish_nigiri_flying_gurnard",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:flying_gurnard": 1
-            }
-    },
-    "fish_nigiri_freshwater_eel": {
-            "name": "mc:fish_nigiri_freshwater_eel",
-            "result": "mc:fish_nigiri_freshwater_eel",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:freshwater_eel": 1
-            }
-    },
-    "fish_nigiri_frilled_shark": {
-            "name": "mc:fish_nigiri_frilled_shark",
-            "result": "mc:fish_nigiri_frilled_shark",
-            "requiredLevel": 170,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:frilled_shark": 1
-            }
-    },
-    "fish_nigiri_ganges_shark": {
-            "name": "mc:fish_nigiri_ganges_shark",
-            "result": "mc:fish_nigiri_ganges_shark",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ganges_shark": 1
-            }
-    },
-    "fish_nigiri_ghost_fish": {
-            "name": "mc:fish_nigiri_ghost_fish",
-            "result": "mc:fish_nigiri_ghost_fish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghost_fish": 1
-            }
-    },
-    "fish_nigiri_ghoul": {
-            "name": "mc:fish_nigiri_ghoul",
-            "result": "mc:fish_nigiri_ghoul",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:ghoul": 1
-            }
-    },
-    "fish_nigiri_gibberfish": {
-            "name": "mc:fish_nigiri_gibberfish",
-            "result": "mc:fish_nigiri_gibberfish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gibberfish": 1
-            }
-    },
-    "fish_nigiri_glassfish": {
-            "name": "mc:fish_nigiri_glassfish",
-            "result": "mc:fish_nigiri_glassfish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:glassfish": 1
-            }
-    },
-    "fish_nigiri_golden_dojo": {
-            "name": "mc:fish_nigiri_golden_dojo",
-            "result": "mc:fish_nigiri_golden_dojo",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:golden_dojo": 1
-            }
-    },
-    "fish_nigiri_goldfish": {
-            "name": "mc:fish_nigiri_goldfish",
-            "result": "mc:fish_nigiri_goldfish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:goldfish": 1
-            }
-    },
-    "fish_nigiri_grass_carp": {
-            "name": "mc:fish_nigiri_grass_carp",
-            "result": "mc:fish_nigiri_grass_carp",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grass_carp": 1
-            }
-    },
-    "fish_nigiri_great_white_shark": {
-            "name": "mc:fish_nigiri_great_white_shark",
-            "result": "mc:fish_nigiri_great_white_shark",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:great_white_shark": 1
-            }
-    },
-    "fish_nigiri_grenadier": {
-            "name": "mc:fish_nigiri_grenadier",
-            "result": "mc:fish_nigiri_grenadier",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grenadier": 1
-            }
-    },
-    "fish_nigiri_grunt_sculpin": {
-            "name": "mc:fish_nigiri_grunt_sculpin",
-            "result": "mc:fish_nigiri_grunt_sculpin",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:grunt_sculpin": 1
-            }
-    },
-    "fish_nigiri_gulper": {
-            "name": "mc:fish_nigiri_gulper",
-            "result": "mc:fish_nigiri_gulper",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:gulper": 1
-            }
-    },
-    "fish_nigiri_haddock": {
-            "name": "mc:fish_nigiri_haddock",
-            "result": "mc:fish_nigiri_haddock",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:haddock": 1
-            }
-    },
-    "fish_nigiri_halfmoon": {
-            "name": "mc:fish_nigiri_halfmoon",
-            "result": "mc:fish_nigiri_halfmoon",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:halfmoon": 1
-            }
-    },
-    "fish_nigiri_hammerjaw": {
-            "name": "mc:fish_nigiri_hammerjaw",
-            "result": "mc:fish_nigiri_hammerjaw",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hammerjaw": 1
-            }
-    },
-    "fish_nigiri_hawkfish": {
-            "name": "mc:fish_nigiri_hawkfish",
-            "result": "mc:fish_nigiri_hawkfish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hawkfish": 1
-            }
-    },
-    "fish_nigiri_hillstream_loach": {
-            "name": "mc:fish_nigiri_hillstream_loach",
-            "result": "mc:fish_nigiri_hillstream_loach",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hillstream_loach": 1
-            }
-    },
-    "fish_nigiri_horsefish": {
-            "name": "mc:fish_nigiri_horsefish",
-            "result": "mc:fish_nigiri_horsefish",
-            "requiredLevel": 171,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:horsefish": 1
-            }
-    },
-    "fish_nigiri_hussar": {
-            "name": "mc:fish_nigiri_hussar",
-            "result": "mc:fish_nigiri_hussar",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:hussar": 1
-            }
-    },
-    "fish_nigiri_inconnu": {
-            "name": "mc:fish_nigiri_inconnu",
-            "result": "mc:fish_nigiri_inconnu",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:inconnu": 1
-            }
-    },
-    "fish_nigiri_javelin": {
-            "name": "mc:fish_nigiri_javelin",
-            "result": "mc:fish_nigiri_javelin",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:javelin": 1
-            }
-    },
-    "fish_nigiri_jewelfish": {
-            "name": "mc:fish_nigiri_jewelfish",
-            "result": "mc:fish_nigiri_jewelfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:jewelfish": 1
-            }
-    },
-    "fish_nigiri_knifefish": {
-            "name": "mc:fish_nigiri_knifefish",
-            "result": "mc:fish_nigiri_knifefish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:knifefish": 1
-            }
-    },
-    "fish_nigiri_lanternfish": {
-            "name": "mc:fish_nigiri_lanternfish",
-            "result": "mc:fish_nigiri_lanternfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:lanternfish": 1
-            }
-    },
-    "fish_nigiri_loach": {
-            "name": "mc:fish_nigiri_loach",
-            "result": "mc:fish_nigiri_loach",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:loach": 1
-            }
-    },
-    "fish_nigiri_longfin_dragonfish": {
-            "name": "mc:fish_nigiri_longfin_dragonfish",
-            "result": "mc:fish_nigiri_longfin_dragonfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:longfin_dragonfish": 1
-            }
-    },
-    "fish_nigiri_loweye_catfish": {
-            "name": "mc:fish_nigiri_loweye_catfish",
-            "result": "mc:fish_nigiri_loweye_catfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:loweye_catfish": 1
-            }
-    },
-    "fish_nigiri_manefish": {
-            "name": "mc:fish_nigiri_manefish",
-            "result": "mc:fish_nigiri_manefish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:manefish": 1
-            }
-    },
-    "fish_nigiri_masu_salmon": {
-            "name": "mc:fish_nigiri_masu_salmon",
-            "result": "mc:fish_nigiri_masu_salmon",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:masu_salmon": 1
-            }
-    },
-    "fish_nigiri_mooneye": {
-            "name": "mc:fish_nigiri_mooneye",
-            "result": "mc:fish_nigiri_mooneye",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mooneye": 1
-            }
-    },
-    "fish_nigiri_mudskipper": {
-            "name": "mc:fish_nigiri_mudskipper",
-            "result": "mc:fish_nigiri_mudskipper",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mudskipper": 1
-            }
-    },
-    "fish_nigiri_mussel": {
-            "name": "mc:fish_nigiri_mussel",
-            "result": "mc:fish_nigiri_mussel",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:mussel": 1
-            }
-    },
-    "fish_nigiri_north_american_freshwater_catfish": {
-            "name": "mc:fish_nigiri_north_american_freshwater_catfish",
-            "result": "mc:fish_nigiri_north_american_freshwater_catfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:north_american_freshwater_catfish": 1
-            }
-    },
-    "fish_nigiri_opah": {
-            "name": "mc:fish_nigiri_opah",
-            "result": "mc:fish_nigiri_opah",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:opah": 1
-            }
-    },
-    "fish_nigiri_pacific_viperfish": {
-            "name": "mc:fish_nigiri_pacific_viperfish",
-            "result": "mc:fish_nigiri_pacific_viperfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pacific_viperfish": 1
-            }
-    },
-    "fish_nigiri_parrotfish": {
-            "name": "mc:fish_nigiri_parrotfish",
-            "result": "mc:fish_nigiri_parrotfish",
-            "requiredLevel": 172,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:parrotfish": 1
-            }
-    },
-    "fish_nigiri_perch": {
-            "name": "mc:fish_nigiri_perch",
-            "result": "mc:fish_nigiri_perch",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:perch": 1
-            }
-    },
-    "fish_nigiri_pollock": {
-            "name": "mc:fish_nigiri_pollock",
-            "result": "mc:fish_nigiri_pollock",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:pollock": 1
-            }
-    },
-    "fish_nigiri_pufferfish": {
-            "name": "mc:fish_nigiri_pufferfish",
-            "result": "mc:fish_nigiri_pufferfish",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "minecraft:pufferfish": 1
-            }
-    },
-    "fish_nigiri_remora": {
-            "name": "mc:fish_nigiri_remora",
-            "result": "mc:fish_nigiri_remora",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:remora": 1
-            }
-    },
-    "fish_nigiri_rudd": {
-            "name": "mc:fish_nigiri_rudd",
-            "result": "mc:fish_nigiri_rudd",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:rudd": 1
-            }
-    },
-    "fish_nigiri_sand_lance": {
-            "name": "mc:fish_nigiri_sand_lance",
-            "result": "mc:fish_nigiri_sand_lance",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sand_lance": 1
-            }
-    },
-    "fish_nigiri_scallop": {
-            "name": "mc:fish_nigiri_scallop",
-            "result": "mc:fish_nigiri_scallop",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:scallop": 1
-            }
-    },
-    "fish_nigiri_sea_catfish": {
-            "name": "mc:fish_nigiri_sea_catfish",
-            "result": "mc:fish_nigiri_sea_catfish",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_catfish": 1
-            }
-    },
-    "fish_nigiri_sea_urchin": {
-            "name": "mc:fish_nigiri_sea_urchin",
-            "result": "mc:fish_nigiri_sea_urchin",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sea_urchin": 1
-            }
-    },
-    "fish_nigiri_shrimp": {
-            "name": "mc:fish_nigiri_shrimp",
-            "result": "mc:fish_nigiri_shrimp",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:shrimp": 1
-            }
-    },
-    "fish_nigiri_smallmouth_bass": {
-            "name": "mc:fish_nigiri_smallmouth_bass",
-            "result": "mc:fish_nigiri_smallmouth_bass",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:smallmouth_bass": 1
-            }
-    },
-    "fish_nigiri_sockeye_salmon": {
-            "name": "mc:fish_nigiri_sockeye_salmon",
-            "result": "mc:fish_nigiri_sockeye_salmon",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sockeye_salmon": 1
-            }
-    },
-    "fish_nigiri_starfish": {
-            "name": "mc:fish_nigiri_starfish",
-            "result": "mc:fish_nigiri_starfish",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:starfish": 1
-            }
-    },
-    "fish_nigiri_sweetfish": {
-            "name": "mc:fish_nigiri_sweetfish",
-            "result": "mc:fish_nigiri_sweetfish",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:sweetfish": 1
-            }
-    },
-    "fish_nigiri_tiger_shark": {
-            "name": "mc:fish_nigiri_tiger_shark",
-            "result": "mc:fish_nigiri_tiger_shark",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tiger_shark": 1
-            }
-    },
-    "fish_nigiri_tripletail": {
-            "name": "mc:fish_nigiri_tripletail",
-            "result": "mc:fish_nigiri_tripletail",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:tripletail": 1
-            }
-    },
-    "fish_nigiri_warty_angler": {
-            "name": "mc:fish_nigiri_warty_angler",
-            "result": "mc:fish_nigiri_warty_angler",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:warty_angler": 1
-            }
-    },
-    "fish_nigiri_yellow_jack": {
-            "name": "mc:fish_nigiri_yellow_jack",
-            "result": "mc:fish_nigiri_yellow_jack",
-            "requiredLevel": 173,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellow_jack": 1
-            }
-    },
-    "fish_nigiri_yellowtail_horse_mackerel": {
-            "name": "mc:fish_nigiri_yellowtail_horse_mackerel",
-            "result": "mc:fish_nigiri_yellowtail_horse_mackerel",
-            "requiredLevel": 174,
-            "ingredients": {
-                    "mc:cooked_rice_vinegared": 1,
-                    "mc:yellowtail_horse_mackerel": 1
-            }
+        "name": "mc:tuna_sushi",
+        "result": {
+            "id": "mc:tuna_sushi",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tuna_fillet": 1,
+            "mc:plate": 1
+        }
+    },
+    "salmon_sushi": {
+        "name": "mc:salmon_sushi",
+        "result": {
+            "id": "mc:salmon_sushi",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:salmon_fillet": 1,
+            "mc:plate": 1
+        }
+    },
+    "tai_sushi": {
+        "name": "mc:tai_sushi",
+        "result": {
+            "id": "mc:tai_sushi",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tai": 1,
+            "mc:plate": 1
+        }
+    },
+    "ikura_sushi": {
+        "name": "mc:ikura_sushi",
+        "result": {
+            "id": "mc:ikura_sushi",
+            "count": 2
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:salmon_roe": 1,
+            "mc:nori": 1,
+            "mc:plate": 1
+        }
+    },
+    "shrimp_tempra_sushi": {
+        "name": "mc:shrimp_tempra_sushi",
+        "result": {
+            "id": "mc:shrimp_tempra_sushi",
+            "count": 2
+        },
+        "requiredLevel": 263,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:shrimp_tempra": 1,
+            "mc:nori": 1,
+            "mc:plate": 1
+        }
+    },
+    "tekka_sushi": {
+        "name": "mc:tekka_sushi",
+        "result": {
+            "id": "mc:tekka_sushi",
+            "count": 2
+        },
+        "requiredLevel": 262,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tuna_fillet": 1,
+            "mc:nori": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_parfait": {
+        "name": "mc:fruit_parfait",
+        "result": "mc:fruit_parfait",
+        "requiredLevel": 148,
+        "ingredients": {
+            "mc:whipped_cream": 1,
+            "mc:straw_berry": 1,
+            "mc:banana_slice": 1,
+            "mc:softcream": 1,
+            "mc:cup": 1
+        }
+    },
+    "daifuku": {
+        "name": "mc:daifuku",
+        "result": {
+            "id": "mc:daifuku",
+            "count": 2
+        },
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:anko": 1,
+            "mc:plate": 1
+        }
+    },
+    "straw_berry_daifuku": {
+        "name": "mc:straw_berry_daifuku",
+        "result": {
+            "id": "mc:straw_berry_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 108,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:straw_berry": 1,
+            "mc:plate": 1
+        }
+    },
+    "chocolate_banana": {
+        "name": "mc:chocolate_banana",
+        "result": "mc:chocolate_banana",
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:black_chocolate": 1,
+            "minecraft:stick": 2
+        }
+    },
+    "blt_sandwich": {
+        "name": "mc:blt_sandwich",
+        "result": {
+            "id": "mc:blt_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 112,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:bacon": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:tomato_slice": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "club_sandwich": {
+        "name": "mc:club_sandwich",
+        "result": {
+            "id": "mc:club_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 170,
+        "ingredients": {
+            "mc:shokupan": 2,
+            "mc:chicken_breast": 1,
+            "mc:bacon": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:tomato_slice": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "egg_sandwich": {
+        "name": "mc:egg_sandwich",
+        "result": {
+            "id": "mc:egg_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 84,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:boiled_egg": 2,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "ham_cheese_sandwich": {
+        "name": "mc:ham_cheese_sandwich",
+        "result": {
+            "id": "mc:ham_cheese_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 90,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:ham": 1,
+            "mc:cheese": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "katsu_sando": {
+        "name": "mc:katsu_sando",
+        "result": {
+            "id": "mc:katsu_sando",
+            "count": 2
+        },
+        "requiredLevel": 223,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:tonkatsu": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:tonkatsu_sauce": 1,
+            "mc:plate": 1
+        }
+    },
+    "tuna_sandwich": {
+        "name": "mc:tuna_sandwich",
+        "result": {
+            "id": "mc:tuna_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:tuna_fillet": 1,
+            "mc:mayonnaise": 1,
+            "mc:onion_mizin": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_sando": {
+        "name": "mc:fruit_sando",
+        "result": {
+            "id": "mc:fruit_sando",
+            "count": 2
+        },
+        "requiredLevel": 149,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:straw_berry": 1,
+            "mc:kiwi": 1,
+            "mc:plate": 1
+        }
+    },
+    "lobster_roll": {
+        "name": "mc:lobster_roll",
+        "result": "mc:lobster_roll",
+        "requiredLevel": 132,
+        "ingredients": {
+            "mc:circle_bread": 1,
+            "mc:lobster": 1,
+            "mc:mayonnaise": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "cobb_salad": {
+        "name": "mc:cobb_salad",
+        "result": {
+            "id": "mc:cobb_salad",
+            "count": 2
+        },
+        "requiredLevel": 120,
+        "ingredients": {
+            "mc:lettuce_leaf": 2,
+            "mc:chicken_breast": 1,
+            "mc:bacon": 1,
+            "mc:boiled_egg": 1,
+            "mc:avocado_slice": 1,
+            "mc:tomato_cut": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tai_sashimi": {
+        "name": "mc:tai_sashimi",
+        "result": {
+            "id": "mc:tai_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:plate": 1
+        }
+    },
+    "tai_kaisendon": {
+        "name": "mc:tai_kaisendon",
+        "result": "mc:tai_kaisendon",
+        "requiredLevel": 271,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tai": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tai_carpaccio": {
+        "name": "mc:tai_carpaccio",
+        "result": {
+            "id": "mc:tai_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "buri_sashimi": {
+        "name": "mc:buri_sashimi",
+        "result": {
+            "id": "mc:buri_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:buri": 1,
+            "mc:plate": 1
+        }
+    },
+    "buri_nigiri": {
+        "name": "mc:buri_nigiri",
+        "result": {
+            "id": "mc:buri_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:buri": 1,
+            "mc:plate": 1
+        }
+    },
+    "buri_kaisendon": {
+        "name": "mc:buri_kaisendon",
+        "result": "mc:buri_kaisendon",
+        "requiredLevel": 270,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:buri": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tuna_sashimi": {
+        "name": "mc:tuna_sashimi",
+        "result": {
+            "id": "mc:tuna_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:tuna": 1,
+            "mc:plate": 1
+        }
+    },
+    "tuna_kaisendon": {
+        "name": "mc:tuna_kaisendon",
+        "result": "mc:tuna_kaisendon",
+        "requiredLevel": 272,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tuna": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "skipjack_tuna_sashimi": {
+        "name": "mc:skipjack_tuna_sashimi",
+        "result": {
+            "id": "mc:skipjack_tuna_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:skipjack_tuna": 1,
+            "mc:plate": 1
+        }
+    },
+    "skipjack_tuna_nigiri": {
+        "name": "mc:skipjack_tuna_nigiri",
+        "result": {
+            "id": "mc:skipjack_tuna_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:skipjack_tuna": 1,
+            "mc:plate": 1
+        }
+    },
+    "skipjack_tuna_kaisendon": {
+        "name": "mc:skipjack_tuna_kaisendon",
+        "result": "mc:skipjack_tuna_kaisendon",
+        "requiredLevel": 270,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:skipjack_tuna": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mackerel_nigiri": {
+        "name": "mc:mackerel_nigiri",
+        "result": {
+            "id": "mc:mackerel_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "horse_mackerel_sashimi": {
+        "name": "mc:horse_mackerel_sashimi",
+        "result": {
+            "id": "mc:horse_mackerel_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "horse_mackerel_nigiri": {
+        "name": "mc:horse_mackerel_nigiri",
+        "result": {
+            "id": "mc:horse_mackerel_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:horse_mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "saury_nigiri": {
+        "name": "mc:saury_nigiri",
+        "result": {
+            "id": "mc:saury_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:saury": 1,
+            "mc:plate": 1
+        }
+    },
+    "saury_sashimi": {
+        "name": "mc:saury_sashimi",
+        "result": {
+            "id": "mc:saury_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:saury": 1,
+            "mc:plate": 1
+        }
+    },
+    "sardine_sashimi": {
+        "name": "mc:sardine_sashimi",
+        "result": {
+            "id": "mc:sardine_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:sardine": 1,
+            "mc:plate": 1
+        }
+    },
+    "sardine_nigiri": {
+        "name": "mc:sardine_nigiri",
+        "result": {
+            "id": "mc:sardine_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:sardine": 1,
+            "mc:plate": 1
+        }
+    },
+    "flounder_sashimi": {
+        "name": "mc:flounder_sashimi",
+        "result": {
+            "id": "mc:flounder_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 21,
+        "ingredients": {
+            "mc:flounder": 1,
+            "mc:plate": 1
+        }
+    },
+    "flounder_nigiri": {
+        "name": "mc:flounder_nigiri",
+        "result": {
+            "id": "mc:flounder_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:flounder": 1,
+            "mc:plate": 1
+        }
+    },
+    "flounder_carpaccio": {
+        "name": "mc:flounder_carpaccio",
+        "result": {
+            "id": "mc:flounder_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 65,
+        "ingredients": {
+            "mc:flounder": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "spanish_mackerel_sashimi": {
+        "name": "mc:spanish_mackerel_sashimi",
+        "result": {
+            "id": "mc:spanish_mackerel_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:spanish_mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "spanish_mackerel_nigiri": {
+        "name": "mc:spanish_mackerel_nigiri",
+        "result": {
+            "id": "mc:spanish_mackerel_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:spanish_mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "amberjack_sashimi": {
+        "name": "mc:amberjack_sashimi",
+        "result": {
+            "id": "mc:amberjack_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:amberjack": 1,
+            "mc:plate": 1
+        }
+    },
+    "amberjack_nigiri": {
+        "name": "mc:amberjack_nigiri",
+        "result": {
+            "id": "mc:amberjack_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:amberjack": 1,
+            "mc:plate": 1
+        }
+    },
+    "amberjack_kaisendon": {
+        "name": "mc:amberjack_kaisendon",
+        "result": "mc:amberjack_kaisendon",
+        "requiredLevel": 269,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:amberjack": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "amberjack_carpaccio": {
+        "name": "mc:amberjack_carpaccio",
+        "result": {
+            "id": "mc:amberjack_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 65,
+        "ingredients": {
+            "mc:amberjack": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "yellowtail_amberjack_sashimi": {
+        "name": "mc:yellowtail_amberjack_sashimi",
+        "result": {
+            "id": "mc:yellowtail_amberjack_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 23,
+        "ingredients": {
+            "mc:yellowtail_amberjack": 1,
+            "mc:plate": 1
+        }
+    },
+    "yellowtail_amberjack_nigiri": {
+        "name": "mc:yellowtail_amberjack_nigiri",
+        "result": {
+            "id": "mc:yellowtail_amberjack_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 259,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:yellowtail_amberjack": 1,
+            "mc:plate": 1
+        }
+    },
+    "yellowtail_amberjack_kaisendon": {
+        "name": "mc:yellowtail_amberjack_kaisendon",
+        "result": "mc:yellowtail_amberjack_kaisendon",
+        "requiredLevel": 272,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:yellowtail_amberjack": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "yellowtail_amberjack_carpaccio": {
+        "name": "mc:yellowtail_amberjack_carpaccio",
+        "result": {
+            "id": "mc:yellowtail_amberjack_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 68,
+        "ingredients": {
+            "mc:yellowtail_amberjack": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_bass_sashimi": {
+        "name": "mc:sea_bass_sashimi",
+        "result": {
+            "id": "mc:sea_bass_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_bass_nigiri": {
+        "name": "mc:sea_bass_nigiri",
+        "result": {
+            "id": "mc:sea_bass_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:sea_bass": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_bass_carpaccio": {
+        "name": "mc:sea_bass_carpaccio",
+        "result": {
+            "id": "mc:sea_bass_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_bass_ceviche": {
+        "name": "mc:sea_bass_ceviche",
+        "result": {
+            "id": "mc:sea_bass_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "conger_eel_nigiri": {
+        "name": "mc:conger_eel_nigiri",
+        "result": {
+            "id": "mc:conger_eel_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:conger_eel": 1,
+            "mc:plate": 1
+        }
+    },
+    "eel_nigiri": {
+        "name": "mc:eel_nigiri",
+        "result": {
+            "id": "mc:eel_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:eel": 1,
+            "mc:plate": 1
+        }
+    },
+    "rainbow_trout_carpaccio": {
+        "name": "mc:rainbow_trout_carpaccio",
+        "result": {
+            "id": "mc:rainbow_trout_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:rainbow_trout": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "cherry_salmon_nigiri": {
+        "name": "mc:cherry_salmon_nigiri",
+        "result": {
+            "id": "mc:cherry_salmon_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:cherry_salmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "anchovy_sashimi": {
+        "name": "mc:anchovy_sashimi",
+        "result": {
+            "id": "mc:anchovy_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:anchovy": 1,
+            "mc:plate": 1
+        }
+    },
+    "filefish_sashimi": {
+        "name": "mc:filefish_sashimi",
+        "result": {
+            "id": "mc:filefish_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:filefish": 1,
+            "mc:plate": 1
+        }
+    },
+    "halfbeak_sashimi": {
+        "name": "mc:halfbeak_sashimi",
+        "result": {
+            "id": "mc:halfbeak_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 21,
+        "ingredients": {
+            "mc:halfbeak": 1,
+            "mc:plate": 1
+        }
+    },
+    "halfbeak_nigiri": {
+        "name": "mc:halfbeak_nigiri",
+        "result": {
+            "id": "mc:halfbeak_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:halfbeak": 1,
+            "mc:plate": 1
+        }
+    },
+    "blowfish_sashimi": {
+        "name": "mc:blowfish_sashimi",
+        "result": {
+            "id": "mc:blowfish_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:blowfish": 1,
+            "mc:plate": 1
+        }
+    },
+    "octopus_sashimi": {
+        "name": "mc:octopus_sashimi",
+        "result": {
+            "id": "mc:octopus_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:plate": 1
+        }
+    },
+    "octopus_nigiri": {
+        "name": "mc:octopus_nigiri",
+        "result": {
+            "id": "mc:octopus_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:octopus": 1,
+            "mc:plate": 1
+        }
+    },
+    "octopus_carpaccio": {
+        "name": "mc:octopus_carpaccio",
+        "result": {
+            "id": "mc:octopus_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "octopus_karashi_su_miso": {
+        "name": "mc:octopus_karashi_su_miso",
+        "result": {
+            "id": "mc:octopus_karashi_su_miso",
+            "count": 2
+        },
+        "requiredLevel": 248,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:sweet_miso": 1,
+            "mc:rice_vinegar": 1,
+            "mc:karashi": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "octopus_sunomono": {
+        "name": "mc:octopus_sunomono",
+        "result": {
+            "id": "mc:octopus_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 242,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:cucumber_slice": 1,
+            "mc:sweet_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "shrimp_nigiri": {
+        "name": "mc:shrimp_nigiri",
+        "result": {
+            "id": "mc:shrimp_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:shrimp": 1,
+            "mc:plate": 1
+        }
+    },
+    "shrimp_sashimi": {
+        "name": "mc:shrimp_sashimi",
+        "result": {
+            "id": "mc:shrimp_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:shrimp": 1,
+            "mc:plate": 1
+        }
+    },
+    "shrimp_ceviche": {
+        "name": "mc:shrimp_ceviche",
+        "result": {
+            "id": "mc:shrimp_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:shrimp": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "crab_sunomono": {
+        "name": "mc:crab_sunomono",
+        "result": {
+            "id": "mc:crab_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 241,
+        "ingredients": {
+            "mc:crab": 1,
+            "mc:cucumber_slice": 1,
+            "mc:sweet_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "scallop_sashimi": {
+        "name": "mc:scallop_sashimi",
+        "result": {
+            "id": "mc:scallop_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:scallop": 1,
+            "mc:plate": 1
+        }
+    },
+    "scallop_nigiri": {
+        "name": "mc:scallop_nigiri",
+        "result": {
+            "id": "mc:scallop_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:scallop": 1,
+            "mc:plate": 1
+        }
+    },
+    "scallop_carpaccio": {
+        "name": "mc:scallop_carpaccio",
+        "result": {
+            "id": "mc:scallop_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:scallop": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
+        }
+    },
+    "abalone_sashimi": {
+        "name": "mc:abalone_sashimi",
+        "result": {
+            "id": "mc:abalone_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:abalone": 1,
+            "mc:plate": 1
+        }
+    },
+    "abalone_nigiri": {
+        "name": "mc:abalone_nigiri",
+        "result": {
+            "id": "mc:abalone_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:abalone": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_urchin_gunkan": {
+        "name": "mc:sea_urchin_gunkan",
+        "result": {
+            "id": "mc:sea_urchin_gunkan",
+            "count": 2
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:sea_urchin": 1,
+            "mc:nori": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_urchin_kaisendon": {
+        "name": "mc:sea_urchin_kaisendon",
+        "result": "mc:sea_urchin_kaisendon",
+        "requiredLevel": 270,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:sea_urchin": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mantis_shrimp_nigiri": {
+        "name": "mc:mantis_shrimp_nigiri",
+        "result": {
+            "id": "mc:mantis_shrimp_nigiri",
+            "count": 2
+        },
+        "requiredLevel": 258,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:mantis_shrimp": 1,
+            "mc:plate": 1
+        }
+    },
+    "snapper_ceviche": {
+        "name": "mc:snapper_ceviche",
+        "result": {
+            "id": "mc:snapper_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:snapper": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "grouper_sashimi": {
+        "name": "mc:grouper_sashimi",
+        "result": {
+            "id": "mc:grouper_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 21,
+        "ingredients": {
+            "mc:grouper": 1,
+            "mc:plate": 1
+        }
+    },
+    "carp_sashimi": {
+        "name": "mc:carp_sashimi",
+        "result": {
+            "id": "mc:carp_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 20,
+        "ingredients": {
+            "mc:carp": 1,
+            "mc:plate": 1
+        }
+    },
+    "halibut_sashimi": {
+        "name": "mc:halibut_sashimi",
+        "result": {
+            "id": "mc:halibut_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 22,
+        "ingredients": {
+            "mc:halibut": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_cabbage_salad": {
+        "name": "mc:veg_cabbage_salad",
+        "result": {
+            "id": "mc:veg_cabbage_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "mc:cabbage": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_onion_salad": {
+        "name": "mc:veg_onion_salad",
+        "result": {
+            "id": "mc:veg_onion_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:onion": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_tomato_salad": {
+        "name": "mc:veg_tomato_salad",
+        "result": {
+            "id": "mc:veg_tomato_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:tomato": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_carrot_salad": {
+        "name": "mc:veg_carrot_salad",
+        "result": {
+            "id": "mc:veg_carrot_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "minecraft:carrot": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_daikon_salad": {
+        "name": "mc:veg_daikon_salad",
+        "result": {
+            "id": "mc:veg_daikon_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:daikon": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cucumber_salad": {
+        "name": "mc:veg_cucumber_salad",
+        "result": {
+            "id": "mc:veg_cucumber_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "mc:cucumber": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cucumber_sumiso": {
+        "name": "mc:veg_cucumber_sumiso",
+        "result": {
+            "id": "mc:veg_cucumber_sumiso",
+            "count": 2
+        },
+        "requiredLevel": 234,
+        "ingredients": {
+            "mc:cucumber": 1,
+            "mc:sweet_miso": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_pumpkin_mayo_salad": {
+        "name": "mc:veg_pumpkin_mayo_salad",
+        "result": {
+            "id": "mc:veg_pumpkin_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "minecraft:pumpkin": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_corn_salad": {
+        "name": "mc:veg_corn_salad",
+        "result": {
+            "id": "mc:veg_corn_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "mc:sweet_corn": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_lettuce_salad": {
+        "name": "mc:veg_lettuce_salad",
+        "result": {
+            "id": "mc:veg_lettuce_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:lettuce": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_leek_sumiso": {
+        "name": "mc:veg_leek_sumiso",
+        "result": {
+            "id": "mc:veg_leek_sumiso",
+            "count": 2
+        },
+        "requiredLevel": 234,
+        "ingredients": {
+            "mc:leek": 1,
+            "mc:sweet_miso": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_burdock_mayo_salad": {
+        "name": "mc:veg_burdock_mayo_salad",
+        "result": {
+            "id": "mc:veg_burdock_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "mc:burdock": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_lotus_mayo_salad": {
+        "name": "mc:veg_lotus_mayo_salad",
+        "result": {
+            "id": "mc:veg_lotus_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "mc:lotus_root": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_broccoli_mayo_salad": {
+        "name": "mc:veg_broccoli_mayo_salad",
+        "result": {
+            "id": "mc:veg_broccoli_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "mc:broccoli": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_mizuna_salad": {
+        "name": "mc:veg_mizuna_salad",
+        "result": {
+            "id": "mc:veg_mizuna_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:mizuna": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_shungiku_salad": {
+        "name": "mc:veg_shungiku_salad",
+        "result": {
+            "id": "mc:veg_shungiku_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:shungiku": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_paprika_salad": {
+        "name": "mc:veg_paprika_salad",
+        "result": {
+            "id": "mc:veg_paprika_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "mc:paprika": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_sweet_potato_mayo_salad": {
+        "name": "mc:veg_sweet_potato_mayo_salad",
+        "result": {
+            "id": "mc:veg_sweet_potato_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "mc:sweet_potato": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_taro_mayo_salad": {
+        "name": "mc:veg_taro_mayo_salad",
+        "result": {
+            "id": "mc:veg_taro_mayo_salad",
+            "count": 2
+        },
+        "requiredLevel": 52,
+        "ingredients": {
+            "mc:taro": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_celery_salad": {
+        "name": "mc:veg_celery_salad",
+        "result": {
+            "id": "mc:veg_celery_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "mc:celery": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_mushroom_salad": {
+        "name": "mc:veg_mushroom_salad",
+        "result": {
+            "id": "mc:veg_mushroom_salad",
+            "count": 2
+        },
+        "requiredLevel": 228,
+        "ingredients": {
+            "minecraft:brown_mushroom": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_beet_salad": {
+        "name": "mc:veg_beet_salad",
+        "result": {
+            "id": "mc:veg_beet_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "minecraft:beetroot": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_avocado_salad": {
+        "name": "mc:veg_avocado_salad",
+        "result": {
+            "id": "mc:veg_avocado_salad",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "ingredients": {
+            "mc:avocado": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "fruit_strawberry_sando": {
+        "name": "mc:fruit_strawberry_sando",
+        "result": {
+            "id": "mc:fruit_strawberry_sando",
+            "count": 2
+        },
+        "requiredLevel": 95,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:straw_berry": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_strawberry_cut": {
+        "name": "mc:fruit_strawberry_cut",
+        "result": "mc:fruit_strawberry_cut",
+        "requiredLevel": 7,
+        "ingredients": {
+            "mc:straw_berry": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mikan_cut": {
+        "name": "mc:fruit_mikan_cut",
+        "result": "mc:fruit_mikan_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:mikan": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mikan_sando": {
+        "name": "mc:fruit_mikan_sando",
+        "result": {
+            "id": "mc:fruit_mikan_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:mikan": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_pineapple_cut": {
+        "name": "mc:fruit_pineapple_cut",
+        "result": "mc:fruit_pineapple_cut",
+        "requiredLevel": 7,
+        "ingredients": {
+            "mc:pineapple": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_apple_cut": {
+        "name": "mc:fruit_apple_cut",
+        "result": "mc:fruit_apple_cut",
+        "requiredLevel": 5,
+        "ingredients": {
+            "minecraft:apple": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_melon_cut": {
+        "name": "mc:fruit_melon_cut",
+        "result": "mc:fruit_melon_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_melon_sando": {
+        "name": "mc:fruit_melon_sando",
+        "result": {
+            "id": "mc:fruit_melon_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:melon_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_peach_cut": {
+        "name": "mc:fruit_peach_cut",
+        "result": "mc:fruit_peach_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:peach": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_peach_sando": {
+        "name": "mc:fruit_peach_sando",
+        "result": {
+            "id": "mc:fruit_peach_sando",
+            "count": 2
+        },
+        "requiredLevel": 95,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:peach": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_grape_cut": {
+        "name": "mc:fruit_grape_cut",
+        "result": "mc:fruit_grape_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:grape": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_grape_sando": {
+        "name": "mc:fruit_grape_sando",
+        "result": {
+            "id": "mc:fruit_grape_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:grape": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_banana_cut": {
+        "name": "mc:fruit_banana_cut",
+        "result": "mc:fruit_banana_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_banana_sando": {
+        "name": "mc:fruit_banana_sando",
+        "result": {
+            "id": "mc:fruit_banana_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:banana": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_coconut_cut": {
+        "name": "mc:fruit_coconut_cut",
+        "result": "mc:fruit_coconut_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:coconut": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mango_cut": {
+        "name": "mc:fruit_mango_cut",
+        "result": "mc:fruit_mango_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:mango": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mango_sando": {
+        "name": "mc:fruit_mango_sando",
+        "result": {
+            "id": "mc:fruit_mango_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:mango": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_kiwi_cut": {
+        "name": "mc:fruit_kiwi_cut",
+        "result": "mc:fruit_kiwi_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:kiwi": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_kiwi_sando": {
+        "name": "mc:fruit_kiwi_sando",
+        "result": {
+            "id": "mc:fruit_kiwi_sando",
+            "count": 2
+        },
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
+            "mc:kiwi": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_cherry_cut": {
+        "name": "mc:fruit_cherry_cut",
+        "result": "mc:fruit_cherry_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:cherry": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_persimmon_cut": {
+        "name": "mc:fruit_persimmon_cut",
+        "result": "mc:fruit_persimmon_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:persimmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_pear_cut": {
+        "name": "mc:fruit_pear_cut",
+        "result": "mc:fruit_pear_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:pear": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_papaya_cut": {
+        "name": "mc:fruit_papaya_cut",
+        "result": "mc:fruit_papaya_cut",
+        "requiredLevel": 6,
+        "ingredients": {
+            "mc:papaya": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_sweet_berry_cut": {
+        "name": "mc:fruit_sweet_berry_cut",
+        "result": "mc:fruit_sweet_berry_cut",
+        "requiredLevel": 7,
+        "ingredients": {
+            "minecraft:sweet_berries": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_watermelon_cut": {
+        "name": "mc:fruit_watermelon_cut",
+        "result": "mc:fruit_watermelon_cut",
+        "requiredLevel": 7,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_beef_thin_onigiri": {
+        "name": "mc:meat_beef_thin_onigiri",
+        "result": "mc:meat_beef_thin_onigiri",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:beef_thin_slices": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_beef_loin_sandwich": {
+        "name": "mc:meat_beef_loin_sandwich",
+        "result": {
+            "id": "mc:meat_beef_loin_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 90,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:beef_loin": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_pork_loin_sandwich": {
+        "name": "mc:meat_pork_loin_sandwich",
+        "result": {
+            "id": "mc:meat_pork_loin_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:pork_loin": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_chicken_breast_sandwich": {
+        "name": "mc:meat_chicken_breast_sandwich",
+        "result": {
+            "id": "mc:meat_chicken_breast_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:chicken_breast": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_bacon_sandwich": {
+        "name": "mc:meat_bacon_sandwich",
+        "result": {
+            "id": "mc:meat_bacon_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 90,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:bacon": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_ham_sandwich": {
+        "name": "mc:meat_ham_sandwich",
+        "result": {
+            "id": "mc:meat_ham_sandwich",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:ham": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "meat_tofu_hiyayakko": {
+        "name": "mc:meat_tofu_hiyayakko",
+        "result": "mc:meat_tofu_hiyayakko",
+        "requiredLevel": 95,
+        "ingredients": {
+            "mc:tofu": 1,
+            "mc:syoyu": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "onigiri_ikura": {
+        "name": "mc:onigiri_ikura",
+        "result": "mc:onigiri_ikura",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:salmon_roe": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_takana": {
+        "name": "mc:onigiri_takana",
+        "result": "mc:onigiri_takana",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:nozawana_pickle": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_shigure": {
+        "name": "mc:onigiri_shigure",
+        "result": "mc:onigiri_shigure",
+        "requiredLevel": 99,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:beef_thin_slices": 1,
+            "mc:syoyu": 1,
+            "mc:grated_ginger": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_karaage": {
+        "name": "mc:onigiri_karaage",
+        "result": "mc:onigiri_karaage",
+        "requiredLevel": 99,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:chicken_thigh": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_egg_yolk_miso": {
+        "name": "mc:onigiri_egg_yolk_miso",
+        "result": "mc:onigiri_egg_yolk_miso",
+        "requiredLevel": 84,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "minecraft:egg": 1,
+            "mc:miso": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_wakame": {
+        "name": "mc:onigiri_wakame",
+        "result": "mc:onigiri_wakame",
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:wakame": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_spam": {
+        "name": "mc:onigiri_spam",
+        "result": "mc:onigiri_spam",
+        "requiredLevel": 84,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:ham": 1,
+            "minecraft:egg": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_kimchi": {
+        "name": "mc:onigiri_kimchi",
+        "result": "mc:onigiri_kimchi",
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:kimchi": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_natto": {
+        "name": "mc:onigiri_natto",
+        "result": "mc:onigiri_natto",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:natto": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_cheese_okaka": {
+        "name": "mc:onigiri_cheese_okaka",
+        "result": "mc:onigiri_cheese_okaka",
+        "requiredLevel": 138,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:cheese": 1,
+            "mc:katsuobushi": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_shirasu": {
+        "name": "mc:onigiri_shirasu",
+        "result": "mc:onigiri_shirasu",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:shirasu": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri_tsukudani": {
+        "name": "mc:onigiri_tsukudani",
+        "result": "mc:onigiri_tsukudani",
+        "requiredLevel": 232,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 2,
+            "mc:salt": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_anko": {
+        "name": "mc:sw_monaka_anko",
+        "result": {
+            "id": "mc:sw_monaka_anko",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_matcha": {
+        "name": "mc:sw_monaka_matcha",
+        "result": {
+            "id": "mc:sw_monaka_matcha",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:matcha": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_chestnut": {
+        "name": "mc:sw_monaka_chestnut",
+        "result": {
+            "id": "mc:sw_monaka_chestnut",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:chestnut_paste": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_black_sesame": {
+        "name": "mc:sw_monaka_black_sesame",
+        "result": {
+            "id": "mc:sw_monaka_black_sesame",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_yuzu": {
+        "name": "mc:sw_monaka_yuzu",
+        "result": {
+            "id": "mc:sw_monaka_yuzu",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_vanilla": {
+        "name": "mc:sw_monaka_vanilla",
+        "result": {
+            "id": "mc:sw_monaka_vanilla",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:vanilla": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_hojicha": {
+        "name": "mc:sw_monaka_hojicha",
+        "result": {
+            "id": "mc:sw_monaka_hojicha",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:green_tea_leaves": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_sweet_potato": {
+        "name": "mc:sw_monaka_sweet_potato",
+        "result": {
+            "id": "mc:sw_monaka_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_kappa": {
+        "name": "mc:maki_kappa",
+        "result": {
+            "id": "mc:maki_kappa",
+            "count": 2
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:cucumber": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_kanpyo": {
+        "name": "mc:maki_kanpyo",
+        "result": {
+            "id": "mc:maki_kanpyo",
+            "count": 2
+        },
+        "requiredLevel": 267,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:bitter_melon": 1,
+            "mc:syoyu": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_natto": {
+        "name": "mc:maki_natto",
+        "result": {
+            "id": "mc:maki_natto",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:natto": 1,
+            "mc:green_onion": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_negitoro": {
+        "name": "mc:maki_negitoro",
+        "result": {
+            "id": "mc:maki_negitoro",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:tuna_fillet": 1,
+            "mc:green_onion": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_salmon": {
+        "name": "mc:maki_salmon",
+        "result": {
+            "id": "mc:maki_salmon",
+            "count": 2
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:salmon_fillet": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_tamago": {
+        "name": "mc:maki_tamago",
+        "result": {
+            "id": "mc:maki_tamago",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:egg_beaten": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_oshinko": {
+        "name": "mc:maki_oshinko",
+        "result": {
+            "id": "mc:maki_oshinko",
+            "count": 2
+        },
+        "requiredLevel": 261,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_ume_shiso": {
+        "name": "mc:maki_ume_shiso",
+        "result": {
+            "id": "mc:maki_ume_shiso",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:umeboshi": 1,
+            "mc:shiso_leaf": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_california": {
+        "name": "mc:maki_california",
+        "result": {
+            "id": "mc:maki_california",
+            "count": 2
+        },
+        "requiredLevel": 272,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:crab_meat": 1,
+            "mc:avocado_slice": 1,
+            "mc:mayonnaise": 1,
+            "mc:roasted_sesame": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_spicy_tuna": {
+        "name": "mc:maki_spicy_tuna",
+        "result": {
+            "id": "mc:maki_spicy_tuna",
+            "count": 2
+        },
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:tuna_fillet": 1,
+            "mc:chili_oil": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_salmon_avocado": {
+        "name": "mc:maki_salmon_avocado",
+        "result": {
+            "id": "mc:maki_salmon_avocado",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:salmon_fillet": 1,
+            "mc:avocado_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_ebiten": {
+        "name": "mc:maki_ebiten",
+        "result": {
+            "id": "mc:maki_ebiten",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:shrimp_tempra": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_dragon": {
+        "name": "mc:maki_dragon",
+        "result": {
+            "id": "mc:maki_dragon",
+            "count": 2
+        },
+        "requiredLevel": 267,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:shrimp_tempra": 1,
+            "mc:avocado_slice": 2,
+            "mc:eel_fillet": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_philadelphia": {
+        "name": "mc:maki_philadelphia",
+        "result": {
+            "id": "mc:maki_philadelphia",
+            "count": 2
+        },
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:salmon_fillet": 1,
+            "mc:cream_cheese": 1,
+            "mc:cucumber": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_futomaki": {
+        "name": "mc:maki_futomaki",
+        "result": {
+            "id": "mc:maki_futomaki",
+            "count": 2
+        },
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:egg_beaten": 1,
+            "mc:cucumber": 1,
+            "mc:conger_fillet": 1,
+            "mc:shiitake": 1,
+            "mc:kamaboko": 1,
+            "mc:plate": 1
+        }
+    },
+    "maki_tekka_ikura": {
+        "name": "mc:maki_tekka_ikura",
+        "result": {
+            "id": "mc:maki_tekka_ikura",
+            "count": 2
+        },
+        "requiredLevel": 265,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:salmon_fillet": 1,
+            "mc:salmon_roe": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_karaage_teishoku": {
+        "name": "mc:set_karaage_teishoku",
+        "result": "mc:set_karaage_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:karaage": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_karaage_bento": {
+        "name": "mc:set_karaage_bento",
+        "result": "mc:set_karaage_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:karaage": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_ginger_pork_teishoku": {
+        "name": "mc:set_ginger_pork_teishoku",
+        "result": "mc:set_ginger_pork_teishoku",
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:ginger_pork": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_ginger_pork_bento": {
+        "name": "mc:set_ginger_pork_bento",
+        "result": "mc:set_ginger_pork_bento",
+        "requiredLevel": 263,
+        "ingredients": {
+            "mc:ginger_pork": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_tori_teriyaki_teishoku": {
+        "name": "mc:set_tori_teriyaki_teishoku",
+        "result": "mc:set_tori_teriyaki_teishoku",
+        "requiredLevel": 280,
+        "ingredients": {
+            "mc:tori_teriyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_tori_teriyaki_bento": {
+        "name": "mc:set_tori_teriyaki_bento",
+        "result": "mc:set_tori_teriyaki_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:tori_teriyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_chicken_nanban_teishoku": {
+        "name": "mc:set_chicken_nanban_teishoku",
+        "result": "mc:set_chicken_nanban_teishoku",
+        "requiredLevel": 279,
+        "ingredients": {
+            "mc:chicken_nanban": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_chicken_nanban_bento": {
+        "name": "mc:set_chicken_nanban_bento",
+        "result": "mc:set_chicken_nanban_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:chicken_nanban": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_tonkatsu_teishoku": {
+        "name": "mc:set_tonkatsu_teishoku",
+        "result": "mc:set_tonkatsu_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:tonkatsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_tonkatsu_bento": {
+        "name": "mc:set_tonkatsu_bento",
+        "result": "mc:set_tonkatsu_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:tonkatsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_hirekatsu_teishoku": {
+        "name": "mc:set_hirekatsu_teishoku",
+        "result": "mc:set_hirekatsu_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:hirekatsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_hirekatsu_bento": {
+        "name": "mc:set_hirekatsu_bento",
+        "result": "mc:set_hirekatsu_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:hirekatsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_menchi_katsu_teishoku": {
+        "name": "mc:set_menchi_katsu_teishoku",
+        "result": "mc:set_menchi_katsu_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:menchi_katsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_menchi_katsu_bento": {
+        "name": "mc:set_menchi_katsu_bento",
+        "result": "mc:set_menchi_katsu_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:menchi_katsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_croquette_teishoku": {
+        "name": "mc:set_croquette_teishoku",
+        "result": "mc:set_croquette_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:croquette": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_croquette_bento": {
+        "name": "mc:set_croquette_bento",
+        "result": "mc:set_croquette_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:croquette": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_hamburg_japanese_teishoku": {
+        "name": "mc:set_hamburg_japanese_teishoku",
+        "result": "mc:set_hamburg_japanese_teishoku",
+        "requiredLevel": 280,
+        "ingredients": {
+            "mc:hamburg_japanese": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_hamburg_japanese_bento": {
+        "name": "mc:set_hamburg_japanese_bento",
+        "result": "mc:set_hamburg_japanese_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:hamburg_japanese": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_ebi_fry_teishoku": {
+        "name": "mc:set_ebi_fry_teishoku",
+        "result": "mc:set_ebi_fry_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:ebi_fry": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_ebi_fry_bento": {
+        "name": "mc:set_ebi_fry_bento",
+        "result": "mc:set_ebi_fry_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:ebi_fry": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_aji_fry_teishoku": {
+        "name": "mc:set_aji_fry_teishoku",
+        "result": "mc:set_aji_fry_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:aji_fry": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_aji_fry_bento": {
+        "name": "mc:set_aji_fry_bento",
+        "result": "mc:set_aji_fry_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:aji_fry": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_kaki_fry_teishoku": {
+        "name": "mc:set_kaki_fry_teishoku",
+        "result": "mc:set_kaki_fry_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:kaki_fry": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_saba_misoni_teishoku": {
+        "name": "mc:set_saba_misoni_teishoku",
+        "result": "mc:set_saba_misoni_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:saba_misoni": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_saba_misoni_bento": {
+        "name": "mc:set_saba_misoni_bento",
+        "result": "mc:set_saba_misoni_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:saba_misoni": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_saba_shioyaki_teishoku": {
+        "name": "mc:set_saba_shioyaki_teishoku",
+        "result": "mc:set_saba_shioyaki_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:saba_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_saba_shioyaki_bento": {
+        "name": "mc:set_saba_shioyaki_bento",
+        "result": "mc:set_saba_shioyaki_bento",
+        "requiredLevel": 122,
+        "ingredients": {
+            "mc:saba_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_sake_shioyaki_teishoku": {
+        "name": "mc:set_sake_shioyaki_teishoku",
+        "result": "mc:set_sake_shioyaki_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:sake_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_sake_shioyaki_bento": {
+        "name": "mc:set_sake_shioyaki_bento",
+        "result": "mc:set_sake_shioyaki_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:sake_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_buri_teriyaki_teishoku": {
+        "name": "mc:set_buri_teriyaki_teishoku",
+        "result": "mc:set_buri_teriyaki_teishoku",
+        "requiredLevel": 279,
+        "ingredients": {
+            "mc:buri_teriyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_buri_teriyaki_bento": {
+        "name": "mc:set_buri_teriyaki_bento",
+        "result": "mc:set_buri_teriyaki_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:buri_teriyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_karei_nitsuke_teishoku": {
+        "name": "mc:set_karei_nitsuke_teishoku",
+        "result": "mc:set_karei_nitsuke_teishoku",
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:karei_nitsuke": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_hokke_hiraki_teishoku": {
+        "name": "mc:set_hokke_hiraki_teishoku",
+        "result": "mc:set_hokke_hiraki_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:hokke_hiraki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_sanma_shioyaki_teishoku": {
+        "name": "mc:set_sanma_shioyaki_teishoku",
+        "result": "mc:set_sanma_shioyaki_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:sanma_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_yasai_itame_teishoku": {
+        "name": "mc:set_yasai_itame_teishoku",
+        "result": "mc:set_yasai_itame_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:yasai_itame": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_yasai_itame_bento": {
+        "name": "mc:set_yasai_itame_bento",
+        "result": "mc:set_yasai_itame_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:yasai_itame": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_nira_reba_teishoku": {
+        "name": "mc:set_nira_reba_teishoku",
+        "result": "mc:set_nira_reba_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:nira_reba": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_hoikoro_teishoku": {
+        "name": "mc:set_hoikoro_teishoku",
+        "result": "mc:set_hoikoro_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:hoikoro": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_hoikoro_bento": {
+        "name": "mc:set_hoikoro_bento",
+        "result": "mc:set_hoikoro_bento",
+        "requiredLevel": 185,
+        "ingredients": {
+            "mc:hoikoro": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_mapo_tofu_teishoku": {
+        "name": "mc:set_mapo_tofu_teishoku",
+        "result": "mc:set_mapo_tofu_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:mapo_tofu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_kakuni_teishoku": {
+        "name": "mc:set_kakuni_teishoku",
+        "result": "mc:set_kakuni_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:kakuni": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_kakuni_bento": {
+        "name": "mc:set_kakuni_bento",
+        "result": "mc:set_kakuni_bento",
+        "requiredLevel": 185,
+        "ingredients": {
+            "mc:kakuni": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_nikujaga_teishoku": {
+        "name": "mc:set_nikujaga_teishoku",
+        "result": "mc:set_nikujaga_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:nikujaga": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_nikujaga_bento": {
+        "name": "mc:set_nikujaga_bento",
+        "result": "mc:set_nikujaga_bento",
+        "requiredLevel": 247,
+        "ingredients": {
+            "mc:nikujaga": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_tonteki_teishoku": {
+        "name": "mc:set_tonteki_teishoku",
+        "result": "mc:set_tonteki_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:tonteki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_tonteki_bento": {
+        "name": "mc:set_tonteki_bento",
+        "result": "mc:set_tonteki_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:tonteki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_gyutan_shioyaki_bento": {
+        "name": "mc:set_gyutan_shioyaki_bento",
+        "result": "mc:set_gyutan_shioyaki_bento",
+        "requiredLevel": 185,
+        "ingredients": {
+            "mc:gyutan_shioyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_yakiniku_karubi_teishoku": {
+        "name": "mc:set_yakiniku_karubi_teishoku",
+        "result": "mc:set_yakiniku_karubi_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:yakiniku_karubi": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_yakiniku_karubi_bento": {
+        "name": "mc:set_yakiniku_karubi_bento",
+        "result": "mc:set_yakiniku_karubi_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:yakiniku_karubi": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_buta_kimchi_teishoku": {
+        "name": "mc:set_buta_kimchi_teishoku",
+        "result": "mc:set_buta_kimchi_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:buta_kimchi": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_buta_kimchi_bento": {
+        "name": "mc:set_buta_kimchi_bento",
+        "result": "mc:set_buta_kimchi_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:buta_kimchi": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_ebi_chili_teishoku": {
+        "name": "mc:set_ebi_chili_teishoku",
+        "result": "mc:set_ebi_chili_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:ebi_chili": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_ebi_chili_bento": {
+        "name": "mc:set_ebi_chili_bento",
+        "result": "mc:set_ebi_chili_bento",
+        "requiredLevel": 185,
+        "ingredients": {
+            "mc:ebi_chili": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_sweet_sour_pork_teishoku": {
+        "name": "mc:set_sweet_sour_pork_teishoku",
+        "result": "mc:set_sweet_sour_pork_teishoku",
+        "requiredLevel": 280,
+        "ingredients": {
+            "mc:sweet_sour_pork": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_sweet_sour_pork_bento": {
+        "name": "mc:set_sweet_sour_pork_bento",
+        "result": "mc:set_sweet_sour_pork_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:sweet_sour_pork": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_chinjao_rosu_teishoku": {
+        "name": "mc:set_chinjao_rosu_teishoku",
+        "result": "mc:set_chinjao_rosu_teishoku",
+        "requiredLevel": 254,
+        "ingredients": {
+            "mc:chinjao_rosu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_chinjao_rosu_bento": {
+        "name": "mc:set_chinjao_rosu_bento",
+        "result": "mc:set_chinjao_rosu_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:chinjao_rosu": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_yurinchi_teishoku": {
+        "name": "mc:set_yurinchi_teishoku",
+        "result": "mc:set_yurinchi_teishoku",
+        "requiredLevel": 269,
+        "ingredients": {
+            "mc:yurinchi": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_yurinchi_bento": {
+        "name": "mc:set_yurinchi_bento",
+        "result": "mc:set_yurinchi_bento",
+        "requiredLevel": 263,
+        "ingredients": {
+            "mc:yurinchi": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_goya_champuru_teishoku": {
+        "name": "mc:set_goya_champuru_teishoku",
+        "result": "mc:set_goya_champuru_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:goya_champuru": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_goya_champuru_bento": {
+        "name": "mc:set_goya_champuru_bento",
+        "result": "mc:set_goya_champuru_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:goya_champuru": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_gyoza_teishoku": {
+        "name": "mc:set_gyoza_teishoku",
+        "result": "mc:set_gyoza_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:gyoza": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_gyoza_bento": {
+        "name": "mc:set_gyoza_bento",
+        "result": "mc:set_gyoza_bento",
+        "requiredLevel": 225,
+        "ingredients": {
+            "mc:gyoza": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_eel_kabayaki_teishoku": {
+        "name": "mc:set_eel_kabayaki_teishoku",
+        "result": "mc:set_eel_kabayaki_teishoku",
+        "requiredLevel": 268,
+        "ingredients": {
+            "mc:eel_kabayaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_eel_kabayaki_bento": {
+        "name": "mc:set_eel_kabayaki_bento",
+        "result": "mc:set_eel_kabayaki_bento",
+        "requiredLevel": 263,
+        "ingredients": {
+            "mc:eel_kabayaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_jingisukan_teishoku": {
+        "name": "mc:set_jingisukan_teishoku",
+        "result": "mc:set_jingisukan_teishoku",
+        "requiredLevel": 255,
+        "ingredients": {
+            "mc:jingisukan": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_zangi_teishoku": {
+        "name": "mc:set_zangi_teishoku",
+        "result": "mc:set_zangi_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:zangi": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_zangi_bento": {
+        "name": "mc:set_zangi_bento",
+        "result": "mc:set_zangi_bento",
+        "requiredLevel": 186,
+        "ingredients": {
+            "mc:zangi": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_miso_katsu_teishoku": {
+        "name": "mc:set_miso_katsu_teishoku",
+        "result": "mc:set_miso_katsu_teishoku",
+        "requiredLevel": 280,
+        "ingredients": {
+            "mc:miso_katsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "set_miso_katsu_bento": {
+        "name": "mc:set_miso_katsu_bento",
+        "result": "mc:set_miso_katsu_bento",
+        "requiredLevel": 276,
+        "ingredients": {
+            "mc:miso_katsu": 1,
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "set_sukiyaki_teishoku": {
+        "name": "mc:set_sukiyaki_teishoku",
+        "result": "mc:set_sukiyaki_teishoku",
+        "requiredLevel": 256,
+        "ingredients": {
+            "mc:sukiyaki": 1,
+            "mc:cooked_rice": 1,
+            "mc:miso_soup_base": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "nori_bento": {
+        "name": "mc:nori_bento",
+        "result": "mc:nori_bento",
+        "requiredLevel": 245,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:katsuobushi": 1,
+            "mc:white_fish_fillet": 1,
+            "mc:chikuwa": 1,
+            "mc:food_oil": 1
+        }
+    },
+    "makunouchi": {
+        "name": "mc:makunouchi",
+        "result": "mc:makunouchi",
+        "requiredLevel": 241,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:salmon_fillet": 1,
+            "mc:egg_beaten": 1,
+            "mc:kamaboko": 1,
+            "mc:shrimp_tempra": 1
+        }
+    },
+    "sanshoku_bento": {
+        "name": "mc:sanshoku_bento",
+        "result": "mc:sanshoku_bento",
+        "requiredLevel": 214,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:chicken_minced": 1,
+            "mc:egg_beaten": 1,
+            "mc:snow_peas": 1,
+            "mc:syoyu": 1
+        }
+    },
+    "shumai_bento": {
+        "name": "mc:shumai_bento",
+        "result": "mc:shumai_bento",
+        "requiredLevel": 233,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:shumai": 1,
+            "mc:satsuma_age": 1,
+            "mc:egg_beaten": 1
+        }
+    },
+    "ekiben_gyumeshi": {
+        "name": "mc:ekiben_gyumeshi",
+        "result": "mc:ekiben_gyumeshi",
+        "requiredLevel": 144,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:beef_thin_slices": 1,
+            "mc:syoyu": 1,
+            "minecraft:sugar": 1
+        }
+    },
+    "kamameshi_ekiben": {
+        "name": "mc:kamameshi_ekiben",
+        "result": "mc:kamameshi_ekiben",
+        "requiredLevel": 244,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:chicken_thigh": 1,
+            "mc:shiitake": 1,
+            "mc:bamboo_shoot": 1,
+            "mc:roasted_chestnut": 1,
+            "mc:awase_dashi": 1
+        }
+    },
+    "hinomaru_bento": {
+        "name": "mc:hinomaru_bento",
+        "result": "mc:hinomaru_bento",
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:umeboshi": 1
+        }
+    },
+    "sandwich_box": {
+        "name": "mc:sandwich_box",
+        "result": "mc:sandwich_box",
+        "requiredLevel": 162,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:ham": 1,
+            "mc:boiled_egg": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1
+        }
+    },
+    "kyaraben": {
+        "name": "mc:kyaraben",
+        "result": "mc:kyaraben",
+        "requiredLevel": 213,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:sausage": 1,
+            "mc:egg_beaten": 1,
+            "mc:cheese": 1
+        }
+    },
+    "onigiri_set": {
+        "name": "mc:onigiri_set",
+        "result": "mc:onigiri_set",
+        "requiredLevel": 162,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:umeboshi": 1,
+            "mc:salmon_fillet": 1,
+            "mc:egg_beaten": 1
+        }
+    },
+    "salad_nicoise": {
+        "name": "mc:salad_nicoise",
+        "result": "mc:salad_nicoise",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:tuna_fillet": 1,
+            "mc:boiled_egg": 1,
+            "mc:green_beans": 1,
+            "minecraft:potato": 1,
+            "mc:tomato": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_greek": {
+        "name": "mc:salad_greek",
+        "result": "mc:salad_greek",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:cucumber": 1,
+            "mc:tomato": 1,
+            "mc:cheese": 1,
+            "mc:onion_slice": 1,
+            "mc:ovlive_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_potato_german": {
+        "name": "mc:salad_potato_german",
+        "result": "mc:salad_potato_german",
+        "requiredLevel": 251,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "minecraft:potato": 1,
+            "mc:bacon": 1,
+            "mc:onion_slice": 1,
+            "mc:rice_vinegar": 1,
+            "mc:mustard": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_chicken_sesame": {
+        "name": "mc:salad_chicken_sesame",
+        "result": "mc:salad_chicken_sesame",
+        "requiredLevel": 242,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:chicken_breast": 1,
+            "mc:goma_dare": 1,
+            "mc:cucumber": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_tofu": {
+        "name": "mc:salad_tofu",
+        "result": "mc:salad_tofu",
+        "requiredLevel": 246,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:tofu": 1,
+            "mc:wakame": 1,
+            "mc:ponzu": 1,
+            "mc:green_onion": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_seaweed": {
+        "name": "mc:salad_seaweed",
+        "result": "mc:salad_seaweed",
+        "requiredLevel": 246,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:wakame": 1,
+            "mc:hijiki": 1,
+            "mc:roasted_sesame": 1,
+            "mc:ponzu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_salmon_carpaccio": {
+        "name": "mc:salad_salmon_carpaccio",
+        "result": "mc:salad_salmon_carpaccio",
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:salmon_fillet": 1,
+            "mc:onion_slice": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_shrimp_avocado": {
+        "name": "mc:salad_shrimp_avocado",
+        "result": "mc:salad_shrimp_avocado",
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:avocado_slice": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_chef": {
+        "name": "mc:salad_chef",
+        "result": "mc:salad_chef",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:ham": 1,
+            "mc:cheese": 1,
+            "mc:boiled_egg": 1,
+            "mc:tomato": 1,
+            "mc:cucumber": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_waldorf": {
+        "name": "mc:salad_waldorf",
+        "result": "mc:salad_waldorf",
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "minecraft:apple": 1,
+            "mc:celery": 1,
+            "mc:chopped_walnuts": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_taco": {
+        "name": "mc:salad_taco",
+        "result": "mc:salad_taco",
+        "requiredLevel": 180,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:beef_minced_meat": 1,
+            "mc:tortilla_chips": 1,
+            "mc:cheese": 1,
+            "mc:salsa": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_quinoa_bean": {
+        "name": "mc:salad_quinoa_bean",
+        "result": "mc:salad_quinoa_bean",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:chickpeas": 1,
+            "mc:lentils": 1,
+            "minecraft:wheat": 1,
+            "mc:lemon": 1,
+            "mc:parsley": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_tabbouleh": {
+        "name": "mc:salad_tabbouleh",
+        "result": "mc:salad_tabbouleh",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:parsley": 2,
+            "mc:mint": 1,
+            "mc:tomato": 1,
+            "minecraft:wheat": 1,
+            "mc:lemon": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_som_tam": {
+        "name": "mc:salad_som_tam",
+        "result": "mc:salad_som_tam",
+        "requiredLevel": 85,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:papaya": 1,
+            "mc:fish_sauce": 1,
+            "mc:lime": 1,
+            "mc:peanut": 1,
+            "mc:tomato": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_yam_woon_sen": {
+        "name": "mc:salad_yam_woon_sen",
+        "result": "mc:salad_yam_woon_sen",
+        "requiredLevel": 138,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:harusame": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:pork_minced": 1,
+            "mc:fish_sauce": 1,
+            "mc:lime": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_lotus_root": {
+        "name": "mc:salad_lotus_root",
+        "result": "mc:salad_lotus_root",
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:lotus_root_slice": 1,
+            "mc:mayonnaise": 1,
+            "mc:roasted_sesame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_burdock": {
+        "name": "mc:salad_burdock",
+        "result": "mc:salad_burdock",
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:burdock_shaved": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:roasted_sesame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_pumpkin": {
+        "name": "mc:salad_pumpkin",
+        "result": "mc:salad_pumpkin",
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:raisin": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_mimosa": {
+        "name": "mc:salad_mimosa",
+        "result": "mc:salad_mimosa",
+        "requiredLevel": 51,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:boiled_egg": 1,
+            "mc:broccoli_florets": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "salad_radish": {
+        "name": "mc:salad_radish",
+        "result": "mc:salad_radish",
+        "requiredLevel": 67,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:turnip": 1,
+            "mc:mint": 1,
+            "mc:lemon": 1,
+            "mc:ovlive_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sando_tamago": {
+        "name": "mc:sando_tamago",
+        "result": "mc:sando_tamago",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:boiled_egg": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_dashimaki": {
+        "name": "mc:sando_dashimaki",
+        "result": "mc:sando_dashimaki",
+        "requiredLevel": 188,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "minecraft:egg": 2,
+            "mc:awase_dashi": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_monte_cristo": {
+        "name": "mc:sando_monte_cristo",
+        "result": "mc:sando_monte_cristo",
+        "requiredLevel": 103,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:ham": 1,
+            "mc:cheese": 1,
+            "mc:egg_beaten": 1,
+            "mc:food_oil": 1,
+            "mc:fruit_jam": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_cucumber": {
+        "name": "mc:sando_cucumber",
+        "result": "mc:sando_cucumber",
+        "requiredLevel": 126,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:cucumber": 1,
+            "mc:butter": 1,
+            "mc:cream_cheese": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_teriyaki_chicken": {
+        "name": "mc:sando_teriyaki_chicken",
+        "result": "mc:sando_teriyaki_chicken",
+        "requiredLevel": 253,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:chicken_thigh": 1,
+            "mc:teriyaki_sauce": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_ebi_katsu": {
+        "name": "mc:sando_ebi_katsu",
+        "result": "mc:sando_ebi_katsu",
+        "requiredLevel": 170,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:tartar_sauce": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_menchi": {
+        "name": "mc:sando_menchi",
+        "result": "mc:sando_menchi",
+        "requiredLevel": 188,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:menchi_katsu": 1,
+            "mc:tonkatsu_sauce": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_avocado_shrimp": {
+        "name": "mc:sando_avocado_shrimp",
+        "result": "mc:sando_avocado_shrimp",
+        "requiredLevel": 75,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:avocado_slice": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_smoked_salmon": {
+        "name": "mc:sando_smoked_salmon",
+        "result": "mc:sando_smoked_salmon",
+        "requiredLevel": 126,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:salmon_fillet": 1,
+            "mc:cream_cheese": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_pb_jelly": {
+        "name": "mc:sando_pb_jelly",
+        "result": "mc:sando_pb_jelly",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:peanut_butter": 1,
+            "mc:fruit_jam": 1,
+            "mc:plate": 1
+        }
+    },
+    "sando_anko_butter": {
+        "name": "mc:sando_anko_butter",
+        "result": "mc:sando_anko_butter",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:koshian": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "bang_bang_chicken": {
+        "name": "mc:bang_bang_chicken",
+        "result": {
+            "id": "mc:bang_bang_chicken",
+            "count": 2
+        },
+        "requiredLevel": 148,
+        "ingredients": {
+            "mc:chicken_breast": 1,
+            "mc:cucumber": 1,
+            "mc:sesame_paste": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "kurage_salad": {
+        "name": "mc:kurage_salad",
+        "result": {
+            "id": "mc:kurage_salad",
+            "count": 2
+        },
+        "requiredLevel": 221,
+        "ingredients": {
+            "mc:kurage": 1,
+            "mc:cucumber": 1,
+            "mc:sesame_oil": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "century_egg_tofu": {
+        "name": "mc:century_egg_tofu",
+        "result": {
+            "id": "mc:century_egg_tofu",
+            "count": 2
+        },
+        "requiredLevel": 115,
+        "ingredients": {
+            "mc:tofu": 1,
+            "mc:century_egg": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "smashed_cucumber": {
+        "name": "mc:smashed_cucumber",
+        "result": {
+            "id": "mc:smashed_cucumber",
+            "count": 2
+        },
+        "requiredLevel": 214,
+        "ingredients": {
+            "mc:cucumber": 2,
+            "mc:garlic": 1,
+            "mc:rice_vinegar": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "kimbap": {
+        "name": "mc:kimbap",
+        "result": {
+            "id": "mc:kimbap",
+            "count": 2
+        },
+        "requiredLevel": 212,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:spinach_chopped": 1,
+            "mc:carrot_julienne": 1,
+            "mc:takuan": 1,
+            "mc:egg_beaten": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "tuna_kimbap": {
+        "name": "mc:tuna_kimbap",
+        "result": {
+            "id": "mc:tuna_kimbap",
+            "count": 2
+        },
+        "requiredLevel": 195,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:tuna_fillet": 1,
+            "mc:mayonnaise": 1,
+            "mc:shiso_leaf": 1,
+            "mc:takuan": 1,
+            "mc:plate": 1
+        }
+    },
+    "sigeumchi_namul": {
+        "name": "mc:sigeumchi_namul",
+        "result": {
+            "id": "mc:sigeumchi_namul",
+            "count": 2
+        },
+        "requiredLevel": 101,
+        "ingredients": {
+            "mc:spinach_chopped": 1,
+            "mc:sesame_oil": 1,
+            "mc:garlic": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "som_tam": {
+        "name": "mc:som_tam",
+        "result": {
+            "id": "mc:som_tam",
+            "count": 2
+        },
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:papaya": 1,
+            "mc:green_beans": 1,
+            "mc:tomato_cut": 1,
+            "mc:fish_sauce": 1,
+            "mc:lime": 1,
+            "mc:peanut": 1,
+            "mc:plate": 1
+        }
+    },
+    "banh_mi": {
+        "name": "mc:banh_mi",
+        "result": "mc:banh_mi",
+        "requiredLevel": 215,
+        "ingredients": {
+            "mc:francepan": 1,
+            "mc:liver_pate": 1,
+            "mc:ham": 1,
+            "mc:carrot_julienne": 1,
+            "mc:daikon_strip": 1,
+            "mc:cilantro": 1,
+            "mc:fish_sauce": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "goi_cuon": {
+        "name": "mc:goi_cuon",
+        "result": {
+            "id": "mc:goi_cuon",
+            "count": 2
+        },
+        "requiredLevel": 149,
+        "ingredients": {
+            "mc:rice_paper": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:rice_noodle": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:mint": 1,
+            "mc:plate": 1
+        }
+    },
+    "tabbouleh": {
+        "name": "mc:tabbouleh",
+        "result": {
+            "id": "mc:tabbouleh",
+            "count": 2
+        },
+        "requiredLevel": 86,
+        "ingredients": {
+            "minecraft:wheat": 1,
+            "mc:parsley": 2,
+            "mc:tomato_cut": 1,
+            "mc:mint": 1,
+            "mc:lemon_juice": 1,
+            "mc:ovlive_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "guacamole": {
+        "name": "mc:guacamole",
+        "result": {
+            "id": "mc:guacamole",
+            "count": 2
+        },
+        "requiredLevel": 34,
+        "ingredients": {
+            "mc:avocado": 2,
+            "mc:lime": 1,
+            "mc:onion_mizin": 1,
+            "mc:tomato_cut": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "ceviche_peru": {
+        "name": "mc:ceviche_peru",
+        "result": {
+            "id": "mc:ceviche_peru",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:white_fish_fillet": 1,
+            "mc:lime": 2,
+            "mc:onion_slice": 1,
+            "mc:chili_pepper": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "poke_bowl": {
+        "name": "mc:poke_bowl",
+        "result": "mc:poke_bowl",
+        "requiredLevel": 213,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tuna_fillet": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:onion_slice": 1,
+            "mc:avocado_slice": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sea2_larb": {
+        "name": "mc:sea2_larb",
+        "result": "mc:sea2_larb",
+        "requiredLevel": 122,
+        "ingredients": {
+            "mc:pork_minced": 1,
+            "mc:lime": 1,
+            "mc:fish_sauce": 1,
+            "mc:mint": 1,
+            "mc:rice_polished": 1,
+            "mc:plate": 1
+        }
+    },
+    "latam2_ceviche": {
+        "name": "mc:latam2_ceviche",
+        "result": "mc:latam2_ceviche",
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:white_fish_fillet": 1,
+            "mc:lime": 2,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "mc:chili_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "eu2_vitello_tonnato": {
+        "name": "mc:eu2_vitello_tonnato",
+        "result": "mc:eu2_vitello_tonnato",
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:beef_loin": 1,
+            "mc:tuna_fillet": 1,
+            "mc:mayonnaise": 1,
+            "mc:anchovy_fillet": 1,
+            "mc:plate": 1
+        }
+    },
+    "onigiri2_shigure": {
+        "name": "mc:onigiri2_shigure",
+        "result": "mc:onigiri2_shigure",
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:clam_meat": 1,
+            "mc:syoyu": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_nozawana": {
+        "name": "mc:onigiri2_nozawana",
+        "result": "mc:onigiri2_nozawana",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:nozawana_pickle": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_shiso_konbu": {
+        "name": "mc:onigiri2_shiso_konbu",
+        "result": "mc:onigiri2_shiso_konbu",
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:kombu": 1,
+            "mc:syoyu": 1,
+            "mc:shiso_leaf": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_ebi_mayo": {
+        "name": "mc:onigiri2_ebi_mayo",
+        "result": "mc:onigiri2_ebi_mayo",
+        "requiredLevel": 75,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_spam_egg": {
+        "name": "mc:onigiri2_spam_egg",
+        "result": "mc:onigiri2_spam_egg",
+        "requiredLevel": 75,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:ham": 1,
+            "mc:egg_beaten": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_chirimen_sansho": {
+        "name": "mc:onigiri2_chirimen_sansho",
+        "result": "mc:onigiri2_chirimen_sansho",
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:shirasu": 1,
+            "mc:sansho": 1,
+            "mc:syoyu": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_kombu_tsukudani": {
+        "name": "mc:onigiri2_kombu_tsukudani",
+        "result": "mc:onigiri2_kombu_tsukudani",
+        "requiredLevel": 235,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:kombu": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_salmon_flake": {
+        "name": "mc:onigiri2_salmon_flake",
+        "result": "mc:onigiri2_salmon_flake",
+        "requiredLevel": 57,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 2,
+            "mc:salmon_fillet": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_bonito_butter": {
+        "name": "mc:onigiri2_bonito_butter",
+        "result": "mc:onigiri2_bonito_butter",
+        "requiredLevel": 150,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:katsuobushi": 1,
+            "mc:butter": 1,
+            "mc:syoyu": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_mentaiko_mayo": {
+        "name": "mc:onigiri2_mentaiko_mayo",
+        "result": "mc:onigiri2_mentaiko_mayo",
+        "requiredLevel": 126,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:mentaiko": 1,
+            "mc:mayonnaise": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_wasabi_nori": {
+        "name": "mc:onigiri2_wasabi_nori",
+        "result": "mc:onigiri2_wasabi_nori",
+        "requiredLevel": 75,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 2,
+            "mc:salt": 1,
+            "mc:grated_wasabi": 1,
+            "mc:syoyu": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_sake_lees": {
+        "name": "mc:onigiri2_sake_lees",
+        "result": "mc:onigiri2_sake_lees",
+        "requiredLevel": 187,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:sake_lees": 1,
+            "mc:salmon_fillet": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_tai": {
+        "name": "mc:onigiri2_tai",
+        "result": "mc:onigiri2_tai",
+        "requiredLevel": 150,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:tai": 1,
+            "mc:sesame_paste": 1,
+            "mc:syoyu": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_una": {
+        "name": "mc:onigiri2_una",
+        "result": "mc:onigiri2_una",
+        "requiredLevel": 235,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:eel_fillet": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "onigiri2_tsunamayo_kimchi": {
+        "name": "mc:onigiri2_tsunamayo_kimchi",
+        "result": "mc:onigiri2_tsunamayo_kimchi",
+        "requiredLevel": 150,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:tuna_fillet": 1,
+            "mc:mayonnaise": 1,
+            "mc:kimchi": 1,
+            "minecraft:paper": 1
+        }
     }
-    // Generated food expansion end
+    // Food catalog end
 };
