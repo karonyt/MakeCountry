@@ -1,4 +1,18 @@
 export const CuttingBoardRecipes = {
+    // 製茶 3: 揉捻。熱を加えずに力を入れて揉み、葉の組織を崩して水分を均一にする
+    "rolled_tea_leaves": {
+        name: "mc:rolled_tea_leaves",
+        result: "mc:rolled_tea_leaves",
+        requiredLevel: 2,
+        ingredients: { "mc:rough_rolled_tea_leaves": 1 },
+    },
+    // 紅茶 2: しおれた葉を揉んで組織を崩し、発酵(酸化)を進めやすくする
+    "rolled_withered_tea_leaves": {
+        name: "mc:rolled_withered_tea_leaves",
+        result: "mc:rolled_withered_tea_leaves",
+        requiredLevel: 4,
+        ingredients: { "mc:withered_tea_leaves": 1 },
+    },
     "buns": {
         name: "mc:buns",
         result: { id: "mc:buns", count: 2 },

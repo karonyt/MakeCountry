@@ -2,6 +2,67 @@ import { MineralCookingRecipes } from './mineral-recipes.js';
 
 export const StewRecipes = {
     ...MineralCookingRecipes,
+    // お茶を淹れる: 茶葉ごとに合うお湯の温度が違う（緑茶はぬるめ、紅茶・黒茶は熱湯）
+    "green_tea": {
+        name: "mc:green_tea",
+        result: "mc:green_tea",
+        requiredLevel: 1,
+        baseActions: 6,
+        needHeat: [70, 85],
+        baseMoney: 15,
+        baseXp: 20,
+        ingredients: { "mc:green_tea_leaves": 1, "mc:water_cup": 1 },
+        seasonings: {},
+        maxSeasonings: 0
+    },
+    "canned_green_tea": {
+        name: "mc:canned_green_tea",
+        result: "mc:canned_green_tea",
+        requiredLevel: 1,
+        baseActions: 6,
+        needHeat: [70, 85],
+        baseMoney: 15,
+        baseXp: 20,
+        ingredients: { "mc:green_tea_leaves": 1, "mc:water_can": 1 },
+        seasonings: {},
+        maxSeasonings: 0
+    },
+    "black_tea": {
+        name: "mc:black_tea",
+        result: "mc:black_tea",
+        requiredLevel: 4,
+        baseActions: 6,
+        needHeat: [90, 105],
+        baseMoney: 20,
+        baseXp: 15,
+        ingredients: { "mc:black_tea_leaves": 1, "mc:water_cup": 1 },
+        seasonings: {},
+        maxSeasonings: 0
+    },
+    "canned_black_tea": {
+        name: "mc:canned_black_tea",
+        result: "mc:canned_black_tea",
+        requiredLevel: 4,
+        baseActions: 6,
+        needHeat: [90, 105],
+        baseMoney: 20,
+        baseXp: 15,
+        ingredients: { "mc:black_tea_leaves": 1, "mc:water_can": 1 },
+        seasonings: {},
+        maxSeasonings: 0
+    },
+    "dark_tea": {
+        name: "mc:dark_tea",
+        result: "mc:dark_tea",
+        requiredLevel: 10,
+        baseActions: 6,
+        needHeat: [95, 110],
+        baseMoney: 25,
+        baseXp: 20,
+        ingredients: { "mc:dark_tea_leaves": 1, "mc:water_cup": 1 },
+        seasonings: {},
+        maxSeasonings: 0
+    },
     "boiled_egg": {
         name: "mc:boiled_egg",
         result: "mc:boiled_egg",

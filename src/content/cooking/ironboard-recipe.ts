@@ -1,4 +1,18 @@
 export const IronBoardRecipes = {
+    // 製茶 2: 粗揉。熱い鉄板(焙炉)で熱を当てながら揉んで、表面の水分を飛ばす
+    "rough_rolled_tea_leaves": {
+        name: "mc:rough_rolled_tea_leaves",
+        result: "mc:rough_rolled_tea_leaves",
+        requiredLevel: 1,
+        ingredients: { "mc:steamed_tea_leaves": 1 },
+    },
+    // 製茶 5: 精揉。形を整えながら、細い針の形に揉み上げる
+    "shaped_tea_leaves": {
+        name: "mc:shaped_tea_leaves",
+        result: "mc:shaped_tea_leaves",
+        requiredLevel: 3,
+        ingredients: { "mc:middle_rolled_tea_leaves": 1 },
+    },
     "squid_roast": {
         name: "mc:squid_roast",
         result: "mc:squid_roast",

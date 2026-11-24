@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:tea_seedling",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "tea_seedling"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:tea_bush",
+        "use_on": [
+          "grass_block",
+          "dirt",
+          "farmland",
+          "podzol"
+        ]
+      }
+    }
+  }
+}

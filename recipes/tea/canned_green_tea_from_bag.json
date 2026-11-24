@@ -1,0 +1,23 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "mc:canned_green_tea_from_bag_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "mc:green_tea_bag"
+      },
+      {
+        "item": "mc:water_can"
+      }
+    ],
+    "result": {
+      "item": "mc:canned_green_tea",
+      "count": 1
+    }
+  }
+}

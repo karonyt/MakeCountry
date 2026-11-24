@@ -1,4 +1,18 @@
 export const FermentationMachineRecipes = {
+    // 紅茶 3: 揉んだ葉を寝かせて発酵(酸化)させ、赤褐色にする
+    "oxidized_tea_leaves": {
+        name: "mc:oxidized_tea_leaves",
+        result: "mc:oxidized_tea_leaves",
+        requiredLevel: 5,
+        ingredients: { "mc:rolled_withered_tea_leaves": 1 },
+    },
+    // 黒茶 1: 渥堆。蒸して揉んだ葉に水を打って積み、微生物で発酵させる(後発酵)
+    "piled_tea_leaves": {
+        name: "mc:piled_tea_leaves",
+        result: [{ id: "mc:piled_tea_leaves", count: 1 }, { id: "mc:cup", count: 1 }],
+        requiredLevel: 10,
+        ingredients: { "mc:rolled_tea_leaves": 1, "mc:water_cup": 1 },
+    },
     "absinthe": {
         name: "mc:absinthe",
         result: "mc:absinthe",

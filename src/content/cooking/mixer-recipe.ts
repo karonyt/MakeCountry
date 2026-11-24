@@ -1,34 +1,4 @@
 export const MixerRecipes = {
-    "green_tea": {
-        name: "mc:green_tea",
-        result: "mc:green_tea",
-        requiredLevel: 1,
-        needSpeed: [35, 75],
-        baseActions: 8,
-        ingredients: {
-            "minecraft:wheat_seeds": 5,
-            "mc:water_cup": 1,
-        },
-        additives: {},
-        maxAdditives: 0,
-        baseMoney: 15,
-        baseXp: 20
-    },
-    "canned_green_tea": {
-        name: "mc:canned_green_tea",
-        result: "mc:canned_green_tea",
-        requiredLevel: 1,
-        needSpeed: [35, 75],
-        baseActions: 8,
-        ingredients: {
-            "minecraft:wheat_seeds": 5,
-            "mc:water_can": 1,
-        },
-        additives: {},
-        maxAdditives: 0,
-        baseMoney: 15,
-        baseXp: 20
-    },
     "doughnut_dough": {
         name: "mc:doughnut_dough",
         result: "mc:doughnut_dough",

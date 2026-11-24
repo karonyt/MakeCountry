@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "mc:green_tea_bag_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "mc:green_tea_leaves",
+        "count": 2
+      },
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "mc:green_tea_bag",
+      "count": 2
+    }
+  }
+}

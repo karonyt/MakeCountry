@@ -1,4 +1,65 @@
 export const OvenRecipes = {
+    // 製茶 6: 低い温度でゆっくり乾かしきると、緑茶の茶葉(荒茶)ができる
+    "green_tea_leaves": {
+        name: "mc:green_tea_leaves",
+        result: { id: "mc:green_tea_leaves", count: 4 },
+        requiredLevel: 3,
+        needTemp: [60, 80],
+        baseActions: 8,
+        ingredients: {
+            "mc:shaped_tea_leaves": 1,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 6,
+        baseXp: 8
+    },
+    // 紅茶 1: 萎凋。ぬるい風で新芽をしおれさせ、水分を飛ばす
+    "withered_tea_leaves": {
+        name: "mc:withered_tea_leaves",
+        result: "mc:withered_tea_leaves",
+        requiredLevel: 4,
+        needTemp: [20, 40],
+        baseActions: 8,
+        ingredients: {
+            "mc:tea_shoot": 4,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 3,
+        baseXp: 4
+    },
+    // 紅茶 4: 高めの温度で乾かして発酵を止めると、紅茶の茶葉ができる
+    "black_tea_leaves": {
+        name: "mc:black_tea_leaves",
+        result: { id: "mc:black_tea_leaves", count: 4 },
+        requiredLevel: 5,
+        needTemp: [90, 110],
+        baseActions: 8,
+        ingredients: {
+            "mc:oxidized_tea_leaves": 1,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 8,
+        baseXp: 10
+    },
+    // 黒茶 2: 渥堆した葉を乾かすと、黒茶の茶葉ができる
+    "dark_tea_leaves": {
+        name: "mc:dark_tea_leaves",
+        result: { id: "mc:dark_tea_leaves", count: 4 },
+        requiredLevel: 10,
+        needTemp: [60, 80],
+        baseActions: 8,
+        ingredients: {
+            "mc:piled_tea_leaves": 1,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 10,
+        baseXp: 12
+    },
+    ...HunterOvenRecipes,
     "dissolved_sugar": {
         name: "mc:dissolved_sugar",
         result: "mc:dissolved_sugar",
@@ -13,36 +74,6 @@ export const OvenRecipes = {
         maxToppings: 0,
         baseMoney: 10,
         baseXp: 10
-    },
-    "black_tea": {
-        name: "mc:black_tea",
-        result: "mc:black_tea",
-        requiredLevel: 1,
-        needTemp: [90, 110],
-        baseActions: 8,
-        ingredients: {
-            "minecraft:wheat_seeds": 5,
-            "mc:water_cup": 1,
-        },
-        toppings: {},
-        maxToppings: 0,
-        baseMoney: 20,
-        baseXp: 15
-    },
-    "canned_black_tea": {
-        name: "mc:canned_black_tea",
-        result: "mc:canned_black_tea",
-        requiredLevel: 1,
-        needTemp: [90, 110],
-        baseActions: 8,
-        ingredients: {
-            "minecraft:wheat_seeds": 5,
-            "mc:water_can": 1,
-        },
-        toppings: {},
-        maxToppings: 0,
-        baseMoney: 20,
-        baseXp: 15
     },
     "anpan": {
         name: "mc:anpan",

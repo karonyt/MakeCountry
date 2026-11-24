@@ -1310,6 +1310,7 @@ export const FOOD_PACKAGE_ITEMS = [
   "mc:daifuku",
   "mc:daikon",
   "mc:daikon_stew",
+  "mc:dark_tea",
   "mc:doughnut",
   "mc:drinkcraft_apple_juice",
   "mc:drinkcraft_apple_latte",

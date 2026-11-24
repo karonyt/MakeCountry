@@ -1,6 +1,21 @@
 export const FryingPanRecipes = {
     steak: {
         name: "minecraft:cooked_beef",
+    // 製茶 4: 中揉。弱い火で乾かしながら、もう一度揉む
+    middle_rolled_tea_leaves: {
+        name: "mc:middle_rolled_tea_leaves",
+        ingredients: {
+            "mc:rolled_tea_leaves": 1,
+        },
+        seasonings: {},
+        result: "mc:middle_rolled_tea_leaves",
+        needHeat: [40, 60],
+        maxSeasonings: 0,
+        baseMoney: 3,
+        baseXp: 4,
+        baseActions: 7,
+        requiredLevel: 2
+    },
         ingredients: {
             "mc:beef_loin": 1,
             "mc:food_oil": 1,

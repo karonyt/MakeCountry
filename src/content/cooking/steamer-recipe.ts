@@ -1,4 +1,11 @@
 export const SteamerRecipes = {
+    // 製茶 1: 摘んだ新芽を蒸気で加熱して、葉の変色(酸化)を止める
+    "steamed_tea_leaves": {
+        name: "mc:steamed_tea_leaves",
+        result: "mc:steamed_tea_leaves",
+        requiredLevel: 1,
+        ingredients: { "mc:tea_shoot": 4 },
+    },
     "omochi": {
         name: "mc:omochi",
         result: "mc:omochi",
