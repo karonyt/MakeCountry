@@ -43,6 +43,12 @@ export function cropQualityLore(rank: CropQualityRank): RawMessage[] {
     return [{ rawtext: [{ text: "§r§e" }, { translate: CROP_QUALITY_KEY, with: [rank] }] }];
 }
 
+/** Player setting (menu > settings > basic): do not grade harvested crops. */
+export const CROP_QUALITY_OFF_PROPERTY = "isCropQualityOff";
+export function isCropQualityOff(player: Player): boolean {
+    try { return player.getDynamicProperty(CROP_QUALITY_OFF_PROPERTY) === "true"; } catch { return false; }
+}
+
 export function rollPlayerCropQuality(player: Player, hoeQuality: number): CropQualityRank {
     const level = new JobLevel(player, "farmer").getLevel();
     return rollCropQuality(cropSkill(level, hoeQuality, jobs_config.jobsLevelMax));
