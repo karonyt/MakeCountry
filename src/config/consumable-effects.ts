@@ -47,6 +47,10 @@ export const CONSUMABLE_EFFECTS: Readonly<Record<string, readonly ConsumableEffe
         { effectId: "resistance", duration: 200, amplifier: 0 },
         { effectId: "regeneration", duration: 100, amplifier: 0 },
     ],
+    "mc:canned_aoziru": [
+        { effectId: "resistance", duration: 200, amplifier: 0 },
+        { effectId: "regeneration", duration: 100, amplifier: 0 },
+    ],
     "mc:jingo_jewel_stones": [
         { effectId: "resistance", duration: 400, amplifier: 0 },
         { effectId: "fire_resistance", duration: 400, amplifier: 2 },

@@ -29,6 +29,21 @@ export const OvenRecipes = {
         baseMoney: 20,
         baseXp: 15
     },
+    "canned_black_tea": {
+        name: "mc:canned_black_tea",
+        result: "mc:canned_black_tea",
+        requiredLevel: 1,
+        needTemp: [90, 110],
+        baseActions: 8,
+        ingredients: {
+            "minecraft:wheat_seeds": 5,
+            "mc:water_can": 1,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 20,
+        baseXp: 15
+    },
     "anpan": {
         name: "mc:anpan",
         result: { id: "mc:anpan", count: 2 },
@@ -214,6 +229,21 @@ export const OvenRecipes = {
         ingredients: {
             "mc:coffee_beans": 5,
             "mc:water_cup": 1,
+        },
+        toppings: {},
+        maxToppings: 0,
+        baseMoney: 20,
+        baseXp: 15
+    },
+    "canned_coffee": {
+        name: "mc:canned_coffee",
+        result: "mc:canned_coffee",
+        requiredLevel: 1,
+        needTemp: [150, 170],
+        baseActions: 8,
+        ingredients: {
+            "mc:coffee_beans": 5,
+            "mc:water_can": 1,
         },
         toppings: {},
         maxToppings: 0,

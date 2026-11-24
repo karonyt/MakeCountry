@@ -81,6 +81,7 @@
             "items": [
               "mc:dirty_plate",
               "mc:cup",
+              "mc:can",
               "mc:plate",
               "mc:rice_bin"
             ]
@@ -102,6 +103,7 @@
             "items": [
               "mc:vinegar",
               "mc:water_cup",
+              "mc:water_can",
               "mc:adzuki_beans",
               "mc:anko",
               "mc:bread_material",

@@ -65,6 +65,12 @@ export const FermentationMachineRecipes = {
         requiredLevel: 100,
         ingredients: { "minecraft:potion": 1, "minecraft:sugar": 1 },
     },
+    "canned_soda": {
+        name: "mc:canned_soda",
+        result: "mc:canned_soda",
+        requiredLevel: 100,
+        ingredients: { "minecraft:potion": 1, "minecraft:sugar": 1, "mc:can": 1 },
+    },
     "softcream": {
         name: "mc:softcream",
         result: [{ id: "mc:softcream", count: 1 }, { id: "minecraft:bucket", count: 1 }],

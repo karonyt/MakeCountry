@@ -48,6 +48,22 @@ export const StewRecipes = {
         seasonings: {},
         maxSeasonings: 0
     },
+    "canned_cola": {
+        name: "mc:canned_cola",
+        result: "mc:canned_cola",
+        requiredLevel: 2,
+        baseActions: 8,
+        needHeat: [70, 90],
+        baseMoney: 15,
+        baseXp: 15,
+        ingredients: {
+            "mc:water_can": 1,
+            "mc:pepper": 1,
+            "minecraft:sugar": 1,
+        },
+        seasonings: {},
+        maxSeasonings: 0
+    },
     "cotton_candy": {
         name: "mc:cotton_candy",
         result: "mc:cotton_candy",

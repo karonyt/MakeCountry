@@ -82,6 +82,22 @@ const BaseFurnaceRecipes = {
         baseXp: 3
     },
 
+    // 缶ジュース用の空き缶（2026-11-24 要望）。アルミ1つから2つ。
+    "can": {
+        name: "mc:can",
+        result: { id: "mc:can", count: 2 },
+        requiredLevel: 10,
+        baseActions: 20,
+        needTemperature: [4500, 5000],
+        ingredients: {
+            "mc:aluminum": 1
+        },
+        additives: {},
+        maxAdditives: 0,
+        baseMoney: 8,
+        baseXp: 5
+    },
+
     "oil_bottle": {
         name: "mc:oil_bottle",
         result: {

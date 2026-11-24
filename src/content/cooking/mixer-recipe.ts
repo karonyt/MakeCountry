@@ -14,6 +14,21 @@ export const MixerRecipes = {
         baseMoney: 15,
         baseXp: 20
     },
+    "canned_green_tea": {
+        name: "mc:canned_green_tea",
+        result: "mc:canned_green_tea",
+        requiredLevel: 1,
+        needSpeed: [35, 75],
+        baseActions: 8,
+        ingredients: {
+            "minecraft:wheat_seeds": 5,
+            "mc:water_can": 1,
+        },
+        additives: {},
+        maxAdditives: 0,
+        baseMoney: 15,
+        baseXp: 20
+    },
     "doughnut_dough": {
         name: "mc:doughnut_dough",
         result: "mc:doughnut_dough",
@@ -75,6 +90,25 @@ export const MixerRecipes = {
             "minecraft:sugar": 2,
             "minecraft:ice": 1,
             "mc:cup": 1,
+        },
+        additives: {
+            "minecraft:honey_bottle": 2
+        },
+        maxAdditives: 1,
+        baseMoney: 15,
+        baseXp: 20
+    },
+    "canned_sweet_berry_juice": {
+        name: "mc:canned_sweet_berry_juice",
+        result: "mc:canned_sweet_berry_juice",
+        requiredLevel: 1,
+        needSpeed: [35, 75],
+        baseActions: 8,
+        ingredients: {
+            "minecraft:sweet_berries": 8,
+            "minecraft:sugar": 2,
+            "minecraft:ice": 1,
+            "mc:can": 1,
         },
         additives: {
             "minecraft:honey_bottle": 2
@@ -314,6 +348,25 @@ export const MixerRecipes = {
         baseMoney: 12,
         baseXp: 18
     },
+    "canned_apple_juice": {
+        name: "mc:canned_apple_juice",
+        result: "mc:canned_apple_juice",
+        requiredLevel: 7,
+        needSpeed: [30, 70],
+        baseActions: 7,
+        ingredients: {
+            "minecraft:apple": 8,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:can": 1,
+        },
+        additives: {
+            "minecraft:sweet_berries": 1
+        },
+        maxAdditives: 1,
+        baseMoney: 12,
+        baseXp: 18
+    },
     "tomato_juice": {
         name: "mc:tomato_juice",
         result: "mc:tomato_juice",
@@ -369,6 +422,26 @@ export const MixerRecipes = {
         baseMoney: 20,
         baseXp: 25
     },
+    "canned_mikan_juice": {
+        name: "mc:canned_mikan_juice",
+        result: "mc:canned_mikan_juice",
+        requiredLevel: 9,
+        needSpeed: [60, 90],
+        baseActions: 9,
+        ingredients: {
+            "mc:mikan": 6,
+            "minecraft:sugar": 2,
+            "minecraft:ice": 3,
+            "mc:can": 1,
+        },
+        additives: {
+            "minecraft:honey_bottle": 2,
+            "minecraft:glow_berries": 1
+        },
+        maxAdditives: 2,
+        baseMoney: 20,
+        baseXp: 25
+    },
     "glow_berry_juice": {
         name: "mc:glow_berry_juice",
         result: "mc:glow_berry_juice",
@@ -408,6 +481,25 @@ export const MixerRecipes = {
         baseMoney: 25,
         baseXp: 30
     },
+    "canned_glow_berry_juice": {
+        name: "mc:canned_glow_berry_juice",
+        result: "mc:canned_glow_berry_juice",
+        requiredLevel: 11,
+        needSpeed: [80, 95],
+        baseActions: 10,
+        ingredients: {
+            "minecraft:glow_berries": 8,
+            "minecraft:sugar": 2,
+            "minecraft:ice": 2,
+            "mc:can": 1,
+        },
+        additives: {
+            "minecraft:sugar": 1
+        },
+        maxAdditives: 1,
+        baseMoney: 25,
+        baseXp: 30
+    },
     "aoziru": {
         name: "mc:aoziru",
         result: "mc:aoziru",
@@ -416,6 +508,25 @@ export const MixerRecipes = {
         baseActions: 10,
         ingredients: {
             "mc:water_cup": 1,
+            "minecraft:apple": 2,
+            "minecraft:kelp": 2,
+            "minecraft:fern": 2,
+        },
+        additives: {
+            "minecraft:sugar": 1
+        },
+        maxAdditives: 1,
+        baseMoney: 25,
+        baseXp: 30
+    },
+    "canned_aoziru": {
+        name: "mc:canned_aoziru",
+        result: "mc:canned_aoziru",
+        requiredLevel: 11,
+        needSpeed: [80, 95],
+        baseActions: 10,
+        ingredients: {
+            "mc:water_can": 1,
             "minecraft:apple": 2,
             "minecraft:kelp": 2,
             "minecraft:fern": 2,
@@ -18595,6 +18706,25 @@ export const MixerRecipes = {
                     "mc:soda": 1,
                     "minecraft:melon_slice": 2,
                     "mc:cup": 1
+            },
+            "additives": {},
+            "maxAdditives": 0,
+            "baseMoney": 546,
+            "baseXp": 364
+    },
+    "canned_melon_soda": {
+            "name": "mc:canned_melon_soda",
+            "result": "mc:canned_melon_soda",
+            "requiredLevel": 176,
+            "needSpeed": [
+                    35,
+                    75
+            ],
+            "baseActions": 7,
+            "ingredients": {
+                    "mc:soda": 1,
+                    "minecraft:melon_slice": 2,
+                    "mc:can": 1
             },
             "additives": {},
             "maxAdditives": 0,
