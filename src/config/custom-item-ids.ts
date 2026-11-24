@@ -15,6 +15,7 @@ export const customItemIds = [
   "mc:abalone",
   "mc:absinthe",
   "mc:adzuki_beans",
+  "mc:adzuki_beans_crop",
   "mc:african_lungfish",
   "mc:aholehole",
   "mc:airbreathing_catfish",

@@ -2643,6 +2643,7 @@ export const itemIdToPath = {
   'mc:pineapple_crop': 'textures/blocks/crop/pineapple_stage_1',
   'mc:rice_crop': 'textures/blocks/wheat_stage_0',
   'mc:sesame_crop': 'textures/blocks/crop/generated/sesame_stage_1',
+  'mc:adzuki_beans_crop': 'textures/blocks/crop/generated/adzuki_beans_stage_1',
   'mc:shiso_crop': 'textures/blocks/crop/generated/shiso_stage_1',
   'mc:spinach_crop': 'textures/blocks/crop/generated/spinach_stage_1',
   'mc:strawberry_crop': 'textures/blocks/crop/strawberry_stage_1',
