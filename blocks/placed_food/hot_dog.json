@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -4
+          -5
         ],
         "size": [
-          8,
-          4,
-          8
+          14,
+          7,
+          10
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -4
+          -5
         ],
         "size": [
-          8,
-          4,
-          8
+          14,
+          7,
+          10
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_none",
+      "minecraft:geometry": "geometry.food3d_hot_dog",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_hot_dog",

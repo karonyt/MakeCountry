@@ -29,7 +29,7 @@
         ],
         "size": [
           8,
-          4,
+          15,
           8
         ]
       },
@@ -41,12 +41,12 @@
         ],
         "size": [
           8,
-          4,
+          15,
           8
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_none",
+      "minecraft:geometry": "geometry.food3d_fruit_lemon_crepe",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_fruit_lemon_crepe",

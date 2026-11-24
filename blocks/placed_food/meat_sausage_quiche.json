@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -6,
+          -8,
           0,
-          -6
+          -8
         ],
         "size": [
-          12,
-          4.0,
-          12
+          16,
+          5,
+          16
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -6,
+          -8,
           0,
-          -6
+          -8
         ],
         "size": [
-          12,
-          4.0,
-          12
+          16,
+          5,
+          16
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_plate",
+      "minecraft:geometry": "geometry.food3d_meat_sausage_quiche",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_meat_sausage_quiche",

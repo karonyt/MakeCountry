@@ -30,7 +30,7 @@
         "size": [
           4,
           11,
-          4
+          5
         ]
       },
       "minecraft:selection_box": {
@@ -42,11 +42,11 @@
         "size": [
           4,
           11,
-          4
+          5
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_tall",
+      "minecraft:geometry": "geometry.food3d_fruit_sweet_berry_syrup",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_fruit_sweet_berry_syrup",

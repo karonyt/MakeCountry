@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -4.5,
+          -5,
           0,
-          -4.5
+          -5
         ],
         "size": [
-          9.0,
-          6.6,
-          9.0
+          10,
+          7,
+          10
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -4.5,
+          -5,
           0,
-          -4.5
+          -5
         ],
         "size": [
-          9.0,
-          6.6,
-          9.0
+          10,
+          7,
+          10
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_bowl",
+      "minecraft:geometry": "geometry.food3d_veg_snow_peas_okaka",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_veg_snow_peas_okaka",

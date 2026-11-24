@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -4
+          -6
         ],
         "size": [
-          8,
+          14,
           4,
-          8
+          12
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -4
+          -6
         ],
         "size": [
-          8,
+          14,
           4,
-          8
+          12
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_none",
+      "minecraft:geometry": "geometry.food3d_set_sweet_sour_pork_bento",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_set_sweet_sour_pork_bento",

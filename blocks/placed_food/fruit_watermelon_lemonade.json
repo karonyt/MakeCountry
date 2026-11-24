@@ -23,34 +23,34 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -2.5,
+          -3,
           0,
-          -2.5
+          -3
         ],
         "size": [
-          5.0,
-          7.2,
-          5.0
+          8,
+          12,
+          6
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -2.5,
+          -3,
           0,
-          -2.5
+          -3
         ],
         "size": [
-          5.0,
-          7.2,
-          5.0
+          8,
+          12,
+          6
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_cup",
+      "minecraft:geometry": "geometry.food3d_fruit_watermelon_lemonade",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_fruit_watermelon_lemonade",
-          "render_method": "alpha_test"
+          "render_method": "blend"
         }
       }
     }

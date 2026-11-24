@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -4,
+          -8,
           0,
-          -4
+          -8
         ],
         "size": [
-          8,
-          4,
-          8
+          16,
+          9,
+          16
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -4,
+          -8,
           0,
-          -4
+          -8
         ],
         "size": [
-          8,
-          4,
-          8
+          16,
+          9,
+          16
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_none",
+      "minecraft:geometry": "geometry.food3d_burger_patty_melt",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_burger_patty_melt",

@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -1.6
+          -5
         ],
         "size": [
+          14,
           8,
-          7,
-          3.2
+          11
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -4,
+          -7,
           0,
-          -1.6
+          -5
         ],
         "size": [
+          14,
           8,
-          7,
-          3.2
+          11
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_onigiri",
+      "minecraft:geometry": "geometry.food3d_onigiri2_shiso_konbu",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_onigiri2_shiso_konbu",

@@ -29,7 +29,7 @@
         ],
         "size": [
           12,
-          4.5,
+          10,
           12
         ]
       },
@@ -41,12 +41,12 @@
         ],
         "size": [
           12,
-          4.5,
+          10,
           12
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_deep",
+      "minecraft:geometry": "geometry.food3d_meat_rabbit_tomato_stew",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_meat_rabbit_tomato_stew",

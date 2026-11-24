@@ -23,30 +23,30 @@
       "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
       "minecraft:collision_box": {
         "origin": [
-          -6,
+          -7,
           0,
-          -6
+          -7
         ],
         "size": [
-          12,
-          4.0,
-          12
+          14,
+          9,
+          14
         ]
       },
       "minecraft:selection_box": {
         "origin": [
-          -6,
+          -7,
           0,
-          -6
+          -7
         ],
         "size": [
-          12,
-          4.0,
-          12
+          14,
+          9,
+          14
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.placed_food_plate",
+      "minecraft:geometry": "geometry.food3d_yogashi_mont_blanc",
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_yogashi_mont_blanc",
