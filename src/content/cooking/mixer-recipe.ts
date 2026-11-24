@@ -400,7 +400,7 @@ export const MixerRecipes = {
             "id": "mc:mixed_minced",
             "count": 2
         },
-        "requiredLevel": 24,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             50
@@ -412,13 +412,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 72.6,
-        "baseXp": 48.4
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "egg_beaten": {
         "name": "mc:egg_beaten",
         "result": "mc:egg_beaten",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             30,
             60
@@ -429,8 +429,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "fresh_cream": {
         "name": "mc:fresh_cream",
@@ -444,7 +444,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             40,
             70
@@ -455,13 +455,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "soy_milk": {
         "name": "mc:soy_milk",
         "result": "mc:soy_milk",
-        "requiredLevel": 8,
+        "requiredLevel": 44,
         "needSpeed": [
             60,
             90
@@ -473,8 +473,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 34.2,
-        "baseXp": 22.8
+        "baseMoney": 120.6,
+        "baseXp": 80.4
     },
     "fish_paste": {
         "name": "mc:fish_paste",
@@ -482,7 +482,7 @@ export const MixerRecipes = {
             "id": "mc:fish_paste",
             "count": 2
         },
-        "requiredLevel": 28,
+        "requiredLevel": 85,
         "needSpeed": [
             50,
             80
@@ -495,8 +495,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 82.2,
-        "baseXp": 54.8
+        "baseMoney": 219.0,
+        "baseXp": 146.0
     },
     "karashi": {
         "name": "mc:karashi",
@@ -510,7 +510,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 8,
+        "requiredLevel": 61,
         "needSpeed": [
             40,
             70
@@ -522,8 +522,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 34.2,
-        "baseXp": 22.8
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "coconut_milk": {
         "name": "mc:coconut_milk",
@@ -531,7 +531,7 @@ export const MixerRecipes = {
             "id": "mc:coconut_milk",
             "count": 2
         },
-        "requiredLevel": 7,
+        "requiredLevel": 61,
         "needSpeed": [
             60,
             90
@@ -543,13 +543,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 31.8,
-        "baseXp": 21.2
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "buckwheat_flour": {
         "name": "mc:buckwheat_flour",
         "result": "mc:buckwheat_flour",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -560,13 +560,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "shiratamako": {
         "name": "mc:shiratamako",
         "result": "mc:shiratamako",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -577,13 +577,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "joshinko": {
         "name": "mc:joshinko",
         "result": "mc:joshinko",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -594,8 +594,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "baking_powder": {
         "name": "mc:baking_powder",
@@ -603,7 +603,7 @@ export const MixerRecipes = {
             "id": "mc:baking_powder",
             "count": 3
         },
-        "requiredLevel": 23,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             60
@@ -615,13 +615,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 70.2,
-        "baseXp": 46.8
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "matcha": {
         "name": "mc:matcha",
         "result": "mc:matcha",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             80,
             100
@@ -632,13 +632,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "cocoa_powder": {
         "name": "mc:cocoa_powder",
         "result": "mc:cocoa_powder",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -649,13 +649,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "sesame_paste": {
         "name": "mc:sesame_paste",
         "result": "mc:sesame_paste",
-        "requiredLevel": 19,
+        "requiredLevel": 49,
         "needSpeed": [
             70,
             100
@@ -666,13 +666,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 60.6,
-        "baseXp": 40.4
+        "baseMoney": 132.6,
+        "baseXp": 88.4
     },
     "sesame_oil": {
         "name": "mc:sesame_oil",
         "result": "mc:sesame_oil",
-        "requiredLevel": 24,
+        "requiredLevel": 59,
         "needSpeed": [
             60,
             90
@@ -684,8 +684,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 72.6,
-        "baseXp": 48.4
+        "baseMoney": 156.6,
+        "baseXp": 104.4
     },
     "sansho_powder": {
         "name": "mc:sansho_powder",
@@ -693,7 +693,7 @@ export const MixerRecipes = {
             "id": "mc:sansho_powder",
             "count": 2
         },
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -704,8 +704,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "shichimi": {
         "name": "mc:shichimi",
@@ -713,7 +713,7 @@ export const MixerRecipes = {
             "id": "mc:shichimi",
             "count": 4
         },
-        "requiredLevel": 37,
+        "requiredLevel": 139,
         "needSpeed": [
             60,
             90
@@ -727,8 +727,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 103.8,
-        "baseXp": 69.2
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "cinnamon_powder": {
         "name": "mc:cinnamon_powder",
@@ -736,7 +736,7 @@ export const MixerRecipes = {
             "id": "mc:cinnamon_powder",
             "count": 2
         },
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -747,8 +747,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "turmeric_powder": {
         "name": "mc:turmeric_powder",
@@ -756,7 +756,7 @@ export const MixerRecipes = {
             "id": "mc:turmeric_powder",
             "count": 2
         },
-        "requiredLevel": 7,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -767,8 +767,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 31.8,
-        "baseXp": 21.2
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "ponzu": {
         "name": "mc:ponzu",
@@ -776,7 +776,7 @@ export const MixerRecipes = {
             "id": "mc:ponzu",
             "count": 3
         },
-        "requiredLevel": 156,
+        "requiredLevel": 83,
         "needSpeed": [
             30,
             60
@@ -789,8 +789,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 389.4,
-        "baseXp": 259.6
+        "baseMoney": 214.2,
+        "baseXp": 142.8
     },
     "sushi_vinegar": {
         "name": "mc:sushi_vinegar",
@@ -798,7 +798,7 @@ export const MixerRecipes = {
             "id": "mc:sushi_vinegar",
             "count": 3
         },
-        "requiredLevel": 156,
+        "requiredLevel": 75,
         "needSpeed": [
             30,
             60
@@ -811,8 +811,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 389.4,
-        "baseXp": 259.6
+        "baseMoney": 195.0,
+        "baseXp": 130.0
     },
     "goma_dare": {
         "name": "mc:goma_dare",
@@ -820,7 +820,7 @@ export const MixerRecipes = {
             "id": "mc:goma_dare",
             "count": 3
         },
-        "requiredLevel": 155,
+        "requiredLevel": 90,
         "needSpeed": [
             40,
             70
@@ -833,8 +833,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 387.0,
-        "baseXp": 258.0
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "tartar_sauce": {
         "name": "mc:tartar_sauce",
@@ -842,7 +842,7 @@ export const MixerRecipes = {
             "id": "mc:tartar_sauce",
             "count": 2
         },
-        "requiredLevel": 29,
+        "requiredLevel": 108,
         "needSpeed": [
             30,
             60
@@ -855,8 +855,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 84.6,
-        "baseXp": 56.4
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "pesto": {
         "name": "mc:pesto",
@@ -864,7 +864,7 @@ export const MixerRecipes = {
             "id": "mc:pesto",
             "count": 2
         },
-        "requiredLevel": 36,
+        "requiredLevel": 139,
         "needSpeed": [
             60,
             90
@@ -878,8 +878,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "honey_mustard": {
         "name": "mc:honey_mustard",
@@ -893,7 +893,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 24,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             60
@@ -905,8 +905,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 72.6,
-        "baseXp": 48.4
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "spaghetti_noodle": {
         "name": "mc:spaghetti_noodle",
@@ -914,7 +914,7 @@ export const MixerRecipes = {
             "id": "mc:spaghetti_noodle",
             "count": 3
         },
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             60,
             90
@@ -927,8 +927,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "lasagna_sheet": {
         "name": "mc:lasagna_sheet",
@@ -936,7 +936,7 @@ export const MixerRecipes = {
             "id": "mc:lasagna_sheet",
             "count": 3
         },
-        "requiredLevel": 8,
+        "requiredLevel": 61,
         "needSpeed": [
             60,
             90
@@ -948,8 +948,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 34.2,
-        "baseXp": 22.8
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "somen_noodle": {
         "name": "mc:somen_noodle",
@@ -963,7 +963,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             50,
             80
@@ -976,8 +976,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "rice_noodle": {
         "name": "mc:rice_noodle",
@@ -991,7 +991,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 24,
+        "requiredLevel": 78,
         "needSpeed": [
             50,
             80
@@ -1003,8 +1003,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 72.6,
-        "baseXp": 48.4
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "harusame": {
         "name": "mc:harusame",
@@ -1018,7 +1018,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 24,
+        "requiredLevel": 78,
         "needSpeed": [
             50,
             80
@@ -1030,8 +1030,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 72.6,
-        "baseXp": 48.4
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "gyoza_wrapper": {
         "name": "mc:gyoza_wrapper",
@@ -1045,7 +1045,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 7,
+        "requiredLevel": 61,
         "needSpeed": [
             50,
             80
@@ -1057,8 +1057,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 31.8,
-        "baseXp": 21.2
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "cookie_dough": {
         "name": "mc:cookie_dough",
@@ -1066,7 +1066,7 @@ export const MixerRecipes = {
             "id": "mc:cookie_dough",
             "count": 4
         },
-        "requiredLevel": 9,
+        "requiredLevel": 72,
         "needSpeed": [
             40,
             70
@@ -1079,8 +1079,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 36.6,
-        "baseXp": 24.4
+        "baseMoney": 187.8,
+        "baseXp": 125.2
     },
     "pancake_batter": {
         "name": "mc:pancake_batter",
@@ -1088,7 +1088,7 @@ export const MixerRecipes = {
             "id": "mc:pancake_batter",
             "count": 3
         },
-        "requiredLevel": 75,
+        "requiredLevel": 88,
         "needSpeed": [
             40,
             70
@@ -1102,8 +1102,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 195.0,
-        "baseXp": 130.0
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "naan_dough": {
         "name": "mc:naan_dough",
@@ -1111,7 +1111,7 @@ export const MixerRecipes = {
             "id": "mc:naan_dough",
             "count": 2
         },
-        "requiredLevel": 29,
+        "requiredLevel": 108,
         "needSpeed": [
             40,
             70
@@ -1124,8 +1124,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 84.6,
-        "baseXp": 56.4
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "dumpling_filling": {
         "name": "mc:dumpling_filling",
@@ -1133,7 +1133,7 @@ export const MixerRecipes = {
             "id": "mc:dumpling_filling",
             "count": 3
         },
-        "requiredLevel": 36,
+        "requiredLevel": 139,
         "needSpeed": [
             40,
             70
@@ -1147,8 +1147,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "sushi_rice": {
         "name": "mc:sushi_rice",
@@ -1156,7 +1156,7 @@ export const MixerRecipes = {
             "id": "mc:sushi_rice",
             "count": 2
         },
-        "requiredLevel": 176,
+        "requiredLevel": 76,
         "needSpeed": [
             30,
             50
@@ -1168,8 +1168,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 437.4,
-        "baseXp": 291.6
+        "baseMoney": 197.4,
+        "baseXp": 131.6
     },
     "mashed_sweet_potato": {
         "name": "mc:mashed_sweet_potato",
@@ -1177,7 +1177,7 @@ export const MixerRecipes = {
             "id": "mc:mashed_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 11,
+        "requiredLevel": 54,
         "needSpeed": [
             40,
             70
@@ -1190,8 +1190,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 144.6,
+        "baseXp": 96.4
     },
     "chestnut_paste": {
         "name": "mc:chestnut_paste",
@@ -1199,7 +1199,7 @@ export const MixerRecipes = {
             "id": "mc:chestnut_paste",
             "count": 2
         },
-        "requiredLevel": 7,
+        "requiredLevel": 54,
         "needSpeed": [
             40,
             70
@@ -1211,8 +1211,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 31.8,
-        "baseXp": 21.2
+        "baseMoney": 144.6,
+        "baseXp": 96.4
     },
     "whipped_matcha_cream": {
         "name": "mc:whipped_matcha_cream",
@@ -1220,7 +1220,7 @@ export const MixerRecipes = {
             "id": "mc:whipped_matcha_cream",
             "count": 2
         },
-        "requiredLevel": 29,
+        "requiredLevel": 108,
         "needSpeed": [
             50,
             80
@@ -1233,8 +1233,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 84.6,
-        "baseXp": 56.4
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "chili_powder": {
         "name": "mc:chili_powder",
@@ -1242,7 +1242,7 @@ export const MixerRecipes = {
             "id": "mc:chili_powder",
             "count": 2
         },
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             100
@@ -1253,8 +1253,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "sesame_seed_powder": {
         "name": "mc:sesame_seed_powder",
@@ -1262,7 +1262,7 @@ export const MixerRecipes = {
             "id": "mc:sesame_seed_powder",
             "count": 2
         },
-        "requiredLevel": 19,
+        "requiredLevel": 49,
         "needSpeed": [
             60,
             90
@@ -1273,8 +1273,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 60.6,
-        "baseXp": 40.4
+        "baseMoney": 132.6,
+        "baseXp": 88.4
     },
     "peanut_butter": {
         "name": "mc:peanut_butter",
@@ -1282,7 +1282,7 @@ export const MixerRecipes = {
             "id": "mc:peanut_butter",
             "count": 2
         },
-        "requiredLevel": 8,
+        "requiredLevel": 61,
         "needSpeed": [
             70,
             100
@@ -1294,8 +1294,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 34.2,
-        "baseXp": 22.8
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "tempura_batter": {
         "name": "mc:tempura_batter",
@@ -1309,7 +1309,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 12,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             50
@@ -1322,8 +1322,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "mayonnaise": {
         "name": "mc:mayonnaise",
@@ -1331,7 +1331,7 @@ export const MixerRecipes = {
             "id": "mc:mayonnaise",
             "count": 3
         },
-        "requiredLevel": 11,
+        "requiredLevel": 62,
         "needSpeed": [
             60,
             90
@@ -1344,8 +1344,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "mashed_potato": {
         "name": "mc:mashed_potato",
@@ -1353,7 +1353,7 @@ export const MixerRecipes = {
             "id": "mc:mashed_potato",
             "count": 2
         },
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             40,
             70
@@ -1366,8 +1366,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "potato_starch": {
         "name": "mc:potato_starch",
@@ -1381,7 +1381,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 8,
+        "requiredLevel": 61,
         "needSpeed": [
             70,
             100
@@ -1393,8 +1393,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 34.2,
-        "baseXp": 22.8
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "corn_starch": {
         "name": "mc:corn_starch",
@@ -1408,7 +1408,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 7,
+        "requiredLevel": 61,
         "needSpeed": [
             70,
             100
@@ -1420,8 +1420,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 31.8,
-        "baseXp": 21.2
+        "baseMoney": 161.4,
+        "baseXp": 107.6
     },
     "udon_noodle": {
         "name": "mc:udon_noodle",
@@ -1435,7 +1435,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 12,
+        "requiredLevel": 91,
         "needSpeed": [
             40,
             70
@@ -1448,8 +1448,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "soba_noodle": {
         "name": "mc:soba_noodle",
@@ -1463,7 +1463,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 29,
+        "requiredLevel": 108,
         "needSpeed": [
             40,
             70
@@ -1476,8 +1476,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 84.6,
-        "baseXp": 56.4
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "tortilla_dough": {
         "name": "mc:tortilla_dough",
@@ -1491,7 +1491,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 12,
+        "requiredLevel": 48,
         "needSpeed": [
             40,
             70
@@ -1504,8 +1504,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 130.2,
+        "baseXp": 86.8
     },
     "pie_dough": {
         "name": "mc:pie_dough",
@@ -1519,7 +1519,7 @@ export const MixerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -1532,8 +1532,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "whipped_cream": {
         "name": "mc:whipped_cream",
@@ -1541,7 +1541,7 @@ export const MixerRecipes = {
             "id": "mc:whipped_cream",
             "count": 2
         },
-        "requiredLevel": 25,
+        "requiredLevel": 70,
         "needSpeed": [
             70,
             100
@@ -1553,13 +1553,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 75.0,
-        "baseXp": 50.0
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "cocoa_paste": {
         "name": "mc:cocoa_paste",
         "result": "mc:cocoa_paste",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             70,
             90
@@ -1570,13 +1570,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "cocoa_butter": {
         "name": "mc:cocoa_butter",
         "result": "mc:cocoa_butter",
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             60,
             80
@@ -1587,8 +1587,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "cornmeal": {
         "name": "mc:cornmeal",
@@ -1596,7 +1596,7 @@ export const MixerRecipes = {
             "id": "mc:cornmeal",
             "count": 2
         },
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             80,
             100
@@ -1607,8 +1607,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "mustard": {
         "name": "mc:mustard",
@@ -1616,7 +1616,7 @@ export const MixerRecipes = {
             "id": "mc:mustard",
             "count": 3
         },
-        "requiredLevel": 156,
+        "requiredLevel": 128,
         "needSpeed": [
             60,
             80
@@ -1629,8 +1629,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 389.4,
-        "baseXp": 259.6
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "thousand_dressing": {
         "name": "mc:thousand_dressing",
@@ -1638,7 +1638,7 @@ export const MixerRecipes = {
             "id": "mc:thousand_dressing",
             "count": 3
         },
-        "requiredLevel": 185,
+        "requiredLevel": 144,
         "needSpeed": [
             40,
             60
@@ -1651,8 +1651,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 459.0,
-        "baseXp": 306.0
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "penne": {
         "name": "mc:penne",
@@ -1660,7 +1660,7 @@ export const MixerRecipes = {
             "id": "mc:penne",
             "count": 3
         },
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             50,
             80
@@ -1673,8 +1673,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "green_curry_paste": {
         "name": "mc:green_curry_paste",
@@ -1682,7 +1682,7 @@ export const MixerRecipes = {
             "id": "mc:green_curry_paste",
             "count": 3
         },
-        "requiredLevel": 16,
+        "requiredLevel": 121,
         "needSpeed": [
             60,
             90
@@ -1696,8 +1696,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 53.4,
-        "baseXp": 35.6
+        "baseMoney": 305.4,
+        "baseXp": 203.6
     },
     "red_curry_paste": {
         "name": "mc:red_curry_paste",
@@ -1705,7 +1705,7 @@ export const MixerRecipes = {
             "id": "mc:red_curry_paste",
             "count": 3
         },
-        "requiredLevel": 16,
+        "requiredLevel": 121,
         "needSpeed": [
             60,
             90
@@ -1719,8 +1719,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 53.4,
-        "baseXp": 35.6
+        "baseMoney": 305.4,
+        "baseXp": 203.6
     },
     "liver_pate": {
         "name": "mc:liver_pate",
@@ -1728,7 +1728,7 @@ export const MixerRecipes = {
             "id": "mc:liver_pate",
             "count": 3
         },
-        "requiredLevel": 28,
+        "requiredLevel": 108,
         "needSpeed": [
             50,
             80
@@ -1741,8 +1741,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 82.2,
-        "baseXp": 54.8
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "hoisin_peanut_sauce": {
         "name": "mc:hoisin_peanut_sauce",
@@ -1750,7 +1750,7 @@ export const MixerRecipes = {
             "id": "mc:hoisin_peanut_sauce",
             "count": 3
         },
-        "requiredLevel": 36,
+        "requiredLevel": 139,
         "needSpeed": [
             40,
             70
@@ -1764,8 +1764,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "sambal": {
         "name": "mc:sambal",
@@ -1773,7 +1773,7 @@ export const MixerRecipes = {
             "id": "mc:sambal",
             "count": 3
         },
-        "requiredLevel": 16,
+        "requiredLevel": 121,
         "needSpeed": [
             50,
             80
@@ -1787,8 +1787,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 53.4,
-        "baseXp": 35.6
+        "baseMoney": 305.4,
+        "baseXp": 203.6
     },
     "chickpea_flour": {
         "name": "mc:chickpea_flour",
@@ -1796,7 +1796,7 @@ export const MixerRecipes = {
             "id": "mc:chickpea_flour",
             "count": 2
         },
-        "requiredLevel": 6,
+        "requiredLevel": 34,
         "needSpeed": [
             40,
             70
@@ -1807,8 +1807,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 29.4,
-        "baseXp": 19.6
+        "baseMoney": 96.6,
+        "baseXp": 64.4
     },
     "coconut_chutney": {
         "name": "mc:coconut_chutney",
@@ -1816,7 +1816,7 @@ export const MixerRecipes = {
             "id": "mc:coconut_chutney",
             "count": 3
         },
-        "requiredLevel": 16,
+        "requiredLevel": 121,
         "needSpeed": [
             40,
             70
@@ -1830,8 +1830,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 53.4,
-        "baseXp": 35.6
+        "baseMoney": 305.4,
+        "baseXp": 203.6
     },
     "fettuccine": {
         "name": "mc:fettuccine",
@@ -1839,7 +1839,7 @@ export const MixerRecipes = {
             "id": "mc:fettuccine",
             "count": 3
         },
-        "requiredLevel": 9,
+        "requiredLevel": 91,
         "needSpeed": [
             50,
             80
@@ -1852,8 +1852,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 36.6,
-        "baseXp": 24.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "linguine": {
         "name": "mc:linguine",
@@ -1861,7 +1861,7 @@ export const MixerRecipes = {
             "id": "mc:linguine",
             "count": 3
         },
-        "requiredLevel": 11,
+        "requiredLevel": 91,
         "needSpeed": [
             50,
             80
@@ -1874,8 +1874,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "horenso_gomaae": {
         "name": "mc:horenso_gomaae",
@@ -1883,7 +1883,7 @@ export const MixerRecipes = {
             "id": "mc:horenso_gomaae",
             "count": 2
         },
-        "requiredLevel": 124,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             50
@@ -1898,8 +1898,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "ingen_gomaae": {
         "name": "mc:ingen_gomaae",
@@ -1907,7 +1907,7 @@ export const MixerRecipes = {
             "id": "mc:ingen_gomaae",
             "count": 2
         },
-        "requiredLevel": 124,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             50
@@ -1922,8 +1922,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "sunomono": {
         "name": "mc:sunomono",
@@ -1931,7 +1931,7 @@ export const MixerRecipes = {
             "id": "mc:sunomono",
             "count": 2
         },
-        "requiredLevel": 246,
+        "requiredLevel": 102,
         "needSpeed": [
             30,
             50
@@ -1948,8 +1948,8 @@ export const MixerRecipes = {
             "mc:shirasu": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 605.4,
-        "baseXp": 403.6
+        "baseMoney": 259.8,
+        "baseXp": 173.2
     },
     "potato_salad": {
         "name": "mc:potato_salad",
@@ -1957,7 +1957,7 @@ export const MixerRecipes = {
             "id": "mc:potato_salad",
             "count": 2
         },
-        "requiredLevel": 107,
+        "requiredLevel": 139,
         "needSpeed": [
             30,
             60
@@ -1975,8 +1975,8 @@ export const MixerRecipes = {
             "mc:pepper": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 271.8,
-        "baseXp": 181.2
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "macaroni_salad": {
         "name": "mc:macaroni_salad",
@@ -1984,7 +1984,7 @@ export const MixerRecipes = {
             "id": "mc:macaroni_salad",
             "count": 2
         },
-        "requiredLevel": 95,
+        "requiredLevel": 119,
         "needSpeed": [
             30,
             60
@@ -2001,8 +2001,8 @@ export const MixerRecipes = {
             "mc:pepper": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 300.6,
+        "baseXp": 200.4
     },
     "tamago_salad": {
         "name": "mc:tamago_salad",
@@ -2010,7 +2010,7 @@ export const MixerRecipes = {
             "id": "mc:tamago_salad",
             "count": 2
         },
-        "requiredLevel": 65,
+        "requiredLevel": 79,
         "needSpeed": [
             30,
             50
@@ -2026,8 +2026,8 @@ export const MixerRecipes = {
             "mc:parsley": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 171.0,
-        "baseXp": 114.0
+        "baseMoney": 204.6,
+        "baseXp": 136.4
     },
     "harusame_salad": {
         "name": "mc:harusame_salad",
@@ -2035,7 +2035,7 @@ export const MixerRecipes = {
             "id": "mc:harusame_salad",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 146,
         "needSpeed": [
             30,
             50
@@ -2051,8 +2051,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 631.8,
-        "baseXp": 421.2
+        "baseMoney": 365.4,
+        "baseXp": 243.6
     },
     "coleslaw": {
         "name": "mc:coleslaw",
@@ -2060,7 +2060,7 @@ export const MixerRecipes = {
             "id": "mc:coleslaw",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 102,
         "needSpeed": [
             30,
             50
@@ -2077,13 +2077,13 @@ export const MixerRecipes = {
             "mc:sweet_corn": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 211.8,
-        "baseXp": 141.2
+        "baseMoney": 259.8,
+        "baseXp": 173.2
     },
     "okura_natto": {
         "name": "mc:okura_natto",
         "result": "mc:okura_natto",
-        "requiredLevel": 56,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             50
@@ -2097,8 +2097,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "moyashi_namul": {
         "name": "mc:moyashi_namul",
@@ -2106,7 +2106,7 @@ export const MixerRecipes = {
             "id": "mc:moyashi_namul",
             "count": 2
         },
-        "requiredLevel": 114,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -2123,8 +2123,8 @@ export const MixerRecipes = {
             "mc:garlic_mizin": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "shira_ae": {
         "name": "mc:shira_ae",
@@ -2132,7 +2132,7 @@ export const MixerRecipes = {
             "id": "mc:shira_ae",
             "count": 2
         },
-        "requiredLevel": 146,
+        "requiredLevel": 126,
         "needSpeed": [
             30,
             50
@@ -2148,8 +2148,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 317.4,
+        "baseXp": 211.6
     },
     "hiyajiru": {
         "name": "mc:hiyajiru",
@@ -2157,7 +2157,7 @@ export const MixerRecipes = {
             "id": "mc:hiyajiru",
             "count": 2
         },
-        "requiredLevel": 187,
+        "requiredLevel": 173,
         "needSpeed": [
             30,
             50
@@ -2174,8 +2174,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 463.8,
-        "baseXp": 309.2
+        "baseMoney": 430.2,
+        "baseXp": 286.8
     },
     "black_chocolate": {
         "name": "mc:black_chocolate",
@@ -2183,7 +2183,7 @@ export const MixerRecipes = {
             "id": "mc:black_chocolate",
             "count": 3
         },
-        "requiredLevel": 45,
+        "requiredLevel": 58,
         "needSpeed": [
             60,
             80
@@ -2197,8 +2197,8 @@ export const MixerRecipes = {
             "mc:cocoa_butter": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 154.2,
+        "baseXp": 102.8
     },
     "milk_chocolate": {
         "name": "mc:milk_chocolate",
@@ -2206,7 +2206,7 @@ export const MixerRecipes = {
             "id": "mc:milk_chocolate",
             "count": 3
         },
-        "requiredLevel": 56,
+        "requiredLevel": 71,
         "needSpeed": [
             60,
             80
@@ -2222,8 +2222,8 @@ export const MixerRecipes = {
             "mc:vanilla": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 185.4,
+        "baseXp": 123.6
     },
     "white_chocolate": {
         "name": "mc:white_chocolate",
@@ -2231,7 +2231,7 @@ export const MixerRecipes = {
             "id": "mc:white_chocolate",
             "count": 3
         },
-        "requiredLevel": 56,
+        "requiredLevel": 75,
         "needSpeed": [
             60,
             80
@@ -2246,13 +2246,13 @@ export const MixerRecipes = {
             "mc:vanilla": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 195.0,
+        "baseXp": 130.0
     },
     "cotton_candy": {
         "name": "mc:cotton_candy",
         "result": "mc:cotton_candy",
-        "requiredLevel": 12,
+        "requiredLevel": 35,
         "needSpeed": [
             80,
             100
@@ -2264,13 +2264,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 99.0,
+        "baseXp": 66.0
     },
     "apple_juice": {
         "name": "mc:apple_juice",
         "result": "mc:apple_juice",
-        "requiredLevel": 11,
+        "requiredLevel": 31,
         "needSpeed": [
             60,
             80
@@ -2284,13 +2284,13 @@ export const MixerRecipes = {
             "mc:lemon_juice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 41.4,
-        "baseXp": 27.6
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "mikan_juice": {
         "name": "mc:mikan_juice",
         "result": "mc:mikan_juice",
-        "requiredLevel": 14,
+        "requiredLevel": 31,
         "needSpeed": [
             60,
             80
@@ -2304,13 +2304,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 48.6,
-        "baseXp": 32.4
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "sweet_berry_juice": {
         "name": "mc:sweet_berry_juice",
         "result": "mc:sweet_berry_juice",
-        "requiredLevel": 14,
+        "requiredLevel": 31,
         "needSpeed": [
             60,
             80
@@ -2324,13 +2324,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 48.6,
-        "baseXp": 32.4
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "glow_berry_juice": {
         "name": "mc:glow_berry_juice",
         "result": "mc:glow_berry_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             60,
             80
@@ -2344,13 +2344,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "aoziru": {
         "name": "mc:aoziru",
         "result": "mc:aoziru",
-        "requiredLevel": 18,
+        "requiredLevel": 36,
         "needSpeed": [
             70,
             90
@@ -2365,13 +2365,13 @@ export const MixerRecipes = {
             "minecraft:apple": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 58.2,
-        "baseXp": 38.8
+        "baseMoney": 101.4,
+        "baseXp": 67.6
     },
     "melon_soda": {
         "name": "mc:melon_soda",
         "result": "mc:melon_soda",
-        "requiredLevel": 62,
+        "requiredLevel": 81,
         "needSpeed": [
             50,
             70
@@ -2388,13 +2388,13 @@ export const MixerRecipes = {
             "mc:cherry": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 209.4,
+        "baseXp": 139.6
     },
     "fruit_strawberry_juice": {
         "name": "mc:fruit_strawberry_juice",
         "result": "mc:fruit_strawberry_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -2408,13 +2408,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_strawberry_smoothie": {
         "name": "mc:fruit_strawberry_smoothie",
         "result": "mc:fruit_strawberry_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -2431,13 +2431,13 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_strawberry_milk": {
         "name": "mc:fruit_strawberry_milk",
         "result": "mc:fruit_strawberry_milk",
-        "requiredLevel": 25,
+        "requiredLevel": 60,
         "needSpeed": [
             30,
             50
@@ -2451,8 +2451,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 75.0,
-        "baseXp": 50.0
+        "baseMoney": 159.0,
+        "baseXp": 106.0
     },
     "fruit_strawberry_jelly": {
         "name": "mc:fruit_strawberry_jelly",
@@ -2460,7 +2460,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_strawberry_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2474,8 +2474,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_strawberry_mousse": {
         "name": "mc:fruit_strawberry_mousse",
@@ -2483,7 +2483,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_strawberry_mousse",
             "count": 2
         },
-        "requiredLevel": 72,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -2498,13 +2498,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_strawberry_parfait": {
         "name": "mc:fruit_strawberry_parfait",
         "result": "mc:fruit_strawberry_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -2519,8 +2519,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_strawberry_shortcake": {
         "name": "mc:fruit_strawberry_shortcake",
@@ -2528,7 +2528,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_strawberry_shortcake",
             "count": 4
         },
-        "requiredLevel": 124,
+        "requiredLevel": 106,
         "needSpeed": [
             40,
             70
@@ -2542,8 +2542,29 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 269.4,
+        "baseXp": 179.6
+    },
+    "fruit_strawberry_lemonade": {
+        "name": "mc:fruit_strawberry_lemonade",
+        "result": "mc:fruit_strawberry_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:straw_berry": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_mikan_jelly": {
         "name": "mc:fruit_mikan_jelly",
@@ -2551,7 +2572,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_mikan_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2565,13 +2586,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_mikan_parfait": {
         "name": "mc:fruit_mikan_parfait",
         "result": "mc:fruit_mikan_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -2586,13 +2607,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_mikan_smoothie": {
         "name": "mc:fruit_mikan_smoothie",
         "result": "mc:fruit_mikan_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -2609,13 +2630,78 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_mikan_milk": {
+        "name": "mc:fruit_mikan_milk",
+        "result": "mc:fruit_mikan_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:mikan": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_mikan_mousse": {
+        "name": "mc:fruit_mikan_mousse",
+        "result": {
+            "id": "mc:fruit_mikan_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:mikan": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_mikan_lemonade": {
+        "name": "mc:fruit_mikan_lemonade",
+        "result": "mc:fruit_mikan_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:mikan": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_pineapple_juice": {
         "name": "mc:fruit_pineapple_juice",
         "result": "mc:fruit_pineapple_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -2629,13 +2715,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_pineapple_smoothie": {
         "name": "mc:fruit_pineapple_smoothie",
         "result": "mc:fruit_pineapple_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -2652,8 +2738,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_pineapple_jelly": {
         "name": "mc:fruit_pineapple_jelly",
@@ -2661,7 +2747,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_pineapple_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2675,13 +2761,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_pineapple_parfait": {
         "name": "mc:fruit_pineapple_parfait",
         "result": "mc:fruit_pineapple_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -2696,13 +2782,102 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_pineapple_soda": {
+        "name": "mc:fruit_pineapple_soda",
+        "result": "mc:fruit_pineapple_soda",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:pineapple": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_pineapple_squash": {
+        "name": "mc:fruit_pineapple_squash",
+        "result": "mc:fruit_pineapple_squash",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:pineapple": 1,
+            "mc:soda": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_pineapple_mousse": {
+        "name": "mc:fruit_pineapple_mousse",
+        "result": {
+            "id": "mc:fruit_pineapple_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pineapple": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_pineapple_lemonade": {
+        "name": "mc:fruit_pineapple_lemonade",
+        "result": "mc:fruit_pineapple_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pineapple": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_apple_smoothie": {
         "name": "mc:fruit_apple_smoothie",
         "result": "mc:fruit_apple_smoothie",
-        "requiredLevel": 71,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -2719,8 +2894,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_apple_jelly": {
         "name": "mc:fruit_apple_jelly",
@@ -2728,7 +2903,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_apple_jelly",
             "count": 2
         },
-        "requiredLevel": 47,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2742,13 +2917,78 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 127.8,
-        "baseXp": 85.2
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_apple_milk": {
+        "name": "mc:fruit_apple_milk",
+        "result": "mc:fruit_apple_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:apple": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_apple_mousse": {
+        "name": "mc:fruit_apple_mousse",
+        "result": {
+            "id": "mc:fruit_apple_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:apple": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_apple_parfait": {
+        "name": "mc:fruit_apple_parfait",
+        "result": "mc:fruit_apple_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:apple": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_melon_juice": {
         "name": "mc:fruit_melon_juice",
         "result": "mc:fruit_melon_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -2762,13 +3002,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_melon_smoothie": {
         "name": "mc:fruit_melon_smoothie",
         "result": "mc:fruit_melon_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -2785,13 +3025,13 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_melon_parfait": {
         "name": "mc:fruit_melon_parfait",
         "result": "mc:fruit_melon_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -2806,8 +3046,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_melon_shortcake": {
         "name": "mc:fruit_melon_shortcake",
@@ -2815,7 +3055,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_melon_shortcake",
             "count": 4
         },
-        "requiredLevel": 124,
+        "requiredLevel": 106,
         "needSpeed": [
             40,
             70
@@ -2829,8 +3069,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_melon_jelly": {
         "name": "mc:fruit_melon_jelly",
@@ -2838,7 +3078,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_melon_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2852,13 +3092,57 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_melon_milk": {
+        "name": "mc:fruit_melon_milk",
+        "result": "mc:fruit_melon_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_melon_mousse": {
+        "name": "mc:fruit_melon_mousse",
+        "result": {
+            "id": "mc:fruit_melon_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_lemon_juice": {
         "name": "mc:fruit_lemon_juice",
         "result": "mc:fruit_lemon_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -2872,13 +3156,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_lemon_lemonade": {
         "name": "mc:fruit_lemon_lemonade",
         "result": "mc:fruit_lemon_lemonade",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -2893,13 +3177,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_lemon_squash": {
         "name": "mc:fruit_lemon_squash",
         "result": "mc:fruit_lemon_squash",
-        "requiredLevel": 48,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -2915,8 +3199,8 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 175.8,
+        "baseXp": 117.2
     },
     "fruit_lemon_jelly": {
         "name": "mc:fruit_lemon_jelly",
@@ -2924,7 +3208,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_lemon_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -2938,8 +3222,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_lemon_mousse": {
         "name": "mc:fruit_lemon_mousse",
@@ -2947,7 +3231,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_lemon_mousse",
             "count": 2
         },
-        "requiredLevel": 71,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -2962,13 +3246,79 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_lemon_soda": {
+        "name": "mc:fruit_lemon_soda",
+        "result": "mc:fruit_lemon_soda",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:lemon": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_lemon_parfait": {
+        "name": "mc:fruit_lemon_parfait",
+        "result": "mc:fruit_lemon_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:lemon": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_lemon_shortcake": {
+        "name": "mc:fruit_lemon_shortcake",
+        "result": {
+            "id": "mc:fruit_lemon_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:lemon": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_lime_lemonade": {
         "name": "mc:fruit_lime_lemonade",
         "result": "mc:fruit_lime_lemonade",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -2983,13 +3333,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_lime_squash": {
         "name": "mc:fruit_lime_squash",
         "result": "mc:fruit_lime_squash",
-        "requiredLevel": 48,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -3005,8 +3355,8 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 175.8,
+        "baseXp": 117.2
     },
     "fruit_lime_jelly": {
         "name": "mc:fruit_lime_jelly",
@@ -3014,7 +3364,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_lime_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3028,8 +3378,75 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_lime_juice": {
+        "name": "mc:fruit_lime_juice",
+        "result": "mc:fruit_lime_juice",
+        "requiredLevel": 31,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 8,
+        "ingredients": {
+            "mc:lime": 2,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:sugar": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 89.4,
+        "baseXp": 59.6
+    },
+    "fruit_lime_smoothie": {
+        "name": "mc:fruit_lime_smoothie",
+        "result": "mc:fruit_lime_smoothie",
+        "requiredLevel": 89,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:lime": 1,
+            "mc:yogurt": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:honey_bottle": 1,
+            "mc:banana": 1
+        },
+        "maxAdditives": 2,
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_lime_mousse": {
+        "name": "mc:fruit_lime_mousse",
+        "result": {
+            "id": "mc:fruit_lime_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:lime": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_yuzu_jelly": {
         "name": "mc:fruit_yuzu_jelly",
@@ -3037,7 +3454,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_yuzu_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3051,13 +3468,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_yuzu_lemonade": {
         "name": "mc:fruit_yuzu_lemonade",
         "result": "mc:fruit_yuzu_lemonade",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -3072,8 +3489,50 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
+    },
+    "fruit_yuzu_juice": {
+        "name": "mc:fruit_yuzu_juice",
+        "result": "mc:fruit_yuzu_juice",
+        "requiredLevel": 31,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 8,
+        "ingredients": {
+            "mc:yuzu": 2,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:sugar": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 89.4,
+        "baseXp": 59.6
+    },
+    "fruit_yuzu_squash": {
+        "name": "mc:fruit_yuzu_squash",
+        "result": "mc:fruit_yuzu_squash",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:yuzu": 1,
+            "mc:soda": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
     },
     "fruit_ume_jelly": {
         "name": "mc:fruit_ume_jelly",
@@ -3081,7 +3540,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_ume_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3095,13 +3554,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_ume_soda": {
         "name": "mc:fruit_ume_soda",
         "result": "mc:fruit_ume_soda",
-        "requiredLevel": 49,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -3117,13 +3576,54 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_ume_juice": {
+        "name": "mc:fruit_ume_juice",
+        "result": "mc:fruit_ume_juice",
+        "requiredLevel": 31,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 8,
+        "ingredients": {
+            "mc:ume": 2,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:sugar": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 89.4,
+        "baseXp": 59.6
+    },
+    "fruit_ume_lemonade": {
+        "name": "mc:fruit_ume_lemonade",
+        "result": "mc:fruit_ume_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:ume": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_peach_juice": {
         "name": "mc:fruit_peach_juice",
         "result": "mc:fruit_peach_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3137,13 +3637,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_peach_smoothie": {
         "name": "mc:fruit_peach_smoothie",
         "result": "mc:fruit_peach_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3160,8 +3660,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_peach_jelly": {
         "name": "mc:fruit_peach_jelly",
@@ -3169,7 +3669,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_peach_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3183,13 +3683,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_peach_parfait": {
         "name": "mc:fruit_peach_parfait",
         "result": "mc:fruit_peach_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3204,8 +3704,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_peach_shortcake": {
         "name": "mc:fruit_peach_shortcake",
@@ -3213,7 +3713,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_peach_shortcake",
             "count": 4
         },
-        "requiredLevel": 124,
+        "requiredLevel": 106,
         "needSpeed": [
             40,
             70
@@ -3227,8 +3727,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_peach_mousse": {
         "name": "mc:fruit_peach_mousse",
@@ -3236,7 +3736,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_peach_mousse",
             "count": 2
         },
-        "requiredLevel": 72,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -3251,13 +3751,54 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_peach_milk": {
+        "name": "mc:fruit_peach_milk",
+        "result": "mc:fruit_peach_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:peach": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_peach_lemonade": {
+        "name": "mc:fruit_peach_lemonade",
+        "result": "mc:fruit_peach_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:peach": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_grape_juice": {
         "name": "mc:fruit_grape_juice",
         "result": "mc:fruit_grape_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3271,13 +3812,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_grape_smoothie": {
         "name": "mc:fruit_grape_smoothie",
         "result": "mc:fruit_grape_smoothie",
-        "requiredLevel": 71,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3294,8 +3835,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_grape_jelly": {
         "name": "mc:fruit_grape_jelly",
@@ -3303,7 +3844,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_grape_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3317,13 +3858,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_grape_parfait": {
         "name": "mc:fruit_grape_parfait",
         "result": "mc:fruit_grape_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3338,13 +3879,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_grape_squash": {
         "name": "mc:fruit_grape_squash",
         "result": "mc:fruit_grape_squash",
-        "requiredLevel": 48,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -3360,13 +3901,57 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_grape_mousse": {
+        "name": "mc:fruit_grape_mousse",
+        "result": {
+            "id": "mc:fruit_grape_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:grape": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_grape_milk": {
+        "name": "mc:fruit_grape_milk",
+        "result": "mc:fruit_grape_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:grape": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
     },
     "fruit_banana_juice": {
         "name": "mc:fruit_banana_juice",
         "result": "mc:fruit_banana_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3380,13 +3965,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_banana_smoothie": {
         "name": "mc:fruit_banana_smoothie",
         "result": "mc:fruit_banana_smoothie",
-        "requiredLevel": 61,
+        "requiredLevel": 84,
         "needSpeed": [
             40,
             70
@@ -3402,13 +3987,13 @@ export const MixerRecipes = {
             "minecraft:honey_bottle": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 216.6,
+        "baseXp": 144.4
     },
     "fruit_banana_milk": {
         "name": "mc:fruit_banana_milk",
         "result": "mc:fruit_banana_milk",
-        "requiredLevel": 25,
+        "requiredLevel": 60,
         "needSpeed": [
             30,
             50
@@ -3422,13 +4007,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 75.0,
-        "baseXp": 50.0
+        "baseMoney": 159.0,
+        "baseXp": 106.0
     },
     "fruit_banana_parfait": {
         "name": "mc:fruit_banana_parfait",
         "result": "mc:fruit_banana_parfait",
-        "requiredLevel": 145,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3443,13 +4028,81 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 363.0,
-        "baseXp": 242.0
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_banana_soda": {
+        "name": "mc:fruit_banana_soda",
+        "result": "mc:fruit_banana_soda",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_banana_shortcake": {
+        "name": "mc:fruit_banana_shortcake",
+        "result": {
+            "id": "mc:fruit_banana_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:banana": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
+    },
+    "fruit_banana_jelly": {
+        "name": "mc:fruit_banana_jelly",
+        "result": {
+            "id": "mc:fruit_banana_jelly",
+            "count": 2
+        },
+        "requiredLevel": 70,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_coconut_juice": {
         "name": "mc:fruit_coconut_juice",
         "result": "mc:fruit_coconut_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3463,13 +4116,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_coconut_smoothie": {
         "name": "mc:fruit_coconut_smoothie",
         "result": "mc:fruit_coconut_smoothie",
-        "requiredLevel": 71,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3486,8 +4139,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_coconut_jelly": {
         "name": "mc:fruit_coconut_jelly",
@@ -3495,7 +4148,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_coconut_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3509,13 +4162,57 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_coconut_parfait": {
+        "name": "mc:fruit_coconut_parfait",
+        "result": "mc:fruit_coconut_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:coconut": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_coconut_shortcake": {
+        "name": "mc:fruit_coconut_shortcake",
+        "result": {
+            "id": "mc:fruit_coconut_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:coconut": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_mango_juice": {
         "name": "mc:fruit_mango_juice",
         "result": "mc:fruit_mango_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3529,13 +4226,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_mango_smoothie": {
         "name": "mc:fruit_mango_smoothie",
         "result": "mc:fruit_mango_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3552,8 +4249,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_mango_mousse": {
         "name": "mc:fruit_mango_mousse",
@@ -3561,7 +4258,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_mango_mousse",
             "count": 2
         },
-        "requiredLevel": 71,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -3576,13 +4273,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_mango_parfait": {
         "name": "mc:fruit_mango_parfait",
         "result": "mc:fruit_mango_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3597,13 +4294,100 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_mango_milk": {
+        "name": "mc:fruit_mango_milk",
+        "result": "mc:fruit_mango_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:mango": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_mango_lemonade": {
+        "name": "mc:fruit_mango_lemonade",
+        "result": "mc:fruit_mango_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:mango": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
+    },
+    "fruit_mango_jelly": {
+        "name": "mc:fruit_mango_jelly",
+        "result": {
+            "id": "mc:fruit_mango_jelly",
+            "count": 2
+        },
+        "requiredLevel": 70,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:mango": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_mango_shortcake": {
+        "name": "mc:fruit_mango_shortcake",
+        "result": {
+            "id": "mc:fruit_mango_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:mango": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_kiwi_juice": {
         "name": "mc:fruit_kiwi_juice",
         "result": "mc:fruit_kiwi_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3617,13 +4401,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_kiwi_smoothie": {
         "name": "mc:fruit_kiwi_smoothie",
         "result": "mc:fruit_kiwi_smoothie",
-        "requiredLevel": 71,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3640,8 +4424,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_kiwi_jelly": {
         "name": "mc:fruit_kiwi_jelly",
@@ -3649,7 +4433,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_kiwi_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3663,13 +4447,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_kiwi_parfait": {
         "name": "mc:fruit_kiwi_parfait",
         "result": "mc:fruit_kiwi_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3684,13 +4468,58 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_kiwi_mousse": {
+        "name": "mc:fruit_kiwi_mousse",
+        "result": {
+            "id": "mc:fruit_kiwi_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:kiwi": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_kiwi_lemonade": {
+        "name": "mc:fruit_kiwi_lemonade",
+        "result": "mc:fruit_kiwi_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:kiwi": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_cherry_juice": {
         "name": "mc:fruit_cherry_juice",
         "result": "mc:fruit_cherry_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3704,8 +4533,8 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_cherry_jelly": {
         "name": "mc:fruit_cherry_jelly",
@@ -3713,7 +4542,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_cherry_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3727,13 +4556,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_cherry_parfait": {
         "name": "mc:fruit_cherry_parfait",
         "result": "mc:fruit_cherry_parfait",
-        "requiredLevel": 145,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3748,13 +4577,83 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 363.0,
-        "baseXp": 242.0
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_cherry_smoothie": {
+        "name": "mc:fruit_cherry_smoothie",
+        "result": "mc:fruit_cherry_smoothie",
+        "requiredLevel": 89,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:cherry": 1,
+            "mc:yogurt": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:honey_bottle": 1,
+            "mc:banana": 1
+        },
+        "maxAdditives": 2,
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_cherry_mousse": {
+        "name": "mc:fruit_cherry_mousse",
+        "result": {
+            "id": "mc:fruit_cherry_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:cherry": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_cherry_shortcake": {
+        "name": "mc:fruit_cherry_shortcake",
+        "result": {
+            "id": "mc:fruit_cherry_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:cherry": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_blueberry_juice": {
         "name": "mc:fruit_blueberry_juice",
         "result": "mc:fruit_blueberry_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3768,13 +4667,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_blueberry_smoothie": {
         "name": "mc:fruit_blueberry_smoothie",
         "result": "mc:fruit_blueberry_smoothie",
-        "requiredLevel": 71,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3791,13 +4690,13 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_blueberry_parfait": {
         "name": "mc:fruit_blueberry_parfait",
         "result": "mc:fruit_blueberry_parfait",
-        "requiredLevel": 145,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3812,8 +4711,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 363.0,
-        "baseXp": 242.0
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_blueberry_mousse": {
         "name": "mc:fruit_blueberry_mousse",
@@ -3821,7 +4720,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_blueberry_mousse",
             "count": 2
         },
-        "requiredLevel": 71,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -3836,8 +4735,75 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_blueberry_jelly": {
+        "name": "mc:fruit_blueberry_jelly",
+        "result": {
+            "id": "mc:fruit_blueberry_jelly",
+            "count": 2
+        },
+        "requiredLevel": 70,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:blueberry": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_blueberry_lemonade": {
+        "name": "mc:fruit_blueberry_lemonade",
+        "result": "mc:fruit_blueberry_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:blueberry": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
+    },
+    "fruit_blueberry_shortcake": {
+        "name": "mc:fruit_blueberry_shortcake",
+        "result": {
+            "id": "mc:fruit_blueberry_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:blueberry": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "fruit_persimmon_jelly": {
         "name": "mc:fruit_persimmon_jelly",
@@ -3845,7 +4811,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_persimmon_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3859,13 +4825,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_persimmon_smoothie": {
         "name": "mc:fruit_persimmon_smoothie",
         "result": "mc:fruit_persimmon_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -3882,13 +4848,78 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_persimmon_juice": {
+        "name": "mc:fruit_persimmon_juice",
+        "result": "mc:fruit_persimmon_juice",
+        "requiredLevel": 31,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 8,
+        "ingredients": {
+            "mc:persimmon": 2,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:sugar": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 89.4,
+        "baseXp": 59.6
+    },
+    "fruit_persimmon_parfait": {
+        "name": "mc:fruit_persimmon_parfait",
+        "result": "mc:fruit_persimmon_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:persimmon": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_persimmon_mousse": {
+        "name": "mc:fruit_persimmon_mousse",
+        "result": {
+            "id": "mc:fruit_persimmon_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:persimmon": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_pear_juice": {
         "name": "mc:fruit_pear_juice",
         "result": "mc:fruit_pear_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3902,8 +4933,8 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_pear_jelly": {
         "name": "mc:fruit_pear_jelly",
@@ -3911,7 +4942,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_pear_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -3925,13 +4956,81 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_pear_smoothie": {
+        "name": "mc:fruit_pear_smoothie",
+        "result": "mc:fruit_pear_smoothie",
+        "requiredLevel": 89,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pear": 1,
+            "mc:yogurt": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:honey_bottle": 1,
+            "mc:banana": 1
+        },
+        "maxAdditives": 2,
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_pear_parfait": {
+        "name": "mc:fruit_pear_parfait",
+        "result": "mc:fruit_pear_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pear": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_pear_mousse": {
+        "name": "mc:fruit_pear_mousse",
+        "result": {
+            "id": "mc:fruit_pear_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pear": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_chestnut_parfait": {
         "name": "mc:fruit_chestnut_parfait",
         "result": "mc:fruit_chestnut_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -3946,13 +5045,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_raspberry_juice": {
         "name": "mc:fruit_raspberry_juice",
         "result": "mc:fruit_raspberry_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -3966,8 +5065,8 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_raspberry_mousse": {
         "name": "mc:fruit_raspberry_mousse",
@@ -3975,7 +5074,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_raspberry_mousse",
             "count": 2
         },
-        "requiredLevel": 72,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -3990,8 +5089,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_raspberry_jelly": {
         "name": "mc:fruit_raspberry_jelly",
@@ -3999,7 +5098,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_raspberry_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -4013,13 +5112,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_raspberry_parfait": {
         "name": "mc:fruit_raspberry_parfait",
         "result": "mc:fruit_raspberry_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -4034,13 +5133,80 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_raspberry_smoothie": {
+        "name": "mc:fruit_raspberry_smoothie",
+        "result": "mc:fruit_raspberry_smoothie",
+        "requiredLevel": 89,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:raspberry": 1,
+            "mc:yogurt": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:honey_bottle": 1,
+            "mc:banana": 1
+        },
+        "maxAdditives": 2,
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_raspberry_shortcake": {
+        "name": "mc:fruit_raspberry_shortcake",
+        "result": {
+            "id": "mc:fruit_raspberry_shortcake",
+            "count": 4
+        },
+        "requiredLevel": 106,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "mc:raspberry": 2,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 269.4,
+        "baseXp": 179.6
+    },
+    "fruit_raspberry_lemonade": {
+        "name": "mc:fruit_raspberry_lemonade",
+        "result": "mc:fruit_raspberry_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:raspberry": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_papaya_juice": {
         "name": "mc:fruit_papaya_juice",
         "result": "mc:fruit_papaya_juice",
-        "requiredLevel": 12,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -4054,13 +5220,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_papaya_smoothie": {
         "name": "mc:fruit_papaya_smoothie",
         "result": "mc:fruit_papaya_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -4077,8 +5243,96 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_papaya_milk": {
+        "name": "mc:fruit_papaya_milk",
+        "result": "mc:fruit_papaya_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:papaya": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_papaya_jelly": {
+        "name": "mc:fruit_papaya_jelly",
+        "result": {
+            "id": "mc:fruit_papaya_jelly",
+            "count": 2
+        },
+        "requiredLevel": 70,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:papaya": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 183.0,
+        "baseXp": 122.0
+    },
+    "fruit_papaya_parfait": {
+        "name": "mc:fruit_papaya_parfait",
+        "result": "mc:fruit_papaya_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:papaya": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_papaya_mousse": {
+        "name": "mc:fruit_papaya_mousse",
+        "result": {
+            "id": "mc:fruit_papaya_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:papaya": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "fruit_sweet_berry_jelly": {
         "name": "mc:fruit_sweet_berry_jelly",
@@ -4086,7 +5340,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_sweet_berry_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -4100,13 +5354,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_sweet_berry_parfait": {
         "name": "mc:fruit_sweet_berry_parfait",
         "result": "mc:fruit_sweet_berry_parfait",
-        "requiredLevel": 146,
+        "requiredLevel": 125,
         "needSpeed": [
             30,
             60
@@ -4121,13 +5375,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "fruit_sweet_berry_smoothie": {
         "name": "mc:fruit_sweet_berry_smoothie",
         "result": "mc:fruit_sweet_berry_smoothie",
-        "requiredLevel": 72,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -4144,28 +5398,50 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 187.8,
-        "baseXp": 125.2
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
-    "fruit_glow_berry_juice": {
-        "name": "mc:fruit_glow_berry_juice",
-        "result": "mc:fruit_glow_berry_juice",
-        "requiredLevel": 12,
+    "fruit_sweet_berry_soda": {
+        "name": "mc:fruit_sweet_berry_soda",
+        "result": "mc:fruit_sweet_berry_soda",
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
         ],
-        "baseActions": 8,
+        "baseActions": 10,
         "ingredients": {
-            "minecraft:glow_berries": 2,
+            "minecraft:sweet_berries": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
             "mc:cup": 1
         },
         "additives": {
-            "minecraft:sugar": 1
+            "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 43.8,
-        "baseXp": 29.2
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_sweet_berry_milk": {
+        "name": "mc:fruit_sweet_berry_milk",
+        "result": "mc:fruit_sweet_berry_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:sweet_berries": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
     },
     "fruit_glow_berry_jelly": {
         "name": "mc:fruit_glow_berry_jelly",
@@ -4173,7 +5449,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_glow_berry_jelly",
             "count": 2
         },
-        "requiredLevel": 48,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -4187,13 +5463,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_glow_berry_soda": {
         "name": "mc:fruit_glow_berry_soda",
         "result": "mc:fruit_glow_berry_soda",
-        "requiredLevel": 48,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -4209,13 +5485,122 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 130.2,
-        "baseXp": 86.8
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_glow_berry_smoothie": {
+        "name": "mc:fruit_glow_berry_smoothie",
+        "result": "mc:fruit_glow_berry_smoothie",
+        "requiredLevel": 89,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:glow_berries": 1,
+            "mc:yogurt": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:honey_bottle": 1,
+            "mc:banana": 1
+        },
+        "maxAdditives": 2,
+        "baseMoney": 228.6,
+        "baseXp": 152.4
+    },
+    "fruit_glow_berry_milk": {
+        "name": "mc:fruit_glow_berry_milk",
+        "result": "mc:fruit_glow_berry_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:glow_berries": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
+    },
+    "fruit_glow_berry_mousse": {
+        "name": "mc:fruit_glow_berry_mousse",
+        "result": {
+            "id": "mc:fruit_glow_berry_mousse",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:glow_berries": 1,
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "fruit_glow_berry_parfait": {
+        "name": "mc:fruit_glow_berry_parfait",
+        "result": "mc:fruit_glow_berry_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:glow_berries": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_glow_berry_lemonade": {
+        "name": "mc:fruit_glow_berry_lemonade",
+        "result": "mc:fruit_glow_berry_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:glow_berries": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fruit_watermelon_juice": {
         "name": "mc:fruit_watermelon_juice",
         "result": "mc:fruit_watermelon_juice",
-        "requiredLevel": 13,
+        "requiredLevel": 31,
         "needSpeed": [
             30,
             50
@@ -4229,13 +5614,13 @@ export const MixerRecipes = {
             "minecraft:sugar": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 46.2,
-        "baseXp": 30.8
+        "baseMoney": 89.4,
+        "baseXp": 59.6
     },
     "fruit_watermelon_smoothie": {
         "name": "mc:fruit_watermelon_smoothie",
         "result": "mc:fruit_watermelon_smoothie",
-        "requiredLevel": 73,
+        "requiredLevel": 89,
         "needSpeed": [
             40,
             70
@@ -4252,8 +5637,8 @@ export const MixerRecipes = {
             "mc:banana": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "fruit_watermelon_jelly": {
         "name": "mc:fruit_watermelon_jelly",
@@ -4261,7 +5646,7 @@ export const MixerRecipes = {
             "id": "mc:fruit_watermelon_jelly",
             "count": 2
         },
-        "requiredLevel": 49,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -4275,13 +5660,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_watermelon_soda": {
         "name": "mc:fruit_watermelon_soda",
         "result": "mc:fruit_watermelon_soda",
-        "requiredLevel": 49,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -4297,8 +5682,92 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 132.6,
-        "baseXp": 88.4
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_watermelon_lemonade": {
+        "name": "mc:fruit_watermelon_lemonade",
+        "result": "mc:fruit_watermelon_lemonade",
+        "requiredLevel": 80,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:soda": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 207.0,
+        "baseXp": 138.0
+    },
+    "fruit_watermelon_squash": {
+        "name": "mc:fruit_watermelon_squash",
+        "result": "mc:fruit_watermelon_squash",
+        "requiredLevel": 67,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "mc:soda": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:cup": 1
+        },
+        "additives": {
+            "minecraft:ice": 1
+        },
+        "maxAdditives": 1,
+        "baseMoney": 175.8,
+        "baseXp": 117.2
+    },
+    "fruit_watermelon_parfait": {
+        "name": "mc:fruit_watermelon_parfait",
+        "result": "mc:fruit_watermelon_parfait",
+        "requiredLevel": 125,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:melon_slice": 2,
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "fruit_watermelon_milk": {
+        "name": "mc:fruit_watermelon_milk",
+        "result": "mc:fruit_watermelon_milk",
+        "requiredLevel": 60,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 159.0,
+        "baseXp": 106.0
     },
     "sw_shortcake_plain": {
         "name": "mc:sw_shortcake_plain",
@@ -4306,7 +5775,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_plain",
             "count": 4
         },
-        "requiredLevel": 125,
+        "requiredLevel": 106,
         "needSpeed": [
             40,
             70
@@ -4320,8 +5789,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 269.4,
+        "baseXp": 179.6
     },
     "sw_shortcake_choco": {
         "name": "mc:sw_shortcake_choco",
@@ -4329,7 +5798,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_choco",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4344,8 +5813,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_matcha": {
         "name": "mc:sw_shortcake_matcha",
@@ -4353,7 +5822,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_matcha",
             "count": 4
         },
-        "requiredLevel": 148,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4368,8 +5837,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 370.2,
-        "baseXp": 246.8
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_caramel": {
         "name": "mc:sw_shortcake_caramel",
@@ -4377,7 +5846,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_caramel",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4392,8 +5861,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_chestnut": {
         "name": "mc:sw_shortcake_chestnut",
@@ -4401,7 +5870,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_chestnut",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4416,8 +5885,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_earl_grey": {
         "name": "mc:sw_shortcake_earl_grey",
@@ -4425,7 +5894,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_earl_grey",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4440,8 +5909,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_coffee": {
         "name": "mc:sw_shortcake_coffee",
@@ -4449,7 +5918,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_coffee",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4464,8 +5933,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_hojicha": {
         "name": "mc:sw_shortcake_hojicha",
@@ -4473,7 +5942,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_hojicha",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4488,8 +5957,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_shortcake_cheese": {
         "name": "mc:sw_shortcake_cheese",
@@ -4497,7 +5966,7 @@ export const MixerRecipes = {
             "id": "mc:sw_shortcake_cheese",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 125,
         "needSpeed": [
             40,
             70
@@ -4512,8 +5981,176 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_white_choco": {
+        "name": "mc:sw_shortcake_white_choco",
+        "result": {
+            "id": "mc:sw_shortcake_white_choco",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:cocoa_butter": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_black_sesame": {
+        "name": "mc:sw_shortcake_black_sesame",
+        "result": {
+            "id": "mc:sw_shortcake_black_sesame",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_kinako": {
+        "name": "mc:sw_shortcake_kinako",
+        "result": {
+            "id": "mc:sw_shortcake_kinako",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_sweet_potato": {
+        "name": "mc:sw_shortcake_sweet_potato",
+        "result": {
+            "id": "mc:sw_shortcake_sweet_potato",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_pumpkin": {
+        "name": "mc:sw_shortcake_pumpkin",
+        "result": {
+            "id": "mc:sw_shortcake_pumpkin",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_yuzu": {
+        "name": "mc:sw_shortcake_yuzu",
+        "result": {
+            "id": "mc:sw_shortcake_yuzu",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
+    },
+    "sw_shortcake_honey": {
+        "name": "mc:sw_shortcake_honey",
+        "result": {
+            "id": "mc:sw_shortcake_honey",
+            "count": 4
+        },
+        "requiredLevel": 125,
+        "needSpeed": [
+            40,
+            70
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:whipped_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 315.0,
+        "baseXp": 210.0
     },
     "sw_mousse_choco": {
         "name": "mc:sw_mousse_choco",
@@ -4521,7 +6158,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_choco",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4536,8 +6173,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_matcha": {
         "name": "mc:sw_mousse_matcha",
@@ -4545,7 +6182,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_matcha",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4560,8 +6197,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_caramel": {
         "name": "mc:sw_mousse_caramel",
@@ -4569,7 +6206,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_caramel",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             60
@@ -4584,8 +6221,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "sw_mousse_white_choco": {
         "name": "mc:sw_mousse_white_choco",
@@ -4593,7 +6230,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_white_choco",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4608,8 +6245,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_coffee": {
         "name": "mc:sw_mousse_coffee",
@@ -4617,7 +6254,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_coffee",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4632,8 +6269,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_cheese": {
         "name": "mc:sw_mousse_cheese",
@@ -4641,7 +6278,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_cheese",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             60
@@ -4656,8 +6293,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "sw_mousse_earl_grey": {
         "name": "mc:sw_mousse_earl_grey",
@@ -4665,7 +6302,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_earl_grey",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4680,8 +6317,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_chestnut": {
         "name": "mc:sw_mousse_chestnut",
@@ -4689,7 +6326,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_chestnut",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4704,8 +6341,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_hojicha": {
         "name": "mc:sw_mousse_hojicha",
@@ -4713,7 +6350,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_hojicha",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4728,8 +6365,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_yuzu": {
         "name": "mc:sw_mousse_yuzu",
@@ -4737,7 +6374,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_yuzu",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -4752,8 +6389,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_mousse_black_sesame": {
         "name": "mc:sw_mousse_black_sesame",
@@ -4761,7 +6398,7 @@ export const MixerRecipes = {
             "id": "mc:sw_mousse_black_sesame",
             "count": 2
         },
-        "requiredLevel": 124,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             60
@@ -4776,13 +6413,133 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 271.8,
+        "baseXp": 181.2
+    },
+    "sw_mousse_kinako": {
+        "name": "mc:sw_mousse_kinako",
+        "result": {
+            "id": "mc:sw_mousse_kinako",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "sw_mousse_sweet_potato": {
+        "name": "mc:sw_mousse_sweet_potato",
+        "result": {
+            "id": "mc:sw_mousse_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "sw_mousse_pumpkin": {
+        "name": "mc:sw_mousse_pumpkin",
+        "result": {
+            "id": "mc:sw_mousse_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "sw_mousse_mint": {
+        "name": "mc:sw_mousse_mint",
+        "result": {
+            "id": "mc:sw_mousse_mint",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:mint": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
+    },
+    "sw_mousse_coconut": {
+        "name": "mc:sw_mousse_coconut",
+        "result": {
+            "id": "mc:sw_mousse_coconut",
+            "count": 2
+        },
+        "requiredLevel": 96,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:fresh_cream": 1,
+            "mc:gelatin": 1,
+            "minecraft:sugar": 1,
+            "mc:coconut": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "sw_parfait_choco": {
         "name": "mc:sw_parfait_choco",
         "result": "mc:sw_parfait_choco",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4798,13 +6555,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_matcha": {
         "name": "mc:sw_parfait_matcha",
         "result": "mc:sw_parfait_matcha",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4820,13 +6577,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_caramel": {
         "name": "mc:sw_parfait_caramel",
         "result": "mc:sw_parfait_caramel",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4842,13 +6599,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_hojicha": {
         "name": "mc:sw_parfait_hojicha",
         "result": "mc:sw_parfait_hojicha",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4864,13 +6621,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_coffee": {
         "name": "mc:sw_parfait_coffee",
         "result": "mc:sw_parfait_coffee",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4886,13 +6643,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_sweet_potato": {
         "name": "mc:sw_parfait_sweet_potato",
         "result": "mc:sw_parfait_sweet_potato",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4908,13 +6665,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_pumpkin": {
         "name": "mc:sw_parfait_pumpkin",
         "result": "mc:sw_parfait_pumpkin",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4930,13 +6687,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_kinako": {
         "name": "mc:sw_parfait_kinako",
         "result": "mc:sw_parfait_kinako",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4952,13 +6709,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_anko": {
         "name": "mc:sw_parfait_anko",
         "result": "mc:sw_parfait_anko",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4974,13 +6731,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_earl_grey": {
         "name": "mc:sw_parfait_earl_grey",
         "result": "mc:sw_parfait_earl_grey",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -4996,13 +6753,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_parfait_black_sesame": {
         "name": "mc:sw_parfait_black_sesame",
         "result": "mc:sw_parfait_black_sesame",
-        "requiredLevel": 166,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -5018,8 +6775,74 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 413.4,
-        "baseXp": 275.6
+        "baseMoney": 360.6,
+        "baseXp": 240.4
+    },
+    "sw_parfait_cheese": {
+        "name": "mc:sw_parfait_cheese",
+        "result": "mc:sw_parfait_cheese",
+        "requiredLevel": 144,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:cream_cheese": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 360.6,
+        "baseXp": 240.4
+    },
+    "sw_parfait_white_choco": {
+        "name": "mc:sw_parfait_white_choco",
+        "result": "mc:sw_parfait_white_choco",
+        "requiredLevel": 144,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:cocoa_butter": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 360.6,
+        "baseXp": 240.4
+    },
+    "sw_parfait_yuzu": {
+        "name": "mc:sw_parfait_yuzu",
+        "result": "mc:sw_parfait_yuzu",
+        "requiredLevel": 144,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:whipped_cream": 1,
+            "mc:sponge_cake": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "mc:yuzu_peel": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "sw_cream_puff_plain": {
         "name": "mc:sw_cream_puff_plain",
@@ -5027,7 +6850,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_plain",
             "count": 3
         },
-        "requiredLevel": 50,
+        "requiredLevel": 68,
         "needSpeed": [
             30,
             60
@@ -5040,8 +6863,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 135.0,
-        "baseXp": 90.0
+        "baseMoney": 178.2,
+        "baseXp": 118.8
     },
     "sw_cream_puff_choco": {
         "name": "mc:sw_cream_puff_choco",
@@ -5049,7 +6872,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_choco",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5063,8 +6886,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_matcha": {
         "name": "mc:sw_cream_puff_matcha",
@@ -5072,7 +6895,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_matcha",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5086,8 +6909,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_caramel": {
         "name": "mc:sw_cream_puff_caramel",
@@ -5095,7 +6918,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_caramel",
             "count": 3
         },
-        "requiredLevel": 114,
+        "requiredLevel": 97,
         "needSpeed": [
             30,
             60
@@ -5109,8 +6932,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 247.8,
+        "baseXp": 165.2
     },
     "sw_cream_puff_hojicha": {
         "name": "mc:sw_cream_puff_hojicha",
@@ -5118,7 +6941,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_hojicha",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5132,8 +6955,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_coffee": {
         "name": "mc:sw_cream_puff_coffee",
@@ -5141,7 +6964,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_coffee",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5155,8 +6978,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_chestnut": {
         "name": "mc:sw_cream_puff_chestnut",
@@ -5164,7 +6987,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_chestnut",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5178,8 +7001,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_earl_grey": {
         "name": "mc:sw_cream_puff_earl_grey",
@@ -5187,7 +7010,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_earl_grey",
             "count": 3
         },
-        "requiredLevel": 64,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5201,8 +7024,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 168.6,
-        "baseXp": 112.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_sweet_potato": {
         "name": "mc:sw_cream_puff_sweet_potato",
@@ -5210,7 +7033,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_sweet_potato",
             "count": 3
         },
-        "requiredLevel": 65,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5224,8 +7047,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 171.0,
-        "baseXp": 114.0
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_cheese": {
         "name": "mc:sw_cream_puff_cheese",
@@ -5233,7 +7056,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_cheese",
             "count": 3
         },
-        "requiredLevel": 114,
+        "requiredLevel": 97,
         "needSpeed": [
             30,
             60
@@ -5247,8 +7070,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 247.8,
+        "baseXp": 165.2
     },
     "sw_cream_puff_black_sesame": {
         "name": "mc:sw_cream_puff_black_sesame",
@@ -5256,7 +7079,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_black_sesame",
             "count": 3
         },
-        "requiredLevel": 114,
+        "requiredLevel": 97,
         "needSpeed": [
             30,
             60
@@ -5270,8 +7093,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 247.8,
+        "baseXp": 165.2
     },
     "sw_cream_puff_pumpkin": {
         "name": "mc:sw_cream_puff_pumpkin",
@@ -5279,7 +7102,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_pumpkin",
             "count": 3
         },
-        "requiredLevel": 65,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5293,8 +7116,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 171.0,
-        "baseXp": 114.0
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_cream_puff_white_choco": {
         "name": "mc:sw_cream_puff_white_choco",
@@ -5302,7 +7125,7 @@ export const MixerRecipes = {
             "id": "mc:sw_cream_puff_white_choco",
             "count": 3
         },
-        "requiredLevel": 65,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -5316,8 +7139,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 171.0,
-        "baseXp": 114.0
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "sw_eclair_choco": {
         "name": "mc:sw_eclair_choco",
@@ -5325,7 +7148,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_choco",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5340,8 +7163,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_matcha": {
         "name": "mc:sw_eclair_matcha",
@@ -5349,7 +7172,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_matcha",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5364,8 +7187,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_caramel": {
         "name": "mc:sw_eclair_caramel",
@@ -5373,7 +7196,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_caramel",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5388,8 +7211,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_coffee": {
         "name": "mc:sw_eclair_coffee",
@@ -5397,7 +7220,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_coffee",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5412,8 +7235,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_white_choco": {
         "name": "mc:sw_eclair_white_choco",
@@ -5421,7 +7244,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_white_choco",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5436,8 +7259,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_earl_grey": {
         "name": "mc:sw_eclair_earl_grey",
@@ -5445,7 +7268,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_earl_grey",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5460,8 +7283,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_eclair_hojicha": {
         "name": "mc:sw_eclair_hojicha",
@@ -5469,7 +7292,7 @@ export const MixerRecipes = {
             "id": "mc:sw_eclair_hojicha",
             "count": 3
         },
-        "requiredLevel": 197,
+        "requiredLevel": 127,
         "needSpeed": [
             30,
             60
@@ -5484,13 +7307,133 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 487.8,
-        "baseXp": 325.2
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "sw_eclair_cheese": {
+        "name": "mc:sw_eclair_cheese",
+        "result": {
+            "id": "mc:sw_eclair_cheese",
+            "count": 3
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:choux_shell": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:cream_cheese": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "sw_eclair_chestnut": {
+        "name": "mc:sw_eclair_chestnut",
+        "result": {
+            "id": "mc:sw_eclair_chestnut",
+            "count": 3
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:choux_shell": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:chestnut_paste": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "sw_eclair_black_sesame": {
+        "name": "mc:sw_eclair_black_sesame",
+        "result": {
+            "id": "mc:sw_eclair_black_sesame",
+            "count": 3
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:choux_shell": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "sw_eclair_sweet_potato": {
+        "name": "mc:sw_eclair_sweet_potato",
+        "result": {
+            "id": "mc:sw_eclair_sweet_potato",
+            "count": 3
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:choux_shell": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "sw_eclair_pumpkin": {
+        "name": "mc:sw_eclair_pumpkin",
+        "result": {
+            "id": "mc:sw_eclair_pumpkin",
+            "count": 3
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:choux_shell": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
     },
     "sw_milkshake_vanilla": {
         "name": "mc:sw_milkshake_vanilla",
         "result": "mc:sw_milkshake_vanilla",
-        "requiredLevel": 89,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5506,13 +7449,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 228.6,
-        "baseXp": 152.4
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_choco": {
         "name": "mc:sw_milkshake_choco",
         "result": "mc:sw_milkshake_choco",
-        "requiredLevel": 88,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5528,13 +7471,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_matcha": {
         "name": "mc:sw_milkshake_matcha",
         "result": "mc:sw_milkshake_matcha",
-        "requiredLevel": 89,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5550,13 +7493,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 228.6,
-        "baseXp": 152.4
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_caramel": {
         "name": "mc:sw_milkshake_caramel",
         "result": "mc:sw_milkshake_caramel",
-        "requiredLevel": 147,
+        "requiredLevel": 126,
         "needSpeed": [
             30,
             60
@@ -5572,13 +7515,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 317.4,
+        "baseXp": 211.6
     },
     "sw_milkshake_coffee": {
         "name": "mc:sw_milkshake_coffee",
         "result": "mc:sw_milkshake_coffee",
-        "requiredLevel": 88,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5594,13 +7537,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_mint": {
         "name": "mc:sw_milkshake_mint",
         "result": "mc:sw_milkshake_mint",
-        "requiredLevel": 89,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5616,13 +7559,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 228.6,
-        "baseXp": 152.4
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_peanut": {
         "name": "mc:sw_milkshake_peanut",
         "result": "mc:sw_milkshake_peanut",
-        "requiredLevel": 89,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5638,13 +7581,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 228.6,
-        "baseXp": 152.4
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_black_sesame": {
         "name": "mc:sw_milkshake_black_sesame",
         "result": "mc:sw_milkshake_black_sesame",
-        "requiredLevel": 147,
+        "requiredLevel": 126,
         "needSpeed": [
             30,
             60
@@ -5660,13 +7603,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 317.4,
+        "baseXp": 211.6
     },
     "sw_milkshake_hojicha": {
         "name": "mc:sw_milkshake_hojicha",
         "result": "mc:sw_milkshake_hojicha",
-        "requiredLevel": 88,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5682,13 +7625,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_milkshake_cheese": {
         "name": "mc:sw_milkshake_cheese",
         "result": "mc:sw_milkshake_cheese",
-        "requiredLevel": 147,
+        "requiredLevel": 126,
         "needSpeed": [
             30,
             60
@@ -5704,13 +7647,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 317.4,
+        "baseXp": 211.6
     },
     "sw_milkshake_kinako": {
         "name": "mc:sw_milkshake_kinako",
         "result": "mc:sw_milkshake_kinako",
-        "requiredLevel": 88,
+        "requiredLevel": 115,
         "needSpeed": [
             30,
             60
@@ -5726,8 +7669,118 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 291.0,
+        "baseXp": 194.0
+    },
+    "sw_milkshake_chestnut": {
+        "name": "mc:sw_milkshake_chestnut",
+        "result": "mc:sw_milkshake_chestnut",
+        "requiredLevel": 115,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:chestnut_paste": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 291.0,
+        "baseXp": 194.0
+    },
+    "sw_milkshake_sweet_potato": {
+        "name": "mc:sw_milkshake_sweet_potato",
+        "result": "mc:sw_milkshake_sweet_potato",
+        "requiredLevel": 115,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 291.0,
+        "baseXp": 194.0
+    },
+    "sw_milkshake_pumpkin": {
+        "name": "mc:sw_milkshake_pumpkin",
+        "result": "mc:sw_milkshake_pumpkin",
+        "requiredLevel": 115,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 291.0,
+        "baseXp": 194.0
+    },
+    "sw_milkshake_coconut": {
+        "name": "mc:sw_milkshake_coconut",
+        "result": "mc:sw_milkshake_coconut",
+        "requiredLevel": 115,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:coconut": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 291.0,
+        "baseXp": 194.0
+    },
+    "sw_milkshake_white_choco": {
+        "name": "mc:sw_milkshake_white_choco",
+        "result": "mc:sw_milkshake_white_choco",
+        "requiredLevel": 115,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:milk_bucket": 1,
+            "mc:fresh_cream": 1,
+            "minecraft:sugar": 1,
+            "minecraft:ice": 1,
+            "mc:cocoa_butter": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 291.0,
+        "baseXp": 194.0
     },
     "sw_chocolate_matcha": {
         "name": "mc:sw_chocolate_matcha",
@@ -5735,7 +7788,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_matcha",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5750,8 +7803,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_hojicha": {
         "name": "mc:sw_chocolate_hojicha",
@@ -5759,7 +7812,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_hojicha",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5774,8 +7827,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_caramel": {
         "name": "mc:sw_chocolate_caramel",
@@ -5783,7 +7836,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_caramel",
             "count": 3
         },
-        "requiredLevel": 114,
+        "requiredLevel": 99,
         "needSpeed": [
             30,
             50
@@ -5798,8 +7851,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 252.6,
+        "baseXp": 168.4
     },
     "sw_chocolate_almond": {
         "name": "mc:sw_chocolate_almond",
@@ -5807,7 +7860,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_almond",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5822,8 +7875,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_peanut": {
         "name": "mc:sw_chocolate_peanut",
@@ -5831,7 +7884,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_peanut",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5846,8 +7899,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_walnut": {
         "name": "mc:sw_chocolate_walnut",
@@ -5855,7 +7908,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_walnut",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5870,8 +7923,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_coffee": {
         "name": "mc:sw_chocolate_coffee",
@@ -5879,7 +7932,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_coffee",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5894,8 +7947,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_earl_grey": {
         "name": "mc:sw_chocolate_earl_grey",
@@ -5903,7 +7956,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_earl_grey",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5918,8 +7971,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_mint": {
         "name": "mc:sw_chocolate_mint",
@@ -5927,7 +7980,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_mint",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5942,8 +7995,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_salt": {
         "name": "mc:sw_chocolate_salt",
@@ -5951,7 +8004,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_salt",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5966,8 +8019,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_coconut": {
         "name": "mc:sw_chocolate_coconut",
@@ -5975,7 +8028,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_coconut",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -5990,8 +8043,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_black_sesame": {
         "name": "mc:sw_chocolate_black_sesame",
@@ -5999,7 +8052,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_black_sesame",
             "count": 3
         },
-        "requiredLevel": 114,
+        "requiredLevel": 99,
         "needSpeed": [
             30,
             50
@@ -6014,8 +8067,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 252.6,
+        "baseXp": 168.4
     },
     "sw_chocolate_yuzu": {
         "name": "mc:sw_chocolate_yuzu",
@@ -6023,7 +8076,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_yuzu",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6038,8 +8091,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_kinako": {
         "name": "mc:sw_chocolate_kinako",
@@ -6047,7 +8100,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_kinako",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6062,8 +8115,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_cinnamon": {
         "name": "mc:sw_chocolate_cinnamon",
@@ -6071,7 +8124,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_cinnamon",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6086,8 +8139,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_honey": {
         "name": "mc:sw_chocolate_honey",
@@ -6095,7 +8148,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_honey",
             "count": 3
         },
-        "requiredLevel": 63,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6110,8 +8163,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 166.2,
-        "baseXp": 110.8
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_chocolate_brown_sugar": {
         "name": "mc:sw_chocolate_brown_sugar",
@@ -6119,7 +8172,7 @@ export const MixerRecipes = {
             "id": "mc:sw_chocolate_brown_sugar",
             "count": 3
         },
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6134,8 +8187,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "sw_truffle_plain": {
         "name": "mc:sw_truffle_plain",
@@ -6143,7 +8196,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_plain",
             "count": 3
         },
-        "requiredLevel": 145,
+        "requiredLevel": 73,
         "needSpeed": [
             30,
             50
@@ -6156,8 +8209,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 363.0,
-        "baseXp": 242.0
+        "baseMoney": 190.2,
+        "baseXp": 126.8
     },
     "sw_truffle_matcha": {
         "name": "mc:sw_truffle_matcha",
@@ -6165,7 +8218,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_matcha",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6179,8 +8232,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_caramel": {
         "name": "mc:sw_truffle_caramel",
@@ -6188,7 +8241,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_caramel",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6202,8 +8255,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_coffee": {
         "name": "mc:sw_truffle_coffee",
@@ -6211,7 +8264,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_coffee",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6225,8 +8278,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_earl_grey": {
         "name": "mc:sw_truffle_earl_grey",
@@ -6234,7 +8287,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_earl_grey",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6248,8 +8301,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_white_choco": {
         "name": "mc:sw_truffle_white_choco",
@@ -6257,7 +8310,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_white_choco",
             "count": 3
         },
-        "requiredLevel": 165,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6271,8 +8324,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 411.0,
-        "baseXp": 274.0
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_hojicha": {
         "name": "mc:sw_truffle_hojicha",
@@ -6280,7 +8333,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_hojicha",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6294,8 +8347,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_coconut": {
         "name": "mc:sw_truffle_coconut",
@@ -6303,7 +8356,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_coconut",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6317,8 +8370,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_black_sesame": {
         "name": "mc:sw_truffle_black_sesame",
@@ -6326,7 +8379,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_black_sesame",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6340,8 +8393,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_yuzu": {
         "name": "mc:sw_truffle_yuzu",
@@ -6349,7 +8402,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_yuzu",
             "count": 3
         },
-        "requiredLevel": 165,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6363,8 +8416,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 411.0,
-        "baseXp": 274.0
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_mint": {
         "name": "mc:sw_truffle_mint",
@@ -6372,7 +8425,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_mint",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6386,8 +8439,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_almond": {
         "name": "mc:sw_truffle_almond",
@@ -6395,7 +8448,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_almond",
             "count": 3
         },
-        "requiredLevel": 164,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6409,8 +8462,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 408.6,
-        "baseXp": 272.4
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "sw_truffle_salt": {
         "name": "mc:sw_truffle_salt",
@@ -6418,7 +8471,7 @@ export const MixerRecipes = {
             "id": "mc:sw_truffle_salt",
             "count": 3
         },
-        "requiredLevel": 165,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -6432,8 +8485,100 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 411.0,
-        "baseXp": 274.0
+        "baseMoney": 233.4,
+        "baseXp": 155.6
+    },
+    "sw_truffle_chestnut": {
+        "name": "mc:sw_truffle_chestnut",
+        "result": {
+            "id": "mc:sw_truffle_chestnut",
+            "count": 3
+        },
+        "requiredLevel": 91,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:chocolate_ganache": 1,
+            "mc:cocoa_powder": 1,
+            "mc:chestnut_paste": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 233.4,
+        "baseXp": 155.6
+    },
+    "sw_truffle_kinako": {
+        "name": "mc:sw_truffle_kinako",
+        "result": {
+            "id": "mc:sw_truffle_kinako",
+            "count": 3
+        },
+        "requiredLevel": 91,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:chocolate_ganache": 1,
+            "mc:cocoa_powder": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 233.4,
+        "baseXp": 155.6
+    },
+    "sw_truffle_cinnamon": {
+        "name": "mc:sw_truffle_cinnamon",
+        "result": {
+            "id": "mc:sw_truffle_cinnamon",
+            "count": 3
+        },
+        "requiredLevel": 91,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:chocolate_ganache": 1,
+            "mc:cocoa_powder": 1,
+            "mc:cinnamon_powder": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 233.4,
+        "baseXp": 155.6
+    },
+    "sw_truffle_honey": {
+        "name": "mc:sw_truffle_honey",
+        "result": {
+            "id": "mc:sw_truffle_honey",
+            "count": 3
+        },
+        "requiredLevel": 91,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:chocolate_ganache": 1,
+            "mc:cocoa_powder": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "wagashi_ujikintoki": {
         "name": "mc:wagashi_ujikintoki",
@@ -6441,7 +8586,7 @@ export const MixerRecipes = {
             "id": "mc:wagashi_ujikintoki",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -6456,8 +8601,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "wagashi_mizu_shingen": {
         "name": "mc:wagashi_mizu_shingen",
@@ -6465,7 +8610,7 @@ export const MixerRecipes = {
             "id": "mc:wagashi_mizu_shingen",
             "count": 2
         },
-        "requiredLevel": 56,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             60
@@ -6479,8 +8624,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "yogashi_creme_brulee": {
         "name": "mc:yogashi_creme_brulee",
@@ -6488,7 +8633,7 @@ export const MixerRecipes = {
             "id": "mc:yogashi_creme_brulee",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -6503,8 +8648,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "yogashi_souffle": {
         "name": "mc:yogashi_souffle",
@@ -6512,7 +8657,7 @@ export const MixerRecipes = {
             "id": "mc:yogashi_souffle",
             "count": 2
         },
-        "requiredLevel": 34,
+        "requiredLevel": 86,
         "needSpeed": [
             30,
             60
@@ -6527,8 +8672,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 96.6,
-        "baseXp": 64.4
+        "baseMoney": 221.4,
+        "baseXp": 147.6
     },
     "yogashi_sticky_toffee": {
         "name": "mc:yogashi_sticky_toffee",
@@ -6536,7 +8681,7 @@ export const MixerRecipes = {
             "id": "mc:yogashi_sticky_toffee",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             60
@@ -6551,8 +8696,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "yogashi_flan": {
         "name": "mc:yogashi_flan",
@@ -6560,7 +8705,7 @@ export const MixerRecipes = {
             "id": "mc:yogashi_flan",
             "count": 2
         },
-        "requiredLevel": 105,
+        "requiredLevel": 89,
         "needSpeed": [
             30,
             60
@@ -6574,8 +8719,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 267.0,
-        "baseXp": 178.0
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "mango_pudding": {
         "name": "mc:mango_pudding",
@@ -6583,7 +8728,7 @@ export const MixerRecipes = {
             "id": "mc:mango_pudding",
             "count": 2
         },
-        "requiredLevel": 88,
+        "requiredLevel": 111,
         "needSpeed": [
             30,
             60
@@ -6600,8 +8745,8 @@ export const MixerRecipes = {
             "mc:condensed_milk": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 281.4,
+        "baseXp": 187.6
     },
     "annin_tofu": {
         "name": "mc:annin_tofu",
@@ -6609,7 +8754,7 @@ export const MixerRecipes = {
             "id": "mc:annin_tofu",
             "count": 2
         },
-        "requiredLevel": 87,
+        "requiredLevel": 108,
         "needSpeed": [
             30,
             60
@@ -6627,13 +8772,13 @@ export const MixerRecipes = {
             "mc:mango_dice": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 223.8,
-        "baseXp": 149.2
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "vietnamese_coffee": {
         "name": "mc:vietnamese_coffee",
         "result": "mc:vietnamese_coffee",
-        "requiredLevel": 50,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -6647,8 +8792,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 135.0,
-        "baseXp": 90.0
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "lassi": {
         "name": "mc:lassi",
@@ -6656,7 +8801,7 @@ export const MixerRecipes = {
             "id": "mc:lassi",
             "count": 2
         },
-        "requiredLevel": 50,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             60
@@ -6670,8 +8815,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 135.0,
-        "baseXp": 90.0
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "mango_lassi": {
         "name": "mc:mango_lassi",
@@ -6679,7 +8824,7 @@ export const MixerRecipes = {
             "id": "mc:mango_lassi",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -6694,8 +8839,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "tiramisu": {
         "name": "mc:tiramisu",
@@ -6703,7 +8848,7 @@ export const MixerRecipes = {
             "id": "mc:tiramisu",
             "count": 4
         },
-        "requiredLevel": 167,
+        "requiredLevel": 144,
         "needSpeed": [
             30,
             60
@@ -6719,8 +8864,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 415.8,
-        "baseXp": 277.2
+        "baseMoney": 360.6,
+        "baseXp": 240.4
     },
     "panna_cotta_berry": {
         "name": "mc:panna_cotta_berry",
@@ -6728,7 +8873,7 @@ export const MixerRecipes = {
             "id": "mc:panna_cotta_berry",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 96,
         "needSpeed": [
             30,
             60
@@ -6743,8 +8888,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 245.4,
+        "baseXp": 163.6
     },
     "gazpacho": {
         "name": "mc:gazpacho",
@@ -6752,7 +8897,7 @@ export const MixerRecipes = {
             "id": "mc:gazpacho",
             "count": 2
         },
-        "requiredLevel": 242,
+        "requiredLevel": 157,
         "needSpeed": [
             30,
             60
@@ -6769,8 +8914,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 595.8,
-        "baseXp": 397.2
+        "baseMoney": 391.8,
+        "baseXp": 261.2
     },
     "hummus": {
         "name": "mc:hummus",
@@ -6778,7 +8923,7 @@ export const MixerRecipes = {
             "id": "mc:hummus",
             "count": 2
         },
-        "requiredLevel": 165,
+        "requiredLevel": 141,
         "needSpeed": [
             50,
             80
@@ -6796,13 +8941,123 @@ export const MixerRecipes = {
             "mc:pita": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 411.0,
-        "baseXp": 274.0
+        "baseMoney": 353.4,
+        "baseXp": 235.6
+    },
+    "w3_mango_sago": {
+        "name": "mc:w3_mango_sago",
+        "result": "mc:w3_mango_sago",
+        "requiredLevel": 116,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:mango_dice": 1,
+            "mc:coconut_milk": 1,
+            "mc:tapioca_pearls": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:bowl": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 293.4,
+        "baseXp": 195.6
+    },
+    "w3_zuppa_inglese": {
+        "name": "mc:w3_zuppa_inglese",
+        "result": {
+            "id": "mc:w3_zuppa_inglese",
+            "count": 2
+        },
+        "requiredLevel": 95,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sponge_cake": 1,
+            "mc:custard_cream": 1,
+            "mc:cocoa_powder": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 243.0,
+        "baseXp": 162.0
+    },
+    "w3_eton_mess": {
+        "name": "mc:w3_eton_mess",
+        "result": "mc:w3_eton_mess",
+        "requiredLevel": 116,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:whipped_cream": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "minecraft:sweet_berries": 1,
+            "mc:cup": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 293.4,
+        "baseXp": 195.6
+    },
+    "w3_nanaimo": {
+        "name": "mc:w3_nanaimo",
+        "result": {
+            "id": "mc:w3_nanaimo",
+            "count": 4
+        },
+        "requiredLevel": 127,
+        "needSpeed": [
+            30,
+            60
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:cookie_dough": 1,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:coconut": 1,
+            "mc:plate": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 319.8,
+        "baseXp": 213.2
+    },
+    "w3_acai_bowl": {
+        "name": "mc:w3_acai_bowl",
+        "result": "mc:w3_acai_bowl",
+        "requiredLevel": 114,
+        "needSpeed": [
+            30,
+            50
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:blueberry": 2,
+            "mc:banana_slice": 1,
+            "minecraft:honey_bottle": 1,
+            "minecraft:ice": 1,
+            "minecraft:bowl": 1
+        },
+        "additives": {},
+        "maxAdditives": 0,
+        "baseMoney": 288.6,
+        "baseXp": 192.4
     },
     "iced_coffee": {
         "name": "mc:iced_coffee",
         "result": "mc:iced_coffee",
-        "requiredLevel": 50,
+        "requiredLevel": 64,
         "needSpeed": [
             30,
             50
@@ -6819,13 +9074,13 @@ export const MixerRecipes = {
             "minecraft:milk_bucket": 1
         },
         "maxAdditives": 2,
-        "baseMoney": 135.0,
-        "baseXp": 90.0
+        "baseMoney": 168.6,
+        "baseXp": 112.4
     },
     "affogato": {
         "name": "mc:affogato",
         "result": "mc:affogato",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6840,13 +9095,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "dalgona": {
         "name": "mc:dalgona",
         "result": "mc:dalgona",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             50,
             80
@@ -6861,8 +9116,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "coffee_jelly": {
         "name": "mc:coffee_jelly",
@@ -6870,7 +9125,7 @@ export const MixerRecipes = {
             "id": "mc:coffee_jelly",
             "count": 2
         },
-        "requiredLevel": 54,
+        "requiredLevel": 75,
         "needSpeed": [
             30,
             60
@@ -6886,13 +9141,13 @@ export const MixerRecipes = {
             "mc:fresh_cream": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 195.0,
+        "baseXp": 130.0
     },
     "iced_cocoa": {
         "name": "mc:iced_cocoa",
         "result": "mc:iced_cocoa",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             50
@@ -6907,13 +9162,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "coffee_milk": {
         "name": "mc:coffee_milk",
         "result": "mc:coffee_milk",
-        "requiredLevel": 47,
+        "requiredLevel": 70,
         "needSpeed": [
             30,
             50
@@ -6927,13 +9182,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 127.8,
-        "baseXp": 85.2
+        "baseMoney": 183.0,
+        "baseXp": 122.0
     },
     "fruit_milk": {
         "name": "mc:fruit_milk",
         "result": "mc:fruit_milk",
-        "requiredLevel": 31,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             50
@@ -6948,13 +9203,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 89.4,
-        "baseXp": 59.6
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "tapioca_milk_tea": {
         "name": "mc:tapioca_milk_tea",
         "result": "mc:tapioca_milk_tea",
-        "requiredLevel": 148,
+        "requiredLevel": 126,
         "needSpeed": [
             30,
             60
@@ -6970,13 +9225,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 370.2,
-        "baseXp": 246.8
+        "baseMoney": 317.4,
+        "baseXp": 211.6
     },
     "brown_sugar_boba": {
         "name": "mc:brown_sugar_boba",
         "result": "mc:brown_sugar_boba",
-        "requiredLevel": 124,
+        "requiredLevel": 107,
         "needSpeed": [
             30,
             60
@@ -6991,13 +9246,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 312.6,
-        "baseXp": 208.4
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "thai_tea": {
         "name": "mc:thai_tea",
         "result": "mc:thai_tea",
-        "requiredLevel": 65,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -7012,13 +9267,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 171.0,
-        "baseXp": 114.0
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "ginger_ale": {
         "name": "mc:ginger_ale",
         "result": "mc:ginger_ale",
-        "requiredLevel": 61,
+        "requiredLevel": 53,
         "needSpeed": [
             30,
             50
@@ -7035,13 +9290,13 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 142.2,
+        "baseXp": 94.8
     },
     "tonic_water": {
         "name": "mc:tonic_water",
         "result": "mc:tonic_water",
-        "requiredLevel": 40,
+        "requiredLevel": 54,
         "needSpeed": [
             30,
             50
@@ -7055,13 +9310,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 111.0,
-        "baseXp": 74.0
+        "baseMoney": 144.6,
+        "baseXp": 96.4
     },
     "ramune": {
         "name": "mc:ramune",
         "result": "mc:ramune",
-        "requiredLevel": 45,
+        "requiredLevel": 62,
         "needSpeed": [
             30,
             50
@@ -7075,13 +9330,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "cream_soda": {
         "name": "mc:cream_soda",
         "result": "mc:cream_soda",
-        "requiredLevel": 104,
+        "requiredLevel": 89,
         "needSpeed": [
             30,
             50
@@ -7095,13 +9350,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 264.6,
-        "baseXp": 176.4
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "coffee_float": {
         "name": "mc:coffee_float",
         "result": "mc:coffee_float",
-        "requiredLevel": 54,
+        "requiredLevel": 78,
         "needSpeed": [
             30,
             50
@@ -7115,13 +9370,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 202.2,
+        "baseXp": 134.8
     },
     "soy_milk_drink": {
         "name": "mc:soy_milk_drink",
         "result": "mc:soy_milk_drink",
-        "requiredLevel": 36,
+        "requiredLevel": 45,
         "needSpeed": [
             30,
             50
@@ -7134,8 +9389,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 123.0,
+        "baseXp": 82.0
     },
     "horchata": {
         "name": "mc:horchata",
@@ -7143,7 +9398,7 @@ export const MixerRecipes = {
             "id": "mc:horchata",
             "count": 2
         },
-        "requiredLevel": 73,
+        "requiredLevel": 94,
         "needSpeed": [
             30,
             60
@@ -7160,13 +9415,13 @@ export const MixerRecipes = {
             "minecraft:ice": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 240.6,
+        "baseXp": 160.4
     },
     "shandy": {
         "name": "mc:shandy",
         "result": "mc:shandy",
-        "requiredLevel": 78,
+        "requiredLevel": 54,
         "needSpeed": [
             30,
             50
@@ -7179,13 +9434,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 202.2,
-        "baseXp": 134.8
+        "baseMoney": 144.6,
+        "baseXp": 96.4
     },
     "red_eye": {
         "name": "mc:red_eye",
         "result": "mc:red_eye",
-        "requiredLevel": 36,
+        "requiredLevel": 45,
         "needSpeed": [
             30,
             50
@@ -7198,13 +9453,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 123.0,
+        "baseXp": 82.0
     },
     "imo_shochu_rock": {
         "name": "mc:imo_shochu_rock",
         "result": "mc:imo_shochu_rock",
-        "requiredLevel": 131,
+        "requiredLevel": 64,
         "needSpeed": [
             30,
             50
@@ -7217,13 +9472,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 329.4,
-        "baseXp": 219.6
+        "baseMoney": 168.6,
+        "baseXp": 112.4
     },
     "chuhai_lemon": {
         "name": "mc:chuhai_lemon",
         "result": "mc:chuhai_lemon",
-        "requiredLevel": 170,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7238,13 +9493,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 423.0,
-        "baseXp": 282.0
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "grapefruit_sour": {
         "name": "mc:grapefruit_sour",
         "result": "mc:grapefruit_sour",
-        "requiredLevel": 171,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7259,13 +9514,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 425.4,
-        "baseXp": 283.6
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "oolong_hai": {
         "name": "mc:oolong_hai",
         "result": "mc:oolong_hai",
-        "requiredLevel": 154,
+        "requiredLevel": 82,
         "needSpeed": [
             30,
             50
@@ -7279,13 +9534,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 384.6,
-        "baseXp": 256.4
+        "baseMoney": 211.8,
+        "baseXp": 141.2
     },
     "umeshu_soda": {
         "name": "mc:umeshu_soda",
         "result": "mc:umeshu_soda",
-        "requiredLevel": 210,
+        "requiredLevel": 82,
         "needSpeed": [
             30,
             50
@@ -7299,13 +9554,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 519.0,
-        "baseXp": 346.0
+        "baseMoney": 211.8,
+        "baseXp": 141.2
     },
     "highball": {
         "name": "mc:highball",
         "result": "mc:highball",
-        "requiredLevel": 50,
+        "requiredLevel": 67,
         "needSpeed": [
             30,
             50
@@ -7321,13 +9576,13 @@ export const MixerRecipes = {
             "mc:lemon": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 135.0,
-        "baseXp": 90.0
+        "baseMoney": 175.8,
+        "baseXp": 117.2
     },
     "mizuwari": {
         "name": "mc:mizuwari",
         "result": "mc:mizuwari",
-        "requiredLevel": 45,
+        "requiredLevel": 62,
         "needSpeed": [
             30,
             50
@@ -7341,13 +9596,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "moscow_mule": {
         "name": "mc:moscow_mule",
         "result": "mc:moscow_mule",
-        "requiredLevel": 105,
+        "requiredLevel": 90,
         "needSpeed": [
             30,
             50
@@ -7362,13 +9617,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 267.0,
-        "baseXp": 178.0
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "screwdriver": {
         "name": "mc:screwdriver",
         "result": "mc:screwdriver",
-        "requiredLevel": 45,
+        "requiredLevel": 62,
         "needSpeed": [
             30,
             50
@@ -7382,13 +9637,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "bloody_mary": {
         "name": "mc:bloody_mary",
         "result": "mc:bloody_mary",
-        "requiredLevel": 70,
+        "requiredLevel": 94,
         "needSpeed": [
             30,
             50
@@ -7405,13 +9660,13 @@ export const MixerRecipes = {
             "mc:celery": 1
         },
         "maxAdditives": 1,
-        "baseMoney": 183.0,
-        "baseXp": 122.0
+        "baseMoney": 240.6,
+        "baseXp": 160.4
     },
     "salty_dog": {
         "name": "mc:salty_dog",
         "result": "mc:salty_dog",
-        "requiredLevel": 56,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -7426,13 +9681,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "mojito": {
         "name": "mc:mojito",
         "result": "mc:mojito",
-        "requiredLevel": 146,
+        "requiredLevel": 128,
         "needSpeed": [
             30,
             50
@@ -7449,13 +9704,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 365.4,
-        "baseXp": 243.6
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "cuba_libre": {
         "name": "mc:cuba_libre",
         "result": "mc:cuba_libre",
-        "requiredLevel": 104,
+        "requiredLevel": 90,
         "needSpeed": [
             30,
             50
@@ -7470,13 +9725,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 264.6,
-        "baseXp": 176.4
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "pina_colada": {
         "name": "mc:pina_colada",
         "result": "mc:pina_colada",
-        "requiredLevel": 114,
+        "requiredLevel": 99,
         "needSpeed": [
             30,
             60
@@ -7491,13 +9746,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 288.6,
-        "baseXp": 192.4
+        "baseMoney": 252.6,
+        "baseXp": 168.4
     },
     "daiquiri": {
         "name": "mc:daiquiri",
         "result": "mc:daiquiri",
-        "requiredLevel": 104,
+        "requiredLevel": 90,
         "needSpeed": [
             30,
             50
@@ -7512,13 +9767,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 264.6,
-        "baseXp": 176.4
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "gin_tonic": {
         "name": "mc:gin_tonic",
         "result": "mc:gin_tonic",
-        "requiredLevel": 105,
+        "requiredLevel": 90,
         "needSpeed": [
             30,
             50
@@ -7533,13 +9788,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 267.0,
-        "baseXp": 178.0
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "gin_fizz": {
         "name": "mc:gin_fizz",
         "result": "mc:gin_fizz",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -7554,13 +9809,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "martini": {
         "name": "mc:martini",
         "result": "mc:martini",
-        "requiredLevel": 45,
+        "requiredLevel": 62,
         "needSpeed": [
             30,
             50
@@ -7574,13 +9829,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "margarita": {
         "name": "mc:margarita",
         "result": "mc:margarita",
-        "requiredLevel": 73,
+        "requiredLevel": 98,
         "needSpeed": [
             30,
             50
@@ -7596,13 +9851,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 190.2,
-        "baseXp": 126.8
+        "baseMoney": 250.2,
+        "baseXp": 166.8
     },
     "tequila_sunrise": {
         "name": "mc:tequila_sunrise",
         "result": "mc:tequila_sunrise",
-        "requiredLevel": 56,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -7617,13 +9872,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 149.4,
-        "baseXp": 99.6
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "kahlua_milk": {
         "name": "mc:kahlua_milk",
         "result": "mc:kahlua_milk",
-        "requiredLevel": 161,
+        "requiredLevel": 91,
         "needSpeed": [
             30,
             50
@@ -7637,13 +9892,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 401.4,
-        "baseXp": 267.6
+        "baseMoney": 233.4,
+        "baseXp": 155.6
     },
     "cassis_orange": {
         "name": "mc:cassis_orange",
         "result": "mc:cassis_orange",
-        "requiredLevel": 207,
+        "requiredLevel": 82,
         "needSpeed": [
             30,
             50
@@ -7657,13 +9912,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 511.8,
-        "baseXp": 341.2
+        "baseMoney": 211.8,
+        "baseXp": 141.2
     },
     "peach_fizz": {
         "name": "mc:peach_fizz",
         "result": "mc:peach_fizz",
-        "requiredLevel": 209,
+        "requiredLevel": 82,
         "needSpeed": [
             30,
             50
@@ -7677,13 +9932,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 516.6,
-        "baseXp": 344.4
+        "baseMoney": 211.8,
+        "baseXp": 141.2
     },
     "spritz": {
         "name": "mc:spritz",
         "result": "mc:spritz",
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "needSpeed": [
             30,
             50
@@ -7697,13 +9952,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 125.4,
-        "baseXp": 83.6
+        "baseMoney": 163.8,
+        "baseXp": 109.2
     },
     "kir": {
         "name": "mc:kir",
         "result": "mc:kir",
-        "requiredLevel": 194,
+        "requiredLevel": 64,
         "needSpeed": [
             30,
             50
@@ -7716,13 +9971,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 480.6,
-        "baseXp": 320.4
+        "baseMoney": 168.6,
+        "baseXp": 112.4
     },
     "mimosa": {
         "name": "mc:mimosa",
         "result": "mc:mimosa",
-        "requiredLevel": 36,
+        "requiredLevel": 45,
         "needSpeed": [
             30,
             50
@@ -7735,13 +9990,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 101.4,
-        "baseXp": 67.6
+        "baseMoney": 123.0,
+        "baseXp": 82.0
     },
     "sour_lime": {
         "name": "mc:sour_lime",
         "result": "mc:sour_lime",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7756,13 +10011,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_yuzu": {
         "name": "mc:sour_yuzu",
         "result": "mc:sour_yuzu",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7777,13 +10032,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_ume": {
         "name": "mc:sour_ume",
         "result": "mc:sour_ume",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7798,13 +10053,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_grape": {
         "name": "mc:sour_grape",
         "result": "mc:sour_grape",
-        "requiredLevel": 173,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7819,13 +10074,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 430.2,
-        "baseXp": 286.8
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_peach": {
         "name": "mc:sour_peach",
         "result": "mc:sour_peach",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7840,13 +10095,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_apple": {
         "name": "mc:sour_apple",
         "result": "mc:sour_apple",
-        "requiredLevel": 173,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7861,13 +10116,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 430.2,
-        "baseXp": 286.8
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_pineapple": {
         "name": "mc:sour_pineapple",
         "result": "mc:sour_pineapple",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7882,13 +10137,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_mango": {
         "name": "mc:sour_mango",
         "result": "mc:sour_mango",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7903,13 +10158,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_kiwi": {
         "name": "mc:sour_kiwi",
         "result": "mc:sour_kiwi",
-        "requiredLevel": 173,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7924,13 +10179,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 430.2,
-        "baseXp": 286.8
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_strawberry": {
         "name": "mc:sour_strawberry",
         "result": "mc:sour_strawberry",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7945,13 +10200,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_blueberry": {
         "name": "mc:sour_blueberry",
         "result": "mc:sour_blueberry",
-        "requiredLevel": 173,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7966,13 +10221,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 430.2,
-        "baseXp": 286.8
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_cherry": {
         "name": "mc:sour_cherry",
         "result": "mc:sour_cherry",
-        "requiredLevel": 173,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -7987,13 +10242,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 430.2,
-        "baseXp": 286.8
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_pear": {
         "name": "mc:sour_pear",
         "result": "mc:sour_pear",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8008,13 +10263,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_melon": {
         "name": "mc:sour_melon",
         "result": "mc:sour_melon",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8029,13 +10284,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_raspberry": {
         "name": "mc:sour_raspberry",
         "result": "mc:sour_raspberry",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8050,13 +10305,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_passion": {
         "name": "mc:sour_passion",
         "result": "mc:sour_passion",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8071,13 +10326,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "sour_persimmon": {
         "name": "mc:sour_persimmon",
         "result": "mc:sour_persimmon",
-        "requiredLevel": 174,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8092,13 +10347,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 432.6,
-        "baseXp": 288.4
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "fsoda_lime": {
         "name": "mc:fsoda_lime",
         "result": "mc:fsoda_lime",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8113,13 +10368,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_yuzu": {
         "name": "mc:fsoda_yuzu",
         "result": "mc:fsoda_yuzu",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8134,13 +10389,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_grape": {
         "name": "mc:fsoda_grape",
         "result": "mc:fsoda_grape",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8155,13 +10410,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_peach": {
         "name": "mc:fsoda_peach",
         "result": "mc:fsoda_peach",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8176,13 +10431,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_apple": {
         "name": "mc:fsoda_apple",
         "result": "mc:fsoda_apple",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8197,34 +10452,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
-    },
-    "fsoda_pineapple": {
-        "name": "mc:fsoda_pineapple",
-        "result": "mc:fsoda_pineapple",
-        "requiredLevel": 55,
-        "needSpeed": [
-            30,
-            50
-        ],
-        "baseActions": 11,
-        "ingredients": {
-            "mc:soda": 1,
-            "minecraft:sugar": 1,
-            "minecraft:ice": 1,
-            "mc:pineapple": 1,
-            "mc:cup": 1
-        },
-        "additives": {},
-        "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_mango": {
         "name": "mc:fsoda_mango",
         "result": "mc:fsoda_mango",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8239,13 +10473,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_kiwi": {
         "name": "mc:fsoda_kiwi",
         "result": "mc:fsoda_kiwi",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8260,13 +10494,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_strawberry": {
         "name": "mc:fsoda_strawberry",
         "result": "mc:fsoda_strawberry",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8281,13 +10515,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_mikan": {
         "name": "mc:fsoda_mikan",
         "result": "mc:fsoda_mikan",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8302,13 +10536,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_blueberry": {
         "name": "mc:fsoda_blueberry",
         "result": "mc:fsoda_blueberry",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8323,13 +10557,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_cherry": {
         "name": "mc:fsoda_cherry",
         "result": "mc:fsoda_cherry",
-        "requiredLevel": 54,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8344,13 +10578,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_pear": {
         "name": "mc:fsoda_pear",
         "result": "mc:fsoda_pear",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8365,13 +10599,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_raspberry": {
         "name": "mc:fsoda_raspberry",
         "result": "mc:fsoda_raspberry",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8386,13 +10620,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "fsoda_passion": {
         "name": "mc:fsoda_passion",
         "result": "mc:fsoda_passion",
-        "requiredLevel": 55,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8407,13 +10641,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 147.0,
-        "baseXp": 98.0
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "lassi_peach": {
         "name": "mc:lassi_peach",
         "result": "mc:lassi_peach",
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8428,13 +10662,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_apple": {
         "name": "mc:lassi_apple",
         "result": "mc:lassi_apple",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8449,13 +10683,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_pineapple": {
         "name": "mc:lassi_pineapple",
         "result": "mc:lassi_pineapple",
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8470,13 +10704,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_kiwi": {
         "name": "mc:lassi_kiwi",
         "result": "mc:lassi_kiwi",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8491,13 +10725,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_strawberry": {
         "name": "mc:lassi_strawberry",
         "result": "mc:lassi_strawberry",
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8512,13 +10746,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_mikan": {
         "name": "mc:lassi_mikan",
         "result": "mc:lassi_mikan",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8533,13 +10767,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_blueberry": {
         "name": "mc:lassi_blueberry",
         "result": "mc:lassi_blueberry",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8554,13 +10788,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_melon": {
         "name": "mc:lassi_melon",
         "result": "mc:lassi_melon",
-        "requiredLevel": 61,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8575,13 +10809,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 161.4,
-        "baseXp": 107.6
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_raspberry": {
         "name": "mc:lassi_raspberry",
         "result": "mc:lassi_raspberry",
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8596,13 +10830,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "lassi_passion": {
         "name": "mc:lassi_passion",
         "result": "mc:lassi_passion",
-        "requiredLevel": 62,
+        "requiredLevel": 88,
         "needSpeed": [
             30,
             60
@@ -8617,13 +10851,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 163.8,
-        "baseXp": 109.2
+        "baseMoney": 226.2,
+        "baseXp": 150.8
     },
     "cocktx_ginger_hi": {
         "name": "mc:cocktx_ginger_hi",
         "result": "mc:cocktx_ginger_hi",
-        "requiredLevel": 71,
+        "requiredLevel": 98,
         "needSpeed": [
             30,
             50
@@ -8639,13 +10873,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 185.4,
-        "baseXp": 123.6
+        "baseMoney": 250.2,
+        "baseXp": 166.8
     },
     "cocktx_coke_hi": {
         "name": "mc:cocktx_coke_hi",
         "result": "mc:cocktx_coke_hi",
-        "requiredLevel": 93,
+        "requiredLevel": 72,
         "needSpeed": [
             30,
             50
@@ -8659,13 +10893,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 238.2,
-        "baseXp": 158.8
+        "baseMoney": 187.8,
+        "baseXp": 125.2
     },
     "cocktx_oolong_hai2": {
         "name": "mc:cocktx_oolong_hai2",
         "result": "mc:cocktx_oolong_hai2",
-        "requiredLevel": 170,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8680,13 +10914,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 423.0,
-        "baseXp": 282.0
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "cocktx_umeshu_rock": {
         "name": "mc:cocktx_umeshu_rock",
         "result": "mc:cocktx_umeshu_rock",
-        "requiredLevel": 171,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8701,13 +10935,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 425.4,
-        "baseXp": 283.6
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "cocktx_oyuwari": {
         "name": "mc:cocktx_oyuwari",
         "result": "mc:cocktx_oyuwari",
-        "requiredLevel": 170,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8722,13 +10956,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 423.0,
-        "baseXp": 282.0
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "cocktx_hoppy": {
         "name": "mc:cocktx_hoppy",
         "result": "mc:cocktx_hoppy",
-        "requiredLevel": 170,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8743,13 +10977,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 423.0,
-        "baseXp": 282.0
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "cocktx_kitty": {
         "name": "mc:cocktx_kitty",
         "result": "mc:cocktx_kitty",
-        "requiredLevel": 53,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8764,34 +10998,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 142.2,
-        "baseXp": 94.8
-    },
-    "cocktx_cuba_libre": {
-        "name": "mc:cocktx_cuba_libre",
-        "result": "mc:cocktx_cuba_libre",
-        "requiredLevel": 104,
-        "needSpeed": [
-            30,
-            50
-        ],
-        "baseActions": 11,
-        "ingredients": {
-            "minecraft:ice": 1,
-            "mc:rum": 1,
-            "mc:cola": 1,
-            "mc:lime": 1,
-            "mc:cup": 1
-        },
-        "additives": {},
-        "maxAdditives": 0,
-        "baseMoney": 264.6,
-        "baseXp": 176.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "cocktx_gimlet": {
         "name": "mc:cocktx_gimlet",
         "result": "mc:cocktx_gimlet",
-        "requiredLevel": 53,
+        "requiredLevel": 80,
         "needSpeed": [
             30,
             50
@@ -8806,34 +11019,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 142.2,
-        "baseXp": 94.8
-    },
-    "cocktx_tequila_sunrise": {
-        "name": "mc:cocktx_tequila_sunrise",
-        "result": "mc:cocktx_tequila_sunrise",
-        "requiredLevel": 54,
-        "needSpeed": [
-            30,
-            50
-        ],
-        "baseActions": 11,
-        "ingredients": {
-            "minecraft:ice": 1,
-            "mc:tequila": 1,
-            "mc:mikan": 1,
-            "minecraft:sweet_berries": 1,
-            "mc:cup": 1
-        },
-        "additives": {},
-        "maxAdditives": 0,
-        "baseMoney": 144.6,
-        "baseXp": 96.4
+        "baseMoney": 207.0,
+        "baseXp": 138.0
     },
     "cocktx_kahlua_milk": {
         "name": "mc:cocktx_kahlua_milk",
         "result": "mc:cocktx_kahlua_milk",
-        "requiredLevel": 152,
+        "requiredLevel": 82,
         "needSpeed": [
             30,
             50
@@ -8847,13 +11039,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 379.8,
-        "baseXp": 253.2
+        "baseMoney": 211.8,
+        "baseXp": 141.2
     },
     "cocktx_tamago_zake": {
         "name": "mc:cocktx_tamago_zake",
         "result": "mc:cocktx_tamago_zake",
-        "requiredLevel": 171,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8868,13 +11060,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 425.4,
-        "baseXp": 283.6
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     },
     "cocktx_amazake_ginger": {
         "name": "mc:cocktx_amazake_ginger",
         "result": "mc:cocktx_amazake_ginger",
-        "requiredLevel": 104,
+        "requiredLevel": 90,
         "needSpeed": [
             30,
             50
@@ -8889,13 +11081,13 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 264.6,
-        "baseXp": 176.4
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "cocktx_soju_yakult": {
         "name": "mc:cocktx_soju_yakult",
         "result": "mc:cocktx_soju_yakult",
-        "requiredLevel": 171,
+        "requiredLevel": 101,
         "needSpeed": [
             30,
             50
@@ -8910,8 +11102,8 @@ export const MixerRecipes = {
         },
         "additives": {},
         "maxAdditives": 0,
-        "baseMoney": 425.4,
-        "baseXp": 283.6
+        "baseMoney": 257.4,
+        "baseXp": 171.6
     }
     // Food catalog end
 };

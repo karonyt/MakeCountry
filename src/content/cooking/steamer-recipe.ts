@@ -13,7 +13,7 @@ export const SteamerRecipes = {
             "id": "mc:kamaboko",
             "count": 2
         },
-        "requiredLevel": 44,
+        "requiredLevel": 86,
         "ingredients": {
             "mc:fish_paste": 1
         }
@@ -24,7 +24,7 @@ export const SteamerRecipes = {
             "id": "mc:naruto",
             "count": 3
         },
-        "requiredLevel": 59,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:fish_paste": 1,
             "minecraft:beetroot": 1
@@ -42,7 +42,7 @@ export const SteamerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 27,
+        "requiredLevel": 99,
         "ingredients": {
             "mc:joshinko": 2,
             "mc:water_cup": 1
@@ -60,7 +60,7 @@ export const SteamerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 27,
+        "requiredLevel": 99,
         "ingredients": {
             "mc:joshinko": 2,
             "mc:water_cup": 1
@@ -78,7 +78,7 @@ export const SteamerRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 8,
+        "requiredLevel": 82,
         "ingredients": {
             "mc:glutinous_rice": 2,
             "mc:water_cup": 1
@@ -90,7 +90,7 @@ export const SteamerRecipes = {
             "id": "mc:rice_cake",
             "count": 3
         },
-        "requiredLevel": 27,
+        "requiredLevel": 99,
         "ingredients": {
             "mc:joshinko": 2,
             "mc:salt": 1
@@ -102,7 +102,7 @@ export const SteamerRecipes = {
             "id": "mc:chawanmushi",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 175,
         "ingredients": {
             "mc:egg_beaten": 1,
             "mc:awase_dashi": 1,
@@ -118,7 +118,7 @@ export const SteamerRecipes = {
             "id": "mc:sekihan",
             "count": 2
         },
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:adzuki_beans": 1,
@@ -131,7 +131,7 @@ export const SteamerRecipes = {
             "id": "mc:ankimo",
             "count": 2
         },
-        "requiredLevel": 253,
+        "requiredLevel": 133,
         "ingredients": {
             "mc:anglerfish": 1,
             "mc:cooking_sake": 1,
@@ -142,7 +142,7 @@ export const SteamerRecipes = {
     "potato_butter_shiokara": {
         "name": "mc:potato_butter_shiokara",
         "result": "mc:potato_butter_shiokara",
-        "requiredLevel": 138,
+        "requiredLevel": 119,
         "ingredients": {
             "minecraft:potato": 1,
             "mc:butter": 1,
@@ -156,7 +156,7 @@ export const SteamerRecipes = {
             "id": "mc:kashiwa_mochi",
             "count": 2
         },
-        "requiredLevel": 66,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:joshinko": 1,
             "mc:koshian": 1,
@@ -170,7 +170,7 @@ export const SteamerRecipes = {
             "id": "mc:sakura_mochi",
             "count": 2
         },
-        "requiredLevel": 85,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:koshian": 1,
@@ -185,7 +185,7 @@ export const SteamerRecipes = {
             "id": "mc:chimaki",
             "count": 2
         },
-        "requiredLevel": 176,
+        "requiredLevel": 158,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:pork_thin_slices": 1,
@@ -201,7 +201,7 @@ export const SteamerRecipes = {
             "id": "mc:tsukimi_dango",
             "count": 3
         },
-        "requiredLevel": 52,
+        "requiredLevel": 73,
         "ingredients": {
             "mc:shiratamako": 1,
             "minecraft:sugar": 1,
@@ -214,7 +214,7 @@ export const SteamerRecipes = {
             "id": "mc:ohagi",
             "count": 3
         },
-        "requiredLevel": 75,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:koshian": 1,
@@ -228,7 +228,7 @@ export const SteamerRecipes = {
             "id": "mc:kinako_ohagi",
             "count": 3
         },
-        "requiredLevel": 75,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:kinako": 1,
@@ -242,7 +242,7 @@ export const SteamerRecipes = {
             "id": "mc:steamed_bread",
             "count": 3
         },
-        "requiredLevel": 160,
+        "requiredLevel": 135,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -256,7 +256,7 @@ export const SteamerRecipes = {
             "id": "mc:shumai",
             "count": 2
         },
-        "requiredLevel": 123,
+        "requiredLevel": 148,
         "ingredients": {
             "mc:gyoza_wrapper": 1,
             "mc:pork_minced": 1,
@@ -270,7 +270,7 @@ export const SteamerRecipes = {
             "id": "mc:nikuman",
             "count": 2
         },
-        "requiredLevel": 194,
+        "requiredLevel": 168,
         "ingredients": {
             "mc:bread_material": 1,
             "mc:pork_minced": 1,
@@ -284,7 +284,7 @@ export const SteamerRecipes = {
             "id": "mc:pudding",
             "count": 3
         },
-        "requiredLevel": 170,
+        "requiredLevel": 141,
         "ingredients": {
             "minecraft:egg": 2,
             "minecraft:milk_bucket": 1,
@@ -293,10 +293,34 @@ export const SteamerRecipes = {
             "mc:plate": 1
         }
     },
+    "tai_steam_chinese": {
+        "name": "mc:tai_steam_chinese",
+        "result": "mc:tai_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "tai_sakamushi": {
+        "name": "mc:tai_sakamushi",
+        "result": "mc:tai_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
     "flounder_steam_chinese": {
         "name": "mc:flounder_steam_chinese",
         "result": "mc:flounder_steam_chinese",
-        "requiredLevel": 208,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:flounder": 1,
             "mc:leek": 1,
@@ -309,9 +333,22 @@ export const SteamerRecipes = {
     "sea_bass_steam_chinese": {
         "name": "mc:sea_bass_steam_chinese",
         "result": "mc:sea_bass_steam_chinese",
-        "requiredLevel": 209,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:sea_bass": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "rockfish_steam_chinese": {
+        "name": "mc:rockfish_steam_chinese",
+        "result": "mc:rockfish_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:rockfish": 1,
             "mc:leek": 1,
             "mc:grated_ginger": 1,
             "mc:syoyu": 1,
@@ -322,7 +359,7 @@ export const SteamerRecipes = {
     "clam_sakamushi": {
         "name": "mc:clam_sakamushi",
         "result": "mc:clam_sakamushi",
-        "requiredLevel": 90,
+        "requiredLevel": 114,
         "ingredients": {
             "mc:clam": 1,
             "mc:cooking_sake": 1,
@@ -333,7 +370,7 @@ export const SteamerRecipes = {
     "clam_wine_steam": {
         "name": "mc:clam_wine_steam",
         "result": "mc:clam_wine_steam",
-        "requiredLevel": 131,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:clam": 1,
             "mc:white_wine": 1,
@@ -345,7 +382,7 @@ export const SteamerRecipes = {
     "oyster_sakamushi": {
         "name": "mc:oyster_sakamushi",
         "result": "mc:oyster_sakamushi",
-        "requiredLevel": 91,
+        "requiredLevel": 114,
         "ingredients": {
             "mc:oyster": 1,
             "mc:cooking_sake": 1,
@@ -356,7 +393,7 @@ export const SteamerRecipes = {
     "abalone_sakamushi": {
         "name": "mc:abalone_sakamushi",
         "result": "mc:abalone_sakamushi",
-        "requiredLevel": 89,
+        "requiredLevel": 114,
         "ingredients": {
             "mc:abalone": 1,
             "mc:cooking_sake": 1,
@@ -367,7 +404,7 @@ export const SteamerRecipes = {
     "snapper_steam_chinese": {
         "name": "mc:snapper_steam_chinese",
         "result": "mc:snapper_steam_chinese",
-        "requiredLevel": 209,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:snapper": 1,
             "mc:leek": 1,
@@ -380,7 +417,7 @@ export const SteamerRecipes = {
     "grouper_steam_chinese": {
         "name": "mc:grouper_steam_chinese",
         "result": "mc:grouper_steam_chinese",
-        "requiredLevel": 208,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:grouper": 1,
             "mc:leek": 1,
@@ -393,7 +430,7 @@ export const SteamerRecipes = {
     "carp_steam_chinese": {
         "name": "mc:carp_steam_chinese",
         "result": "mc:carp_steam_chinese",
-        "requiredLevel": 207,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:carp": 1,
             "mc:leek": 1,
@@ -406,7 +443,7 @@ export const SteamerRecipes = {
     "tilapia_steam_chinese": {
         "name": "mc:tilapia_steam_chinese",
         "result": "mc:tilapia_steam_chinese",
-        "requiredLevel": 210,
+        "requiredLevel": 192,
         "ingredients": {
             "mc:tilapia": 1,
             "mc:leek": 1,
@@ -419,7 +456,7 @@ export const SteamerRecipes = {
     "mussel_wine_steam": {
         "name": "mc:mussel_wine_steam",
         "result": "mc:mussel_wine_steam",
-        "requiredLevel": 132,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:mussel": 1,
             "mc:white_wine": 1,
@@ -428,20 +465,179 @@ export const SteamerRecipes = {
             "mc:plate": 1
         }
     },
+    "mussel_sakamushi": {
+        "name": "mc:mussel_sakamushi",
+        "result": "mc:mussel_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:mussel": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "halibut_steam_chinese": {
+        "name": "mc:halibut_steam_chinese",
+        "result": "mc:halibut_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:halibut": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_cabbage_steamed": {
         "name": "mc:veg_cabbage_steamed",
         "result": "mc:veg_cabbage_steamed",
-        "requiredLevel": 29,
+        "requiredLevel": 68,
         "ingredients": {
             "mc:cabbage": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_cabbage_onsen_salad": {
+        "name": "mc:veg_cabbage_onsen_salad",
+        "result": {
+            "id": "mc:veg_cabbage_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cabbage": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_potato_onsen_salad": {
+        "name": "mc:veg_potato_onsen_salad",
+        "result": {
+            "id": "mc:veg_potato_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "minecraft:potato": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_pumpkin_onsen_salad": {
+        "name": "mc:veg_pumpkin_onsen_salad",
+        "result": {
+            "id": "mc:veg_pumpkin_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "minecraft:pumpkin": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_asparagus_onsen_salad": {
+        "name": "mc:veg_asparagus_onsen_salad",
+        "result": {
+            "id": "mc:veg_asparagus_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:asparagus": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_broccoli_onsen_salad": {
+        "name": "mc:veg_broccoli_onsen_salad",
+        "result": {
+            "id": "mc:veg_broccoli_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:broccoli": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cauliflower_onsen_salad": {
+        "name": "mc:veg_cauliflower_onsen_salad",
+        "result": {
+            "id": "mc:veg_cauliflower_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cauliflower": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_green_beans_onsen_salad": {
+        "name": "mc:veg_green_beans_onsen_salad",
+        "result": {
+            "id": "mc:veg_green_beans_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:green_beans": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_turnip_onsen_salad": {
+        "name": "mc:veg_turnip_onsen_salad",
+        "result": {
+            "id": "mc:veg_turnip_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:turnip": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_sweet_potato_onsen_salad": {
+        "name": "mc:veg_sweet_potato_onsen_salad",
+        "result": {
+            "id": "mc:veg_sweet_potato_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:sweet_potato": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_taro_steamed": {
         "name": "mc:veg_taro_steamed",
         "result": "mc:veg_taro_steamed",
-        "requiredLevel": 29,
+        "requiredLevel": 68,
         "ingredients": {
             "mc:taro": 1,
             "mc:salt": 1,
@@ -454,7 +650,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_strawberry_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:straw_berry": 1,
             "minecraft:egg": 1,
@@ -469,11 +665,70 @@ export const SteamerRecipes = {
             "id": "mc:fruit_mikan_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
             "mc:mikan": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mikan_pudding": {
+        "name": "mc:fruit_mikan_pudding",
+        "result": {
+            "id": "mc:fruit_mikan_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:mikan": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_apple_pudding": {
+        "name": "mc:fruit_apple_pudding",
+        "result": {
+            "id": "mc:fruit_apple_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "minecraft:apple": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_pudding": {
+        "name": "mc:fruit_melon_pudding",
+        "result": {
+            "id": "mc:fruit_melon_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_daifuku": {
+        "name": "mc:fruit_melon_daifuku",
+        "result": {
+            "id": "mc:fruit_melon_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "minecraft:melon_slice": 1,
             "mc:plate": 1
         }
     },
@@ -483,11 +738,40 @@ export const SteamerRecipes = {
             "id": "mc:fruit_yuzu_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
             "mc:yuzu": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_yuzu_pudding": {
+        "name": "mc:fruit_yuzu_pudding",
+        "result": {
+            "id": "mc:fruit_yuzu_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:yuzu": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_ume_daifuku": {
+        "name": "mc:fruit_ume_daifuku",
+        "result": {
+            "id": "mc:fruit_ume_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:ume": 1,
             "mc:plate": 1
         }
     },
@@ -497,12 +781,27 @@ export const SteamerRecipes = {
             "id": "mc:fruit_peach_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
             "mc:peach": 1,
             "mc:plate": 1
+        }
+    },
+    "fruit_peach_pudding": {
+        "name": "mc:fruit_peach_pudding",
+        "result": {
+            "id": "mc:fruit_peach_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:peach": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
         }
     },
     "fruit_grape_daifuku": {
@@ -511,12 +810,27 @@ export const SteamerRecipes = {
             "id": "mc:fruit_grape_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
             "mc:grape": 1,
             "mc:plate": 1
+        }
+    },
+    "fruit_grape_pudding": {
+        "name": "mc:fruit_grape_pudding",
+        "result": {
+            "id": "mc:fruit_grape_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:grape": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
         }
     },
     "fruit_banana_pudding": {
@@ -525,7 +839,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_banana_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:banana": 1,
             "minecraft:egg": 1,
@@ -540,7 +854,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_coconut_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:coconut": 1,
             "minecraft:egg": 1,
@@ -555,11 +869,25 @@ export const SteamerRecipes = {
             "id": "mc:fruit_mango_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
             "mc:mango": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_kiwi_daifuku": {
+        "name": "mc:fruit_kiwi_daifuku",
+        "result": {
+            "id": "mc:fruit_kiwi_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:kiwi": 1,
             "mc:plate": 1
         }
     },
@@ -569,7 +897,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_persimmon_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:persimmon": 1,
             "minecraft:egg": 1,
@@ -584,7 +912,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_persimmon_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
@@ -598,7 +926,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_chestnut_daifuku",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
@@ -612,7 +940,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_chestnut_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:chestnut": 1,
             "minecraft:egg": 1,
@@ -627,7 +955,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_papaya_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:papaya": 1,
             "minecraft:egg": 1,
@@ -642,7 +970,7 @@ export const SteamerRecipes = {
             "id": "mc:fruit_glow_berry_pudding",
             "count": 2
         },
-        "requiredLevel": 43,
+        "requiredLevel": 105,
         "ingredients": {
             "minecraft:glow_berries": 1,
             "minecraft:egg": 1,
@@ -657,7 +985,7 @@ export const SteamerRecipes = {
             "id": "mc:meat_chicken_thigh_chawanmushi",
             "count": 2
         },
-        "requiredLevel": 199,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "minecraft:egg": 1,
@@ -671,7 +999,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_plain",
             "count": 2
         },
-        "requiredLevel": 32,
+        "requiredLevel": 81,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -685,7 +1013,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_choco",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -700,7 +1028,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_matcha",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -715,7 +1043,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_caramel",
             "count": 2
         },
-        "requiredLevel": 142,
+        "requiredLevel": 121,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -730,7 +1058,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_hojicha",
             "count": 2
         },
-        "requiredLevel": 38,
+        "requiredLevel": 99,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -745,7 +1073,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_coffee",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -760,7 +1088,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_pumpkin",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -775,7 +1103,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -790,7 +1118,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_milk",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -805,7 +1133,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_black_sesame",
             "count": 2
         },
-        "requiredLevel": 142,
+        "requiredLevel": 121,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -820,7 +1148,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_kinako",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -835,7 +1163,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_earl_grey",
             "count": 2
         },
-        "requiredLevel": 38,
+        "requiredLevel": 99,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
@@ -850,12 +1178,57 @@ export const SteamerRecipes = {
             "id": "mc:sw_pudding_brown_sugar",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 110,
         "ingredients": {
             "minecraft:egg": 1,
             "minecraft:milk_bucket": 1,
             "minecraft:sugar": 1,
             "mc:brown_sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_cheese": {
+        "name": "mc:sw_pudding_cheese",
+        "result": {
+            "id": "mc:sw_pudding_cheese",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cream_cheese": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_salt": {
+        "name": "mc:sw_pudding_salt",
+        "result": {
+            "id": "mc:sw_pudding_salt",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:salt": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_honey": {
+        "name": "mc:sw_pudding_honey",
+        "result": {
+            "id": "mc:sw_pudding_honey",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:honey_bottle": 1,
             "mc:cup": 1
         }
     },
@@ -865,7 +1238,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_anko",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -878,7 +1251,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_kinako",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -891,7 +1264,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_black_sesame",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -904,7 +1277,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_matcha",
             "count": 2
         },
-        "requiredLevel": 118,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -917,7 +1290,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_miso",
             "count": 2
         },
-        "requiredLevel": 246,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -930,7 +1303,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_yuzu",
             "count": 2
         },
-        "requiredLevel": 118,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -943,7 +1316,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_brown_sugar",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -956,7 +1329,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 118,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -969,7 +1342,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_pumpkin",
             "count": 2
         },
-        "requiredLevel": 118,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -982,7 +1355,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_walnut",
             "count": 2
         },
-        "requiredLevel": 118,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -995,7 +1368,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_dango_chestnut",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:dango_dough": 1,
             "minecraft:stick": 2,
@@ -1008,7 +1381,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_anko",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1022,7 +1395,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_matcha",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1036,7 +1409,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_black_sesame",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1050,7 +1423,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_kinako",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1064,7 +1437,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_hojicha",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1078,7 +1451,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1092,7 +1465,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_pumpkin",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1106,7 +1479,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_cheese",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1120,7 +1493,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_coffee",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1134,7 +1507,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_brown_sugar",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1148,7 +1521,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_choco",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1162,7 +1535,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_caramel",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1176,7 +1549,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_daifuku_salt",
             "count": 2
         },
-        "requiredLevel": 117,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -1190,7 +1563,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_anko",
             "count": 3
         },
-        "requiredLevel": 140,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1204,7 +1577,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_brown_sugar",
             "count": 3
         },
-        "requiredLevel": 140,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1218,7 +1591,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_chestnut",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1232,7 +1605,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_matcha",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1246,7 +1619,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_sweet_potato",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1260,7 +1633,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_cheese",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1274,7 +1647,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_pumpkin",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1288,7 +1661,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_black_sesame",
             "count": 3
         },
-        "requiredLevel": 140,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1302,7 +1675,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_miso",
             "count": 3
         },
-        "requiredLevel": 251,
+        "requiredLevel": 132,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1316,7 +1689,7 @@ export const SteamerRecipes = {
             "id": "mc:sw_manju_yuzu",
             "count": 3
         },
-        "requiredLevel": 141,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1330,26 +1703,12 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_mitarashi",
             "count": 2
         },
-        "requiredLevel": 160,
+        "requiredLevel": 140,
         "ingredients": {
             "mc:dango_dough": 1,
             "mc:syoyu": 1,
             "minecraft:sugar": 1,
             "mc:potato_starch": 1,
-            "minecraft:stick": 1,
-            "mc:plate": 1
-        }
-    },
-    "wagashi_anko_dango": {
-        "name": "mc:wagashi_anko_dango",
-        "result": {
-            "id": "mc:wagashi_anko_dango",
-            "count": 2
-        },
-        "requiredLevel": 120,
-        "ingredients": {
-            "mc:dango_dough": 1,
-            "mc:koshian": 1,
             "minecraft:stick": 1,
             "mc:plate": 1
         }
@@ -1360,7 +1719,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_hanami_dango",
             "count": 2
         },
-        "requiredLevel": 143,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:dango_dough": 1,
             "mc:matcha": 1,
@@ -1375,7 +1734,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kibi_dango",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:shiratamako": 1,
             "minecraft:sugar": 1,
@@ -1389,7 +1748,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_warabi",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:potato_starch": 1,
             "minecraft:sugar": 1,
@@ -1403,7 +1762,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kuzu",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:potato_starch": 1,
             "mc:kinako": 1,
@@ -1417,7 +1776,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kuzukiri",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:potato_starch": 1,
             "mc:brown_sugar": 1,
@@ -1431,7 +1790,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_tokoroten",
             "count": 2
         },
-        "requiredLevel": 233,
+        "requiredLevel": 132,
         "ingredients": {
             "mc:kanten": 1,
             "mc:rice_vinegar": 1,
@@ -1446,7 +1805,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_anmitsu",
             "count": 2
         },
-        "requiredLevel": 99,
+        "requiredLevel": 129,
         "ingredients": {
             "mc:kanten": 1,
             "mc:koshian": 1,
@@ -1462,7 +1821,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_cream_anmitsu",
             "count": 2
         },
-        "requiredLevel": 143,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:kanten": 1,
             "mc:koshian": 1,
@@ -1477,7 +1836,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_mitsumame",
             "count": 2
         },
-        "requiredLevel": 87,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:kanten": 1,
             "mc:adzuki_beans": 1,
@@ -1492,7 +1851,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kintsuba",
             "count": 2
         },
-        "requiredLevel": 33,
+        "requiredLevel": 81,
         "ingredients": {
             "mc:adzuki_beans": 1,
             "mc:flour": 1,
@@ -1506,7 +1865,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_nerikiri",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:white_bean_paste": 1,
             "mc:shiratamako": 1,
@@ -1520,7 +1879,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_jo_namagashi_kiku",
             "count": 2
         },
-        "requiredLevel": 67,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:white_bean_paste": 1,
             "mc:shiratamako": 1,
@@ -1534,7 +1893,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kashiwa_miso",
             "count": 2
         },
-        "requiredLevel": 246,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:joshinko": 1,
             "mc:white_bean_paste": 1,
@@ -1548,7 +1907,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_manju_onsen",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:flour": 1,
             "mc:brown_sugar": 1,
@@ -1562,7 +1921,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_manju_saka",
             "count": 2
         },
-        "requiredLevel": 181,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:flour": 1,
             "mc:sake_lees": 1,
@@ -1576,7 +1935,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_karukan",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:grated_nagaimo": 1,
             "mc:joshinko": 1,
@@ -1590,7 +1949,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_yatsuhashi",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:shiratamako": 1,
             "mc:cinnamon_powder": 1,
@@ -1604,7 +1963,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kompeito",
             "count": 2
         },
-        "requiredLevel": 19,
+        "requiredLevel": 46,
         "ingredients": {
             "minecraft:sugar": 2,
             "mc:plate": 1
@@ -1616,7 +1975,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_sakura_mochi_kanto",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:flour": 1,
             "mc:koshian": 1,
@@ -1630,7 +1989,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_yaki_mochi",
             "count": 2
         },
-        "requiredLevel": 120,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:syoyu": 1,
@@ -1644,7 +2003,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_kinako_mochi",
             "count": 2
         },
-        "requiredLevel": 120,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:kinako": 1,
@@ -1658,7 +2017,7 @@ export const SteamerRecipes = {
             "id": "mc:wagashi_oshiruko_cold",
             "count": 2
         },
-        "requiredLevel": 87,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:adzuki_beans": 2,
             "minecraft:sugar": 1,
@@ -1673,7 +2032,7 @@ export const SteamerRecipes = {
             "id": "mc:yogashi_profiteroles",
             "count": 2
         },
-        "requiredLevel": 193,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:choux_shell": 2,
             "mc:custard_cream": 1,
@@ -1687,7 +2046,7 @@ export const SteamerRecipes = {
             "id": "mc:xiaolongbao",
             "count": 2
         },
-        "requiredLevel": 135,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:flour": 1,
             "mc:pork_minced": 1,
@@ -1701,7 +2060,7 @@ export const SteamerRecipes = {
             "id": "mc:har_gow",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 128,
         "ingredients": {
             "mc:potato_starch": 1,
             "mc:peeled_shrimp": 2,
@@ -1714,7 +2073,7 @@ export const SteamerRecipes = {
             "id": "mc:char_siu_bao",
             "count": 2
         },
-        "requiredLevel": 244,
+        "requiredLevel": 168,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1728,7 +2087,7 @@ export const SteamerRecipes = {
             "id": "mc:anman",
             "count": 2
         },
-        "requiredLevel": 148,
+        "requiredLevel": 128,
         "ingredients": {
             "mc:flour": 1,
             "mc:baking_powder": 1,
@@ -1741,7 +2100,7 @@ export const SteamerRecipes = {
             "id": "mc:cheung_fun",
             "count": 2
         },
-        "requiredLevel": 90,
+        "requiredLevel": 114,
         "ingredients": {
             "mc:joshinko": 1,
             "mc:peeled_shrimp": 1,
@@ -1752,7 +2111,7 @@ export const SteamerRecipes = {
     "lo_mai_gai": {
         "name": "mc:lo_mai_gai",
         "result": "mc:lo_mai_gai",
-        "requiredLevel": 121,
+        "requiredLevel": 154,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:chicken_thigh": 1,
@@ -1766,7 +2125,7 @@ export const SteamerRecipes = {
             "id": "mc:gyeran_jjim",
             "count": 2
         },
-        "requiredLevel": 199,
+        "requiredLevel": 127,
         "ingredients": {
             "minecraft:egg": 3,
             "mc:awase_dashi": 1,
@@ -1777,7 +2136,7 @@ export const SteamerRecipes = {
     "mango_sticky_rice": {
         "name": "mc:mango_sticky_rice",
         "result": "mc:mango_sticky_rice",
-        "requiredLevel": 99,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:mango_dice": 1,
@@ -1792,7 +2151,7 @@ export const SteamerRecipes = {
             "id": "mc:idli_sambar",
             "count": 2
         },
-        "requiredLevel": 121,
+        "requiredLevel": 151,
         "ingredients": {
             "mc:joshinko": 1,
             "mc:lentils": 2,
@@ -1807,28 +2166,12 @@ export const SteamerRecipes = {
             "id": "mc:momo",
             "count": 2
         },
-        "requiredLevel": 184,
+        "requiredLevel": 162,
         "ingredients": {
             "mc:flour": 1,
             "mc:chicken_minced": 1,
             "mc:onion_mizin": 1,
             "mc:grated_ginger": 1
-        }
-    },
-    "sticky_toffee": {
-        "name": "mc:sticky_toffee",
-        "result": {
-            "id": "mc:sticky_toffee",
-            "count": 3
-        },
-        "requiredLevel": 179,
-        "ingredients": {
-            "mc:flour": 1,
-            "mc:brown_sugar": 1,
-            "mc:butter": 1,
-            "minecraft:egg": 1,
-            "mc:caramel_sauce": 1,
-            "mc:plate": 1
         }
     },
     "couscous": {
@@ -1837,7 +2180,7 @@ export const SteamerRecipes = {
             "id": "mc:couscous",
             "count": 2
         },
-        "requiredLevel": 179,
+        "requiredLevel": 210,
         "ingredients": {
             "minecraft:wheat": 1,
             "mc:chickpeas": 1,
@@ -1848,26 +2191,13 @@ export const SteamerRecipes = {
             "mc:plate": 1
         }
     },
-    "dimsum_har_gow": {
-        "name": "mc:dimsum_har_gow",
-        "result": {
-            "id": "mc:dimsum_har_gow",
-            "count": 2
-        },
-        "requiredLevel": 137,
-        "ingredients": {
-            "mc:potato_starch": 1,
-            "mc:peeled_shrimp": 1,
-            "mc:bamboo_shoot": 1
-        }
-    },
     "dimsum_char_siu_bao": {
         "name": "mc:dimsum_char_siu_bao",
         "result": {
             "id": "mc:dimsum_char_siu_bao",
             "count": 2
         },
-        "requiredLevel": 238,
+        "requiredLevel": 150,
         "ingredients": {
             "mc:flour": 1,
             "mc:chashu": 1,
@@ -1881,7 +2211,7 @@ export const SteamerRecipes = {
             "id": "mc:dimsum_lo_mai_gai",
             "count": 2
         },
-        "requiredLevel": 98,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_glutinous_rice": 1,
             "mc:chicken_thigh": 1,
@@ -1895,7 +2225,7 @@ export const SteamerRecipes = {
             "id": "mc:dimsum_phoenix_claw",
             "count": 2
         },
-        "requiredLevel": 198,
+        "requiredLevel": 130,
         "ingredients": {
             "minecraft:chicken": 1,
             "mc:syoyu": 1,
@@ -1908,7 +2238,7 @@ export const SteamerRecipes = {
             "id": "mc:dimsum_custard_bun",
             "count": 2
         },
-        "requiredLevel": 84,
+        "requiredLevel": 108,
         "ingredients": {
             "mc:flour": 1,
             "mc:custard_cream": 1,
@@ -1921,7 +2251,7 @@ export const SteamerRecipes = {
             "id": "mc:dimsum_lotus_bun",
             "count": 2
         },
-        "requiredLevel": 38,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:flour": 1,
             "mc:lotus_root": 1,
@@ -1931,7 +2261,7 @@ export const SteamerRecipes = {
     "cn2_tangyuan": {
         "name": "mc:cn2_tangyuan",
         "result": "mc:cn2_tangyuan",
-        "requiredLevel": 181,
+        "requiredLevel": 164,
         "ingredients": {
             "mc:shiratamako": 1,
             "mc:sesame_paste": 1,
@@ -1942,7 +2272,7 @@ export const SteamerRecipes = {
     "in2_idli": {
         "name": "mc:in2_idli",
         "result": "mc:in2_idli",
-        "requiredLevel": 121,
+        "requiredLevel": 152,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:lentils": 1,
@@ -1953,7 +2283,7 @@ export const SteamerRecipes = {
     "me2_turkish_delight": {
         "name": "mc:me2_turkish_delight",
         "result": "mc:me2_turkish_delight",
-        "requiredLevel": 102,
+        "requiredLevel": 134,
         "ingredients": {
             "mc:corn_starch": 1,
             "minecraft:sugar": 1,
@@ -1964,7 +2294,7 @@ export const SteamerRecipes = {
     "latam2_tacos_carnitas": {
         "name": "mc:latam2_tacos_carnitas",
         "result": "mc:latam2_tacos_carnitas",
-        "requiredLevel": 194,
+        "requiredLevel": 174,
         "ingredients": {
             "mc:corn_tortilla": 1,
             "mc:pork_shoulder_loin": 1,
@@ -1976,7 +2306,7 @@ export const SteamerRecipes = {
     "latam2_fish_tacos": {
         "name": "mc:latam2_fish_tacos",
         "result": "mc:latam2_fish_tacos",
-        "requiredLevel": 194,
+        "requiredLevel": 174,
         "ingredients": {
             "mc:corn_tortilla": 1,
             "mc:white_fish_fillet": 1,
@@ -1988,7 +2318,7 @@ export const SteamerRecipes = {
     "latam2_tamales": {
         "name": "mc:latam2_tamales",
         "result": "mc:latam2_tamales",
-        "requiredLevel": 132,
+        "requiredLevel": 163,
         "ingredients": {
             "mc:cornmeal": 1,
             "mc:pork_shoulder_loin": 1,
@@ -2000,11 +2330,91 @@ export const SteamerRecipes = {
     "latam2_brigadeiro": {
         "name": "mc:latam2_brigadeiro",
         "result": "mc:latam2_brigadeiro",
-        "requiredLevel": 113,
+        "requiredLevel": 143,
         "ingredients": {
             "mc:condensed_milk": 1,
             "mc:cocoa_powder": 1,
             "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_mantou": {
+        "name": "mc:w3_mantou",
+        "result": {
+            "id": "mc:w3_mantou",
+            "count": 3
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1
+        }
+    },
+    "w3_huajuan": {
+        "name": "mc:w3_huajuan",
+        "result": {
+            "id": "mc:w3_huajuan",
+            "count": 3
+        },
+        "requiredLevel": 129,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:green_onion": 1,
+            "mc:sesame_oil": 1,
+            "mc:baking_powder": 1
+        }
+    },
+    "w3_douhua": {
+        "name": "mc:w3_douhua",
+        "result": {
+            "id": "mc:w3_douhua",
+            "count": 2
+        },
+        "requiredLevel": 97,
+        "ingredients": {
+            "mc:soy_milk": 1,
+            "mc:gelatin": 1,
+            "mc:brown_sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_amok": {
+        "name": "mc:w3_amok",
+        "result": "mc:w3_amok",
+        "requiredLevel": 163,
+        "ingredients": {
+            "mc:white_fish_fillet": 1,
+            "mc:coconut_milk": 1,
+            "mc:red_curry_paste": 1,
+            "minecraft:egg": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_momo": {
+        "name": "mc:w3_momo",
+        "result": {
+            "id": "mc:w3_momo",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chicken_minced": 1,
+            "mc:onion_mizin": 1,
+            "mc:cumin": 1
+        }
+    },
+    "w3_haggis_neeps": {
+        "name": "mc:w3_haggis_neeps",
+        "result": "mc:w3_haggis_neeps",
+        "requiredLevel": 211,
+        "ingredients": {
+            "minecraft:mutton": 1,
+            "mc:liver": 1,
+            "mc:flour": 1,
+            "mc:turnip": 1,
+            "mc:mashed_potato": 1,
             "mc:plate": 1
         }
     }

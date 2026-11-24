@@ -1,0 +1,58 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mc:placed_fruit_lime_juice",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": true
+      }
+    },
+    "components": {
+      "minecraft:block_entity": {
+        "dynamic_properties": true
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.1
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:flammable": false,
+      "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
+      "minecraft:collision_box": {
+        "origin": [
+          -2.5,
+          0,
+          -2.5
+        ],
+        "size": [
+          5.0,
+          7.2,
+          5.0
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -2.5,
+          0,
+          -2.5
+        ],
+        "size": [
+          5.0,
+          7.2,
+          5.0
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.placed_food_cup",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "placed_food_fruit_lime_juice",
+          "render_method": "alpha_test"
+        }
+      }
+    }
+  }
+}

@@ -18,7 +18,7 @@ export const RiceCookerRecipes = {
             "id": "mc:takikomi_gohan_kinoko",
             "count": 3
         },
-        "requiredLevel": 222,
+        "requiredLevel": 173,
         "ingredients": {
             "mc:rice_polished": 2,
             "mc:shiitake": 1,
@@ -34,7 +34,7 @@ export const RiceCookerRecipes = {
             "id": "mc:kuri_gohan",
             "count": 3
         },
-        "requiredLevel": 100,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:rice_polished": 2,
             "mc:glutinous_rice": 1,
@@ -49,7 +49,7 @@ export const RiceCookerRecipes = {
             "id": "mc:mame_gohan",
             "count": 3
         },
-        "requiredLevel": 82,
+        "requiredLevel": 103,
         "ingredients": {
             "mc:rice_polished": 2,
             "mc:snow_peas": 1,
@@ -63,7 +63,7 @@ export const RiceCookerRecipes = {
             "id": "mc:takenoko_gohan",
             "count": 3
         },
-        "requiredLevel": 222,
+        "requiredLevel": 173,
         "ingredients": {
             "mc:rice_polished": 2,
             "mc:bamboo_shoot": 1,
@@ -79,7 +79,7 @@ export const RiceCookerRecipes = {
             "id": "mc:takikomi_gohan",
             "count": 3
         },
-        "requiredLevel": 247,
+        "requiredLevel": 236,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:chicken_thigh": 1,
@@ -97,10 +97,25 @@ export const RiceCookerRecipes = {
             "id": "mc:tai_kamameshi",
             "count": 3
         },
-        "requiredLevel": 233,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:tai": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "buri_kamameshi": {
+        "name": "mc:buri_kamameshi",
+        "result": {
+            "id": "mc:buri_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 184,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:buri": 1,
             "mc:awase_dashi": 1,
             "mc:syoyu": 1,
             "minecraft:bowl": 1
@@ -112,10 +127,40 @@ export const RiceCookerRecipes = {
             "id": "mc:saury_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:saury": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "conger_eel_kamameshi": {
+        "name": "mc:conger_eel_kamameshi",
+        "result": {
+            "id": "mc:conger_eel_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 184,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:conger_eel": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "eel_kamameshi": {
+        "name": "mc:eel_kamameshi",
+        "result": {
+            "id": "mc:eel_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 184,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:eel": 1,
             "mc:awase_dashi": 1,
             "mc:syoyu": 1,
             "minecraft:bowl": 1
@@ -127,7 +172,7 @@ export const RiceCookerRecipes = {
             "id": "mc:ayu_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:ayu": 1,
@@ -142,7 +187,7 @@ export const RiceCookerRecipes = {
             "id": "mc:cherry_salmon_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:cherry_salmon": 1,
@@ -157,10 +202,25 @@ export const RiceCookerRecipes = {
             "id": "mc:octopus_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:octopus": 1,
+            "mc:awase_dashi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "shrimp_kamameshi": {
+        "name": "mc:shrimp_kamameshi",
+        "result": {
+            "id": "mc:shrimp_kamameshi",
+            "count": 3
+        },
+        "requiredLevel": 184,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:shrimp": 1,
             "mc:awase_dashi": 1,
             "mc:syoyu": 1,
             "minecraft:bowl": 1
@@ -172,7 +232,7 @@ export const RiceCookerRecipes = {
             "id": "mc:crab_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:crab": 1,
@@ -187,7 +247,7 @@ export const RiceCookerRecipes = {
             "id": "mc:clam_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:clam": 1,
@@ -202,7 +262,7 @@ export const RiceCookerRecipes = {
             "id": "mc:oyster_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:oyster": 1,
@@ -217,7 +277,7 @@ export const RiceCookerRecipes = {
             "id": "mc:scallop_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:scallop": 1,
@@ -232,7 +292,7 @@ export const RiceCookerRecipes = {
             "id": "mc:abalone_kamameshi",
             "count": 3
         },
-        "requiredLevel": 232,
+        "requiredLevel": 184,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:abalone": 1,
@@ -244,7 +304,7 @@ export const RiceCookerRecipes = {
     "nasi_lemak": {
         "name": "mc:nasi_lemak",
         "result": "mc:nasi_lemak",
-        "requiredLevel": 184,
+        "requiredLevel": 214,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:coconut_milk": 1,
@@ -261,7 +321,7 @@ export const RiceCookerRecipes = {
             "id": "mc:chicken_biryani",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 229,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:chicken_thigh": 1,
@@ -278,13 +338,73 @@ export const RiceCookerRecipes = {
             "id": "mc:mutton_biryani",
             "count": 2
         },
-        "requiredLevel": 169,
+        "requiredLevel": 196,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:lamb": 1,
             "mc:yogurt": 1,
             "mc:garam_masala": 1,
             "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_jushi": {
+        "name": "mc:w3_jushi",
+        "result": {
+            "id": "mc:w3_jushi",
+            "count": 2
+        },
+        "requiredLevel": 160,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:pork_thin_slices": 1,
+            "mc:hijiki": 1,
+            "minecraft:carrot": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_tai_meshi": {
+        "name": "mc:w3_tai_meshi",
+        "result": {
+            "id": "mc:w3_tai_meshi",
+            "count": 2
+        },
+        "requiredLevel": 175,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:tai": 1,
+            "mc:kombu": 1,
+            "mc:syoyu": 1,
+            "mc:cooking_sake": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_claypot_rice": {
+        "name": "mc:w3_claypot_rice",
+        "result": "mc:w3_claypot_rice",
+        "requiredLevel": 179,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:sausage": 1,
+            "mc:chicken_thigh": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_pulao": {
+        "name": "mc:w3_pulao",
+        "result": {
+            "id": "mc:w3_pulao",
+            "count": 2
+        },
+        "requiredLevel": 160,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:green_peas": 1,
+            "minecraft:carrot": 1,
+            "mc:cumin": 1,
+            "mc:butter": 1,
             "mc:plate": 1
         }
     }

@@ -26,7 +26,7 @@ export const IronBoardRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 8,
+        "requiredLevel": 61,
         "ingredients": {
             "mc:flour": 2,
             "mc:water_cup": 1
@@ -38,7 +38,7 @@ export const IronBoardRecipes = {
             "id": "mc:tortilla",
             "count": 3
         },
-        "requiredLevel": 20,
+        "requiredLevel": 49,
         "ingredients": {
             "mc:tortilla_dough": 1
         }
@@ -55,7 +55,7 @@ export const IronBoardRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 23,
+        "requiredLevel": 78,
         "ingredients": {
             "mc:corn_starch": 2,
             "mc:water_cup": 1
@@ -64,7 +64,7 @@ export const IronBoardRecipes = {
     "rice_bun": {
         "name": "mc:rice_bun",
         "result": "mc:rice_bun",
-        "requiredLevel": 8,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:cooked_rice": 2,
             "mc:syoyu": 1
@@ -76,7 +76,7 @@ export const IronBoardRecipes = {
             "id": "mc:gyutan_shioyaki",
             "count": 2
         },
-        "requiredLevel": 95,
+        "requiredLevel": 118,
         "ingredients": {
             "mc:beef_tongue": 1,
             "mc:salt": 1,
@@ -90,7 +90,7 @@ export const IronBoardRecipes = {
             "id": "mc:yakiniku_karubi",
             "count": 2
         },
-        "requiredLevel": 168,
+        "requiredLevel": 133,
         "ingredients": {
             "mc:beef_short_rib": 1,
             "mc:yakiniku_sauce": 1,
@@ -103,7 +103,7 @@ export const IronBoardRecipes = {
             "id": "mc:katsuo_tataki",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 174,
         "ingredients": {
             "mc:skipjack_fillet": 1,
             "mc:ponzu": 1,
@@ -115,7 +115,7 @@ export const IronBoardRecipes = {
     "yaki_nasu": {
         "name": "mc:yaki_nasu",
         "result": "mc:yaki_nasu",
-        "requiredLevel": 25,
+        "requiredLevel": 49,
         "ingredients": {
             "mc:eggplant": 1,
             "mc:plate": 1
@@ -124,7 +124,7 @@ export const IronBoardRecipes = {
     "yaki_onigiri": {
         "name": "mc:yaki_onigiri",
         "result": "mc:yaki_onigiri",
-        "requiredLevel": 32,
+        "requiredLevel": 72,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:syoyu": 1,
@@ -137,7 +137,7 @@ export const IronBoardRecipes = {
             "id": "mc:yakitori_momo",
             "count": 2
         },
-        "requiredLevel": 65,
+        "requiredLevel": 86,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:salt": 1,
@@ -150,7 +150,7 @@ export const IronBoardRecipes = {
             "id": "mc:negima",
             "count": 2
         },
-        "requiredLevel": 238,
+        "requiredLevel": 146,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:leek": 1,
@@ -165,7 +165,7 @@ export const IronBoardRecipes = {
             "id": "mc:kawa",
             "count": 3
         },
-        "requiredLevel": 27,
+        "requiredLevel": 68,
         "ingredients": {
             "minecraft:chicken": 1,
             "minecraft:stick": 2,
@@ -178,7 +178,7 @@ export const IronBoardRecipes = {
             "id": "mc:bonjiri",
             "count": 3
         },
-        "requiredLevel": 27,
+        "requiredLevel": 68,
         "ingredients": {
             "minecraft:chicken": 1,
             "minecraft:stick": 2,
@@ -191,7 +191,7 @@ export const IronBoardRecipes = {
             "id": "mc:butabara",
             "count": 2
         },
-        "requiredLevel": 33,
+        "requiredLevel": 82,
         "ingredients": {
             "mc:pork_boned_rib": 1,
             "minecraft:stick": 2,
@@ -204,7 +204,7 @@ export const IronBoardRecipes = {
             "id": "mc:tsukune_tsukimi",
             "count": 2
         },
-        "requiredLevel": 243,
+        "requiredLevel": 164,
         "ingredients": {
             "mc:chicken_minced": 1,
             "mc:leek_chopped": 1,
@@ -220,7 +220,7 @@ export const IronBoardRecipes = {
             "id": "mc:shime_saba_aburi",
             "count": 2
         },
-        "requiredLevel": 232,
+        "requiredLevel": 122,
         "ingredients": {
             "mc:blue_fish_fillet": 1,
             "mc:rice_vinegar": 1,
@@ -231,7 +231,7 @@ export const IronBoardRecipes = {
     "hitsumabushi": {
         "name": "mc:hitsumabushi",
         "result": "mc:hitsumabushi",
-        "requiredLevel": 267,
+        "requiredLevel": 248,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:eel_fillet": 1,
@@ -247,7 +247,7 @@ export const IronBoardRecipes = {
             "id": "mc:akashiyaki",
             "count": 2
         },
-        "requiredLevel": 210,
+        "requiredLevel": 144,
         "ingredients": {
             "minecraft:egg": 2,
             "mc:flour": 1,
@@ -262,7 +262,7 @@ export const IronBoardRecipes = {
             "id": "mc:takoyaki_sauce",
             "count": 2
         },
-        "requiredLevel": 190,
+        "requiredLevel": 165,
         "ingredients": {
             "mc:flour": 1,
             "minecraft:egg": 1,
@@ -278,7 +278,7 @@ export const IronBoardRecipes = {
             "id": "mc:katsuo_tataki_salt",
             "count": 2
         },
-        "requiredLevel": 100,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:skipjack_fillet": 1,
             "mc:salt": 1,
@@ -293,7 +293,7 @@ export const IronBoardRecipes = {
             "id": "mc:jingisukan",
             "count": 2
         },
-        "requiredLevel": 212,
+        "requiredLevel": 191,
         "ingredients": {
             "mc:lamb": 1,
             "mc:bean_sprouts": 1,
@@ -308,7 +308,7 @@ export const IronBoardRecipes = {
             "id": "mc:kiritanpo_miso",
             "count": 2
         },
-        "requiredLevel": 250,
+        "requiredLevel": 125,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:sweet_miso": 1,
@@ -318,7 +318,7 @@ export const IronBoardRecipes = {
     "gyutan_teishoku": {
         "name": "mc:gyutan_teishoku",
         "result": "mc:gyutan_teishoku",
-        "requiredLevel": 177,
+        "requiredLevel": 201,
         "ingredients": {
             "mc:beef_tongue": 1,
             "mc:salt": 1,
@@ -330,7 +330,7 @@ export const IronBoardRecipes = {
     "hamburger": {
         "name": "mc:hamburger",
         "result": "mc:hamburger",
-        "requiredLevel": 212,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:mixed_minced": 1,
@@ -342,7 +342,7 @@ export const IronBoardRecipes = {
     "yakisoba": {
         "name": "mc:yakisoba",
         "result": "mc:yakisoba",
-        "requiredLevel": 119,
+        "requiredLevel": 88,
         "ingredients": {
             "mc:noodle": 1,
             "mc:pork_thin_slices": 1,
@@ -355,7 +355,7 @@ export const IronBoardRecipes = {
     "okonomiyaki": {
         "name": "mc:okonomiyaki",
         "result": "mc:okonomiyaki",
-        "requiredLevel": 224,
+        "requiredLevel": 214,
         "ingredients": {
             "mc:flour": 1,
             "minecraft:egg": 1,
@@ -371,7 +371,7 @@ export const IronBoardRecipes = {
             "id": "mc:octopus_dumplings",
             "count": 2
         },
-        "requiredLevel": 239,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:flour": 1,
             "minecraft:egg": 1,
@@ -383,7 +383,7 @@ export const IronBoardRecipes = {
     "squid_roast": {
         "name": "mc:squid_roast",
         "result": "mc:squid_roast",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:squid": 1,
             "mc:syoyu": 1,
@@ -396,7 +396,7 @@ export const IronBoardRecipes = {
             "id": "mc:yakitori",
             "count": 2
         },
-        "requiredLevel": 89,
+        "requiredLevel": 106,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:leek": 1,
@@ -406,7 +406,7 @@ export const IronBoardRecipes = {
     "frankfurt": {
         "name": "mc:frankfurt",
         "result": "mc:frankfurt",
-        "requiredLevel": 114,
+        "requiredLevel": 90,
         "ingredients": {
             "mc:sausage": 1,
             "minecraft:stick": 2
@@ -415,7 +415,7 @@ export const IronBoardRecipes = {
     "roasted_sweet_corn": {
         "name": "mc:roasted_sweet_corn",
         "result": "mc:roasted_sweet_corn",
-        "requiredLevel": 27,
+        "requiredLevel": 64,
         "ingredients": {
             "mc:sweet_corn": 1,
             "mc:syoyu": 1,
@@ -428,7 +428,7 @@ export const IronBoardRecipes = {
             "id": "mc:omochi",
             "count": 2
         },
-        "requiredLevel": 105,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:plate": 1
@@ -437,7 +437,7 @@ export const IronBoardRecipes = {
     "cheeseburger": {
         "name": "mc:cheeseburger",
         "result": "mc:cheeseburger",
-        "requiredLevel": 267,
+        "requiredLevel": 193,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -449,7 +449,7 @@ export const IronBoardRecipes = {
     "double_cheeseburger": {
         "name": "mc:double_cheeseburger",
         "result": "mc:double_cheeseburger",
-        "requiredLevel": 274,
+        "requiredLevel": 221,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 2,
@@ -461,7 +461,7 @@ export const IronBoardRecipes = {
     "bacon_cheeseburger": {
         "name": "mc:bacon_cheeseburger",
         "result": "mc:bacon_cheeseburger",
-        "requiredLevel": 193,
+        "requiredLevel": 218,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -474,7 +474,7 @@ export const IronBoardRecipes = {
     "teriyaki_burger": {
         "name": "mc:teriyaki_burger",
         "result": "mc:teriyaki_burger",
-        "requiredLevel": 271,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:hamburger_patty": 1,
@@ -487,7 +487,7 @@ export const IronBoardRecipes = {
     "teritama_burger": {
         "name": "mc:teritama_burger",
         "result": "mc:teritama_burger",
-        "requiredLevel": 277,
+        "requiredLevel": 236,
         "ingredients": {
             "mc:buns": 1,
             "mc:hamburger_patty": 1,
@@ -500,7 +500,7 @@ export const IronBoardRecipes = {
     "tsukimi_burger": {
         "name": "mc:tsukimi_burger",
         "result": "mc:tsukimi_burger",
-        "requiredLevel": 186,
+        "requiredLevel": 212,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -513,7 +513,7 @@ export const IronBoardRecipes = {
     "teriyaki_chicken_burger": {
         "name": "mc:teriyaki_chicken_burger",
         "result": "mc:teriyaki_chicken_burger",
-        "requiredLevel": 271,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:chicken_thigh": 1,
@@ -526,7 +526,7 @@ export const IronBoardRecipes = {
     "avocado_burger": {
         "name": "mc:avocado_burger",
         "result": "mc:avocado_burger",
-        "requiredLevel": 181,
+        "requiredLevel": 209,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -539,7 +539,7 @@ export const IronBoardRecipes = {
     "mushroom_burger": {
         "name": "mc:mushroom_burger",
         "result": "mc:mushroom_burger",
-        "requiredLevel": 178,
+        "requiredLevel": 203,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -552,7 +552,7 @@ export const IronBoardRecipes = {
     "pineapple_burger": {
         "name": "mc:pineapple_burger",
         "result": "mc:pineapple_burger",
-        "requiredLevel": 274,
+        "requiredLevel": 226,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -565,7 +565,7 @@ export const IronBoardRecipes = {
     "bbq_bacon_burger": {
         "name": "mc:bbq_bacon_burger",
         "result": "mc:bbq_bacon_burger",
-        "requiredLevel": 277,
+        "requiredLevel": 245,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -578,7 +578,7 @@ export const IronBoardRecipes = {
     "chili_burger": {
         "name": "mc:chili_burger",
         "result": "mc:chili_burger",
-        "requiredLevel": 214,
+        "requiredLevel": 203,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -590,7 +590,7 @@ export const IronBoardRecipes = {
     "jalapeno_burger": {
         "name": "mc:jalapeno_burger",
         "result": "mc:jalapeno_burger",
-        "requiredLevel": 177,
+        "requiredLevel": 203,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -603,7 +603,7 @@ export const IronBoardRecipes = {
     "rice_burger": {
         "name": "mc:rice_burger",
         "result": "mc:rice_burger",
-        "requiredLevel": 199,
+        "requiredLevel": 170,
         "ingredients": {
             "mc:rice_bun": 2,
             "mc:beef_thin_slices": 1,
@@ -614,7 +614,7 @@ export const IronBoardRecipes = {
     "katsu_burger": {
         "name": "mc:katsu_burger",
         "result": "mc:katsu_burger",
-        "requiredLevel": 242,
+        "requiredLevel": 215,
         "ingredients": {
             "mc:buns": 1,
             "mc:tonkatsu": 1,
@@ -626,7 +626,7 @@ export const IronBoardRecipes = {
     "korokke_burger": {
         "name": "mc:korokke_burger",
         "result": "mc:korokke_burger",
-        "requiredLevel": 232,
+        "requiredLevel": 190,
         "ingredients": {
             "mc:buns": 1,
             "mc:croquette": 1,
@@ -638,7 +638,7 @@ export const IronBoardRecipes = {
     "hamburg_steak_burger": {
         "name": "mc:hamburg_steak_burger",
         "result": "mc:hamburg_steak_burger",
-        "requiredLevel": 242,
+        "requiredLevel": 215,
         "ingredients": {
             "mc:buns": 1,
             "mc:hamburger_patty": 1,
@@ -650,7 +650,7 @@ export const IronBoardRecipes = {
     "veggie_burger": {
         "name": "mc:veggie_burger",
         "result": "mc:veggie_burger",
-        "requiredLevel": 170,
+        "requiredLevel": 195,
         "ingredients": {
             "mc:buns": 1,
             "mc:soybeans": 2,
@@ -664,7 +664,7 @@ export const IronBoardRecipes = {
     "salmon_burger": {
         "name": "mc:salmon_burger",
         "result": "mc:salmon_burger",
-        "requiredLevel": 212,
+        "requiredLevel": 191,
         "ingredients": {
             "mc:buns": 1,
             "mc:salmon_fillet": 1,
@@ -676,7 +676,7 @@ export const IronBoardRecipes = {
     "lamb_burger": {
         "name": "mc:lamb_burger",
         "result": "mc:lamb_burger",
-        "requiredLevel": 182,
+        "requiredLevel": 209,
         "ingredients": {
             "mc:buns": 1,
             "mc:lamb": 1,
@@ -689,7 +689,7 @@ export const IronBoardRecipes = {
     "slider_set": {
         "name": "mc:slider_set",
         "result": "mc:slider_set",
-        "requiredLevel": 276,
+        "requiredLevel": 236,
         "ingredients": {
             "mc:circle_bread": 3,
             "mc:beef_patty": 1,
@@ -702,7 +702,7 @@ export const IronBoardRecipes = {
     "hot_dog": {
         "name": "mc:hot_dog",
         "result": "mc:hot_dog",
-        "requiredLevel": 165,
+        "requiredLevel": 130,
         "ingredients": {
             "mc:circle_bread": 1,
             "mc:sausage": 1,
@@ -712,7 +712,7 @@ export const IronBoardRecipes = {
     "chili_dog": {
         "name": "mc:chili_dog",
         "result": "mc:chili_dog",
-        "requiredLevel": 187,
+        "requiredLevel": 161,
         "ingredients": {
             "mc:circle_bread": 1,
             "mc:sausage": 1,
@@ -726,7 +726,7 @@ export const IronBoardRecipes = {
             "id": "mc:reuben_sandwich",
             "count": 2
         },
-        "requiredLevel": 150,
+        "requiredLevel": 173,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:corned_beef": 1,
@@ -741,7 +741,7 @@ export const IronBoardRecipes = {
             "id": "mc:cuban_sandwich",
             "count": 2
         },
-        "requiredLevel": 272,
+        "requiredLevel": 217,
         "ingredients": {
             "mc:francepan": 1,
             "mc:roasted_pork_fillet": 1,
@@ -754,7 +754,7 @@ export const IronBoardRecipes = {
     "pulled_pork_sandwich": {
         "name": "mc:pulled_pork_sandwich",
         "result": "mc:pulled_pork_sandwich",
-        "requiredLevel": 277,
+        "requiredLevel": 179,
         "ingredients": {
             "mc:buns": 1,
             "mc:pulled_pork": 1,
@@ -765,7 +765,7 @@ export const IronBoardRecipes = {
     "beef_steak": {
         "name": "mc:beef_steak",
         "result": "mc:beef_steak",
-        "requiredLevel": 102,
+        "requiredLevel": 172,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:salt": 1,
@@ -776,7 +776,7 @@ export const IronBoardRecipes = {
     "t_bone_steak": {
         "name": "mc:t_bone_steak",
         "result": "mc:t_bone_steak",
-        "requiredLevel": 114,
+        "requiredLevel": 184,
         "ingredients": {
             "minecraft:beef": 2,
             "mc:salt": 1,
@@ -787,7 +787,7 @@ export const IronBoardRecipes = {
     "burger_wafu_oroshi": {
         "name": "mc:burger_wafu_oroshi",
         "result": "mc:burger_wafu_oroshi",
-        "requiredLevel": 270,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -800,7 +800,7 @@ export const IronBoardRecipes = {
     "burger_blue_cheese": {
         "name": "mc:burger_blue_cheese",
         "result": "mc:burger_blue_cheese",
-        "requiredLevel": 210,
+        "requiredLevel": 199,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -810,23 +810,10 @@ export const IronBoardRecipes = {
             "minecraft:paper": 1
         }
     },
-    "burger_mushroom_swiss": {
-        "name": "mc:burger_mushroom_swiss",
-        "result": "mc:burger_mushroom_swiss",
-        "requiredLevel": 158,
-        "ingredients": {
-            "mc:buns": 1,
-            "mc:beef_patty": 1,
-            "mc:mushroom_slice": 1,
-            "mc:cheese": 1,
-            "mc:butter": 1,
-            "minecraft:paper": 1
-        }
-    },
     "burger_triple": {
         "name": "mc:burger_triple",
         "result": "mc:burger_triple",
-        "requiredLevel": 270,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 3,
@@ -839,7 +826,7 @@ export const IronBoardRecipes = {
     "burger_quarter": {
         "name": "mc:burger_quarter",
         "result": "mc:burger_quarter",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 2,
@@ -852,7 +839,7 @@ export const IronBoardRecipes = {
     "burger_egg": {
         "name": "mc:burger_egg",
         "result": "mc:burger_egg",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -865,7 +852,7 @@ export const IronBoardRecipes = {
     "burger_onion_ring": {
         "name": "mc:burger_onion_ring",
         "result": "mc:burger_onion_ring",
-        "requiredLevel": 274,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -879,7 +866,7 @@ export const IronBoardRecipes = {
     "burger_garlic": {
         "name": "mc:burger_garlic",
         "result": "mc:burger_garlic",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -892,7 +879,7 @@ export const IronBoardRecipes = {
     "burger_wasabi": {
         "name": "mc:burger_wasabi",
         "result": "mc:burger_wasabi",
-        "requiredLevel": 159,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -905,7 +892,7 @@ export const IronBoardRecipes = {
     "burger_mentai": {
         "name": "mc:burger_mentai",
         "result": "mc:burger_mentai",
-        "requiredLevel": 238,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:fried_chicken_fillet": 1,
@@ -918,7 +905,7 @@ export const IronBoardRecipes = {
     "burger_gratin_korokke": {
         "name": "mc:burger_gratin_korokke",
         "result": "mc:burger_gratin_korokke",
-        "requiredLevel": 218,
+        "requiredLevel": 219,
         "ingredients": {
             "mc:buns": 1,
             "mc:bechamel": 1,
@@ -932,7 +919,7 @@ export const IronBoardRecipes = {
     "burger_kani_cream": {
         "name": "mc:burger_kani_cream",
         "result": "mc:burger_kani_cream",
-        "requiredLevel": 218,
+        "requiredLevel": 219,
         "ingredients": {
             "mc:buns": 1,
             "mc:crab_meat": 1,
@@ -946,7 +933,7 @@ export const IronBoardRecipes = {
     "burger_white_fish": {
         "name": "mc:burger_white_fish",
         "result": "mc:burger_white_fish",
-        "requiredLevel": 211,
+        "requiredLevel": 199,
         "ingredients": {
             "mc:buns": 1,
             "mc:white_fish_fillet": 1,
@@ -959,7 +946,7 @@ export const IronBoardRecipes = {
     "burger_ika_fry": {
         "name": "mc:burger_ika_fry",
         "result": "mc:burger_ika_fry",
-        "requiredLevel": 218,
+        "requiredLevel": 219,
         "ingredients": {
             "mc:buns": 1,
             "mc:squid_rings": 1,
@@ -973,7 +960,7 @@ export const IronBoardRecipes = {
     "burger_shogayaki": {
         "name": "mc:burger_shogayaki",
         "result": "mc:burger_shogayaki",
-        "requiredLevel": 159,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:pork_thin_slices": 1,
@@ -986,7 +973,7 @@ export const IronBoardRecipes = {
     "burger_bulgogi": {
         "name": "mc:burger_bulgogi",
         "result": "mc:burger_bulgogi",
-        "requiredLevel": 218,
+        "requiredLevel": 219,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_thin_slices": 1,
@@ -1000,7 +987,7 @@ export const IronBoardRecipes = {
     "burger_karubi": {
         "name": "mc:burger_karubi",
         "result": "mc:burger_karubi",
-        "requiredLevel": 198,
+        "requiredLevel": 179,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_short_rib": 1,
@@ -1012,7 +999,7 @@ export const IronBoardRecipes = {
     "burger_nanban": {
         "name": "mc:burger_nanban",
         "result": "mc:burger_nanban",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:fried_chicken_fillet": 1,
@@ -1025,7 +1012,7 @@ export const IronBoardRecipes = {
     "burger_spicy_chicken": {
         "name": "mc:burger_spicy_chicken",
         "result": "mc:burger_spicy_chicken",
-        "requiredLevel": 238,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:fried_chicken_fillet": 1,
@@ -1038,7 +1025,7 @@ export const IronBoardRecipes = {
     "burger_nashville": {
         "name": "mc:burger_nashville",
         "result": "mc:burger_nashville",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:fried_chicken_fillet": 1,
@@ -1051,7 +1038,7 @@ export const IronBoardRecipes = {
     "burger_teri_pork": {
         "name": "mc:burger_teri_pork",
         "result": "mc:burger_teri_pork",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:pork_minced": 1,
@@ -1064,7 +1051,7 @@ export const IronBoardRecipes = {
     "burger_tofu": {
         "name": "mc:burger_tofu",
         "result": "mc:burger_tofu",
-        "requiredLevel": 274,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:buns": 1,
             "mc:tofu": 1,
@@ -1078,7 +1065,7 @@ export const IronBoardRecipes = {
     "burger_portobello": {
         "name": "mc:burger_portobello",
         "result": "mc:burger_portobello",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:mushroom_slice": 2,
@@ -1091,7 +1078,7 @@ export const IronBoardRecipes = {
     "burger_hawaiian": {
         "name": "mc:burger_hawaiian",
         "result": "mc:burger_hawaiian",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1104,7 +1091,7 @@ export const IronBoardRecipes = {
     "burger_mexican": {
         "name": "mc:burger_mexican",
         "result": "mc:burger_mexican",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1117,7 +1104,7 @@ export const IronBoardRecipes = {
     "burger_avocado_bacon": {
         "name": "mc:burger_avocado_bacon",
         "result": "mc:burger_avocado_bacon",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1130,7 +1117,7 @@ export const IronBoardRecipes = {
     "burger_patty_melt": {
         "name": "mc:burger_patty_melt",
         "result": "mc:burger_patty_melt",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1143,7 +1130,7 @@ export const IronBoardRecipes = {
     "burger_smash": {
         "name": "mc:burger_smash",
         "result": "mc:burger_smash",
-        "requiredLevel": 269,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 2,
@@ -1156,7 +1143,7 @@ export const IronBoardRecipes = {
     "burger_sloppy_joe": {
         "name": "mc:burger_sloppy_joe",
         "result": "mc:burger_sloppy_joe",
-        "requiredLevel": 159,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_minced_meat": 1,
@@ -1169,7 +1156,7 @@ export const IronBoardRecipes = {
     "burger_caesar_chicken": {
         "name": "mc:burger_caesar_chicken",
         "result": "mc:burger_caesar_chicken",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:chicken_breast": 1,
@@ -1182,7 +1169,7 @@ export const IronBoardRecipes = {
     "burger_gapao": {
         "name": "mc:burger_gapao",
         "result": "mc:burger_gapao",
-        "requiredLevel": 210,
+        "requiredLevel": 199,
         "ingredients": {
             "mc:buns": 1,
             "mc:chicken_minced": 1,
@@ -1195,7 +1182,7 @@ export const IronBoardRecipes = {
     "burger_curry": {
         "name": "mc:burger_curry",
         "result": "mc:burger_curry",
-        "requiredLevel": 218,
+        "requiredLevel": 219,
         "ingredients": {
             "mc:buns": 1,
             "minecraft:potato": 1,
@@ -1209,7 +1196,7 @@ export const IronBoardRecipes = {
     "burger_kimchi": {
         "name": "mc:burger_kimchi",
         "result": "mc:burger_kimchi",
-        "requiredLevel": 198,
+        "requiredLevel": 179,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1221,7 +1208,7 @@ export const IronBoardRecipes = {
     "burger_steak": {
         "name": "mc:burger_steak",
         "result": "mc:burger_steak",
-        "requiredLevel": 159,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_loin": 1,
@@ -1234,7 +1221,7 @@ export const IronBoardRecipes = {
     "burger_roast_beef": {
         "name": "mc:burger_roast_beef",
         "result": "mc:burger_roast_beef",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_loin": 1,
@@ -1247,7 +1234,7 @@ export const IronBoardRecipes = {
     "burger_shrimp_avocado": {
         "name": "mc:burger_shrimp_avocado",
         "result": "mc:burger_shrimp_avocado",
-        "requiredLevel": 159,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:peeled_shrimp": 1,
@@ -1260,7 +1247,7 @@ export const IronBoardRecipes = {
     "burger_mos_style": {
         "name": "mc:burger_mos_style",
         "result": "mc:burger_mos_style",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1273,7 +1260,7 @@ export const IronBoardRecipes = {
     "burger_sasebo": {
         "name": "mc:burger_sasebo",
         "result": "mc:burger_sasebo",
-        "requiredLevel": 193,
+        "requiredLevel": 228,
         "ingredients": {
             "mc:buns": 1,
             "mc:beef_patty": 1,
@@ -1288,7 +1275,7 @@ export const IronBoardRecipes = {
     "burger_hakodate": {
         "name": "mc:burger_hakodate",
         "result": "mc:burger_hakodate",
-        "requiredLevel": 243,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:buns": 1,
             "mc:fried_chicken_fillet": 1,
@@ -1302,7 +1289,7 @@ export const IronBoardRecipes = {
     "burger_kara_age_burger": {
         "name": "mc:burger_kara_age_burger",
         "result": "mc:burger_kara_age_burger",
-        "requiredLevel": 210,
+        "requiredLevel": 199,
         "ingredients": {
             "mc:buns": 1,
             "mc:karaage": 1,
@@ -1315,7 +1302,7 @@ export const IronBoardRecipes = {
     "burger_breakfast": {
         "name": "mc:burger_breakfast",
         "result": "mc:burger_breakfast",
-        "requiredLevel": 197,
+        "requiredLevel": 179,
         "ingredients": {
             "mc:buns": 1,
             "mc:mixed_minced": 1,
@@ -1327,7 +1314,7 @@ export const IronBoardRecipes = {
     "burger_rice_burger_kinpira": {
         "name": "mc:burger_rice_burger_kinpira",
         "result": "mc:burger_rice_burger_kinpira",
-        "requiredLevel": 158,
+        "requiredLevel": 187,
         "ingredients": {
             "mc:rice_bun": 1,
             "mc:burdock_shaved": 1,
@@ -1340,7 +1327,7 @@ export const IronBoardRecipes = {
     "burger_rice_burger_ebi": {
         "name": "mc:burger_rice_burger_ebi",
         "result": "mc:burger_rice_burger_ebi",
-        "requiredLevel": 274,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:rice_bun": 1,
             "mc:peeled_shrimp": 1,
@@ -1354,20 +1341,44 @@ export const IronBoardRecipes = {
     "tai_shioyaki": {
         "name": "mc:tai_shioyaki",
         "result": "mc:tai_shioyaki",
-        "requiredLevel": 38,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:tai": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "tai_yuan": {
+        "name": "mc:tai_yuan",
+        "result": "mc:tai_yuan",
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        }
+    },
     "buri_shioyaki": {
         "name": "mc:buri_shioyaki",
         "result": "mc:buri_shioyaki",
-        "requiredLevel": 36,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:buri": 1,
             "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "buri_yuan": {
+        "name": "mc:buri_yuan",
+        "result": "mc:buri_yuan",
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:buri": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:yuzu_peel": 1,
             "mc:plate": 1
         }
     },
@@ -1377,7 +1388,7 @@ export const IronBoardRecipes = {
             "id": "mc:tuna_tataki",
             "count": 2
         },
-        "requiredLevel": 263,
+        "requiredLevel": 165,
         "ingredients": {
             "mc:tuna": 1,
             "mc:ponzu": 1,
@@ -1389,17 +1400,32 @@ export const IronBoardRecipes = {
     "horse_mackerel_shioyaki": {
         "name": "mc:horse_mackerel_shioyaki",
         "result": "mc:horse_mackerel_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:horse_mackerel": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "horse_mackerel_sanga": {
+        "name": "mc:horse_mackerel_sanga",
+        "result": {
+            "id": "mc:horse_mackerel_sanga",
+            "count": 2
+        },
+        "requiredLevel": 128,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:shiso_leaf": 1,
+            "mc:plate": 1
+        }
+    },
     "saury_kabayaki": {
         "name": "mc:saury_kabayaki",
         "result": "mc:saury_kabayaki",
-        "requiredLevel": 248,
+        "requiredLevel": 178,
         "ingredients": {
             "mc:saury": 1,
             "mc:syoyu": 1,
@@ -1411,7 +1437,7 @@ export const IronBoardRecipes = {
     "sardine_shioyaki": {
         "name": "mc:sardine_shioyaki",
         "result": "mc:sardine_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:sardine": 1,
             "mc:salt": 1,
@@ -1421,12 +1447,27 @@ export const IronBoardRecipes = {
     "sardine_kabayaki": {
         "name": "mc:sardine_kabayaki",
         "result": "mc:sardine_kabayaki",
-        "requiredLevel": 248,
+        "requiredLevel": 178,
         "ingredients": {
             "mc:sardine": 1,
             "mc:syoyu": 1,
             "mc:mirin": 1,
             "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "sardine_sanga": {
+        "name": "mc:sardine_sanga",
+        "result": {
+            "id": "mc:sardine_sanga",
+            "count": 2
+        },
+        "requiredLevel": 128,
+        "ingredients": {
+            "mc:sardine": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:shiso_leaf": 1,
             "mc:plate": 1
         }
     },
@@ -1436,7 +1477,7 @@ export const IronBoardRecipes = {
             "id": "mc:hairtail_kirimi_shioyaki",
             "count": 2
         },
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:hairtail": 1,
             "mc:salt": 1,
@@ -1449,17 +1490,29 @@ export const IronBoardRecipes = {
             "id": "mc:spanish_mackerel_kirimi_shioyaki",
             "count": 2
         },
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:spanish_mackerel": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "spanish_mackerel_yuan": {
+        "name": "mc:spanish_mackerel_yuan",
+        "result": "mc:spanish_mackerel_yuan",
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:spanish_mackerel": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        }
+    },
     "sea_bass_shioyaki": {
         "name": "mc:sea_bass_shioyaki",
         "result": "mc:sea_bass_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:sea_bass": 1,
             "mc:salt": 1,
@@ -1469,7 +1522,7 @@ export const IronBoardRecipes = {
     "rockfish_shioyaki": {
         "name": "mc:rockfish_shioyaki",
         "result": "mc:rockfish_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:rockfish": 1,
             "mc:salt": 1,
@@ -1479,7 +1532,7 @@ export const IronBoardRecipes = {
     "conger_eel_kabayaki": {
         "name": "mc:conger_eel_kabayaki",
         "result": "mc:conger_eel_kabayaki",
-        "requiredLevel": 248,
+        "requiredLevel": 178,
         "ingredients": {
             "mc:conger_eel": 1,
             "mc:syoyu": 1,
@@ -1491,7 +1544,7 @@ export const IronBoardRecipes = {
     "conger_eel_jyu": {
         "name": "mc:conger_eel_jyu",
         "result": "mc:conger_eel_jyu",
-        "requiredLevel": 262,
+        "requiredLevel": 221,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:conger_eel": 1,
@@ -1502,7 +1555,7 @@ export const IronBoardRecipes = {
     "eel_kabayaki": {
         "name": "mc:eel_kabayaki",
         "result": "mc:eel_kabayaki",
-        "requiredLevel": 248,
+        "requiredLevel": 168,
         "ingredients": {
             "mc:eel": 1,
             "mc:syoyu": 1,
@@ -1514,7 +1567,7 @@ export const IronBoardRecipes = {
     "eel_jyu": {
         "name": "mc:eel_jyu",
         "result": "mc:eel_jyu",
-        "requiredLevel": 262,
+        "requiredLevel": 221,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:eel": 1,
@@ -1525,7 +1578,7 @@ export const IronBoardRecipes = {
     "ayu_shioyaki": {
         "name": "mc:ayu_shioyaki",
         "result": "mc:ayu_shioyaki",
-        "requiredLevel": 36,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:ayu": 1,
             "mc:salt": 1,
@@ -1535,7 +1588,7 @@ export const IronBoardRecipes = {
     "yamame_trout_shioyaki": {
         "name": "mc:yamame_trout_shioyaki",
         "result": "mc:yamame_trout_shioyaki",
-        "requiredLevel": 38,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:yamame_trout": 1,
             "mc:salt": 1,
@@ -1545,7 +1598,7 @@ export const IronBoardRecipes = {
     "rainbow_trout_shioyaki": {
         "name": "mc:rainbow_trout_shioyaki",
         "result": "mc:rainbow_trout_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:rainbow_trout": 1,
             "mc:salt": 1,
@@ -1558,17 +1611,29 @@ export const IronBoardRecipes = {
             "id": "mc:cherry_salmon_kirimi_shioyaki",
             "count": 2
         },
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:cherry_salmon": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "cherry_salmon_yuan": {
+        "name": "mc:cherry_salmon_yuan",
+        "result": "mc:cherry_salmon_yuan",
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:cherry_salmon": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        }
+    },
     "herring_shioyaki": {
         "name": "mc:herring_shioyaki",
         "result": "mc:herring_shioyaki",
-        "requiredLevel": 37,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:herring": 1,
             "mc:salt": 1,
@@ -1578,7 +1643,7 @@ export const IronBoardRecipes = {
     "capelin_shioyaki": {
         "name": "mc:capelin_shioyaki",
         "result": "mc:capelin_shioyaki",
-        "requiredLevel": 36,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:capelin": 1,
             "mc:salt": 1,
@@ -1588,7 +1653,7 @@ export const IronBoardRecipes = {
     "clam_grill_butter_shell": {
         "name": "mc:clam_grill_butter_shell",
         "result": "mc:clam_grill_butter_shell",
-        "requiredLevel": 41,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:clam": 1,
             "mc:butter": 1,
@@ -1599,7 +1664,7 @@ export const IronBoardRecipes = {
     "oyster_grill_butter_shell": {
         "name": "mc:oyster_grill_butter_shell",
         "result": "mc:oyster_grill_butter_shell",
-        "requiredLevel": 42,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:oyster": 1,
             "mc:butter": 1,
@@ -1610,7 +1675,7 @@ export const IronBoardRecipes = {
     "scallop_grill_butter_shell": {
         "name": "mc:scallop_grill_butter_shell",
         "result": "mc:scallop_grill_butter_shell",
-        "requiredLevel": 42,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:scallop": 1,
             "mc:butter": 1,
@@ -1621,7 +1686,7 @@ export const IronBoardRecipes = {
     "catfish_kabayaki": {
         "name": "mc:catfish_kabayaki",
         "result": "mc:catfish_kabayaki",
-        "requiredLevel": 248,
+        "requiredLevel": 178,
         "ingredients": {
             "mc:catfish": 1,
             "mc:syoyu": 1,
@@ -1633,71 +1698,174 @@ export const IronBoardRecipes = {
     "barracuda_shioyaki": {
         "name": "mc:barracuda_shioyaki",
         "result": "mc:barracuda_shioyaki",
-        "requiredLevel": 36,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:barracuda": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "barracuda_yuan": {
+        "name": "mc:barracuda_yuan",
+        "result": "mc:barracuda_yuan",
+        "requiredLevel": 159,
+        "ingredients": {
+            "mc:barracuda": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "mc:yuzu_peel": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_onion_grilled": {
         "name": "mc:veg_onion_grilled",
         "result": "mc:veg_onion_grilled",
-        "requiredLevel": 32,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:onion": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_onion_kushiyaki": {
+        "name": "mc:veg_onion_kushiyaki",
+        "result": {
+            "id": "mc:veg_onion_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:onion": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_tomato_grilled": {
         "name": "mc:veg_tomato_grilled",
         "result": "mc:veg_tomato_grilled",
-        "requiredLevel": 32,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:tomato": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_eggplant_kushiyaki": {
+        "name": "mc:veg_eggplant_kushiyaki",
+        "result": {
+            "id": "mc:veg_eggplant_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:eggplant": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
+    "veg_corn_kushiyaki": {
+        "name": "mc:veg_corn_kushiyaki",
+        "result": {
+            "id": "mc:veg_corn_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:sweet_corn": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_bell_pepper_grilled": {
         "name": "mc:veg_bell_pepper_grilled",
         "result": "mc:veg_bell_pepper_grilled",
-        "requiredLevel": 31,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:bell_pepper": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_bell_pepper_kushiyaki": {
+        "name": "mc:veg_bell_pepper_kushiyaki",
+        "result": {
+            "id": "mc:veg_bell_pepper_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:bell_pepper": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_leek_grilled": {
         "name": "mc:veg_leek_grilled",
         "result": "mc:veg_leek_grilled",
-        "requiredLevel": 32,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:leek": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_leek_kushiyaki": {
+        "name": "mc:veg_leek_kushiyaki",
+        "result": {
+            "id": "mc:veg_leek_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:leek": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_asparagus_grilled": {
         "name": "mc:veg_asparagus_grilled",
         "result": "mc:veg_asparagus_grilled",
-        "requiredLevel": 31,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:asparagus": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_asparagus_kushiyaki": {
+        "name": "mc:veg_asparagus_kushiyaki",
+        "result": {
+            "id": "mc:veg_asparagus_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:asparagus": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_zucchini_grilled": {
         "name": "mc:veg_zucchini_grilled",
         "result": "mc:veg_zucchini_grilled",
-        "requiredLevel": 32,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:zucchini": 1,
             "mc:salt": 1,
             "mc:plate": 1
+        }
+    },
+    "veg_zucchini_kushiyaki": {
+        "name": "mc:veg_zucchini_kushiyaki",
+        "result": {
+            "id": "mc:veg_zucchini_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:zucchini": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
         }
     },
     "veg_taro_dengaku": {
@@ -1706,7 +1874,7 @@ export const IronBoardRecipes = {
             "id": "mc:veg_taro_dengaku",
             "count": 2
         },
-        "requiredLevel": 248,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:taro": 1,
             "mc:sweet_miso": 1,
@@ -1717,7 +1885,7 @@ export const IronBoardRecipes = {
     "veg_nagaimo_grilled": {
         "name": "mc:veg_nagaimo_grilled",
         "result": "mc:veg_nagaimo_grilled",
-        "requiredLevel": 32,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:nagaimo": 1,
             "mc:salt": 1,
@@ -1727,17 +1895,43 @@ export const IronBoardRecipes = {
     "veg_shiitake_grilled": {
         "name": "mc:veg_shiitake_grilled",
         "result": "mc:veg_shiitake_grilled",
-        "requiredLevel": 65,
+        "requiredLevel": 76,
         "ingredients": {
             "mc:shiitake": 1,
             "mc:salt": 1,
             "mc:plate": 1
         }
     },
+    "veg_shiitake_kushiyaki": {
+        "name": "mc:veg_shiitake_kushiyaki",
+        "result": {
+            "id": "mc:veg_shiitake_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 84,
+        "ingredients": {
+            "mc:shiitake": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
+    "veg_garlic_kushiyaki": {
+        "name": "mc:veg_garlic_kushiyaki",
+        "result": {
+            "id": "mc:veg_garlic_kushiyaki",
+            "count": 2
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:garlic": 1,
+            "minecraft:stick": 2,
+            "mc:salt": 1
+        }
+    },
     "veg_bamboo_grilled": {
         "name": "mc:veg_bamboo_grilled",
         "result": "mc:veg_bamboo_grilled",
-        "requiredLevel": 115,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:bamboo_shoot": 1,
             "mc:salt": 1,
@@ -1747,7 +1941,7 @@ export const IronBoardRecipes = {
     "veg_avocado_grilled": {
         "name": "mc:veg_avocado_grilled",
         "result": "mc:veg_avocado_grilled",
-        "requiredLevel": 31,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:avocado": 1,
             "mc:salt": 1,
@@ -1760,7 +1954,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_thin_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:beef_thin_slices": 1,
             "mc:yakiniku_sauce": 1,
@@ -1773,7 +1967,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_rib_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:beef_short_rib": 1,
             "mc:yakiniku_sauce": 1,
@@ -1786,7 +1980,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_rib_shioyaki",
             "count": 2
         },
-        "requiredLevel": 100,
+        "requiredLevel": 123,
         "ingredients": {
             "mc:beef_short_rib": 1,
             "mc:salt": 1,
@@ -1800,11 +1994,25 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_tongue_yakitori",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:beef_tongue": 1,
             "minecraft:stick": 2,
             "mc:salt": 1
+        }
+    },
+    "meat_beef_tongue_tataki": {
+        "name": "mc:meat_beef_tongue_tataki",
+        "result": {
+            "id": "mc:meat_beef_tongue_tataki",
+            "count": 2
+        },
+        "requiredLevel": 146,
+        "ingredients": {
+            "mc:beef_tongue": 1,
+            "mc:ponzu": 1,
+            "mc:garlic": 1,
+            "mc:plate": 1
         }
     },
     "meat_beef_loin_tataki": {
@@ -1813,7 +2021,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_loin_tataki",
             "count": 2
         },
-        "requiredLevel": 260,
+        "requiredLevel": 146,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:ponzu": 1,
@@ -1827,7 +2035,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_beef_loin_yakiniku",
             "count": 2
         },
-        "requiredLevel": 156,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:yakiniku_sauce": 1,
@@ -1840,7 +2048,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_pork_loin_shioyaki",
             "count": 2
         },
-        "requiredLevel": 51,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:pork_loin": 1,
             "mc:salt": 1,
@@ -1854,7 +2062,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_pork_rib_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:pork_boned_rib": 1,
             "mc:yakiniku_sauce": 1,
@@ -1867,7 +2075,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_pork_shoulder_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:pork_shoulder_loin": 1,
             "mc:yakiniku_sauce": 1,
@@ -1880,7 +2088,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_pork_shoulder_tare_yaki",
             "count": 2
         },
-        "requiredLevel": 237,
+        "requiredLevel": 141,
         "ingredients": {
             "mc:pork_shoulder_loin": 1,
             "minecraft:stick": 2,
@@ -1894,7 +2102,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_thigh_yakitori",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "minecraft:stick": 2,
@@ -1907,7 +2115,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_thigh_tare_yaki",
             "count": 2
         },
-        "requiredLevel": 237,
+        "requiredLevel": 141,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "minecraft:stick": 2,
@@ -1921,7 +2129,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_thigh_shioyaki",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 123,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:salt": 1,
@@ -1935,7 +2143,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_breast_shioyaki",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 123,
         "ingredients": {
             "mc:chicken_breast": 1,
             "mc:salt": 1,
@@ -1949,7 +2157,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_breast_yakitori",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:chicken_breast": 1,
             "minecraft:stick": 2,
@@ -1962,7 +2170,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_breast_tataki",
             "count": 2
         },
-        "requiredLevel": 260,
+        "requiredLevel": 146,
         "ingredients": {
             "mc:chicken_breast": 1,
             "mc:ponzu": 1,
@@ -1976,7 +2184,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_wing_shioyaki",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 123,
         "ingredients": {
             "mc:chicken_wing": 1,
             "mc:salt": 1,
@@ -1990,7 +2198,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_chicken_wing_tare_yaki",
             "count": 2
         },
-        "requiredLevel": 237,
+        "requiredLevel": 141,
         "ingredients": {
             "mc:chicken_wing": 1,
             "minecraft:stick": 2,
@@ -2004,7 +2212,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_liver_yakitori",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:liver": 1,
             "minecraft:stick": 2,
@@ -2017,7 +2225,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_liver_tare_yaki",
             "count": 2
         },
-        "requiredLevel": 237,
+        "requiredLevel": 141,
         "ingredients": {
             "mc:liver": 1,
             "minecraft:stick": 2,
@@ -2031,7 +2239,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_lamb_shioyaki",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 123,
         "ingredients": {
             "mc:lamb": 1,
             "mc:salt": 1,
@@ -2045,7 +2253,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_lamb_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "mc:lamb": 1,
             "mc:yakiniku_sauce": 1,
@@ -2058,11 +2266,25 @@ export const IronBoardRecipes = {
             "id": "mc:meat_lamb_yakitori",
             "count": 2
         },
-        "requiredLevel": 82,
+        "requiredLevel": 100,
         "ingredients": {
             "mc:lamb": 1,
             "minecraft:stick": 2,
             "mc:salt": 1
+        }
+    },
+    "meat_lamb_tataki": {
+        "name": "mc:meat_lamb_tataki",
+        "result": {
+            "id": "mc:meat_lamb_tataki",
+            "count": 2
+        },
+        "requiredLevel": 146,
+        "ingredients": {
+            "mc:lamb": 1,
+            "mc:ponzu": 1,
+            "mc:garlic": 1,
+            "mc:plate": 1
         }
     },
     "meat_mutton_yakiniku": {
@@ -2071,7 +2293,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_mutton_yakiniku",
             "count": 2
         },
-        "requiredLevel": 157,
+        "requiredLevel": 124,
         "ingredients": {
             "minecraft:mutton": 1,
             "mc:yakiniku_sauce": 1,
@@ -2084,7 +2306,7 @@ export const IronBoardRecipes = {
             "id": "mc:meat_mince_tsukune",
             "count": 2
         },
-        "requiredLevel": 251,
+        "requiredLevel": 190,
         "ingredients": {
             "mc:mixed_minced": 1,
             "mc:leek_chopped": 1,
@@ -2097,7 +2319,7 @@ export const IronBoardRecipes = {
     "meat_sausage_grilled_sausage": {
         "name": "mc:meat_sausage_grilled_sausage",
         "result": "mc:meat_sausage_grilled_sausage",
-        "requiredLevel": 105,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:sausage": 1,
             "mc:plate": 1
@@ -2106,7 +2328,7 @@ export const IronBoardRecipes = {
     "meat_ham_grilled_sausage": {
         "name": "mc:meat_ham_grilled_sausage",
         "result": "mc:meat_ham_grilled_sausage",
-        "requiredLevel": 55,
+        "requiredLevel": 69,
         "ingredients": {
             "mc:ham": 1,
             "mc:plate": 1
@@ -2115,7 +2337,7 @@ export const IronBoardRecipes = {
     "meat_atsuage_grilled_sausage": {
         "name": "mc:meat_atsuage_grilled_sausage",
         "result": "mc:meat_atsuage_grilled_sausage",
-        "requiredLevel": 172,
+        "requiredLevel": 90,
         "ingredients": {
             "mc:atsuage": 1,
             "mc:plate": 1
@@ -2127,7 +2349,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_anko",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:koshian": 1,
@@ -2140,7 +2362,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_matcha",
             "count": 2
         },
-        "requiredLevel": 164,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:matcha": 1,
@@ -2153,7 +2375,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_choco",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:cocoa_powder": 1,
@@ -2166,7 +2388,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_cheese",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:cream_cheese": 1,
@@ -2179,7 +2401,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 164,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:mashed_sweet_potato": 1,
@@ -2192,7 +2414,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_caramel",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:caramel_sauce": 1,
@@ -2205,7 +2427,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_chestnut",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:chestnut_paste": 1,
@@ -2218,7 +2440,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_black_sesame",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:sesame_seed_powder": 1,
@@ -2231,7 +2453,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_pumpkin",
             "count": 2
         },
-        "requiredLevel": 164,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:pumpkin_dice": 1,
@@ -2244,7 +2466,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_taiyaki_kinako",
             "count": 2
         },
-        "requiredLevel": 164,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:kinako": 1,
@@ -2257,7 +2479,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_anko",
             "count": 2
         },
-        "requiredLevel": 162,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:koshian": 1,
@@ -2270,7 +2492,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_matcha",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:matcha": 1,
@@ -2283,7 +2505,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_choco",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:cocoa_powder": 1,
@@ -2296,7 +2518,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_cheese",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:cream_cheese": 1,
@@ -2309,7 +2531,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_black_sesame",
             "count": 2
         },
-        "requiredLevel": 162,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:sesame_seed_powder": 1,
@@ -2322,7 +2544,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:mashed_sweet_potato": 1,
@@ -2335,7 +2557,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_chestnut",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:chestnut_paste": 1,
@@ -2348,7 +2570,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_caramel",
             "count": 2
         },
-        "requiredLevel": 162,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:caramel_sauce": 1,
@@ -2361,7 +2583,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_imagawayaki_pumpkin",
             "count": 2
         },
-        "requiredLevel": 163,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:pancake_batter": 1,
             "mc:pumpkin_dice": 1,
@@ -2374,7 +2596,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_plain",
             "count": 4
         },
-        "requiredLevel": 36,
+        "requiredLevel": 45,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2387,7 +2609,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_salt",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2401,7 +2623,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_black_sesame",
             "count": 4
         },
-        "requiredLevel": 93,
+        "requiredLevel": 72,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2415,7 +2637,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_miso",
             "count": 4
         },
-        "requiredLevel": 235,
+        "requiredLevel": 82,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2429,7 +2651,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_brown_sugar",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2443,7 +2665,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_peanut",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2457,7 +2679,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_cheese",
             "count": 4
         },
-        "requiredLevel": 93,
+        "requiredLevel": 72,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2471,7 +2693,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_matcha",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2485,7 +2707,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_yuzu",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2499,7 +2721,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_kinako",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2513,7 +2735,7 @@ export const IronBoardRecipes = {
             "id": "mc:sw_senbei_walnut",
             "count": 4
         },
-        "requiredLevel": 46,
+        "requiredLevel": 62,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:syoyu": 1,
@@ -2524,7 +2746,7 @@ export const IronBoardRecipes = {
     "okonomi_buta": {
         "name": "mc:okonomi_buta",
         "result": "mc:okonomi_buta",
-        "requiredLevel": 224,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2539,7 +2761,7 @@ export const IronBoardRecipes = {
     "okonomi_ika": {
         "name": "mc:okonomi_ika",
         "result": "mc:okonomi_ika",
-        "requiredLevel": 215,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2553,7 +2775,7 @@ export const IronBoardRecipes = {
     "okonomi_mix": {
         "name": "mc:okonomi_mix",
         "result": "mc:okonomi_mix",
-        "requiredLevel": 224,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2568,7 +2790,7 @@ export const IronBoardRecipes = {
     "okonomi_modan": {
         "name": "mc:okonomi_modan",
         "result": "mc:okonomi_modan",
-        "requiredLevel": 215,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2582,7 +2804,7 @@ export const IronBoardRecipes = {
     "okonomi_hiroshima": {
         "name": "mc:okonomi_hiroshima",
         "result": "mc:okonomi_hiroshima",
-        "requiredLevel": 224,
+        "requiredLevel": 231,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2597,7 +2819,7 @@ export const IronBoardRecipes = {
     "okonomi_negiyaki": {
         "name": "mc:okonomi_negiyaki",
         "result": "mc:okonomi_negiyaki",
-        "requiredLevel": 276,
+        "requiredLevel": 243,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2612,7 +2834,7 @@ export const IronBoardRecipes = {
     "okonomi_mochi_cheese": {
         "name": "mc:okonomi_mochi_cheese",
         "result": "mc:okonomi_mochi_cheese",
-        "requiredLevel": 215,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2626,7 +2848,7 @@ export const IronBoardRecipes = {
     "okonomi_kimchi": {
         "name": "mc:okonomi_kimchi",
         "result": "mc:okonomi_kimchi",
-        "requiredLevel": 215,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2640,7 +2862,7 @@ export const IronBoardRecipes = {
     "okonomi_monja": {
         "name": "mc:okonomi_monja",
         "result": "mc:okonomi_monja",
-        "requiredLevel": 233,
+        "requiredLevel": 252,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2656,7 +2878,7 @@ export const IronBoardRecipes = {
     "okonomi_tonpeiyaki": {
         "name": "mc:okonomi_tonpeiyaki",
         "result": "mc:okonomi_tonpeiyaki",
-        "requiredLevel": 215,
+        "requiredLevel": 210,
         "ingredients": {
             "mc:flour": 1,
             "mc:cabbage_chopped": 1,
@@ -2670,7 +2892,7 @@ export const IronBoardRecipes = {
     "yakisoba_shio": {
         "name": "mc:yakisoba_shio",
         "result": "mc:yakisoba_shio",
-        "requiredLevel": 160,
+        "requiredLevel": 189,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2684,7 +2906,7 @@ export const IronBoardRecipes = {
     "yakisoba_shoyu": {
         "name": "mc:yakisoba_shoyu",
         "result": "mc:yakisoba_shoyu",
-        "requiredLevel": 143,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2697,7 +2919,7 @@ export const IronBoardRecipes = {
     "yakisoba_seafood": {
         "name": "mc:yakisoba_seafood",
         "result": "mc:yakisoba_seafood",
-        "requiredLevel": 160,
+        "requiredLevel": 189,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2711,7 +2933,7 @@ export const IronBoardRecipes = {
     "yakisoba_omusoba": {
         "name": "mc:yakisoba_omusoba",
         "result": "mc:yakisoba_omusoba",
-        "requiredLevel": 220,
+        "requiredLevel": 221,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2726,7 +2948,7 @@ export const IronBoardRecipes = {
     "yakisoba_yokote": {
         "name": "mc:yakisoba_yokote",
         "result": "mc:yakisoba_yokote",
-        "requiredLevel": 179,
+        "requiredLevel": 209,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2741,7 +2963,7 @@ export const IronBoardRecipes = {
     "yakisoba_kata": {
         "name": "mc:yakisoba_kata",
         "result": "mc:yakisoba_kata",
-        "requiredLevel": 179,
+        "requiredLevel": 209,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2756,7 +2978,7 @@ export const IronBoardRecipes = {
     "yakisoba_fuji": {
         "name": "mc:yakisoba_fuji",
         "result": "mc:yakisoba_fuji",
-        "requiredLevel": 212,
+        "requiredLevel": 201,
         "ingredients": {
             "mc:noodle": 1,
             "mc:cabbage_chopped": 1,
@@ -2770,7 +2992,7 @@ export const IronBoardRecipes = {
     "yaki_udon": {
         "name": "mc:yaki_udon",
         "result": "mc:yaki_udon",
-        "requiredLevel": 143,
+        "requiredLevel": 161,
         "ingredients": {
             "mc:udon_noodle": 1,
             "mc:pork_thin_slices": 1,
@@ -2785,7 +3007,7 @@ export const IronBoardRecipes = {
             "id": "mc:samgyeopsal",
             "count": 2
         },
-        "requiredLevel": 205,
+        "requiredLevel": 181,
         "ingredients": {
             "mc:pork_boned_rib": 1,
             "mc:lettuce_leaf": 1,
@@ -2800,7 +3022,7 @@ export const IronBoardRecipes = {
             "id": "mc:dakgalbi",
             "count": 2
         },
-        "requiredLevel": 219,
+        "requiredLevel": 211,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:cabbage_chopped": 1,
@@ -2816,7 +3038,7 @@ export const IronBoardRecipes = {
             "id": "mc:cheese_dakgalbi",
             "count": 2
         },
-        "requiredLevel": 219,
+        "requiredLevel": 214,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:cabbage_chopped": 1,
@@ -2832,7 +3054,7 @@ export const IronBoardRecipes = {
             "id": "mc:moo_ping",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:pork_shoulder_loin": 1,
             "mc:fish_sauce": 1,
@@ -2858,7 +3080,7 @@ export const IronBoardRecipes = {
     "com_tam": {
         "name": "mc:com_tam",
         "result": "mc:com_tam",
-        "requiredLevel": 168,
+        "requiredLevel": 193,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:pork_chop": 1,
@@ -2874,7 +3096,7 @@ export const IronBoardRecipes = {
             "id": "mc:satay_ayam",
             "count": 2
         },
-        "requiredLevel": 181,
+        "requiredLevel": 154,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:turmeric_powder": 1,
@@ -2885,7 +3107,7 @@ export const IronBoardRecipes = {
     "currywurst": {
         "name": "mc:currywurst",
         "result": "mc:currywurst",
-        "requiredLevel": 156,
+        "requiredLevel": 129,
         "ingredients": {
             "mc:sausage": 2,
             "mc:tomato_catsup": 1,
@@ -2896,7 +3118,7 @@ export const IronBoardRecipes = {
     "full_breakfast": {
         "name": "mc:full_breakfast",
         "result": "mc:full_breakfast",
-        "requiredLevel": 233,
+        "requiredLevel": 245,
         "ingredients": {
             "minecraft:egg": 1,
             "mc:bacon": 1,
@@ -2910,7 +3132,7 @@ export const IronBoardRecipes = {
     "shawarma": {
         "name": "mc:shawarma",
         "result": "mc:shawarma",
-        "requiredLevel": 239,
+        "requiredLevel": 212,
         "ingredients": {
             "mc:pita": 1,
             "mc:chicken_thigh": 1,
@@ -2924,7 +3146,7 @@ export const IronBoardRecipes = {
     "doner_kebab": {
         "name": "mc:doner_kebab",
         "result": "mc:doner_kebab",
-        "requiredLevel": 238,
+        "requiredLevel": 212,
         "ingredients": {
             "mc:pita": 1,
             "mc:lamb": 1,
@@ -2941,7 +3163,7 @@ export const IronBoardRecipes = {
             "id": "mc:shish_kebab",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 151,
         "ingredients": {
             "mc:lamb": 1,
             "mc:bell_pepper": 1,
@@ -2956,7 +3178,7 @@ export const IronBoardRecipes = {
             "id": "mc:tacos_al_pastor",
             "count": 2
         },
-        "requiredLevel": 207,
+        "requiredLevel": 183,
         "ingredients": {
             "mc:corn_tortilla": 1,
             "mc:pork_shoulder_loin": 1,
@@ -2972,7 +3194,7 @@ export const IronBoardRecipes = {
             "id": "mc:beef_tacos",
             "count": 2
         },
-        "requiredLevel": 187,
+        "requiredLevel": 171,
         "ingredients": {
             "mc:corn_tortilla": 1,
             "mc:beef_minced_meat": 1,
@@ -2985,7 +3207,7 @@ export const IronBoardRecipes = {
     "burrito": {
         "name": "mc:burrito",
         "result": "mc:burrito",
-        "requiredLevel": 222,
+        "requiredLevel": 226,
         "ingredients": {
             "mc:tortilla": 1,
             "mc:cooked_rice": 1,
@@ -3002,7 +3224,7 @@ export const IronBoardRecipes = {
             "id": "mc:churrasco",
             "count": 2
         },
-        "requiredLevel": 84,
+        "requiredLevel": 151,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:salt": 1,
@@ -3015,7 +3237,7 @@ export const IronBoardRecipes = {
             "id": "mc:arepa",
             "count": 2
         },
-        "requiredLevel": 100,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:cornmeal": 1,
             "mc:cheese": 1,
@@ -3027,7 +3249,7 @@ export const IronBoardRecipes = {
     "sea2_moo_ping": {
         "name": "mc:sea2_moo_ping",
         "result": "mc:sea2_moo_ping",
-        "requiredLevel": 127,
+        "requiredLevel": 158,
         "ingredients": {
             "mc:pork_shoulder_loin": 1,
             "mc:fish_sauce": 1,
@@ -3038,7 +3260,7 @@ export const IronBoardRecipes = {
     "sea2_satay": {
         "name": "mc:sea2_satay",
         "result": "mc:sea2_satay",
-        "requiredLevel": 127,
+        "requiredLevel": 158,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:turmeric_powder": 1,
@@ -3049,7 +3271,7 @@ export const IronBoardRecipes = {
     "me2_kofta": {
         "name": "mc:me2_kofta",
         "result": "mc:me2_kofta",
-        "requiredLevel": 107,
+        "requiredLevel": 140,
         "ingredients": {
             "mc:lamb": 1,
             "mc:onion_slice": 1,
@@ -3061,7 +3283,7 @@ export const IronBoardRecipes = {
     "latam2_picanha": {
         "name": "mc:latam2_picanha",
         "result": "mc:latam2_picanha",
-        "requiredLevel": 51,
+        "requiredLevel": 119,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:salt": 1,
@@ -3071,12 +3293,268 @@ export const IronBoardRecipes = {
     "eu2_souvlaki": {
         "name": "mc:eu2_souvlaki",
         "result": "mc:eu2_souvlaki",
-        "requiredLevel": 115,
+        "requiredLevel": 149,
         "ingredients": {
             "mc:pork_shoulder_loin": 1,
             "mc:lemon": 1,
             "minecraft:stick": 2,
             "mc:yogurt": 1
+        }
+    },
+    "w3_hot_sando": {
+        "name": "mc:w3_hot_sando",
+        "result": "mc:w3_hot_sando",
+        "requiredLevel": 131,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:ham": 1,
+            "mc:cheese": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_yaki_onigiri": {
+        "name": "mc:w3_yaki_onigiri",
+        "result": {
+            "id": "mc:w3_yaki_onigiri",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:miso": 1,
+            "mc:mirin": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_sanma_kabayaki_don": {
+        "name": "mc:w3_sanma_kabayaki_don",
+        "result": "mc:w3_sanma_kabayaki_don",
+        "requiredLevel": 217,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:saury": 1,
+            "mc:syoyu": 1,
+            "mc:mirin": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_hamachi_kama": {
+        "name": "mc:w3_hamachi_kama",
+        "result": "mc:w3_hamachi_kama",
+        "requiredLevel": 94,
+        "ingredients": {
+            "mc:buri": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_roujiamo": {
+        "name": "mc:w3_roujiamo",
+        "result": "mc:w3_roujiamo",
+        "requiredLevel": 138,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:pork_shoulder_loin": 1,
+            "mc:syoyu": 1,
+            "mc:star_anise": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_bungeoppang": {
+        "name": "mc:w3_bungeoppang",
+        "result": {
+            "id": "mc:w3_bungeoppang",
+            "count": 2
+        },
+        "requiredLevel": 86,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:koshian": 1,
+            "minecraft:egg": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_roti_canai": {
+        "name": "mc:w3_roti_canai",
+        "result": {
+            "id": "mc:w3_roti_canai",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:butter": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_seekh_kebab": {
+        "name": "mc:w3_seekh_kebab",
+        "result": {
+            "id": "mc:w3_seekh_kebab",
+            "count": 2
+        },
+        "requiredLevel": 169,
+        "ingredients": {
+            "mc:lamb": 1,
+            "mc:onion_mizin": 1,
+            "mc:garam_masala": 1,
+            "mc:cilantro": 1,
+            "minecraft:stick": 2
+        }
+    },
+    "w3_kottu": {
+        "name": "mc:w3_kottu",
+        "result": "mc:w3_kottu",
+        "requiredLevel": 199,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chicken_thigh": 1,
+            "mc:cabbage_chopped": 1,
+            "minecraft:egg": 1,
+            "mc:curry_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_iskender": {
+        "name": "mc:w3_iskender",
+        "result": "mc:w3_iskender",
+        "requiredLevel": 220,
+        "ingredients": {
+            "mc:beef_thin_slices": 1,
+            "mc:naan": 1,
+            "mc:tomato_sauce": 1,
+            "mc:yogurt": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_suya": {
+        "name": "mc:w3_suya",
+        "result": {
+            "id": "mc:w3_suya",
+            "count": 2
+        },
+        "requiredLevel": 146,
+        "ingredients": {
+            "mc:beef_thin_slices": 1,
+            "mc:peanut": 1,
+            "mc:chili_powder": 1,
+            "minecraft:stick": 2
+        }
+    },
+    "w3_peri_peri": {
+        "name": "mc:w3_peri_peri",
+        "result": {
+            "id": "mc:w3_peri_peri",
+            "count": 2
+        },
+        "requiredLevel": 178,
+        "ingredients": {
+            "mc:chicken_thigh": 1,
+            "mc:chili_pepper": 2,
+            "mc:lemon_juice": 1,
+            "mc:garlic": 1,
+            "mc:ovlive_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_bratwurst_sauer": {
+        "name": "mc:w3_bratwurst_sauer",
+        "result": "mc:w3_bratwurst_sauer",
+        "requiredLevel": 161,
+        "ingredients": {
+            "mc:sausage": 2,
+            "mc:sauerkraut": 1,
+            "mc:mustard": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_gyros": {
+        "name": "mc:w3_gyros",
+        "result": "mc:w3_gyros",
+        "requiredLevel": 222,
+        "ingredients": {
+            "mc:pork_thin_slices": 1,
+            "mc:naan": 1,
+            "mc:tomato": 1,
+            "mc:onion_slice": 1,
+            "mc:yogurt": 1,
+            "mc:cucumber_slice": 1,
+            "minecraft:paper": 1
+        }
+    },
+    "w3_crumpet": {
+        "name": "mc:w3_crumpet",
+        "result": {
+            "id": "mc:w3_crumpet",
+            "count": 3
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:milk_bucket": 1,
+            "mc:baking_powder": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_philly_cheesesteak": {
+        "name": "mc:w3_philly_cheesesteak",
+        "result": "mc:w3_philly_cheesesteak",
+        "requiredLevel": 196,
+        "ingredients": {
+            "mc:francepan": 1,
+            "mc:beef_thin_slices": 1,
+            "mc:cheese": 1,
+            "mc:onion_slice": 1,
+            "mc:bell_pepper_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_pancake_stack": {
+        "name": "mc:w3_pancake_stack",
+        "result": "mc:w3_pancake_stack",
+        "requiredLevel": 181,
+        "ingredients": {
+            "mc:pancake_batter": 1,
+            "mc:maple_syrup": 1,
+            "mc:bacon": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_anticuchos": {
+        "name": "mc:w3_anticuchos",
+        "result": {
+            "id": "mc:w3_anticuchos",
+            "count": 2
+        },
+        "requiredLevel": 173,
+        "ingredients": {
+            "mc:liver": 1,
+            "mc:chili_powder": 1,
+            "mc:rice_vinegar": 1,
+            "mc:cumin": 1,
+            "minecraft:stick": 2
+        }
+    },
+    "w3_pupusa": {
+        "name": "mc:w3_pupusa",
+        "result": {
+            "id": "mc:w3_pupusa",
+            "count": 2
+        },
+        "requiredLevel": 173,
+        "ingredients": {
+            "mc:cornmeal": 1,
+            "mc:cheese": 1,
+            "mc:adzuki_beans": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:rice_vinegar": 1,
+            "mc:plate": 1
         }
     }
     // Food catalog end

@@ -24,7 +24,7 @@ export const FryStewRecipes = {
             "id": "mc:aburaage",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 113,
         "needTemp": [
             110,
             130
@@ -36,13 +36,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 286.2,
+        "baseXp": 190.8
     },
     "atsuage": {
         "name": "mc:atsuage",
         "result": "mc:atsuage",
-        "requiredLevel": 74,
+        "requiredLevel": 89,
         "needTemp": [
             170,
             190
@@ -54,8 +54,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 192.6,
-        "baseXp": 128.4
+        "baseMoney": 228.6,
+        "baseXp": 152.4
     },
     "satsuma_age": {
         "name": "mc:satsuma_age",
@@ -63,7 +63,7 @@ export const FryStewRecipes = {
             "id": "mc:satsuma_age",
             "count": 2
         },
-        "requiredLevel": 84,
+        "requiredLevel": 188,
         "needTemp": [
             160,
             175
@@ -76,8 +76,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 216.6,
-        "baseXp": 144.4
+        "baseMoney": 466.2,
+        "baseXp": 310.8
     },
     "tortilla_chips": {
         "name": "mc:tortilla_chips",
@@ -85,7 +85,7 @@ export const FryStewRecipes = {
             "id": "mc:tortilla_chips",
             "count": 3
         },
-        "requiredLevel": 84,
+        "requiredLevel": 109,
         "needTemp": [
             170,
             185
@@ -98,8 +98,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 216.6,
-        "baseXp": 144.4
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "prawn_crackers": {
         "name": "mc:prawn_crackers",
@@ -107,7 +107,7 @@ export const FryStewRecipes = {
             "id": "mc:prawn_crackers",
             "count": 4
         },
-        "requiredLevel": 45,
+        "requiredLevel": 176,
         "needTemp": [
             170,
             190
@@ -120,8 +120,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 123.0,
-        "baseXp": 82.0
+        "baseMoney": 437.4,
+        "baseXp": 291.6
     },
     "karaage": {
         "name": "mc:karaage",
@@ -129,7 +129,7 @@ export const FryStewRecipes = {
             "id": "mc:karaage",
             "count": 3
         },
-        "requiredLevel": 182,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -148,8 +148,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 451.8,
-        "baseXp": 301.2
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "tebasaki": {
         "name": "mc:tebasaki",
@@ -157,7 +157,7 @@ export const FryStewRecipes = {
             "id": "mc:tebasaki",
             "count": 2
         },
-        "requiredLevel": 160,
+        "requiredLevel": 185,
         "needTemp": [
             165,
             180
@@ -175,8 +175,8 @@ export const FryStewRecipes = {
             "mc:pepper": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 399.0,
-        "baseXp": 266.0
+        "baseMoney": 459.0,
+        "baseXp": 306.0
     },
     "chicken_nanban": {
         "name": "mc:chicken_nanban",
@@ -184,7 +184,7 @@ export const FryStewRecipes = {
             "id": "mc:chicken_nanban",
             "count": 2
         },
-        "requiredLevel": 275,
+        "requiredLevel": 168,
         "needTemp": [
             165,
             180
@@ -203,8 +203,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 675.0,
-        "baseXp": 450.0
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "tonkatsu": {
         "name": "mc:tonkatsu",
@@ -212,7 +212,7 @@ export const FryStewRecipes = {
             "id": "mc:tonkatsu",
             "count": 2
         },
-        "requiredLevel": 222,
+        "requiredLevel": 166,
         "needTemp": [
             170,
             180
@@ -232,8 +232,8 @@ export const FryStewRecipes = {
             "mc:karashi": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 547.8,
-        "baseXp": 365.2
+        "baseMoney": 413.4,
+        "baseXp": 275.6
     },
     "hirekatsu": {
         "name": "mc:hirekatsu",
@@ -241,7 +241,7 @@ export const FryStewRecipes = {
             "id": "mc:hirekatsu",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 168,
         "needTemp": [
             165,
             175
@@ -260,8 +260,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 550.2,
-        "baseXp": 366.8
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "menchi_katsu": {
         "name": "mc:menchi_katsu",
@@ -269,7 +269,7 @@ export const FryStewRecipes = {
             "id": "mc:menchi_katsu",
             "count": 2
         },
-        "requiredLevel": 187,
+        "requiredLevel": 116,
         "needTemp": [
             165,
             175
@@ -288,8 +288,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 463.8,
-        "baseXp": 309.2
+        "baseMoney": 293.4,
+        "baseXp": 195.6
     },
     "croquette": {
         "name": "mc:croquette",
@@ -297,7 +297,7 @@ export const FryStewRecipes = {
             "id": "mc:croquette",
             "count": 3
         },
-        "requiredLevel": 219,
+        "requiredLevel": 168,
         "needTemp": [
             170,
             180
@@ -316,8 +316,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 540.6,
-        "baseXp": 360.4
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "kabocha_korokke": {
         "name": "mc:kabocha_korokke",
@@ -325,7 +325,7 @@ export const FryStewRecipes = {
             "id": "mc:kabocha_korokke",
             "count": 3
         },
-        "requiredLevel": 199,
+        "requiredLevel": 182,
         "needTemp": [
             170,
             180
@@ -342,8 +342,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 492.6,
-        "baseXp": 328.4
+        "baseMoney": 451.8,
+        "baseXp": 301.2
     },
     "cream_korokke": {
         "name": "mc:cream_korokke",
@@ -351,7 +351,7 @@ export const FryStewRecipes = {
             "id": "mc:cream_korokke",
             "count": 3
         },
-        "requiredLevel": 214,
+        "requiredLevel": 211,
         "needTemp": [
             170,
             180
@@ -369,8 +369,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 528.6,
-        "baseXp": 352.4
+        "baseMoney": 521.4,
+        "baseXp": 347.6
     },
     "ebi_mayo": {
         "name": "mc:ebi_mayo",
@@ -378,7 +378,7 @@ export const FryStewRecipes = {
             "id": "mc:ebi_mayo",
             "count": 2
         },
-        "requiredLevel": 176,
+        "requiredLevel": 209,
         "needTemp": [
             165,
             180
@@ -396,8 +396,8 @@ export const FryStewRecipes = {
             "mc:lettuce_leaf": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 437.4,
-        "baseXp": 291.6
+        "baseMoney": 516.6,
+        "baseXp": 344.4
     },
     "ebi_fry": {
         "name": "mc:ebi_fry",
@@ -405,7 +405,7 @@ export const FryStewRecipes = {
             "id": "mc:ebi_fry",
             "count": 2
         },
-        "requiredLevel": 224,
+        "requiredLevel": 168,
         "needTemp": [
             170,
             180
@@ -425,8 +425,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 552.6,
-        "baseXp": 368.4
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "aji_fry": {
         "name": "mc:aji_fry",
@@ -434,7 +434,7 @@ export const FryStewRecipes = {
             "id": "mc:aji_fry",
             "count": 2
         },
-        "requiredLevel": 222,
+        "requiredLevel": 168,
         "needTemp": [
             170,
             180
@@ -453,8 +453,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 547.8,
-        "baseXp": 365.2
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "kaki_fry": {
         "name": "mc:kaki_fry",
@@ -462,7 +462,7 @@ export const FryStewRecipes = {
             "id": "mc:kaki_fry",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 197,
         "needTemp": [
             170,
             180
@@ -481,8 +481,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 550.2,
-        "baseXp": 366.8
+        "baseMoney": 487.8,
+        "baseXp": 325.2
     },
     "aji_nanbanzuke": {
         "name": "mc:aji_nanbanzuke",
@@ -490,7 +490,7 @@ export const FryStewRecipes = {
             "id": "mc:aji_nanbanzuke",
             "count": 2
         },
-        "requiredLevel": 276,
+        "requiredLevel": 244,
         "needTemp": [
             165,
             180
@@ -509,8 +509,8 @@ export const FryStewRecipes = {
             "mc:chili_pepper": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 677.4,
-        "baseXp": 451.6
+        "baseMoney": 600.6,
+        "baseXp": 400.4
     },
     "agedashi_tofu": {
         "name": "mc:agedashi_tofu",
@@ -518,7 +518,7 @@ export const FryStewRecipes = {
             "id": "mc:agedashi_tofu",
             "count": 2
         },
-        "requiredLevel": 267,
+        "requiredLevel": 199,
         "needTemp": [
             170,
             185
@@ -536,8 +536,8 @@ export const FryStewRecipes = {
             "mc:green_onion": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 655.8,
-        "baseXp": 437.2
+        "baseMoney": 492.6,
+        "baseXp": 328.4
     },
     "nankotsu": {
         "name": "mc:nankotsu",
@@ -545,7 +545,7 @@ export const FryStewRecipes = {
             "id": "mc:nankotsu",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -562,8 +562,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 291.0,
-        "baseXp": 194.0
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "kushikatsu": {
         "name": "mc:kushikatsu",
@@ -571,7 +571,7 @@ export const FryStewRecipes = {
             "id": "mc:kushikatsu",
             "count": 2
         },
-        "requiredLevel": 233,
+        "requiredLevel": 250,
         "needTemp": [
             165,
             180
@@ -591,8 +591,8 @@ export const FryStewRecipes = {
             "mc:cabbage": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 574.2,
-        "baseXp": 382.8
+        "baseMoney": 615.0,
+        "baseXp": 410.0
     },
     "oita_toriten": {
         "name": "mc:oita_toriten",
@@ -600,7 +600,7 @@ export const FryStewRecipes = {
             "id": "mc:oita_toriten",
             "count": 2
         },
-        "requiredLevel": 270,
+        "requiredLevel": 212,
         "needTemp": [
             165,
             180
@@ -617,8 +617,8 @@ export const FryStewRecipes = {
             "mc:karashi": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 663.0,
-        "baseXp": 442.0
+        "baseMoney": 523.8,
+        "baseXp": 349.2
     },
     "sata_andagi": {
         "name": "mc:sata_andagi",
@@ -626,7 +626,7 @@ export const FryStewRecipes = {
             "id": "mc:sata_andagi",
             "count": 4
         },
-        "requiredLevel": 108,
+        "requiredLevel": 146,
         "needTemp": [
             150,
             165
@@ -641,8 +641,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 274.2,
-        "baseXp": 182.8
+        "baseMoney": 365.4,
+        "baseXp": 243.6
     },
     "karashi_renkon": {
         "name": "mc:karashi_renkon",
@@ -650,7 +650,7 @@ export const FryStewRecipes = {
             "id": "mc:karashi_renkon",
             "count": 3
         },
-        "requiredLevel": 150,
+        "requiredLevel": 186,
         "needTemp": [
             165,
             180
@@ -667,13 +667,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 375.0,
-        "baseXp": 250.0
+        "baseMoney": 461.4,
+        "baseXp": 307.6
     },
     "miso_katsu": {
         "name": "mc:miso_katsu",
         "result": "mc:miso_katsu",
-        "requiredLevel": 275,
+        "requiredLevel": 168,
         "needTemp": [
             165,
             180
@@ -692,8 +692,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 675.0,
-        "baseXp": 450.0
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "tebasaki_nagoya": {
         "name": "mc:tebasaki_nagoya",
@@ -701,7 +701,7 @@ export const FryStewRecipes = {
             "id": "mc:tebasaki_nagoya",
             "count": 2
         },
-        "requiredLevel": 260,
+        "requiredLevel": 223,
         "needTemp": [
             165,
             180
@@ -719,8 +719,8 @@ export const FryStewRecipes = {
             "mc:roasted_sesame": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 639.0,
-        "baseXp": 426.0
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "zangi": {
         "name": "mc:zangi",
@@ -728,7 +728,7 @@ export const FryStewRecipes = {
             "id": "mc:zangi",
             "count": 2
         },
-        "requiredLevel": 185,
+        "requiredLevel": 156,
         "needTemp": [
             165,
             180
@@ -747,8 +747,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 459.0,
-        "baseXp": 306.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "doughnut": {
         "name": "mc:doughnut",
@@ -756,7 +756,7 @@ export const FryStewRecipes = {
             "id": "mc:doughnut",
             "count": 3
         },
-        "requiredLevel": 47,
+        "requiredLevel": 108,
         "needTemp": [
             160,
             180
@@ -771,8 +771,8 @@ export const FryStewRecipes = {
             "mc:chocolate_ganache": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 127.8,
-        "baseXp": 85.2
+        "baseMoney": 274.2,
+        "baseXp": 182.8
     },
     "fried_potato_dish": {
         "name": "mc:fried_potato",
@@ -780,7 +780,7 @@ export const FryStewRecipes = {
             "id": "mc:fried_potato",
             "count": 2
         },
-        "requiredLevel": 51,
+        "requiredLevel": 122,
         "needTemp": [
             160,
             180
@@ -795,8 +795,8 @@ export const FryStewRecipes = {
             "mc:tomato_catsup": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 137.4,
-        "baseXp": 91.6
+        "baseMoney": 307.8,
+        "baseXp": 205.2
     },
     "lotus_root_tempura": {
         "name": "mc:lotus_root_tempura",
@@ -804,7 +804,7 @@ export const FryStewRecipes = {
             "id": "mc:lotus_root_tempura",
             "count": 2
         },
-        "requiredLevel": 107,
+        "requiredLevel": 138,
         "needTemp": [
             160,
             180
@@ -821,8 +821,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 271.8,
-        "baseXp": 181.2
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "shrimp_tempra": {
         "name": "mc:shrimp_tempra",
@@ -830,7 +830,7 @@ export const FryStewRecipes = {
             "id": "mc:shrimp_tempra",
             "count": 2
         },
-        "requiredLevel": 108,
+        "requiredLevel": 87,
         "needTemp": [
             160,
             180
@@ -846,8 +846,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 274.2,
-        "baseXp": 182.8
+        "baseMoney": 223.8,
+        "baseXp": 149.2
     },
     "squid_tempra": {
         "name": "mc:squid_tempra",
@@ -855,7 +855,7 @@ export const FryStewRecipes = {
             "id": "mc:squid_tempra",
             "count": 2
         },
-        "requiredLevel": 108,
+        "requiredLevel": 138,
         "needTemp": [
             160,
             180
@@ -872,8 +872,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 274.2,
-        "baseXp": 182.8
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "sesame_dango": {
         "name": "mc:sesame_dango",
@@ -881,7 +881,7 @@ export const FryStewRecipes = {
             "id": "mc:sesame_dango",
             "count": 3
         },
-        "requiredLevel": 116,
+        "requiredLevel": 152,
         "needTemp": [
             150,
             170
@@ -898,13 +898,13 @@ export const FryStewRecipes = {
             "minecraft:sugar": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 293.4,
-        "baseXp": 195.6
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "fish_burger": {
         "name": "mc:fish_burger",
         "result": "mc:fish_burger",
-        "requiredLevel": 229,
+        "requiredLevel": 240,
         "needTemp": [
             170,
             180
@@ -922,13 +922,13 @@ export const FryStewRecipes = {
             "mc:cheese": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 564.6,
-        "baseXp": 376.4
+        "baseMoney": 591.0,
+        "baseXp": 394.0
     },
     "fried_chicken_burger": {
         "name": "mc:fried_chicken_burger",
         "result": "mc:fried_chicken_burger",
-        "requiredLevel": 251,
+        "requiredLevel": 261,
         "needTemp": [
             165,
             180
@@ -946,13 +946,13 @@ export const FryStewRecipes = {
             "mc:pepper": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 617.4,
-        "baseXp": 411.6
+        "baseMoney": 641.4,
+        "baseXp": 427.6
     },
     "ebikatsu_burger": {
         "name": "mc:ebikatsu_burger",
         "result": "mc:ebikatsu_burger",
-        "requiredLevel": 235,
+        "requiredLevel": 256,
         "needTemp": [
             170,
             180
@@ -971,13 +971,13 @@ export const FryStewRecipes = {
             "mc:okonomi_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 579.0,
-        "baseXp": 386.0
+        "baseMoney": 629.4,
+        "baseXp": 419.6
     },
     "corn_dog": {
         "name": "mc:corn_dog",
         "result": "mc:corn_dog",
-        "requiredLevel": 219,
+        "requiredLevel": 218,
         "needTemp": [
             170,
             180
@@ -995,8 +995,8 @@ export const FryStewRecipes = {
             "mc:karashi": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 540.6,
-        "baseXp": 360.4
+        "baseMoney": 538.2,
+        "baseXp": 358.8
     },
     "southern_fried_chicken": {
         "name": "mc:southern_fried_chicken",
@@ -1004,7 +1004,7 @@ export const FryStewRecipes = {
             "id": "mc:southern_fried_chicken",
             "count": 2
         },
-        "requiredLevel": 145,
+        "requiredLevel": 222,
         "needTemp": [
             165,
             180
@@ -1022,8 +1022,8 @@ export const FryStewRecipes = {
             "mc:garlic_mizin": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 363.0,
-        "baseXp": 242.0
+        "baseMoney": 547.8,
+        "baseXp": 365.2
     },
     "buffalo_wings": {
         "name": "mc:buffalo_wings",
@@ -1031,7 +1031,7 @@ export const FryStewRecipes = {
             "id": "mc:buffalo_wings",
             "count": 2
         },
-        "requiredLevel": 243,
+        "requiredLevel": 228,
         "needTemp": [
             170,
             180
@@ -1049,8 +1049,8 @@ export const FryStewRecipes = {
             "mc:blue_cheese_dip": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 598.2,
-        "baseXp": 398.8
+        "baseMoney": 562.2,
+        "baseXp": 374.8
     },
     "onion_rings": {
         "name": "mc:onion_rings",
@@ -1058,7 +1058,7 @@ export const FryStewRecipes = {
             "id": "mc:onion_rings",
             "count": 2
         },
-        "requiredLevel": 205,
+        "requiredLevel": 193,
         "needTemp": [
             170,
             185
@@ -1075,8 +1075,8 @@ export const FryStewRecipes = {
             "mc:tomato_catsup": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 507.0,
-        "baseXp": 338.0
+        "baseMoney": 478.2,
+        "baseXp": 318.8
     },
     "tai_tempura": {
         "name": "mc:tai_tempura",
@@ -1084,7 +1084,7 @@ export const FryStewRecipes = {
             "id": "mc:tai_tempura",
             "count": 2
         },
-        "requiredLevel": 129,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1101,8 +1101,62 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 324.6,
-        "baseXp": 216.4
+        "baseMoney": 389.4,
+        "baseXp": 259.6
+    },
+    "tai_karaage": {
+        "name": "mc:tai_karaage",
+        "result": {
+            "id": "mc:tai_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "buri_fry": {
+        "name": "mc:buri_fry",
+        "result": {
+            "id": "mc:buri_fry",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:buri": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:tartar_sauce": 1,
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "mackerel_nanbanzuke": {
         "name": "mc:mackerel_nanbanzuke",
@@ -1110,7 +1164,7 @@ export const FryStewRecipes = {
             "id": "mc:mackerel_nanbanzuke",
             "count": 2
         },
-        "requiredLevel": 272,
+        "requiredLevel": 220,
         "needTemp": [
             165,
             180
@@ -1129,8 +1183,8 @@ export const FryStewRecipes = {
             "mc:chili_pepper": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 667.8,
-        "baseXp": 445.2
+        "baseMoney": 543.0,
+        "baseXp": 362.0
     },
     "mackerel_karaage": {
         "name": "mc:mackerel_karaage",
@@ -1138,7 +1192,7 @@ export const FryStewRecipes = {
             "id": "mc:mackerel_karaage",
             "count": 2
         },
-        "requiredLevel": 138,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1155,8 +1209,36 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 346.2,
-        "baseXp": 230.8
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "mackerel_escabeche": {
+        "name": "mc:mackerel_escabeche",
+        "result": {
+            "id": "mc:mackerel_escabeche",
+            "count": 2
+        },
+        "requiredLevel": 234,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:mackerel": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:carrot_julienne": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper_slice": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 576.6,
+        "baseXp": 384.4
     },
     "horse_mackerel_karaage": {
         "name": "mc:horse_mackerel_karaage",
@@ -1164,7 +1246,7 @@ export const FryStewRecipes = {
             "id": "mc:horse_mackerel_karaage",
             "count": 2
         },
-        "requiredLevel": 138,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1181,8 +1263,62 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 346.2,
-        "baseXp": 230.8
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "horse_mackerel_fishcake": {
+        "name": "mc:horse_mackerel_fishcake",
+        "result": {
+            "id": "mc:horse_mackerel_fishcake",
+            "count": 3
+        },
+        "requiredLevel": 161,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:potato_starch": 1,
+            "minecraft:carrot": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:grated_ginger": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 401.4,
+        "baseXp": 267.6
+    },
+    "horse_mackerel_escabeche": {
+        "name": "mc:horse_mackerel_escabeche",
+        "result": {
+            "id": "mc:horse_mackerel_escabeche",
+            "count": 2
+        },
+        "requiredLevel": 234,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:carrot_julienne": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper_slice": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 576.6,
+        "baseXp": 384.4
     },
     "sardine_karaage": {
         "name": "mc:sardine_karaage",
@@ -1190,7 +1326,7 @@ export const FryStewRecipes = {
             "id": "mc:sardine_karaage",
             "count": 2
         },
-        "requiredLevel": 139,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1207,8 +1343,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 348.6,
-        "baseXp": 232.4
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "sardine_fry": {
         "name": "mc:sardine_fry",
@@ -1216,7 +1352,7 @@ export const FryStewRecipes = {
             "id": "mc:sardine_fry",
             "count": 2
         },
-        "requiredLevel": 224,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1235,8 +1371,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 552.6,
-        "baseXp": 368.4
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "sardine_escabeche": {
         "name": "mc:sardine_escabeche",
@@ -1244,7 +1380,7 @@ export const FryStewRecipes = {
             "id": "mc:sardine_escabeche",
             "count": 2
         },
-        "requiredLevel": 262,
+        "requiredLevel": 234,
         "needTemp": [
             165,
             180
@@ -1263,8 +1399,34 @@ export const FryStewRecipes = {
             "mc:bell_pepper_slice": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 643.8,
-        "baseXp": 429.2
+        "baseMoney": 576.6,
+        "baseXp": 384.4
+    },
+    "sardine_fishcake": {
+        "name": "mc:sardine_fishcake",
+        "result": {
+            "id": "mc:sardine_fishcake",
+            "count": 3
+        },
+        "requiredLevel": 161,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sardine": 1,
+            "mc:potato_starch": 1,
+            "minecraft:carrot": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:grated_ginger": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 401.4,
+        "baseXp": 267.6
     },
     "atka_mackerel_fry": {
         "name": "mc:atka_mackerel_fry",
@@ -1272,7 +1434,7 @@ export const FryStewRecipes = {
             "id": "mc:atka_mackerel_fry",
             "count": 2
         },
-        "requiredLevel": 222,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1291,8 +1453,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 547.8,
-        "baseXp": 365.2
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "hairtail_karaage": {
         "name": "mc:hairtail_karaage",
@@ -1300,7 +1462,7 @@ export const FryStewRecipes = {
             "id": "mc:hairtail_karaage",
             "count": 2
         },
-        "requiredLevel": 138,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1317,8 +1479,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 346.2,
-        "baseXp": 230.8
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "hairtail_tempura": {
         "name": "mc:hairtail_tempura",
@@ -1326,7 +1488,7 @@ export const FryStewRecipes = {
             "id": "mc:hairtail_tempura",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1343,8 +1505,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "flounder_karaage": {
         "name": "mc:flounder_karaage",
@@ -1352,7 +1514,7 @@ export const FryStewRecipes = {
             "id": "mc:flounder_karaage",
             "count": 2
         },
-        "requiredLevel": 137,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1369,8 +1531,143 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 343.8,
-        "baseXp": 229.2
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "flounder_tempura": {
+        "name": "mc:flounder_tempura",
+        "result": {
+            "id": "mc:flounder_tempura",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:flounder": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salt": 1,
+            "mc:mentsuyu": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 389.4,
+        "baseXp": 259.6
+    },
+    "sea_bass_karaage": {
+        "name": "mc:sea_bass_karaage",
+        "result": {
+            "id": "mc:sea_bass_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "sea_bass_tempura": {
+        "name": "mc:sea_bass_tempura",
+        "result": {
+            "id": "mc:sea_bass_tempura",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salt": 1,
+            "mc:mentsuyu": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 389.4,
+        "baseXp": 259.6
+    },
+    "sea_bass_fry": {
+        "name": "mc:sea_bass_fry",
+        "result": {
+            "id": "mc:sea_bass_fry",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:tartar_sauce": 1,
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 559.8,
+        "baseXp": 373.2
+    },
+    "sea_bass_fish_tacos": {
+        "name": "mc:sea_bass_fish_tacos",
+        "result": {
+            "id": "mc:sea_bass_fish_tacos",
+            "count": 2
+        },
+        "requiredLevel": 233,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:corn_tortilla": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salsa": 1,
+            "mc:lime": 1,
+            "mc:sour_cream": 1
+        },
+        "maxCoatings": 3,
+        "baseMoney": 574.2,
+        "baseXp": 382.8
     },
     "rockfish_karaage": {
         "name": "mc:rockfish_karaage",
@@ -1378,7 +1675,7 @@ export const FryStewRecipes = {
             "id": "mc:rockfish_karaage",
             "count": 2
         },
-        "requiredLevel": 138,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1395,8 +1692,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 346.2,
-        "baseXp": 230.8
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "scorpionfish_karaage": {
         "name": "mc:scorpionfish_karaage",
@@ -1404,7 +1701,7 @@ export const FryStewRecipes = {
             "id": "mc:scorpionfish_karaage",
             "count": 2
         },
-        "requiredLevel": 139,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1421,8 +1718,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 348.6,
-        "baseXp": 232.4
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "conger_eel_tempura": {
         "name": "mc:conger_eel_tempura",
@@ -1430,7 +1727,7 @@ export const FryStewRecipes = {
             "id": "mc:conger_eel_tempura",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1447,8 +1744,30 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 389.4,
+        "baseXp": 259.6
+    },
+    "conger_eel_kakiage_don": {
+        "name": "mc:conger_eel_kakiage_don",
+        "result": "mc:conger_eel_kakiage_don",
+        "requiredLevel": 265,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:conger_eel": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:mentsuyu": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 651.0,
+        "baseXp": 434.0
     },
     "ayu_tempura": {
         "name": "mc:ayu_tempura",
@@ -1456,7 +1775,7 @@ export const FryStewRecipes = {
             "id": "mc:ayu_tempura",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1473,8 +1792,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "yamame_trout_karaage": {
         "name": "mc:yamame_trout_karaage",
@@ -1482,7 +1801,7 @@ export const FryStewRecipes = {
             "id": "mc:yamame_trout_karaage",
             "count": 2
         },
-        "requiredLevel": 144,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1499,8 +1818,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 360.6,
-        "baseXp": 240.4
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "rainbow_trout_fry": {
         "name": "mc:rainbow_trout_fry",
@@ -1508,7 +1827,7 @@ export const FryStewRecipes = {
             "id": "mc:rainbow_trout_fry",
             "count": 2
         },
-        "requiredLevel": 224,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1527,8 +1846,36 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 552.6,
-        "baseXp": 368.4
+        "baseMoney": 559.8,
+        "baseXp": 373.2
+    },
+    "cherry_salmon_fry": {
+        "name": "mc:cherry_salmon_fry",
+        "result": {
+            "id": "mc:cherry_salmon_fry",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:cherry_salmon": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:tartar_sauce": 1,
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "pollock_fry": {
         "name": "mc:pollock_fry",
@@ -1536,7 +1883,7 @@ export const FryStewRecipes = {
             "id": "mc:pollock_fry",
             "count": 2
         },
-        "requiredLevel": 224,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1555,13 +1902,13 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 552.6,
-        "baseXp": 368.4
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "pollock_fish_and_chips": {
         "name": "mc:pollock_fish_and_chips",
         "result": "mc:pollock_fish_and_chips",
-        "requiredLevel": 209,
+        "requiredLevel": 244,
         "needTemp": [
             170,
             185
@@ -1579,8 +1926,117 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 516.6,
-        "baseXp": 344.4
+        "baseMoney": 600.6,
+        "baseXp": 400.4
+    },
+    "pollock_fishcake": {
+        "name": "mc:pollock_fishcake",
+        "result": {
+            "id": "mc:pollock_fishcake",
+            "count": 3
+        },
+        "requiredLevel": 161,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pollock": 1,
+            "mc:potato_starch": 1,
+            "minecraft:carrot": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:grated_ginger": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 401.4,
+        "baseXp": 267.6
+    },
+    "pollock_karaage": {
+        "name": "mc:pollock_karaage",
+        "result": {
+            "id": "mc:pollock_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pollock": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "pollock_fish_tacos": {
+        "name": "mc:pollock_fish_tacos",
+        "result": {
+            "id": "mc:pollock_fish_tacos",
+            "count": 2
+        },
+        "requiredLevel": 233,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pollock": 1,
+            "mc:corn_tortilla": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salsa": 1,
+            "mc:lime": 1,
+            "mc:sour_cream": 1
+        },
+        "maxCoatings": 3,
+        "baseMoney": 574.2,
+        "baseXp": 382.8
+    },
+    "herring_escabeche": {
+        "name": "mc:herring_escabeche",
+        "result": {
+            "id": "mc:herring_escabeche",
+            "count": 2
+        },
+        "requiredLevel": 234,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:herring": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:carrot_julienne": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper_slice": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 576.6,
+        "baseXp": 384.4
     },
     "anchovy_karaage": {
         "name": "mc:anchovy_karaage",
@@ -1588,7 +2044,7 @@ export const FryStewRecipes = {
             "id": "mc:anchovy_karaage",
             "count": 2
         },
-        "requiredLevel": 136,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1605,8 +2061,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 341.4,
-        "baseXp": 227.6
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "anchovy_escabeche": {
         "name": "mc:anchovy_escabeche",
@@ -1614,7 +2070,7 @@ export const FryStewRecipes = {
             "id": "mc:anchovy_escabeche",
             "count": 2
         },
-        "requiredLevel": 262,
+        "requiredLevel": 234,
         "needTemp": [
             165,
             180
@@ -1633,8 +2089,8 @@ export const FryStewRecipes = {
             "mc:bell_pepper_slice": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 643.8,
-        "baseXp": 429.2
+        "baseMoney": 576.6,
+        "baseXp": 384.4
     },
     "anchovy_tempura": {
         "name": "mc:anchovy_tempura",
@@ -1642,7 +2098,7 @@ export const FryStewRecipes = {
             "id": "mc:anchovy_tempura",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1659,8 +2115,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "capelin_fry": {
         "name": "mc:capelin_fry",
@@ -1668,7 +2124,7 @@ export const FryStewRecipes = {
             "id": "mc:capelin_fry",
             "count": 2
         },
-        "requiredLevel": 222,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1687,8 +2143,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 547.8,
-        "baseXp": 365.2
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "capelin_nanbanzuke": {
         "name": "mc:capelin_nanbanzuke",
@@ -1696,7 +2152,7 @@ export const FryStewRecipes = {
             "id": "mc:capelin_nanbanzuke",
             "count": 2
         },
-        "requiredLevel": 272,
+        "requiredLevel": 220,
         "needTemp": [
             165,
             180
@@ -1715,8 +2171,8 @@ export const FryStewRecipes = {
             "mc:chili_pepper": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 667.8,
-        "baseXp": 445.2
+        "baseMoney": 543.0,
+        "baseXp": 362.0
     },
     "capelin_tempura": {
         "name": "mc:capelin_tempura",
@@ -1724,7 +2180,7 @@ export const FryStewRecipes = {
             "id": "mc:capelin_tempura",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1741,8 +2197,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "filefish_karaage": {
         "name": "mc:filefish_karaage",
@@ -1750,7 +2206,7 @@ export const FryStewRecipes = {
             "id": "mc:filefish_karaage",
             "count": 2
         },
-        "requiredLevel": 137,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1767,8 +2223,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 343.8,
-        "baseXp": 229.2
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "halfbeak_tempura": {
         "name": "mc:halfbeak_tempura",
@@ -1776,7 +2232,7 @@ export const FryStewRecipes = {
             "id": "mc:halfbeak_tempura",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1793,8 +2249,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "anglerfish_karaage": {
         "name": "mc:anglerfish_karaage",
@@ -1802,7 +2258,7 @@ export const FryStewRecipes = {
             "id": "mc:anglerfish_karaage",
             "count": 2
         },
-        "requiredLevel": 136,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1819,8 +2275,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 341.4,
-        "baseXp": 227.6
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "blowfish_karaage": {
         "name": "mc:blowfish_karaage",
@@ -1828,7 +2284,7 @@ export const FryStewRecipes = {
             "id": "mc:blowfish_karaage",
             "count": 2
         },
-        "requiredLevel": 136,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1845,8 +2301,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 341.4,
-        "baseXp": 227.6
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "octopus_karaage": {
         "name": "mc:octopus_karaage",
@@ -1854,7 +2310,7 @@ export const FryStewRecipes = {
             "id": "mc:octopus_karaage",
             "count": 2
         },
-        "requiredLevel": 138,
+        "requiredLevel": 165,
         "needTemp": [
             165,
             180
@@ -1871,8 +2327,34 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 346.2,
-        "baseXp": 230.8
+        "baseMoney": 411.0,
+        "baseXp": 274.0
+    },
+    "octopus_tempura": {
+        "name": "mc:octopus_tempura",
+        "result": {
+            "id": "mc:octopus_tempura",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salt": 1,
+            "mc:mentsuyu": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "shrimp_kakiage": {
         "name": "mc:shrimp_kakiage",
@@ -1880,7 +2362,7 @@ export const FryStewRecipes = {
             "id": "mc:shrimp_kakiage",
             "count": 2
         },
-        "requiredLevel": 150,
+        "requiredLevel": 176,
         "needTemp": [
             170,
             180
@@ -1898,8 +2380,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 375.0,
-        "baseXp": 250.0
+        "baseMoney": 437.4,
+        "baseXp": 291.6
     },
     "shrimp_fish_tacos": {
         "name": "mc:shrimp_fish_tacos",
@@ -1907,7 +2389,7 @@ export const FryStewRecipes = {
             "id": "mc:shrimp_fish_tacos",
             "count": 2
         },
-        "requiredLevel": 231,
+        "requiredLevel": 233,
         "needTemp": [
             170,
             180
@@ -1927,8 +2409,56 @@ export const FryStewRecipes = {
             "mc:sour_cream": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 569.4,
-        "baseXp": 379.6
+        "baseMoney": 574.2,
+        "baseXp": 382.8
+    },
+    "shrimp_kakiage_don": {
+        "name": "mc:shrimp_kakiage_don",
+        "result": "mc:shrimp_kakiage_don",
+        "requiredLevel": 265,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:shrimp": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:mentsuyu": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 651.0,
+        "baseXp": 434.0
+    },
+    "shrimp_karaage": {
+        "name": "mc:shrimp_karaage",
+        "result": {
+            "id": "mc:shrimp_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:shrimp": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "scallop_fried_oyster": {
         "name": "mc:scallop_fried_oyster",
@@ -1936,7 +2466,7 @@ export const FryStewRecipes = {
             "id": "mc:scallop_fried_oyster",
             "count": 2
         },
-        "requiredLevel": 225,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -1955,8 +2485,30 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 555.0,
-        "baseXp": 370.0
+        "baseMoney": 559.8,
+        "baseXp": 373.2
+    },
+    "scallop_kakiage_don": {
+        "name": "mc:scallop_kakiage_don",
+        "result": "mc:scallop_kakiage_don",
+        "requiredLevel": 265,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:scallop": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:mentsuyu": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 651.0,
+        "baseXp": 434.0
     },
     "mantis_shrimp_tempura": {
         "name": "mc:mantis_shrimp_tempura",
@@ -1964,7 +2516,7 @@ export const FryStewRecipes = {
             "id": "mc:mantis_shrimp_tempura",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -1981,8 +2533,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "swordfish_fry": {
         "name": "mc:swordfish_fry",
@@ -1990,7 +2542,7 @@ export const FryStewRecipes = {
             "id": "mc:swordfish_fry",
             "count": 2
         },
-        "requiredLevel": 225,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -2009,8 +2561,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 555.0,
-        "baseXp": 370.0
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "mahi_mahi_fry": {
         "name": "mc:mahi_mahi_fry",
@@ -2018,7 +2570,7 @@ export const FryStewRecipes = {
             "id": "mc:mahi_mahi_fry",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -2037,8 +2589,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 550.2,
-        "baseXp": 366.8
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "mahi_mahi_fish_tacos": {
         "name": "mc:mahi_mahi_fish_tacos",
@@ -2046,7 +2598,7 @@ export const FryStewRecipes = {
             "id": "mc:mahi_mahi_fish_tacos",
             "count": 2
         },
-        "requiredLevel": 229,
+        "requiredLevel": 233,
         "needTemp": [
             170,
             180
@@ -2066,8 +2618,37 @@ export const FryStewRecipes = {
             "mc:sour_cream": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 564.6,
-        "baseXp": 376.4
+        "baseMoney": 574.2,
+        "baseXp": 382.8
+    },
+    "snapper_fish_tacos": {
+        "name": "mc:snapper_fish_tacos",
+        "result": {
+            "id": "mc:snapper_fish_tacos",
+            "count": 2
+        },
+        "requiredLevel": 233,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:snapper": 1,
+            "mc:corn_tortilla": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:salsa": 1,
+            "mc:lime": 1,
+            "mc:sour_cream": 1
+        },
+        "maxCoatings": 3,
+        "baseMoney": 574.2,
+        "baseXp": 382.8
     },
     "catfish_fry": {
         "name": "mc:catfish_fry",
@@ -2075,7 +2656,7 @@ export const FryStewRecipes = {
             "id": "mc:catfish_fry",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -2094,8 +2675,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 550.2,
-        "baseXp": 366.8
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "catfish_tempura": {
         "name": "mc:catfish_tempura",
@@ -2103,7 +2684,7 @@ export const FryStewRecipes = {
             "id": "mc:catfish_tempura",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -2120,8 +2701,34 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
+    },
+    "catfish_karaage": {
+        "name": "mc:catfish_karaage",
+        "result": {
+            "id": "mc:catfish_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:catfish": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "tilapia_fry": {
         "name": "mc:tilapia_fry",
@@ -2129,7 +2736,7 @@ export const FryStewRecipes = {
             "id": "mc:tilapia_fry",
             "count": 2
         },
-        "requiredLevel": 226,
+        "requiredLevel": 227,
         "needTemp": [
             170,
             180
@@ -2148,8 +2755,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 557.4,
-        "baseXp": 371.6
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "tilapia_fish_tacos": {
         "name": "mc:tilapia_fish_tacos",
@@ -2157,7 +2764,7 @@ export const FryStewRecipes = {
             "id": "mc:tilapia_fish_tacos",
             "count": 2
         },
-        "requiredLevel": 231,
+        "requiredLevel": 233,
         "needTemp": [
             170,
             180
@@ -2177,13 +2784,39 @@ export const FryStewRecipes = {
             "mc:sour_cream": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 569.4,
-        "baseXp": 379.6
+        "baseMoney": 574.2,
+        "baseXp": 382.8
+    },
+    "tilapia_karaage": {
+        "name": "mc:tilapia_karaage",
+        "result": {
+            "id": "mc:tilapia_karaage",
+            "count": 2
+        },
+        "requiredLevel": 165,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:tilapia": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:salt": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 411.0,
+        "baseXp": 274.0
     },
     "halibut_fish_and_chips": {
         "name": "mc:halibut_fish_and_chips",
         "result": "mc:halibut_fish_and_chips",
-        "requiredLevel": 208,
+        "requiredLevel": 244,
         "needTemp": [
             170,
             185
@@ -2201,13 +2834,13 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 514.2,
-        "baseXp": 342.8
+        "baseMoney": 600.6,
+        "baseXp": 400.4
     },
     "haddock_fish_and_chips": {
         "name": "mc:haddock_fish_and_chips",
         "result": "mc:haddock_fish_and_chips",
-        "requiredLevel": 208,
+        "requiredLevel": 244,
         "needTemp": [
             170,
             185
@@ -2225,8 +2858,62 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 514.2,
-        "baseXp": 342.8
+        "baseMoney": 600.6,
+        "baseXp": 400.4
+    },
+    "haddock_fishcake": {
+        "name": "mc:haddock_fishcake",
+        "result": {
+            "id": "mc:haddock_fishcake",
+            "count": 3
+        },
+        "requiredLevel": 161,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:haddock": 1,
+            "mc:potato_starch": 1,
+            "minecraft:carrot": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:grated_ginger": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 401.4,
+        "baseXp": 267.6
+    },
+    "haddock_fry": {
+        "name": "mc:haddock_fry",
+        "result": {
+            "id": "mc:haddock_fry",
+            "count": 2
+        },
+        "requiredLevel": 227,
+        "needTemp": [
+            170,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:haddock": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:tartar_sauce": 1,
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "barracuda_tempura": {
         "name": "mc:barracuda_tempura",
@@ -2234,7 +2921,7 @@ export const FryStewRecipes = {
             "id": "mc:barracuda_tempura",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 156,
         "needTemp": [
             170,
             180
@@ -2251,8 +2938,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 389.4,
+        "baseXp": 259.6
     },
     "veg_onion_kakiage": {
         "name": "mc:veg_onion_kakiage",
@@ -2260,7 +2947,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_onion_kakiage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2277,8 +2964,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_onion_fry": {
         "name": "mc:veg_onion_fry",
@@ -2286,7 +2973,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_onion_fry",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -2304,8 +2991,35 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 497.4,
-        "baseXp": 331.6
+        "baseMoney": 454.2,
+        "baseXp": 302.8
+    },
+    "veg_onion_nanbanzuke": {
+        "name": "mc:veg_onion_nanbanzuke",
+        "result": {
+            "id": "mc:veg_onion_nanbanzuke",
+            "count": 2
+        },
+        "requiredLevel": 186,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:onion": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:chili_pepper": 1,
+            "mc:food_oil": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {
+            "minecraft:carrot": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 461.4,
+        "baseXp": 307.6
     },
     "veg_potato_fry": {
         "name": "mc:veg_potato_fry",
@@ -2313,7 +3027,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_potato_fry",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -2331,8 +3045,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 497.4,
-        "baseXp": 331.6
+        "baseMoney": 454.2,
+        "baseXp": 302.8
     },
     "veg_potato_karaage": {
         "name": "mc:veg_potato_karaage",
@@ -2340,7 +3054,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_potato_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2357,8 +3071,31 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
+    },
+    "veg_potato_chips": {
+        "name": "mc:veg_potato_chips",
+        "result": {
+            "id": "mc:veg_potato_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:potato": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_carrot_kakiage": {
         "name": "mc:veg_carrot_kakiage",
@@ -2366,7 +3103,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_carrot_kakiage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2383,8 +3120,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_eggplant_agebitashi": {
         "name": "mc:veg_eggplant_agebitashi",
@@ -2392,7 +3129,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_eggplant_agebitashi",
             "count": 2
         },
-        "requiredLevel": 260,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2409,8 +3146,8 @@ export const FryStewRecipes = {
             "mc:green_onion": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 639.0,
-        "baseXp": 426.0
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_eggplant_tempura": {
         "name": "mc:veg_eggplant_tempura",
@@ -2418,7 +3155,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_eggplant_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2435,8 +3172,62 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
+    },
+    "veg_eggplant_frit": {
+        "name": "mc:veg_eggplant_frit",
+        "result": {
+            "id": "mc:veg_eggplant_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:eggplant": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
+    },
+    "veg_eggplant_nanbanzuke": {
+        "name": "mc:veg_eggplant_nanbanzuke",
+        "result": {
+            "id": "mc:veg_eggplant_nanbanzuke",
+            "count": 2
+        },
+        "requiredLevel": 186,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:eggplant": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:chili_pepper": 1,
+            "mc:food_oil": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {
+            "minecraft:carrot": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 461.4,
+        "baseXp": 307.6
     },
     "veg_pumpkin_tempura": {
         "name": "mc:veg_pumpkin_tempura",
@@ -2444,7 +3235,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_pumpkin_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2461,8 +3252,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_pumpkin_fry": {
         "name": "mc:veg_pumpkin_fry",
@@ -2470,7 +3261,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_pumpkin_fry",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -2488,8 +3279,58 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 497.4,
-        "baseXp": 331.6
+        "baseMoney": 454.2,
+        "baseXp": 302.8
+    },
+    "veg_pumpkin_frit": {
+        "name": "mc:veg_pumpkin_frit",
+        "result": {
+            "id": "mc:veg_pumpkin_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:pumpkin": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
+    },
+    "veg_pumpkin_chips": {
+        "name": "mc:veg_pumpkin_chips",
+        "result": {
+            "id": "mc:veg_pumpkin_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:pumpkin": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_corn_kakiage": {
         "name": "mc:veg_corn_kakiage",
@@ -2497,7 +3338,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_corn_kakiage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2514,8 +3355,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_corn_tempura": {
         "name": "mc:veg_corn_tempura",
@@ -2523,7 +3364,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_corn_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2540,8 +3381,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_bell_pepper_agebitashi": {
         "name": "mc:veg_bell_pepper_agebitashi",
@@ -2549,7 +3390,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bell_pepper_agebitashi",
             "count": 2
         },
-        "requiredLevel": 260,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2566,8 +3407,8 @@ export const FryStewRecipes = {
             "mc:green_onion": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 639.0,
-        "baseXp": 426.0
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_bell_pepper_tempura": {
         "name": "mc:veg_bell_pepper_tempura",
@@ -2575,7 +3416,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bell_pepper_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2592,8 +3433,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_leek_tempura": {
         "name": "mc:veg_leek_tempura",
@@ -2601,7 +3442,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_leek_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2618,8 +3459,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_burdock_tempura": {
         "name": "mc:veg_burdock_tempura",
@@ -2627,7 +3468,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_burdock_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2644,8 +3485,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_burdock_karaage": {
         "name": "mc:veg_burdock_karaage",
@@ -2653,7 +3494,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_burdock_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2670,8 +3511,31 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
+    },
+    "veg_burdock_chips": {
+        "name": "mc:veg_burdock_chips",
+        "result": {
+            "id": "mc:veg_burdock_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:burdock": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_lotus_karaage": {
         "name": "mc:veg_lotus_karaage",
@@ -2679,7 +3543,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_lotus_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2696,8 +3560,31 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
+    },
+    "veg_lotus_chips": {
+        "name": "mc:veg_lotus_chips",
+        "result": {
+            "id": "mc:veg_lotus_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:lotus_root": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_asparagus_tempura": {
         "name": "mc:veg_asparagus_tempura",
@@ -2705,7 +3592,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_asparagus_tempura",
             "count": 2
         },
-        "requiredLevel": 109,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2722,8 +3609,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 276.6,
-        "baseXp": 184.4
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_asparagus_fry": {
         "name": "mc:veg_asparagus_fry",
@@ -2731,7 +3618,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_asparagus_fry",
             "count": 2
         },
-        "requiredLevel": 200,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -2749,8 +3636,35 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 495.0,
-        "baseXp": 330.0
+        "baseMoney": 454.2,
+        "baseXp": 302.8
+    },
+    "veg_asparagus_frit": {
+        "name": "mc:veg_asparagus_frit",
+        "result": {
+            "id": "mc:veg_asparagus_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:asparagus": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
     },
     "veg_zucchini_tempura": {
         "name": "mc:veg_zucchini_tempura",
@@ -2758,7 +3672,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_zucchini_tempura",
             "count": 2
         },
-        "requiredLevel": 111,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2775,8 +3689,62 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 281.4,
-        "baseXp": 187.6
+        "baseMoney": 346.2,
+        "baseXp": 230.8
+    },
+    "veg_zucchini_frit": {
+        "name": "mc:veg_zucchini_frit",
+        "result": {
+            "id": "mc:veg_zucchini_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:zucchini": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
+    },
+    "veg_zucchini_nanbanzuke": {
+        "name": "mc:veg_zucchini_nanbanzuke",
+        "result": {
+            "id": "mc:veg_zucchini_nanbanzuke",
+            "count": 2
+        },
+        "requiredLevel": 186,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:zucchini": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:chili_pepper": 1,
+            "mc:food_oil": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {
+            "minecraft:carrot": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 461.4,
+        "baseXp": 307.6
     },
     "veg_broccoli_tempura": {
         "name": "mc:veg_broccoli_tempura",
@@ -2784,7 +3752,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_broccoli_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2801,8 +3769,35 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
+    },
+    "veg_broccoli_frit": {
+        "name": "mc:veg_broccoli_frit",
+        "result": {
+            "id": "mc:veg_broccoli_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:broccoli": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
     },
     "veg_cauliflower_fry": {
         "name": "mc:veg_cauliflower_fry",
@@ -2810,7 +3805,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_cauliflower_fry",
             "count": 2
         },
-        "requiredLevel": 200,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -2828,8 +3823,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 495.0,
-        "baseXp": 330.0
+        "baseMoney": 454.2,
+        "baseXp": 302.8
     },
     "veg_cauliflower_karaage": {
         "name": "mc:veg_cauliflower_karaage",
@@ -2837,7 +3832,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_cauliflower_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2854,8 +3849,35 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
+    },
+    "veg_cauliflower_frit": {
+        "name": "mc:veg_cauliflower_frit",
+        "result": {
+            "id": "mc:veg_cauliflower_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:cauliflower": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
     },
     "veg_shungiku_tempura": {
         "name": "mc:veg_shungiku_tempura",
@@ -2863,7 +3885,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_shungiku_tempura",
             "count": 2
         },
-        "requiredLevel": 111,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2880,8 +3902,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 281.4,
-        "baseXp": 187.6
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_okra_tempura": {
         "name": "mc:veg_okra_tempura",
@@ -2889,7 +3911,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_okra_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2906,8 +3928,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_green_beans_tempura": {
         "name": "mc:veg_green_beans_tempura",
@@ -2915,7 +3937,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_green_beans_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2932,8 +3954,35 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
+    },
+    "veg_paprika_nanbanzuke": {
+        "name": "mc:veg_paprika_nanbanzuke",
+        "result": {
+            "id": "mc:veg_paprika_nanbanzuke",
+            "count": 2
+        },
+        "requiredLevel": 186,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:paprika": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:onion_slice": 1,
+            "mc:chili_pepper": 1,
+            "mc:food_oil": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {
+            "minecraft:carrot": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 461.4,
+        "baseXp": 307.6
     },
     "veg_bitter_melon_tempura": {
         "name": "mc:veg_bitter_melon_tempura",
@@ -2941,7 +3990,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bitter_melon_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -2958,8 +4007,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_bitter_melon_karaage": {
         "name": "mc:veg_bitter_melon_karaage",
@@ -2967,7 +4016,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bitter_melon_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -2984,8 +4033,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_sweet_potato_tempura": {
         "name": "mc:veg_sweet_potato_tempura",
@@ -2993,7 +4042,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_sweet_potato_tempura",
             "count": 2
         },
-        "requiredLevel": 111,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3010,8 +4059,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 281.4,
-        "baseXp": 187.6
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_sweet_potato_fry": {
         "name": "mc:veg_sweet_potato_fry",
@@ -3019,7 +4068,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_sweet_potato_fry",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -3037,8 +4086,31 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 497.4,
-        "baseXp": 331.6
+        "baseMoney": 454.2,
+        "baseXp": 302.8
+    },
+    "veg_sweet_potato_chips": {
+        "name": "mc:veg_sweet_potato_chips",
+        "result": {
+            "id": "mc:veg_sweet_potato_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:sweet_potato": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_taro_karaage": {
         "name": "mc:veg_taro_karaage",
@@ -3046,7 +4118,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_taro_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -3063,8 +4135,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_nagaimo_tempura": {
         "name": "mc:veg_nagaimo_tempura",
@@ -3072,7 +4144,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_nagaimo_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3089,8 +4161,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_nagaimo_karaage": {
         "name": "mc:veg_nagaimo_karaage",
@@ -3098,7 +4170,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_nagaimo_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -3115,8 +4187,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_shiitake_tempura": {
         "name": "mc:veg_shiitake_tempura",
@@ -3124,7 +4196,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_shiitake_tempura",
             "count": 2
         },
-        "requiredLevel": 111,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3141,8 +4213,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 281.4,
-        "baseXp": 187.6
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_shiitake_fry": {
         "name": "mc:veg_shiitake_fry",
@@ -3150,7 +4222,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_shiitake_fry",
             "count": 2
         },
-        "requiredLevel": 201,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -3168,8 +4240,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 497.4,
-        "baseXp": 331.6
+        "baseMoney": 454.2,
+        "baseXp": 302.8
     },
     "veg_shimeji_tempura": {
         "name": "mc:veg_shimeji_tempura",
@@ -3177,7 +4249,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_shimeji_tempura",
             "count": 2
         },
-        "requiredLevel": 111,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3194,8 +4266,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 281.4,
-        "baseXp": 187.6
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_enoki_tempura": {
         "name": "mc:veg_enoki_tempura",
@@ -3203,7 +4275,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_enoki_tempura",
             "count": 2
         },
-        "requiredLevel": 175,
+        "requiredLevel": 150,
         "needTemp": [
             165,
             180
@@ -3220,8 +4292,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 435.0,
-        "baseXp": 290.0
+        "baseMoney": 375.0,
+        "baseXp": 250.0
     },
     "veg_mushroom_fry": {
         "name": "mc:veg_mushroom_fry",
@@ -3229,7 +4301,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_mushroom_fry",
             "count": 2
         },
-        "requiredLevel": 200,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -3247,8 +4319,35 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 495.0,
-        "baseXp": 330.0
+        "baseMoney": 454.2,
+        "baseXp": 302.8
+    },
+    "veg_mushroom_frit": {
+        "name": "mc:veg_mushroom_frit",
+        "result": {
+            "id": "mc:veg_mushroom_frit",
+            "count": 2
+        },
+        "requiredLevel": 172,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "minecraft:brown_mushroom": 1,
+            "mc:flour": 1,
+            "mc:soda": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 427.8,
+        "baseXp": 285.2
     },
     "veg_garlic_tempura": {
         "name": "mc:veg_garlic_tempura",
@@ -3256,7 +4355,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_garlic_tempura",
             "count": 2
         },
-        "requiredLevel": 110,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3273,8 +4372,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 279.0,
-        "baseXp": 186.0
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_garlic_karaage": {
         "name": "mc:veg_garlic_karaage",
@@ -3282,7 +4381,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_garlic_karaage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -3299,8 +4398,54 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
+    },
+    "veg_garlic_chips": {
+        "name": "mc:veg_garlic_chips",
+        "result": {
+            "id": "mc:veg_garlic_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:garlic": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
+    },
+    "veg_beet_chips": {
+        "name": "mc:veg_beet_chips",
+        "result": {
+            "id": "mc:veg_beet_chips",
+            "count": 3
+        },
+        "requiredLevel": 90,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "minecraft:beetroot": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "veg_edamame_kakiage": {
         "name": "mc:veg_edamame_kakiage",
@@ -3308,7 +4453,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_edamame_kakiage",
             "count": 2
         },
-        "requiredLevel": 119,
+        "requiredLevel": 152,
         "needTemp": [
             165,
             180
@@ -3325,8 +4470,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 300.6,
-        "baseXp": 200.4
+        "baseMoney": 379.8,
+        "baseXp": 253.2
     },
     "veg_bamboo_tempura": {
         "name": "mc:veg_bamboo_tempura",
@@ -3334,7 +4479,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bamboo_tempura",
             "count": 2
         },
-        "requiredLevel": 175,
+        "requiredLevel": 150,
         "needTemp": [
             165,
             180
@@ -3351,8 +4496,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 435.0,
-        "baseXp": 290.0
+        "baseMoney": 375.0,
+        "baseXp": 250.0
     },
     "veg_bamboo_karaage": {
         "name": "mc:veg_bamboo_karaage",
@@ -3360,7 +4505,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_bamboo_karaage",
             "count": 2
         },
-        "requiredLevel": 181,
+        "requiredLevel": 163,
         "needTemp": [
             165,
             180
@@ -3377,8 +4522,8 @@ export const FryStewRecipes = {
             "mc:salt": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 449.4,
-        "baseXp": 299.6
+        "baseMoney": 406.2,
+        "baseXp": 270.8
     },
     "veg_avocado_tempura": {
         "name": "mc:veg_avocado_tempura",
@@ -3386,7 +4531,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_avocado_tempura",
             "count": 2
         },
-        "requiredLevel": 109,
+        "requiredLevel": 138,
         "needTemp": [
             165,
             180
@@ -3403,8 +4548,8 @@ export const FryStewRecipes = {
             "mc:mentsuyu": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 276.6,
-        "baseXp": 184.4
+        "baseMoney": 346.2,
+        "baseXp": 230.8
     },
     "veg_avocado_fry": {
         "name": "mc:veg_avocado_fry",
@@ -3412,7 +4557,7 @@ export const FryStewRecipes = {
             "id": "mc:veg_avocado_fry",
             "count": 2
         },
-        "requiredLevel": 200,
+        "requiredLevel": 183,
         "needTemp": [
             165,
             180
@@ -3430,13 +4575,13 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 495.0,
-        "baseXp": 330.0
+        "baseMoney": 454.2,
+        "baseXp": 302.8
     },
     "meat_beef_loin_katsu": {
         "name": "mc:meat_beef_loin_katsu",
         "result": "mc:meat_beef_loin_katsu",
-        "requiredLevel": 229,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3455,13 +4600,40 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 564.6,
-        "baseXp": 376.4
+        "baseMoney": 583.8,
+        "baseXp": 389.2
+    },
+    "meat_beef_loin_kushikatsu": {
+        "name": "mc:meat_beef_loin_kushikatsu",
+        "result": {
+            "id": "mc:meat_beef_loin_kushikatsu",
+            "count": 2
+        },
+        "requiredLevel": 223,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:beef_loin": 1,
+            "minecraft:stick": 2,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1
+        },
+        "coatings": {
+            "mc:tonkatsu_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "meat_pork_loin_katsu": {
         "name": "mc:meat_pork_loin_katsu",
         "result": "mc:meat_pork_loin_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3480,13 +4652,121 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
+    },
+    "meat_pork_loin_sweet_sour": {
+        "name": "mc:meat_pork_loin_sweet_sour",
+        "result": {
+            "id": "mc:meat_pork_loin_sweet_sour",
+            "count": 2
+        },
+        "requiredLevel": 249,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_loin": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:tomato_catsup": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper": 1,
+            "mc:onion_slice": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 612.6,
+        "baseXp": 408.4
+    },
+    "meat_pork_loin_kushikatsu": {
+        "name": "mc:meat_pork_loin_kushikatsu",
+        "result": {
+            "id": "mc:meat_pork_loin_kushikatsu",
+            "count": 2
+        },
+        "requiredLevel": 223,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:pork_loin": 1,
+            "minecraft:stick": 2,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1
+        },
+        "coatings": {
+            "mc:tonkatsu_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 550.2,
+        "baseXp": 366.8
+    },
+    "meat_pork_loin_nanban": {
+        "name": "mc:meat_pork_loin_nanban",
+        "result": "mc:meat_pork_loin_nanban",
+        "requiredLevel": 273,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_loin": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:food_oil": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:tartar_sauce": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 670.2,
+        "baseXp": 446.8
+    },
+    "meat_pork_rib_sweet_sour": {
+        "name": "mc:meat_pork_rib_sweet_sour",
+        "result": {
+            "id": "mc:meat_pork_rib_sweet_sour",
+            "count": 2
+        },
+        "requiredLevel": 249,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_boned_rib": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:tomato_catsup": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper": 1,
+            "mc:onion_slice": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 612.6,
+        "baseXp": 408.4
     },
     "meat_pork_shoulder_katsu": {
         "name": "mc:meat_pork_shoulder_katsu",
         "result": "mc:meat_pork_shoulder_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3505,8 +4785,36 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
+    },
+    "meat_pork_shoulder_karaage": {
+        "name": "mc:meat_pork_shoulder_karaage",
+        "result": {
+            "id": "mc:meat_pork_shoulder_karaage",
+            "count": 2
+        },
+        "requiredLevel": 215,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_shoulder_loin": 1,
+            "mc:potato_starch": 1,
+            "mc:syoyu": 1,
+            "mc:grated_ginger": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1,
+            "mc:mayonnaise": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 531.0,
+        "baseXp": 354.0
     },
     "meat_chicken_thigh_karaage": {
         "name": "mc:meat_chicken_thigh_karaage",
@@ -3514,7 +4822,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_chicken_thigh_karaage",
             "count": 2
         },
-        "requiredLevel": 183,
+        "requiredLevel": 215,
         "needTemp": [
             165,
             180
@@ -3533,13 +4841,13 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 454.2,
-        "baseXp": 302.8
+        "baseMoney": 531.0,
+        "baseXp": 354.0
     },
     "meat_chicken_thigh_nanban": {
         "name": "mc:meat_chicken_thigh_nanban",
         "result": "mc:meat_chicken_thigh_nanban",
-        "requiredLevel": 279,
+        "requiredLevel": 273,
         "needTemp": [
             165,
             180
@@ -3558,13 +4866,13 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 684.6,
-        "baseXp": 456.4
+        "baseMoney": 670.2,
+        "baseXp": 446.8
     },
     "meat_chicken_thigh_katsu": {
         "name": "mc:meat_chicken_thigh_katsu",
         "result": "mc:meat_chicken_thigh_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3583,13 +4891,41 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
+    },
+    "meat_chicken_thigh_sweet_sour": {
+        "name": "mc:meat_chicken_thigh_sweet_sour",
+        "result": {
+            "id": "mc:meat_chicken_thigh_sweet_sour",
+            "count": 2
+        },
+        "requiredLevel": 249,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:chicken_thigh": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:tomato_catsup": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper": 1,
+            "mc:onion_slice": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 612.6,
+        "baseXp": 408.4
     },
     "meat_chicken_breast_katsu": {
         "name": "mc:meat_chicken_breast_katsu",
         "result": "mc:meat_chicken_breast_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3608,13 +4944,13 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
     },
     "meat_chicken_breast_nanban": {
         "name": "mc:meat_chicken_breast_nanban",
         "result": "mc:meat_chicken_breast_nanban",
-        "requiredLevel": 279,
+        "requiredLevel": 273,
         "needTemp": [
             165,
             180
@@ -3633,8 +4969,8 @@ export const FryStewRecipes = {
             "mc:cabbage_shredded": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 684.6,
-        "baseXp": 456.4
+        "baseMoney": 670.2,
+        "baseXp": 446.8
     },
     "meat_chicken_breast_karaage": {
         "name": "mc:meat_chicken_breast_karaage",
@@ -3642,7 +4978,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_chicken_breast_karaage",
             "count": 2
         },
-        "requiredLevel": 182,
+        "requiredLevel": 215,
         "needTemp": [
             165,
             180
@@ -3661,8 +4997,63 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 451.8,
-        "baseXp": 301.2
+        "baseMoney": 531.0,
+        "baseXp": 354.0
+    },
+    "meat_chicken_breast_sweet_sour": {
+        "name": "mc:meat_chicken_breast_sweet_sour",
+        "result": {
+            "id": "mc:meat_chicken_breast_sweet_sour",
+            "count": 2
+        },
+        "requiredLevel": 249,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:chicken_breast": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:tomato_catsup": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:bell_pepper": 1,
+            "mc:onion_slice": 1
+        },
+        "maxCoatings": 2,
+        "baseMoney": 612.6,
+        "baseXp": 408.4
+    },
+    "meat_chicken_breast_kushikatsu": {
+        "name": "mc:meat_chicken_breast_kushikatsu",
+        "result": {
+            "id": "mc:meat_chicken_breast_kushikatsu",
+            "count": 2
+        },
+        "requiredLevel": 223,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:chicken_breast": 1,
+            "minecraft:stick": 2,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1
+        },
+        "coatings": {
+            "mc:tonkatsu_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "meat_chicken_wing_karaage": {
         "name": "mc:meat_chicken_wing_karaage",
@@ -3670,7 +5061,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_chicken_wing_karaage",
             "count": 2
         },
-        "requiredLevel": 183,
+        "requiredLevel": 215,
         "needTemp": [
             165,
             180
@@ -3689,8 +5080,8 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 454.2,
-        "baseXp": 302.8
+        "baseMoney": 531.0,
+        "baseXp": 354.0
     },
     "meat_liver_karaage": {
         "name": "mc:meat_liver_karaage",
@@ -3698,7 +5089,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_liver_karaage",
             "count": 2
         },
-        "requiredLevel": 183,
+        "requiredLevel": 215,
         "needTemp": [
             165,
             180
@@ -3717,8 +5108,8 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 454.2,
-        "baseXp": 302.8
+        "baseMoney": 531.0,
+        "baseXp": 354.0
     },
     "meat_rabbit_karaage": {
         "name": "mc:meat_rabbit_karaage",
@@ -3726,7 +5117,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_rabbit_karaage",
             "count": 2
         },
-        "requiredLevel": 183,
+        "requiredLevel": 215,
         "needTemp": [
             165,
             180
@@ -3745,13 +5136,40 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 454.2,
-        "baseXp": 302.8
+        "baseMoney": 531.0,
+        "baseXp": 354.0
+    },
+    "meat_sausage_kushikatsu": {
+        "name": "mc:meat_sausage_kushikatsu",
+        "result": {
+            "id": "mc:meat_sausage_kushikatsu",
+            "count": 2
+        },
+        "requiredLevel": 223,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:sausage": 1,
+            "minecraft:stick": 2,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1
+        },
+        "coatings": {
+            "mc:tonkatsu_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "meat_ham_katsu": {
         "name": "mc:meat_ham_katsu",
         "result": "mc:meat_ham_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3770,8 +5188,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
     },
     "meat_tofu_karaage": {
         "name": "mc:meat_tofu_karaage",
@@ -3779,7 +5197,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_tofu_karaage",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 227,
         "needTemp": [
             165,
             180
@@ -3798,13 +5216,13 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 550.2,
-        "baseXp": 366.8
+        "baseMoney": 559.8,
+        "baseXp": 373.2
     },
     "meat_tofu_katsu": {
         "name": "mc:meat_tofu_katsu",
         "result": "mc:meat_tofu_katsu",
-        "requiredLevel": 230,
+        "requiredLevel": 237,
         "needTemp": [
             165,
             180
@@ -3823,8 +5241,8 @@ export const FryStewRecipes = {
             "mc:tonkatsu_sauce": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 567.0,
-        "baseXp": 378.0
+        "baseMoney": 583.8,
+        "baseXp": 389.2
     },
     "meat_atsuage_agedashi": {
         "name": "mc:meat_atsuage_agedashi",
@@ -3832,7 +5250,7 @@ export const FryStewRecipes = {
             "id": "mc:meat_atsuage_agedashi",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 181,
         "needTemp": [
             165,
             180
@@ -3850,8 +5268,8 @@ export const FryStewRecipes = {
             "mc:green_onion": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 651.0,
-        "baseXp": 434.0
+        "baseMoney": 449.4,
+        "baseXp": 299.6
     },
     "sw_donut_plain": {
         "name": "mc:sw_donut_plain",
@@ -3859,7 +5277,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_plain",
             "count": 3
         },
-        "requiredLevel": 188,
+        "requiredLevel": 177,
         "needTemp": [
             165,
             180
@@ -3875,8 +5293,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 466.2,
-        "baseXp": 310.8
+        "baseMoney": 439.8,
+        "baseXp": 293.2
     },
     "sw_donut_choco": {
         "name": "mc:sw_donut_choco",
@@ -3884,7 +5302,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_choco",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -3901,8 +5319,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_matcha": {
         "name": "mc:sw_donut_matcha",
@@ -3910,7 +5328,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_matcha",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -3927,8 +5345,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_cinnamon": {
         "name": "mc:sw_donut_cinnamon",
@@ -3936,7 +5354,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_cinnamon",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -3953,8 +5371,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_honey": {
         "name": "mc:sw_donut_honey",
@@ -3962,7 +5380,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_honey",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -3979,8 +5397,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_kinako": {
         "name": "mc:sw_donut_kinako",
@@ -3988,7 +5406,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_kinako",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4005,8 +5423,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_white_choco": {
         "name": "mc:sw_donut_white_choco",
@@ -4014,7 +5432,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_white_choco",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4031,8 +5449,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_caramel": {
         "name": "mc:sw_donut_caramel",
@@ -4040,7 +5458,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_caramel",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4057,8 +5475,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_black_sesame": {
         "name": "mc:sw_donut_black_sesame",
@@ -4066,7 +5484,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_black_sesame",
             "count": 3
         },
-        "requiredLevel": 205,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4083,8 +5501,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 507.0,
-        "baseXp": 338.0
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_brown_sugar": {
         "name": "mc:sw_donut_brown_sugar",
@@ -4092,7 +5510,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_brown_sugar",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4109,8 +5527,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_coconut": {
         "name": "mc:sw_donut_coconut",
@@ -4118,7 +5536,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_coconut",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4135,8 +5553,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_cheese": {
         "name": "mc:sw_donut_cheese",
@@ -4144,7 +5562,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_cheese",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4161,8 +5579,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_anko": {
         "name": "mc:sw_donut_anko",
@@ -4170,7 +5588,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_anko",
             "count": 3
         },
-        "requiredLevel": 205,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4187,8 +5605,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 507.0,
-        "baseXp": 338.0
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_donut_hojicha": {
         "name": "mc:sw_donut_hojicha",
@@ -4196,7 +5614,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_donut_hojicha",
             "count": 3
         },
-        "requiredLevel": 206,
+        "requiredLevel": 198,
         "needTemp": [
             165,
             180
@@ -4213,8 +5631,190 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 509.4,
-        "baseXp": 339.6
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_coffee": {
+        "name": "mc:sw_donut_coffee",
+        "result": {
+            "id": "mc:sw_donut_coffee",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:roasted_coffee_beans": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_earl_grey": {
+        "name": "mc:sw_donut_earl_grey",
+        "result": {
+            "id": "mc:sw_donut_earl_grey",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:black_tea_leaves": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_sweet_potato": {
+        "name": "mc:sw_donut_sweet_potato",
+        "result": {
+            "id": "mc:sw_donut_sweet_potato",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_pumpkin": {
+        "name": "mc:sw_donut_pumpkin",
+        "result": {
+            "id": "mc:sw_donut_pumpkin",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_chestnut": {
+        "name": "mc:sw_donut_chestnut",
+        "result": {
+            "id": "mc:sw_donut_chestnut",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:chestnut_paste": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_mint": {
+        "name": "mc:sw_donut_mint",
+        "result": {
+            "id": "mc:sw_donut_mint",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:mint": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
+    },
+    "sw_donut_salt": {
+        "name": "mc:sw_donut_salt",
+        "result": {
+            "id": "mc:sw_donut_salt",
+            "count": 3
+        },
+        "requiredLevel": 198,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:egg": 1,
+            "minecraft:sugar": 1,
+            "mc:baking_powder": 1,
+            "mc:food_oil": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 490.2,
+        "baseXp": 326.8
     },
     "sw_karinto_plain": {
         "name": "mc:sw_karinto_plain",
@@ -4222,7 +5822,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_plain",
             "count": 4
         },
-        "requiredLevel": 34,
+        "requiredLevel": 90,
         "needTemp": [
             160,
             175
@@ -4236,8 +5836,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 96.6,
-        "baseXp": 64.4
+        "baseMoney": 231.0,
+        "baseXp": 154.0
     },
     "sw_karinto_brown_sugar": {
         "name": "mc:sw_karinto_brown_sugar",
@@ -4245,7 +5845,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_brown_sugar",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4260,8 +5860,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_black_sesame": {
         "name": "mc:sw_karinto_black_sesame",
@@ -4269,7 +5869,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_black_sesame",
             "count": 4
         },
-        "requiredLevel": 147,
+        "requiredLevel": 131,
         "needTemp": [
             160,
             175
@@ -4284,8 +5884,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 367.8,
-        "baseXp": 245.2
+        "baseMoney": 329.4,
+        "baseXp": 219.6
     },
     "sw_karinto_matcha": {
         "name": "mc:sw_karinto_matcha",
@@ -4293,7 +5893,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_matcha",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4308,8 +5908,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_kinako": {
         "name": "mc:sw_karinto_kinako",
@@ -4317,7 +5917,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_kinako",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4332,8 +5932,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_sweet_potato": {
         "name": "mc:sw_karinto_sweet_potato",
@@ -4341,7 +5941,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_sweet_potato",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4356,8 +5956,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_cinnamon": {
         "name": "mc:sw_karinto_cinnamon",
@@ -4365,7 +5965,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_cinnamon",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4380,8 +5980,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_peanut": {
         "name": "mc:sw_karinto_peanut",
@@ -4389,7 +5989,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_peanut",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4404,8 +6004,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "sw_karinto_miso": {
         "name": "mc:sw_karinto_miso",
@@ -4413,7 +6013,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_miso",
             "count": 4
         },
-        "requiredLevel": 253,
+        "requiredLevel": 142,
         "needTemp": [
             160,
             175
@@ -4428,8 +6028,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 622.2,
-        "baseXp": 414.8
+        "baseMoney": 355.8,
+        "baseXp": 237.2
     },
     "sw_karinto_salt": {
         "name": "mc:sw_karinto_salt",
@@ -4437,7 +6037,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_salt",
             "count": 4
         },
-        "requiredLevel": 42,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             175
@@ -4452,8 +6052,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 115.8,
-        "baseXp": 77.2
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "sw_karinto_coffee": {
         "name": "mc:sw_karinto_coffee",
@@ -4461,7 +6061,7 @@ export const FryStewRecipes = {
             "id": "mc:sw_karinto_coffee",
             "count": 4
         },
-        "requiredLevel": 88,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             175
@@ -4476,8 +6076,56 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 226.2,
-        "baseXp": 150.8
+        "baseMoney": 303.0,
+        "baseXp": 202.0
+    },
+    "sw_karinto_hojicha": {
+        "name": "mc:sw_karinto_hojicha",
+        "result": {
+            "id": "mc:sw_karinto_hojicha",
+            "count": 4
+        },
+        "requiredLevel": 109,
+        "needTemp": [
+            160,
+            175
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:sugar": 1,
+            "mc:food_oil": 1,
+            "mc:green_tea_leaves": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 276.6,
+        "baseXp": 184.4
+    },
+    "sw_karinto_earl_grey": {
+        "name": "mc:sw_karinto_earl_grey",
+        "result": {
+            "id": "mc:sw_karinto_earl_grey",
+            "count": 4
+        },
+        "requiredLevel": 109,
+        "needTemp": [
+            160,
+            175
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:flour": 1,
+            "minecraft:sugar": 1,
+            "mc:food_oil": 1,
+            "mc:black_tea_leaves": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "yogashi_beignet": {
         "name": "mc:yogashi_beignet",
@@ -4485,7 +6133,7 @@ export const FryStewRecipes = {
             "id": "mc:yogashi_beignet",
             "count": 2
         },
-        "requiredLevel": 60,
+        "requiredLevel": 135,
         "needTemp": [
             160,
             180
@@ -4500,8 +6148,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 159.0,
-        "baseXp": 106.0
+        "baseMoney": 339.0,
+        "baseXp": 226.0
     },
     "yogashi_funnel_cake": {
         "name": "mc:yogashi_funnel_cake",
@@ -4509,7 +6157,7 @@ export const FryStewRecipes = {
             "id": "mc:yogashi_funnel_cake",
             "count": 2
         },
-        "requiredLevel": 210,
+        "requiredLevel": 149,
         "needTemp": [
             160,
             180
@@ -4523,8 +6171,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 519.0,
-        "baseXp": 346.0
+        "baseMoney": 372.6,
+        "baseXp": 248.4
     },
     "gyoza_age_shrimp": {
         "name": "mc:gyoza_age_shrimp",
@@ -4532,7 +6180,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_shrimp",
             "count": 2
         },
-        "requiredLevel": 204,
+        "requiredLevel": 196,
         "needTemp": [
             160,
             180
@@ -4548,8 +6196,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 504.6,
-        "baseXp": 336.4
+        "baseMoney": 485.4,
+        "baseXp": 323.6
     },
     "gyoza_age_shiso": {
         "name": "mc:gyoza_age_shiso",
@@ -4557,7 +6205,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_shiso",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 184,
         "needTemp": [
             160,
             180
@@ -4573,8 +6221,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 372.6,
-        "baseXp": 248.4
+        "baseMoney": 456.6,
+        "baseXp": 304.4
     },
     "gyoza_age_cheese": {
         "name": "mc:gyoza_age_cheese",
@@ -4582,7 +6230,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_cheese",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 184,
         "needTemp": [
             160,
             180
@@ -4598,8 +6246,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 372.6,
-        "baseXp": 248.4
+        "baseMoney": 456.6,
+        "baseXp": 304.4
     },
     "gyoza_age_kimchi": {
         "name": "mc:gyoza_age_kimchi",
@@ -4607,7 +6255,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_kimchi",
             "count": 2
         },
-        "requiredLevel": 204,
+        "requiredLevel": 196,
         "needTemp": [
             160,
             180
@@ -4623,8 +6271,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 504.6,
-        "baseXp": 336.4
+        "baseMoney": 485.4,
+        "baseXp": 323.6
     },
     "gyoza_age_chicken": {
         "name": "mc:gyoza_age_chicken",
@@ -4632,7 +6280,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_chicken",
             "count": 2
         },
-        "requiredLevel": 204,
+        "requiredLevel": 196,
         "needTemp": [
             160,
             180
@@ -4648,8 +6296,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 504.6,
-        "baseXp": 336.4
+        "baseMoney": 485.4,
+        "baseXp": 323.6
     },
     "gyoza_age_veg": {
         "name": "mc:gyoza_age_veg",
@@ -4657,7 +6305,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_veg",
             "count": 2
         },
-        "requiredLevel": 214,
+        "requiredLevel": 216,
         "needTemp": [
             160,
             180
@@ -4674,8 +6322,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 528.6,
-        "baseXp": 352.4
+        "baseMoney": 533.4,
+        "baseXp": 355.6
     },
     "gyoza_age_beef": {
         "name": "mc:gyoza_age_beef",
@@ -4683,7 +6331,7 @@ export const FryStewRecipes = {
             "id": "mc:gyoza_age_beef",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 184,
         "needTemp": [
             160,
             180
@@ -4699,8 +6347,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 372.6,
-        "baseXp": 248.4
+        "baseMoney": 456.6,
+        "baseXp": 304.4
     },
     "yurinchi": {
         "name": "mc:yurinchi",
@@ -4708,7 +6356,7 @@ export const FryStewRecipes = {
             "id": "mc:yurinchi",
             "count": 2
         },
-        "requiredLevel": 262,
+        "requiredLevel": 168,
         "needTemp": [
             165,
             180
@@ -4728,8 +6376,8 @@ export const FryStewRecipes = {
             "mc:grated_ginger": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 643.8,
-        "baseXp": 429.2
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "sweet_sour_pork": {
         "name": "mc:sweet_sour_pork",
@@ -4737,7 +6385,7 @@ export const FryStewRecipes = {
             "id": "mc:sweet_sour_pork",
             "count": 2
         },
-        "requiredLevel": 275,
+        "requiredLevel": 168,
         "needTemp": [
             165,
             180
@@ -4758,8 +6406,8 @@ export const FryStewRecipes = {
             "minecraft:carrot": 1
         },
         "maxCoatings": 3,
-        "baseMoney": 675.0,
-        "baseXp": 450.0
+        "baseMoney": 418.2,
+        "baseXp": 278.8
     },
     "sesame_chicken": {
         "name": "mc:sesame_chicken",
@@ -4767,7 +6415,7 @@ export const FryStewRecipes = {
             "id": "mc:sesame_chicken",
             "count": 2
         },
-        "requiredLevel": 195,
+        "requiredLevel": 233,
         "needTemp": [
             165,
             180
@@ -4784,8 +6432,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 483.0,
-        "baseXp": 322.0
+        "baseMoney": 574.2,
+        "baseXp": 382.8
     },
     "salt_pepper_squid": {
         "name": "mc:salt_pepper_squid",
@@ -4793,7 +6441,7 @@ export const FryStewRecipes = {
             "id": "mc:salt_pepper_squid",
             "count": 2
         },
-        "requiredLevel": 178,
+        "requiredLevel": 206,
         "needTemp": [
             170,
             185
@@ -4812,8 +6460,8 @@ export const FryStewRecipes = {
             "mc:garlic": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 442.2,
-        "baseXp": 294.8
+        "baseMoney": 509.4,
+        "baseXp": 339.6
     },
     "age_gyoza": {
         "name": "mc:age_gyoza",
@@ -4821,7 +6469,7 @@ export const FryStewRecipes = {
             "id": "mc:age_gyoza",
             "count": 2
         },
-        "requiredLevel": 125,
+        "requiredLevel": 164,
         "needTemp": [
             165,
             180
@@ -4836,8 +6484,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 315.0,
-        "baseXp": 210.0
+        "baseMoney": 408.6,
+        "baseXp": 272.4
     },
     "harumaki": {
         "name": "mc:harumaki",
@@ -4845,7 +6493,7 @@ export const FryStewRecipes = {
             "id": "mc:harumaki",
             "count": 2
         },
-        "requiredLevel": 219,
+        "requiredLevel": 223,
         "needTemp": [
             165,
             180
@@ -4864,8 +6512,8 @@ export const FryStewRecipes = {
             "mc:karashi": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 540.6,
-        "baseXp": 360.4
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "yangnyeom_chicken": {
         "name": "mc:yangnyeom_chicken",
@@ -4873,7 +6521,7 @@ export const FryStewRecipes = {
             "id": "mc:yangnyeom_chicken",
             "count": 2
         },
-        "requiredLevel": 241,
+        "requiredLevel": 267,
         "needTemp": [
             165,
             180
@@ -4892,8 +6540,8 @@ export const FryStewRecipes = {
             "mc:peanut": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 593.4,
-        "baseXp": 395.6
+        "baseMoney": 655.8,
+        "baseXp": 437.2
     },
     "huraideu_chicken": {
         "name": "mc:huraideu_chicken",
@@ -4901,7 +6549,7 @@ export const FryStewRecipes = {
             "id": "mc:huraideu_chicken",
             "count": 2
         },
-        "requiredLevel": 181,
+        "requiredLevel": 218,
         "needTemp": [
             165,
             180
@@ -4918,13 +6566,13 @@ export const FryStewRecipes = {
             "mc:takuan": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 449.4,
-        "baseXp": 299.6
+        "baseMoney": 538.2,
+        "baseXp": 358.8
     },
     "korean_corn_dog": {
         "name": "mc:korean_corn_dog",
         "result": "mc:korean_corn_dog",
-        "requiredLevel": 233,
+        "requiredLevel": 248,
         "needTemp": [
             165,
             180
@@ -4943,8 +6591,8 @@ export const FryStewRecipes = {
             "mc:tomato_catsup": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 574.2,
-        "baseXp": 382.8
+        "baseMoney": 610.2,
+        "baseXp": 406.8
     },
     "lumpia": {
         "name": "mc:lumpia",
@@ -4952,7 +6600,7 @@ export const FryStewRecipes = {
             "id": "mc:lumpia",
             "count": 2
         },
-        "requiredLevel": 160,
+        "requiredLevel": 190,
         "needTemp": [
             165,
             180
@@ -4970,8 +6618,8 @@ export const FryStewRecipes = {
             "mc:sweet_vinegar": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 399.0,
-        "baseXp": 266.0
+        "baseMoney": 471.0,
+        "baseXp": 314.0
     },
     "samosa": {
         "name": "mc:samosa",
@@ -4979,7 +6627,7 @@ export const FryStewRecipes = {
             "id": "mc:samosa",
             "count": 3
         },
-        "requiredLevel": 99,
+        "requiredLevel": 176,
         "needTemp": [
             165,
             180
@@ -4998,8 +6646,8 @@ export const FryStewRecipes = {
             "mc:yogurt": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 252.6,
-        "baseXp": 168.4
+        "baseMoney": 437.4,
+        "baseXp": 291.6
     },
     "pakora": {
         "name": "mc:pakora",
@@ -5007,7 +6655,7 @@ export const FryStewRecipes = {
             "id": "mc:pakora",
             "count": 3
         },
-        "requiredLevel": 126,
+        "requiredLevel": 166,
         "needTemp": [
             165,
             180
@@ -5023,8 +6671,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 413.4,
+        "baseXp": 275.6
     },
     "gulab_jamun": {
         "name": "mc:gulab_jamun",
@@ -5032,7 +6680,7 @@ export const FryStewRecipes = {
             "id": "mc:gulab_jamun",
             "count": 3
         },
-        "requiredLevel": 107,
+        "requiredLevel": 146,
         "needTemp": [
             150,
             165
@@ -5047,8 +6695,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 271.8,
-        "baseXp": 181.2
+        "baseMoney": 365.4,
+        "baseXp": 243.6
     },
     "arancini": {
         "name": "mc:arancini",
@@ -5056,7 +6704,7 @@ export const FryStewRecipes = {
             "id": "mc:arancini",
             "count": 3
         },
-        "requiredLevel": 203,
+        "requiredLevel": 196,
         "needTemp": [
             165,
             180
@@ -5072,8 +6720,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 502.2,
-        "baseXp": 334.8
+        "baseMoney": 485.4,
+        "baseXp": 323.6
     },
     "patatas_bravas": {
         "name": "mc:patatas_bravas",
@@ -5081,7 +6729,7 @@ export const FryStewRecipes = {
             "id": "mc:patatas_bravas",
             "count": 2
         },
-        "requiredLevel": 126,
+        "requiredLevel": 161,
         "needTemp": [
             165,
             180
@@ -5098,8 +6746,8 @@ export const FryStewRecipes = {
             "mc:mayonnaise": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 317.4,
-        "baseXp": 211.6
+        "baseMoney": 401.4,
+        "baseXp": 267.6
     },
     "churros": {
         "name": "mc:churros",
@@ -5107,7 +6755,7 @@ export const FryStewRecipes = {
             "id": "mc:churros",
             "count": 3
         },
-        "requiredLevel": 137,
+        "requiredLevel": 172,
         "needTemp": [
             175,
             190
@@ -5125,8 +6773,8 @@ export const FryStewRecipes = {
             "mc:chocolate_ganache": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 343.8,
-        "baseXp": 229.2
+        "baseMoney": 427.8,
+        "baseXp": 285.2
     },
     "bacalhau": {
         "name": "mc:bacalhau",
@@ -5134,7 +6782,7 @@ export const FryStewRecipes = {
             "id": "mc:bacalhau",
             "count": 3
         },
-        "requiredLevel": 157,
+        "requiredLevel": 190,
         "needTemp": [
             165,
             180
@@ -5152,8 +6800,8 @@ export const FryStewRecipes = {
             "mc:parsley": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 391.8,
-        "baseXp": 261.2
+        "baseMoney": 471.0,
+        "baseXp": 314.0
     },
     "pirozhki": {
         "name": "mc:pirozhki",
@@ -5161,7 +6809,7 @@ export const FryStewRecipes = {
             "id": "mc:pirozhki",
             "count": 3
         },
-        "requiredLevel": 205,
+        "requiredLevel": 196,
         "needTemp": [
             165,
             180
@@ -5177,13 +6825,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 507.0,
-        "baseXp": 338.0
+        "baseMoney": 485.4,
+        "baseXp": 323.6
     },
     "fish_and_chips_cod": {
         "name": "mc:fish_and_chips_cod",
         "result": "mc:fish_and_chips_cod",
-        "requiredLevel": 208,
+        "requiredLevel": 244,
         "needTemp": [
             170,
             185
@@ -5201,8 +6849,8 @@ export const FryStewRecipes = {
             "mc:lemon": 1
         },
         "maxCoatings": 2,
-        "baseMoney": 514.2,
-        "baseXp": 342.8
+        "baseMoney": 600.6,
+        "baseXp": 400.4
     },
     "scotch_egg": {
         "name": "mc:scotch_egg",
@@ -5210,7 +6858,7 @@ export const FryStewRecipes = {
             "id": "mc:scotch_egg",
             "count": 2
         },
-        "requiredLevel": 199,
+        "requiredLevel": 185,
         "needTemp": [
             165,
             180
@@ -5225,8 +6873,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 492.6,
-        "baseXp": 328.4
+        "baseMoney": 459.0,
+        "baseXp": 306.0
     },
     "falafel": {
         "name": "mc:falafel",
@@ -5234,7 +6882,7 @@ export const FryStewRecipes = {
             "id": "mc:falafel",
             "count": 3
         },
-        "requiredLevel": 98,
+        "requiredLevel": 179,
         "needTemp": [
             165,
             180
@@ -5252,8 +6900,8 @@ export const FryStewRecipes = {
             "mc:sesame_paste": 1
         },
         "maxCoatings": 1,
-        "baseMoney": 250.2,
-        "baseXp": 166.8
+        "baseMoney": 444.6,
+        "baseXp": 296.4
     },
     "chiles_rellenos": {
         "name": "mc:chiles_rellenos",
@@ -5261,7 +6909,7 @@ export const FryStewRecipes = {
             "id": "mc:chiles_rellenos",
             "count": 2
         },
-        "requiredLevel": 120,
+        "requiredLevel": 212,
         "needTemp": [
             165,
             180
@@ -5278,8 +6926,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 303.0,
-        "baseXp": 202.0
+        "baseMoney": 523.8,
+        "baseXp": 349.2
     },
     "malasada": {
         "name": "mc:malasada",
@@ -5287,7 +6935,7 @@ export const FryStewRecipes = {
             "id": "mc:malasada",
             "count": 3
         },
-        "requiredLevel": 75,
+        "requiredLevel": 155,
         "needTemp": [
             165,
             180
@@ -5303,36 +6951,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 195.0,
-        "baseXp": 130.0
-    },
-    "dimsum_sesame_ball": {
-        "name": "mc:dimsum_sesame_ball",
-        "result": {
-            "id": "mc:dimsum_sesame_ball",
-            "count": 2
-        },
-        "requiredLevel": 115,
-        "needTemp": [
-            160,
-            180
-        ],
-        "baseActions": 10,
-        "ingredients": {
-            "mc:shiratamako": 1,
-            "mc:koshian": 1,
-            "mc:roasted_sesame": 1,
-            "mc:food_oil": 1
-        },
-        "coatings": {},
-        "maxCoatings": 0,
-        "baseMoney": 291.0,
-        "baseXp": 194.0
+        "baseMoney": 387.0,
+        "baseXp": 258.0
     },
     "cn2_scallion_pancake": {
         "name": "mc:cn2_scallion_pancake",
         "result": "mc:cn2_scallion_pancake",
-        "requiredLevel": 90,
+        "requiredLevel": 169,
         "needTemp": [
             160,
             180
@@ -5346,13 +6971,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 231.0,
-        "baseXp": 154.0
+        "baseMoney": 420.6,
+        "baseXp": 280.4
     },
     "cn2_youtiao": {
         "name": "mc:cn2_youtiao",
         "result": "mc:cn2_youtiao",
-        "requiredLevel": 203,
+        "requiredLevel": 192,
         "needTemp": [
             160,
             180
@@ -5366,13 +6991,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 502.2,
-        "baseXp": 334.8
+        "baseMoney": 475.8,
+        "baseXp": 317.2
     },
     "kr3_dakgangjeong": {
         "name": "mc:kr3_dakgangjeong",
         "result": "mc:kr3_dakgangjeong",
-        "requiredLevel": 182,
+        "requiredLevel": 223,
         "needTemp": [
             160,
             180
@@ -5389,13 +7014,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 451.8,
-        "baseXp": 301.2
+        "baseMoney": 550.2,
+        "baseXp": 366.8
     },
     "in2_chole_bhature": {
         "name": "mc:in2_chole_bhature",
         "result": "mc:in2_chole_bhature",
-        "requiredLevel": 169,
+        "requiredLevel": 201,
         "needTemp": [
             160,
             180
@@ -5410,13 +7035,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 420.6,
-        "baseXp": 280.4
+        "baseMoney": 497.4,
+        "baseXp": 331.6
     },
     "in2_pani_puri": {
         "name": "mc:in2_pani_puri",
         "result": "mc:in2_pani_puri",
-        "requiredLevel": 121,
+        "requiredLevel": 210,
         "needTemp": [
             160,
             180
@@ -5432,13 +7057,13 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 305.4,
-        "baseXp": 203.6
+        "baseMoney": 519.0,
+        "baseXp": 346.0
     },
     "eu2_cannoli": {
         "name": "mc:eu2_cannoli",
         "result": "mc:eu2_cannoli",
-        "requiredLevel": 211,
+        "requiredLevel": 203,
         "needTemp": [
             160,
             180
@@ -5453,8 +7078,464 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 521.4,
-        "baseXp": 347.6
+        "baseMoney": 502.2,
+        "baseXp": 334.8
+    },
+    "w3_kushiage_mix": {
+        "name": "mc:w3_kushiage_mix",
+        "result": {
+            "id": "mc:w3_kushiage_mix",
+            "count": 2
+        },
+        "requiredLevel": 271,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_loin": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:onion_slice": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "minecraft:stick": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:tonkatsu_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 665.4,
+        "baseXp": 443.6
+    },
+    "w3_chikuwa_isobe": {
+        "name": "mc:w3_chikuwa_isobe",
+        "result": {
+            "id": "mc:w3_chikuwa_isobe",
+            "count": 2
+        },
+        "requiredLevel": 169,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:chikuwa": 1,
+            "mc:tempura_batter": 1,
+            "mc:nori": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 420.6,
+        "baseXp": 280.4
+    },
+    "w3_kaki_fry_don": {
+        "name": "mc:w3_kaki_fry_don",
+        "result": "mc:w3_kaki_fry_don",
+        "requiredLevel": 259,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:oyster": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:tartar_sauce": 1,
+            "minecraft:bowl": 1
+        },
+        "coatings": {
+            "mc:cabbage_shredded": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 636.6,
+        "baseXp": 424.4
+    },
+    "w3_tangcu_liji": {
+        "name": "mc:w3_tangcu_liji",
+        "result": {
+            "id": "mc:w3_tangcu_liji",
+            "count": 2
+        },
+        "requiredLevel": 257,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:pork_loin": 1,
+            "mc:potato_starch": 1,
+            "mc:food_oil": 1,
+            "mc:tomato_catsup": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 631.8,
+        "baseXp": 421.2
+    },
+    "w3_gimmari": {
+        "name": "mc:w3_gimmari",
+        "result": {
+            "id": "mc:w3_gimmari",
+            "count": 2
+        },
+        "requiredLevel": 166,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:nori": 1,
+            "mc:harusame": 1,
+            "mc:tempura_batter": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 413.4,
+        "baseXp": 275.6
+    },
+    "w3_moo_krob": {
+        "name": "mc:w3_moo_krob",
+        "result": {
+            "id": "mc:w3_moo_krob",
+            "count": 2
+        },
+        "requiredLevel": 215,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:pork_shoulder_loin": 1,
+            "mc:salt": 1,
+            "mc:food_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 531.0,
+        "baseXp": 354.0
+    },
+    "w3_cha_gio": {
+        "name": "mc:w3_cha_gio",
+        "result": {
+            "id": "mc:w3_cha_gio",
+            "count": 2
+        },
+        "requiredLevel": 202,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:rice_paper": 1,
+            "mc:pork_minced": 1,
+            "mc:harusame": 1,
+            "minecraft:carrot": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:fish_sauce": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 499.8,
+        "baseXp": 333.2
+    },
+    "w3_lechon_kawali": {
+        "name": "mc:w3_lechon_kawali",
+        "result": {
+            "id": "mc:w3_lechon_kawali",
+            "count": 2
+        },
+        "requiredLevel": 175,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:pork_shoulder_loin": 1,
+            "mc:salt": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:rice_vinegar": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 435.0,
+        "baseXp": 290.0
+    },
+    "w3_vada": {
+        "name": "mc:w3_vada",
+        "result": {
+            "id": "mc:w3_vada",
+            "count": 3
+        },
+        "requiredLevel": 130,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:lentils": 1,
+            "mc:cumin": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:coconut_chutney": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 327.0,
+        "baseXp": 218.0
+    },
+    "w3_jalebi": {
+        "name": "mc:w3_jalebi",
+        "result": {
+            "id": "mc:w3_jalebi",
+            "count": 2
+        },
+        "requiredLevel": 137,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:yogurt": 1,
+            "minecraft:sugar": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 343.8,
+        "baseXp": 229.2
+    },
+    "w3_croquetas": {
+        "name": "mc:w3_croquetas",
+        "result": {
+            "id": "mc:w3_croquetas",
+            "count": 3
+        },
+        "requiredLevel": 187,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:bechamel": 1,
+            "mc:ham": 1,
+            "mc:breadcrumbs": 1,
+            "mc:egg_beaten": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 463.8,
+        "baseXp": 309.2
+    },
+    "w3_chicken_fried_steak": {
+        "name": "mc:w3_chicken_fried_steak",
+        "result": "mc:w3_chicken_fried_steak",
+        "requiredLevel": 262,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:beef_loin": 1,
+            "mc:flour": 1,
+            "mc:egg_beaten": 1,
+            "mc:gravy": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 643.8,
+        "baseXp": 429.2
+    },
+    "w3_po_boy": {
+        "name": "mc:w3_po_boy",
+        "result": "mc:w3_po_boy",
+        "requiredLevel": 264,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 13,
+        "ingredients": {
+            "mc:francepan": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:breadcrumbs": 1,
+            "mc:lettuce_leaf": 1,
+            "mc:tomato": 1,
+            "mc:mayonnaise": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 648.6,
+        "baseXp": 432.4
+    },
+    "w3_chicken_waffles": {
+        "name": "mc:w3_chicken_waffles",
+        "result": "mc:w3_chicken_waffles",
+        "requiredLevel": 275,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:chicken_thigh": 1,
+            "mc:flour": 1,
+            "mc:food_oil": 1,
+            "mc:pancake_batter": 1,
+            "mc:maple_syrup": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 675.0,
+        "baseXp": 450.0
+    },
+    "w3_poutine": {
+        "name": "mc:w3_poutine",
+        "result": "mc:w3_poutine",
+        "requiredLevel": 213,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "minecraft:potato": 2,
+            "mc:food_oil": 1,
+            "mc:cheese": 1,
+            "mc:gravy": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 526.2,
+        "baseXp": 350.8
+    },
+    "w3_coxinha": {
+        "name": "mc:w3_coxinha",
+        "result": {
+            "id": "mc:w3_coxinha",
+            "count": 3
+        },
+        "requiredLevel": 196,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 12,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chicken_breast": 1,
+            "mc:cream_cheese": 1,
+            "mc:breadcrumbs": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 485.4,
+        "baseXp": 323.6
+    },
+    "w3_milanesa": {
+        "name": "mc:w3_milanesa",
+        "result": "mc:w3_milanesa",
+        "requiredLevel": 238,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:beef_loin": 1,
+            "mc:breadcrumbs": 1,
+            "mc:egg_beaten": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {
+            "mc:lemon": 1
+        },
+        "maxCoatings": 1,
+        "baseMoney": 586.2,
+        "baseXp": 390.8
+    },
+    "w3_mofongo": {
+        "name": "mc:w3_mofongo",
+        "result": "mc:w3_mofongo",
+        "requiredLevel": 180,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 11,
+        "ingredients": {
+            "mc:banana": 2,
+            "mc:garlic": 1,
+            "mc:bacon": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 447.0,
+        "baseXp": 298.0
+    },
+    "w3_tostones": {
+        "name": "mc:w3_tostones",
+        "result": {
+            "id": "mc:w3_tostones",
+            "count": 2
+        },
+        "requiredLevel": 107,
+        "needTemp": [
+            165,
+            180
+        ],
+        "baseActions": 10,
+        "ingredients": {
+            "mc:banana": 1,
+            "mc:salt": 1,
+            "mc:food_oil": 1,
+            "mc:plate": 1
+        },
+        "coatings": {},
+        "maxCoatings": 0,
+        "baseMoney": 271.8,
+        "baseXp": 181.2
     },
     "chips_salt": {
         "name": "mc:chips_salt",
@@ -5462,7 +7543,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_salt",
             "count": 3
         },
-        "requiredLevel": 37,
+        "requiredLevel": 99,
         "needTemp": [
             160,
             180
@@ -5476,8 +7557,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 103.8,
-        "baseXp": 69.2
+        "baseMoney": 252.6,
+        "baseXp": 168.4
     },
     "chips_cheese": {
         "name": "mc:chips_cheese",
@@ -5485,7 +7566,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_cheese",
             "count": 3
         },
-        "requiredLevel": 37,
+        "requiredLevel": 99,
         "needTemp": [
             160,
             180
@@ -5499,8 +7580,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 103.8,
-        "baseXp": 69.2
+        "baseMoney": 252.6,
+        "baseXp": 168.4
     },
     "chips_curry": {
         "name": "mc:chips_curry",
@@ -5508,7 +7589,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_curry",
             "count": 3
         },
-        "requiredLevel": 135,
+        "requiredLevel": 120,
         "needTemp": [
             160,
             180
@@ -5522,8 +7603,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 339.0,
-        "baseXp": 226.0
+        "baseMoney": 303.0,
+        "baseXp": 202.0
     },
     "chips_consomme": {
         "name": "mc:chips_consomme",
@@ -5531,7 +7612,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_consomme",
             "count": 3
         },
-        "requiredLevel": 82,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             180
@@ -5545,8 +7626,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 211.8,
-        "baseXp": 141.2
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "chips_nori_shio": {
         "name": "mc:chips_nori_shio",
@@ -5554,7 +7635,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_nori_shio",
             "count": 3
         },
-        "requiredLevel": 94,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5569,8 +7650,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 240.6,
-        "baseXp": 160.4
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "chips_bbq": {
         "name": "mc:chips_bbq",
@@ -5578,7 +7659,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_bbq",
             "count": 3
         },
-        "requiredLevel": 250,
+        "requiredLevel": 131,
         "needTemp": [
             160,
             180
@@ -5592,8 +7673,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 615.0,
-        "baseXp": 410.0
+        "baseMoney": 329.4,
+        "baseXp": 219.6
     },
     "chips_sour_onion": {
         "name": "mc:chips_sour_onion",
@@ -5601,7 +7682,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_sour_onion",
             "count": 3
         },
-        "requiredLevel": 156,
+        "requiredLevel": 139,
         "needTemp": [
             160,
             180
@@ -5616,8 +7697,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 389.4,
-        "baseXp": 259.6
+        "baseMoney": 348.6,
+        "baseXp": 232.4
     },
     "chips_wasabi": {
         "name": "mc:chips_wasabi",
@@ -5625,7 +7706,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_wasabi",
             "count": 3
         },
-        "requiredLevel": 94,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5640,8 +7721,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 240.6,
-        "baseXp": 160.4
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "chips_ume": {
         "name": "mc:chips_ume",
@@ -5649,7 +7730,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_ume",
             "count": 3
         },
-        "requiredLevel": 82,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             180
@@ -5663,8 +7744,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 211.8,
-        "baseXp": 141.2
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "chips_chili": {
         "name": "mc:chips_chili",
@@ -5672,7 +7753,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_chili",
             "count": 3
         },
-        "requiredLevel": 81,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             180
@@ -5686,8 +7767,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 209.4,
-        "baseXp": 139.6
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "chips_honey_butter": {
         "name": "mc:chips_honey_butter",
@@ -5695,7 +7776,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_honey_butter",
             "count": 3
         },
-        "requiredLevel": 46,
+        "requiredLevel": 117,
         "needTemp": [
             160,
             180
@@ -5710,8 +7791,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 125.4,
-        "baseXp": 83.6
+        "baseMoney": 295.8,
+        "baseXp": 197.2
     },
     "chips_shrimp": {
         "name": "mc:chips_shrimp",
@@ -5719,7 +7800,7 @@ export const FryStewRecipes = {
             "id": "mc:chips_shrimp",
             "count": 3
         },
-        "requiredLevel": 94,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5734,8 +7815,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 240.6,
-        "baseXp": 160.4
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "okaki_soy": {
         "name": "mc:okaki_soy",
@@ -5743,7 +7824,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_soy",
             "count": 3
         },
-        "requiredLevel": 82,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             180
@@ -5757,8 +7838,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 211.8,
-        "baseXp": 141.2
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "okaki_shrimp": {
         "name": "mc:okaki_shrimp",
@@ -5766,7 +7847,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_shrimp",
             "count": 3
         },
-        "requiredLevel": 95,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5781,8 +7862,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "okaki_zarame": {
         "name": "mc:okaki_zarame",
@@ -5790,7 +7871,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_zarame",
             "count": 3
         },
-        "requiredLevel": 95,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5805,8 +7886,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "okaki_sesame": {
         "name": "mc:okaki_sesame",
@@ -5814,7 +7895,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_sesame",
             "count": 3
         },
-        "requiredLevel": 95,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5829,8 +7910,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "okaki_aonori": {
         "name": "mc:okaki_aonori",
@@ -5838,7 +7919,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_aonori",
             "count": 3
         },
-        "requiredLevel": 95,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5853,8 +7934,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     },
     "okaki_mayo": {
         "name": "mc:okaki_mayo",
@@ -5862,7 +7943,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_mayo",
             "count": 3
         },
-        "requiredLevel": 82,
+        "requiredLevel": 109,
         "needTemp": [
             160,
             180
@@ -5876,8 +7957,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 211.8,
-        "baseXp": 141.2
+        "baseMoney": 276.6,
+        "baseXp": 184.4
     },
     "okaki_karashi": {
         "name": "mc:okaki_karashi",
@@ -5885,7 +7966,7 @@ export const FryStewRecipes = {
             "id": "mc:okaki_karashi",
             "count": 3
         },
-        "requiredLevel": 95,
+        "requiredLevel": 128,
         "needTemp": [
             160,
             180
@@ -5900,8 +7981,8 @@ export const FryStewRecipes = {
         },
         "coatings": {},
         "maxCoatings": 0,
-        "baseMoney": 243.0,
-        "baseXp": 162.0
+        "baseMoney": 322.2,
+        "baseXp": 214.8
     }
     // Food catalog end
 };

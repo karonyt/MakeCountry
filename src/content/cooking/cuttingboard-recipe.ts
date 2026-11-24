@@ -150,7 +150,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:chicken_wing",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:chicken": 1
         }
@@ -158,7 +158,7 @@ export const CuttingBoardRecipes = {
     "chicken_minced": {
         "name": "mc:chicken_minced",
         "result": "mc:chicken_minced",
-        "requiredLevel": 9,
+        "requiredLevel": 12,
         "ingredients": {
             "mc:chicken_breast": 1
         }
@@ -166,7 +166,7 @@ export const CuttingBoardRecipes = {
     "pork_minced": {
         "name": "mc:pork_minced",
         "result": "mc:pork_minced",
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pork_shoulder_loin": 1
         }
@@ -177,7 +177,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:pork_thin_slices",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pork_loin": 1
         }
@@ -212,7 +212,7 @@ export const CuttingBoardRecipes = {
     "liver": {
         "name": "mc:liver",
         "result": "mc:liver",
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:porkchop": 2
         }
@@ -223,7 +223,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:lamb",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:mutton": 1
         }
@@ -231,7 +231,7 @@ export const CuttingBoardRecipes = {
     "okara": {
         "name": "mc:okara",
         "result": "mc:okara",
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:soybeans": 1
         }
@@ -239,7 +239,7 @@ export const CuttingBoardRecipes = {
     "shirataki": {
         "name": "mc:shirataki",
         "result": "mc:shirataki",
-        "requiredLevel": 11,
+        "requiredLevel": 12,
         "ingredients": {
             "mc:konnyaku": 1
         }
@@ -250,7 +250,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:wakame",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:kelp": 2
         }
@@ -258,7 +258,7 @@ export const CuttingBoardRecipes = {
     "salmon_roe": {
         "name": "mc:salmon_roe",
         "result": "mc:salmon_roe",
-        "requiredLevel": 6,
+        "requiredLevel": 23,
         "ingredients": {
             "minecraft:salmon": 2,
             "mc:syoyu": 1
@@ -270,7 +270,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:aholehole": 1
         }
@@ -281,7 +281,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:alaska_blackfish": 1
         }
@@ -292,7 +292,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:albacore": 1
         }
@@ -303,7 +303,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:alewife": 1
         }
@@ -314,7 +314,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:alfonsino": 1
         }
@@ -325,7 +325,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:alligatorfish": 1
         }
@@ -336,7 +336,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:american_sole": 1
         }
@@ -347,7 +347,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:angler": 1
         }
@@ -358,7 +358,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:anglerfish": 1
         }
@@ -369,7 +369,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:antarctic_cod": 1
         }
@@ -380,7 +380,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:antarctic_icefish": 1
         }
@@ -391,7 +391,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:antenna_codlet": 1
         }
@@ -402,7 +402,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:armored_gurnard": 1
         }
@@ -413,7 +413,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:armored_searobin": 1
         }
@@ -424,7 +424,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:armorhead": 1
         }
@@ -435,7 +435,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:arrowtooth_eel": 1
         }
@@ -446,7 +446,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:atlantic_cod": 1
         }
@@ -457,7 +457,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:atlantic_salmon": 1
         }
@@ -468,7 +468,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:atlantic_sharpnose_shark": 1
         }
@@ -479,7 +479,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:australasian_salmon": 1
         }
@@ -490,7 +490,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:australian_prowfish": 1
         }
@@ -501,7 +501,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ayu": 1
         }
@@ -512,7 +512,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:baikal_oilfish": 1
         }
@@ -523,7 +523,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bala_shark": 1
         }
@@ -534,7 +534,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ballan_wrasse": 1
         }
@@ -545,7 +545,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bamboo_shark": 1
         }
@@ -556,7 +556,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bandfish": 1
         }
@@ -567,7 +567,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:banjo": 1
         }
@@ -578,7 +578,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barfish": 1
         }
@@ -589,7 +589,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barracuda": 1
         }
@@ -600,7 +600,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barracudina": 1
         }
@@ -611,7 +611,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:beachsalmon": 1
         }
@@ -622,7 +622,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:beaked_salmon": 1
         }
@@ -633,7 +633,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:beaked_sandfish": 1
         }
@@ -644,7 +644,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:beardfish": 1
         }
@@ -655,7 +655,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bicolor_goat_fish": 1
         }
@@ -666,7 +666,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bigeye": 1
         }
@@ -677,7 +677,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bigeye_squaretail": 1
         }
@@ -688,7 +688,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bigscale": 1
         }
@@ -699,7 +699,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bitterling": 1
         }
@@ -710,7 +710,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_scabbardfish": 1
         }
@@ -721,7 +721,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_scalyfin": 1
         }
@@ -732,7 +732,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_sea_bass": 1
         }
@@ -743,7 +743,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_triggerfish": 1
         }
@@ -754,7 +754,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blackfish": 1
         }
@@ -765,7 +765,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blacktip_reef_shark": 1
         }
@@ -776,7 +776,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blenny": 1
         }
@@ -787,7 +787,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blind_shark": 1
         }
@@ -798,7 +798,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blowfish": 1
         }
@@ -809,7 +809,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_eye_trevalla": 1
         }
@@ -820,7 +820,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_shark": 1
         }
@@ -831,7 +831,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_triggerfish": 1
         }
@@ -842,7 +842,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_whiting": 1
         }
@@ -853,7 +853,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:boafish": 1
         }
@@ -864,7 +864,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:boarfish": 1
         }
@@ -875,7 +875,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bobtail_snipe_eel": 1
         }
@@ -886,7 +886,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bocaccio": 1
         }
@@ -897,7 +897,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:boga": 1
         }
@@ -908,7 +908,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bombay_duck": 1
         }
@@ -919,7 +919,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bonefish": 1
         }
@@ -930,7 +930,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bonnethead_shark": 1
         }
@@ -941,7 +941,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bonnetmouth": 1
         }
@@ -952,7 +952,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bonytongue": 1
         }
@@ -963,7 +963,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bramble_shark": 1
         }
@@ -974,7 +974,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brill": 1
         }
@@ -985,7 +985,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:broadband_dogfish": 1
         }
@@ -996,7 +996,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brotula": 1
         }
@@ -1007,7 +1007,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bull_shark": 1
         }
@@ -1018,7 +1018,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:buri": 1
         }
@@ -1029,7 +1029,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:burrowing_goby": 1
         }
@@ -1040,7 +1040,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:butterfly_ray": 1
         }
@@ -1051,7 +1051,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:california_halibut": 1
         }
@@ -1062,7 +1062,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:canary_rockfish": 1
         }
@@ -1073,7 +1073,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cardinalfish": 1
         }
@@ -1084,7 +1084,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cat_shark": 1
         }
@@ -1095,7 +1095,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:catalufa": 1
         }
@@ -1106,7 +1106,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:channel_bass": 1
         }
@@ -1117,7 +1117,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cherry_salmon": 1
         }
@@ -1128,7 +1128,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chimaera": 1
         }
@@ -1139,7 +1139,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chinook_salmon": 1
         }
@@ -1150,7 +1150,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chum_salmon": 1
         }
@@ -1161,7 +1161,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cichlid": 1
         }
@@ -1172,7 +1172,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:clingfish": 1
         }
@@ -1183,7 +1183,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cobbler": 1
         }
@@ -1194,7 +1194,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cobia": 1
         }
@@ -1205,7 +1205,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:codlet": 1
         }
@@ -1216,7 +1216,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:codling": 1
         }
@@ -1227,7 +1227,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coho_salmon": 1
         }
@@ -1238,7 +1238,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coley": 1
         }
@@ -1249,7 +1249,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:collared_dogfish": 1
         }
@@ -1260,7 +1260,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:combfish": 1
         }
@@ -1271,7 +1271,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:combtooth_blenny": 1
         }
@@ -1282,7 +1282,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:conger_eel": 1
         }
@@ -1293,7 +1293,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:convict_blenny": 1
         }
@@ -1304,7 +1304,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cornetfish": 1
         }
@@ -1315,7 +1315,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cow_shark": 1
         }
@@ -1326,7 +1326,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cownose_ray": 1
         }
@@ -1337,7 +1337,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crestfish": 1
         }
@@ -1348,7 +1348,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crevice_kelpfish": 1
         }
@@ -1359,7 +1359,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:croaker": 1
         }
@@ -1370,7 +1370,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crocodile_icefish": 1
         }
@@ -1381,7 +1381,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crocodile_shark": 1
         }
@@ -1392,7 +1392,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cuckoo_wrasse": 1
         }
@@ -1403,7 +1403,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cusk": 1
         }
@@ -1414,7 +1414,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cusk_eel": 1
         }
@@ -1425,7 +1425,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cutlassfish": 1
         }
@@ -1436,7 +1436,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cutthroat_eel": 1
         }
@@ -1447,7 +1447,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dab": 1
         }
@@ -1458,7 +1458,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dartfish": 1
         }
@@ -1469,7 +1469,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dealfish": 1
         }
@@ -1480,7 +1480,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:deep_sea_eel": 1
         }
@@ -1491,7 +1491,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:deepwater_cardinalfish": 1
         }
@@ -1502,7 +1502,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:deepwater_flathead": 1
         }
@@ -1513,7 +1513,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:deepwater_stingray": 1
         }
@@ -1524,7 +1524,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:demoiselle": 1
         }
@@ -1535,7 +1535,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dhufish": 1
         }
@@ -1546,7 +1546,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dogfish": 1
         }
@@ -1557,7 +1557,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dogfish_shark": 1
         }
@@ -1568,7 +1568,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dolphin_fish": 1
         }
@@ -1579,7 +1579,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dorado": 1
         }
@@ -1590,7 +1590,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dory": 1
         }
@@ -1601,7 +1601,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dragon_goby": 1
         }
@@ -1612,7 +1612,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dragonet": 1
         }
@@ -1623,7 +1623,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:driftfish": 1
         }
@@ -1634,7 +1634,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:drum": 1
         }
@@ -1645,7 +1645,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:duckbill": 1
         }
@@ -1656,7 +1656,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:duckbill_eel": 1
         }
@@ -1667,7 +1667,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dusky_grouper": 1
         }
@@ -1678,7 +1678,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dusky_shark": 1
         }
@@ -1689,7 +1689,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eagle_ray": 1
         }
@@ -1700,7 +1700,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:earthworm_eel": 1
         }
@@ -1711,7 +1711,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eel": 1
         }
@@ -1722,7 +1722,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eel_cod": 1
         }
@@ -1733,7 +1733,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eel_goby": 1
         }
@@ -1744,7 +1744,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eelpout": 1
         }
@@ -1755,7 +1755,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:elasmobranch": 1
         }
@@ -1766,7 +1766,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:elephant_fish": 1
         }
@@ -1777,7 +1777,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ember_parrotfish": 1
         }
@@ -1788,7 +1788,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:emperor": 1
         }
@@ -1799,7 +1799,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:escolar": 1
         }
@@ -1810,7 +1810,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eucla_cod": 1
         }
@@ -1821,7 +1821,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_eel": 1
         }
@@ -1832,7 +1832,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_flounder": 1
         }
@@ -1843,7 +1843,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:false_brotula": 1
         }
@@ -1854,7 +1854,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:false_cat_shark": 1
         }
@@ -1865,7 +1865,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:false_moray": 1
         }
@@ -1876,7 +1876,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fathead_sculpin": 1
         }
@@ -1887,7 +1887,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:featherback": 1
         }
@@ -1898,7 +1898,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fierasfer": 1
         }
@@ -1909,7 +1909,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:filefish": 1
         }
@@ -1920,7 +1920,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:finback_cat_shark": 1
         }
@@ -1931,7 +1931,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fingerfish": 1
         }
@@ -1942,7 +1942,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flagblenny": 1
         }
@@ -1953,7 +1953,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flagfin": 1
         }
@@ -1964,7 +1964,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flagfish": 1
         }
@@ -1975,7 +1975,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flagtail": 1
         }
@@ -1986,7 +1986,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flatfish": 1
         }
@@ -1997,7 +1997,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flathead": 1
         }
@@ -2008,7 +2008,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flier": 1
         }
@@ -2019,7 +2019,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flounder": 1
         }
@@ -2030,7 +2030,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flying_gurnard": 1
         }
@@ -2041,7 +2041,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:forehead_brooder": 1
         }
@@ -2052,7 +2052,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:freshwater_eel": 1
         }
@@ -2063,7 +2063,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:freshwater_goby": 1
         }
@@ -2074,7 +2074,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:freshwater_shark": 1
         }
@@ -2085,7 +2085,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:frogfish": 1
         }
@@ -2096,7 +2096,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fusilier_fish": 1
         }
@@ -2107,7 +2107,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:galjoen_fish": 1
         }
@@ -2118,7 +2118,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ganges_shark": 1
         }
@@ -2129,7 +2129,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghost_fish": 1
         }
@@ -2140,7 +2140,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghost_flathead": 1
         }
@@ -2151,7 +2151,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghost_shark": 1
         }
@@ -2162,7 +2162,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:giant_sea_bass": 1
         }
@@ -2173,7 +2173,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gibberfish": 1
         }
@@ -2184,7 +2184,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goatfish": 1
         }
@@ -2195,7 +2195,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goby": 1
         }
@@ -2206,7 +2206,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goosefish": 1
         }
@@ -2217,7 +2217,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gopher_rockfish": 1
         }
@@ -2228,7 +2228,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:graveldiver": 1
         }
@@ -2239,7 +2239,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gray_mullet": 1
         }
@@ -2250,7 +2250,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gray_reef_shark": 1
         }
@@ -2261,7 +2261,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:greeneye": 1
         }
@@ -2272,7 +2272,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:greenling": 1
         }
@@ -2283,7 +2283,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grenadier": 1
         }
@@ -2294,7 +2294,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ground_shark": 1
         }
@@ -2305,7 +2305,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grouper": 1
         }
@@ -2316,7 +2316,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grunion": 1
         }
@@ -2327,7 +2327,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grunt": 1
         }
@@ -2338,7 +2338,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grunt_sculpin": 1
         }
@@ -2349,7 +2349,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grunter": 1
         }
@@ -2360,7 +2360,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:guitarfish": 1
         }
@@ -2371,7 +2371,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gunnel": 1
         }
@@ -2382,7 +2382,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gurnard": 1
         }
@@ -2393,7 +2393,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:haddock": 1
         }
@@ -2404,7 +2404,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hagfish": 1
         }
@@ -2415,7 +2415,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hairtail": 1
         }
@@ -2426,7 +2426,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hake": 1
         }
@@ -2437,7 +2437,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:halfmoon": 1
         }
@@ -2448,7 +2448,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:halibut": 1
         }
@@ -2459,7 +2459,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:halosaur": 1
         }
@@ -2470,7 +2470,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hamlet": 1
         }
@@ -2481,7 +2481,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hammerhead_shark": 1
         }
@@ -2492,7 +2492,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hammerjaw": 1
         }
@@ -2503,7 +2503,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hoki": 1
         }
@@ -2514,7 +2514,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:horn_shark": 1
         }
@@ -2525,7 +2525,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:horsefish": 1
         }
@@ -2536,7 +2536,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:houndshark": 1
         }
@@ -2547,7 +2547,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hussar": 1
         }
@@ -2558,7 +2558,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:icefish": 1
         }
@@ -2569,7 +2569,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:japanese_eel": 1
         }
@@ -2580,7 +2580,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:javelin": 1
         }
@@ -2591,7 +2591,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jawfish": 1
         }
@@ -2602,7 +2602,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jellynose_fish": 1
         }
@@ -2613,7 +2613,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:john_dory": 1
         }
@@ -2624,7 +2624,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:king_of_the_salmon": 1
         }
@@ -2635,7 +2635,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:king_salmon": 1
         }
@@ -2646,7 +2646,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ling": 1
         }
@@ -2657,7 +2657,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mahi_mahi": 1
         }
@@ -2668,7 +2668,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:manefish": 1
         }
@@ -2679,7 +2679,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:masu_salmon": 1
         }
@@ -2690,7 +2690,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:moray_eel": 1
         }
@@ -2701,7 +2701,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mudskipper": 1
         }
@@ -2712,7 +2712,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mullet": 1
         }
@@ -2723,7 +2723,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mummichog": 1
         }
@@ -2734,7 +2734,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:new_world_rivuline": 1
         }
@@ -2745,7 +2745,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:oarfish": 1
         }
@@ -2756,7 +2756,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:oilfish": 1
         }
@@ -2767,7 +2767,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pacific_salmon": 1
         }
@@ -2778,7 +2778,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:parrotfish": 1
         }
@@ -2789,7 +2789,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pollock": 1
         }
@@ -2800,7 +2800,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rattail": 1
         }
@@ -2811,7 +2811,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:remora": 1
         }
@@ -2822,7 +2822,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rockfish": 1
         }
@@ -2833,7 +2833,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:roosterfish": 1
         }
@@ -2844,7 +2844,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ruffe": 1
         }
@@ -2855,7 +2855,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sand_lance": 1
         }
@@ -2866,7 +2866,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:scat": 1
         }
@@ -2877,7 +2877,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:scorpionfish": 1
         }
@@ -2888,7 +2888,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sea_bass": 1
         }
@@ -2899,7 +2899,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sea_catfish": 1
         }
@@ -2910,7 +2910,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:searobin": 1
         }
@@ -2921,7 +2921,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:skilfish": 1
         }
@@ -2932,7 +2932,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:slickhead": 1
         }
@@ -2943,7 +2943,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:snapper": 1
         }
@@ -2954,7 +2954,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sockeye_salmon": 1
         }
@@ -2965,7 +2965,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:stingray": 1
         }
@@ -2976,7 +2976,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sunfish": 1
         }
@@ -2987,7 +2987,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:surgeonfish": 1
         }
@@ -2998,7 +2998,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sweetfish": 1
         }
@@ -3009,7 +3009,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tai": 1
         }
@@ -3020,7 +3020,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tarpon": 1
         }
@@ -3031,7 +3031,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tiger_shark": 1
         }
@@ -3042,7 +3042,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tigerfish": 1
         }
@@ -3053,7 +3053,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tilefish": 1
         }
@@ -3064,7 +3064,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:triggerfish": 1
         }
@@ -3075,7 +3075,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tripletail": 1
         }
@@ -3086,7 +3086,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:wrasse": 1
         }
@@ -3097,7 +3097,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:yellowtail": 1
         }
@@ -3108,7 +3108,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:yellowtail_barracuda": 1
         }
@@ -3119,7 +3119,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:white_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:cod": 1
         }
@@ -3746,7 +3746,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:african_lungfish": 1
         }
@@ -3757,7 +3757,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:airbreathing_catfish": 1
         }
@@ -3768,7 +3768,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:airsac_catfish": 1
         }
@@ -3779,7 +3779,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:alligator_gar": 1
         }
@@ -3790,7 +3790,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:amur_pike": 1
         }
@@ -3801,7 +3801,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:angler_catfish": 1
         }
@@ -3812,7 +3812,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:arapaima": 1
         }
@@ -3823,7 +3823,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:arctic_char": 1
         }
@@ -3834,7 +3834,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:armorhead_catfish": 1
         }
@@ -3845,7 +3845,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:armoured_catfish": 1
         }
@@ -3856,7 +3856,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:asian_carp": 1
         }
@@ -3867,7 +3867,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:australian_grayling": 1
         }
@@ -3878,7 +3878,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:australian_lungfish": 1
         }
@@ -3889,7 +3889,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:banjo_catfish": 1
         }
@@ -3900,7 +3900,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barb": 1
         }
@@ -3911,7 +3911,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barbel": 1
         }
@@ -3922,7 +3922,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barbel_less_catfish": 1
         }
@@ -3933,7 +3933,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barbeled_houndshark": 1
         }
@@ -3944,7 +3944,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barramundi": 1
         }
@@ -3955,7 +3955,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bass": 1
         }
@@ -3966,7 +3966,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:basslet": 1
         }
@@ -3977,7 +3977,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:beluga_sturgeon": 1
         }
@@ -3988,7 +3988,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bighead_carp": 1
         }
@@ -3999,7 +3999,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bigmouth_buffalo": 1
         }
@@ -4010,7 +4010,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_bass": 1
         }
@@ -4021,7 +4021,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bleak": 1
         }
@@ -4032,7 +4032,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_catfish": 1
         }
@@ -4043,7 +4043,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bluegill": 1
         }
@@ -4054,7 +4054,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bluntnose_knifefish": 1
         }
@@ -4065,7 +4065,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bluntnose_minnow": 1
         }
@@ -4076,7 +4076,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bonytail": 1
         }
@@ -4087,7 +4087,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bowfin": 1
         }
@@ -4098,7 +4098,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bream": 1
         }
@@ -4109,7 +4109,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bristlenose_catfish": 1
         }
@@ -4120,7 +4120,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brook_lamprey": 1
         }
@@ -4131,7 +4131,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brook_stickleback": 1
         }
@@ -4142,7 +4142,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brook_trout": 1
         }
@@ -4153,7 +4153,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:brown_trout": 1
         }
@@ -4164,7 +4164,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:buffalo_fish": 1
         }
@@ -4175,7 +4175,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bull_trout": 1
         }
@@ -4186,7 +4186,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bullhead": 1
         }
@@ -4197,7 +4197,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bullhead_shark": 1
         }
@@ -4208,7 +4208,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:burbot": 1
         }
@@ -4219,7 +4219,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:carp": 1
         }
@@ -4230,7 +4230,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:carpetshark": 1
         }
@@ -4241,7 +4241,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:carpsucker": 1
         }
@@ -4252,7 +4252,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:catfish": 1
         }
@@ -4263,7 +4263,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:catla": 1
         }
@@ -4274,7 +4274,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:central_mudminnow": 1
         }
@@ -4285,7 +4285,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chain_pickerel": 1
         }
@@ -4296,7 +4296,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:channel_catfish": 1
         }
@@ -4307,7 +4307,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:char": 1
         }
@@ -4318,7 +4318,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:charr": 1
         }
@@ -4329,7 +4329,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chub": 1
         }
@@ -4340,7 +4340,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chubsucker": 1
         }
@@ -4351,7 +4351,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cisco": 1
         }
@@ -4362,7 +4362,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:climbing_catfish": 1
         }
@@ -4373,7 +4373,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:climbing_gourami": 1
         }
@@ -4384,7 +4384,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:climbing_perch": 1
         }
@@ -4395,7 +4395,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:collared_carpetshark": 1
         }
@@ -4406,7 +4406,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:colorado_squawfish": 1
         }
@@ -4417,7 +4417,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:combtail_gourami": 1
         }
@@ -4428,7 +4428,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:common_carp": 1
         }
@@ -4439,7 +4439,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crappie": 1
         }
@@ -4450,7 +4450,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:creek_chub": 1
         }
@@ -4461,7 +4461,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:crucian_carp": 1
         }
@@ -4472,7 +4472,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cutthroat_trout": 1
         }
@@ -4483,7 +4483,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dace": 1
         }
@@ -4494,7 +4494,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:daggertooth_pike_conger": 1
         }
@@ -4505,7 +4505,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:deep_sea_smelt": 1
         }
@@ -4516,7 +4516,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:delta_smelt": 1
         }
@@ -4527,7 +4527,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dojo_loach": 1
         }
@@ -4538,7 +4538,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dolly_varden_trout": 1
         }
@@ -4549,7 +4549,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:driftwood_catfish": 1
         }
@@ -4560,7 +4560,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eeltail_catfish": 1
         }
@@ -4571,7 +4571,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:electric_catfish": 1
         }
@@ -4582,7 +4582,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:electric_knifefish": 1
         }
@@ -4593,7 +4593,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:elver": 1
         }
@@ -4604,7 +4604,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:emerald_catfish": 1
         }
@@ -4615,7 +4615,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:emperor_bream": 1
         }
@@ -4626,7 +4626,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_chub": 1
         }
@@ -4637,7 +4637,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_minnow": 1
         }
@@ -4648,7 +4648,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_perch": 1
         }
@@ -4659,7 +4659,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flathead_catfish": 1
         }
@@ -4670,7 +4670,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:frogmouth_catfish": 1
         }
@@ -4681,7 +4681,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gar": 1
         }
@@ -4692,7 +4692,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:garden_eel": 1
         }
@@ -4703,7 +4703,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:garpike": 1
         }
@@ -4714,7 +4714,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghost_knifefish": 1
         }
@@ -4725,7 +4725,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:giant_gourami": 1
         }
@@ -4736,7 +4736,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gila_trout": 1
         }
@@ -4747,7 +4747,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:golden_shiner": 1
         }
@@ -4758,7 +4758,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:golden_trout": 1
         }
@@ -4769,7 +4769,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goldeye": 1
         }
@@ -4780,7 +4780,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gourami": 1
         }
@@ -4791,7 +4791,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grass_carp": 1
         }
@@ -4802,7 +4802,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grayling": 1
         }
@@ -4813,7 +4813,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gudgeon": 1
         }
@@ -4824,7 +4824,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hardhead_catfish": 1
         }
@@ -4835,7 +4835,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:harelip_sucker": 1
         }
@@ -4846,7 +4846,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hillstream_loach": 1
         }
@@ -4857,7 +4857,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hog_sucker": 1
         }
@@ -4868,7 +4868,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:huchen": 1
         }
@@ -4879,7 +4879,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ide": 1
         }
@@ -4890,7 +4890,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:inanga": 1
         }
@@ -4901,7 +4901,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:inconnu": 1
         }
@@ -4912,7 +4912,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:knifefish": 1
         }
@@ -4923,7 +4923,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lake_trout": 1
         }
@@ -4934,7 +4934,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lake_whitefish": 1
         }
@@ -4945,7 +4945,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lamprey": 1
         }
@@ -4956,7 +4956,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:loach": 1
         }
@@ -4967,7 +4967,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:loach_catfish": 1
         }
@@ -4978,7 +4978,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:long_finned_char": 1
         }
@@ -4989,7 +4989,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:long_whiskered_catfish": 1
         }
@@ -5000,7 +5000,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:longnose_sucker": 1
         }
@@ -5011,7 +5011,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:longnose_whiptail_catfish": 1
         }
@@ -5022,7 +5022,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lost_river_sucker": 1
         }
@@ -5033,7 +5033,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:loweye_catfish": 1
         }
@@ -5044,7 +5044,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lungfish": 1
         }
@@ -5055,7 +5055,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:madtom": 1
         }
@@ -5066,7 +5066,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mexican_golden_trout": 1
         }
@@ -5077,7 +5077,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:modoc_sucker": 1
         }
@@ -5088,7 +5088,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mooneye": 1
         }
@@ -5099,7 +5099,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mozambique_tilapia": 1
         }
@@ -5110,7 +5110,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mud_catfish": 1
         }
@@ -5121,7 +5121,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:muskellunge": 1
         }
@@ -5132,7 +5132,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:muskie": 1
         }
@@ -5143,7 +5143,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:naked_back_knifefish": 1
         }
@@ -5154,7 +5154,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:north_american_freshwater_catfish": 1
         }
@@ -5165,7 +5165,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:old_world_knifefish": 1
         }
@@ -5176,7 +5176,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pacific_trout": 1
         }
@@ -5187,7 +5187,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:paddlefish": 1
         }
@@ -5198,7 +5198,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:peamouth": 1
         }
@@ -5209,7 +5209,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pencil_catfish": 1
         }
@@ -5220,7 +5220,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:perch": 1
         }
@@ -5231,7 +5231,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pike": 1
         }
@@ -5242,7 +5242,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rainbow_trout": 1
         }
@@ -5253,7 +5253,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:roach": 1
         }
@@ -5264,7 +5264,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rudd": 1
         }
@@ -5275,7 +5275,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:russian_sturgeon": 1
         }
@@ -5286,7 +5286,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sand_knifefish": 1
         }
@@ -5297,7 +5297,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sea_lamprey": 1
         }
@@ -5308,7 +5308,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sheatfish": 1
         }
@@ -5319,7 +5319,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:shortnose_sucker": 1
         }
@@ -5330,7 +5330,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:shovelnose_sturgeon": 1
         }
@@ -5341,7 +5341,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:smallmouth_bass": 1
         }
@@ -5352,7 +5352,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:snakehead": 1
         }
@@ -5363,7 +5363,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:snook": 1
         }
@@ -5374,7 +5374,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:south_american_lungfish": 1
         }
@@ -5385,7 +5385,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:spiny_dwarf_catfish": 1
         }
@@ -5396,7 +5396,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sturgeon": 1
         }
@@ -5407,7 +5407,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tench": 1
         }
@@ -5418,7 +5418,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tilapia": 1
         }
@@ -5429,7 +5429,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:walleye": 1
         }
@@ -5440,7 +5440,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:yamame_trout": 1
         }
@@ -5451,7 +5451,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:river_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:zebra_tilapia": 1
         }
@@ -5462,7 +5462,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:billfish": 1
         }
@@ -5473,7 +5473,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:marlin": 1
         }
@@ -5484,7 +5484,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:opah": 1
         }
@@ -5495,7 +5495,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sailfish": 1
         }
@@ -5506,7 +5506,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:spearfish": 1
         }
@@ -5517,7 +5517,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:swordfish": 1
         }
@@ -5528,7 +5528,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:red_fish_fillet",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:white_marlin": 1
         }
@@ -5539,7 +5539,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:skipjack_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:skipjack_tuna": 1
         }
@@ -5550,7 +5550,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:tuna": 1
         }
@@ -5561,7 +5561,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bluefin_tuna": 1
         }
@@ -5572,7 +5572,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bigeye_tuna": 1
         }
@@ -5583,7 +5583,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:yellowfin_tuna": 1
         }
@@ -5594,7 +5594,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blackfin_tuna": 1
         }
@@ -5605,7 +5605,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:albacore": 1
         }
@@ -5616,7 +5616,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:common_tunny": 1
         }
@@ -5627,7 +5627,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:salmon": 1
         }
@@ -5638,7 +5638,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chum_salmon": 1
         }
@@ -5649,7 +5649,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:atlantic_salmon": 1
         }
@@ -5660,7 +5660,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coho_salmon": 1
         }
@@ -5671,7 +5671,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sockeye_salmon": 1
         }
@@ -5682,7 +5682,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:king_salmon": 1
         }
@@ -5693,7 +5693,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:chinook_salmon": 1
         }
@@ -5704,7 +5704,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pacific_salmon": 1
         }
@@ -5715,7 +5715,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:masu_salmon": 1
         }
@@ -5726,7 +5726,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_fillet",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:australasian_salmon": 1
         }
@@ -5737,7 +5737,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cod_fillet",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:cod": 1
         }
@@ -5748,7 +5748,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cod_fillet",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:atlantic_cod": 1
         }
@@ -5759,7 +5759,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cod_fillet",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:antarctic_cod": 1
         }
@@ -5770,7 +5770,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cod_fillet",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eucla_cod": 1
         }
@@ -5778,7 +5778,7 @@ export const CuttingBoardRecipes = {
     "eel_fillet__mc_eel": {
         "name": "mc:eel_fillet",
         "result": "mc:eel_fillet",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eel": 1
         }
@@ -5786,7 +5786,7 @@ export const CuttingBoardRecipes = {
     "eel_fillet__mc_japanese_eel": {
         "name": "mc:eel_fillet",
         "result": "mc:eel_fillet",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:japanese_eel": 1
         }
@@ -5794,7 +5794,7 @@ export const CuttingBoardRecipes = {
     "eel_fillet__mc_european_eel": {
         "name": "mc:eel_fillet",
         "result": "mc:eel_fillet",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:european_eel": 1
         }
@@ -5802,7 +5802,7 @@ export const CuttingBoardRecipes = {
     "eel_fillet__mc_freshwater_eel": {
         "name": "mc:eel_fillet",
         "result": "mc:eel_fillet",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:freshwater_eel": 1
         }
@@ -5810,7 +5810,7 @@ export const CuttingBoardRecipes = {
     "conger_fillet": {
         "name": "mc:conger_fillet",
         "result": "mc:conger_fillet",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:conger_eel": 1
         }
@@ -5821,7 +5821,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:squid_rings",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:squid": 1
         }
@@ -5832,7 +5832,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:peeled_shrimp",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:shrimp": 1
         }
@@ -5843,7 +5843,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onion_slice",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:onion": 1
         }
@@ -5865,7 +5865,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:potato_dice",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:potato": 1
         }
@@ -5898,7 +5898,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:mushroom_slice",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:brown_mushroom": 2
         }
@@ -5915,7 +5915,7 @@ export const CuttingBoardRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rice": 2
         }
@@ -5926,7 +5926,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sweet_potato_dice",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sweet_potato": 1
         }
@@ -5937,7 +5937,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:pumpkin_dice",
             "count": 4
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:pumpkin": 1
         }
@@ -5945,7 +5945,7 @@ export const CuttingBoardRecipes = {
     "taro_peeled": {
         "name": "mc:taro_peeled",
         "result": "mc:taro_peeled",
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:taro": 1
         }
@@ -5956,7 +5956,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:grated_nagaimo",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:nagaimo": 1
         }
@@ -5967,7 +5967,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:grated_wasabi",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:wasabi": 1
         }
@@ -5975,7 +5975,7 @@ export const CuttingBoardRecipes = {
     "lemon_juice": {
         "name": "mc:lemon_juice",
         "result": "mc:lemon_juice",
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lemon": 1
         }
@@ -5986,7 +5986,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:yuzu_peel",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:yuzu": 1
         }
@@ -6030,7 +6030,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:peach_slice",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:peach": 1
         }
@@ -6041,7 +6041,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:mango_dice",
             "count": 2
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mango": 1
         }
@@ -6052,7 +6052,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:chopped_walnuts",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:walnut": 2
         }
@@ -6063,7 +6063,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sliced_almonds",
             "count": 2
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:almond": 2
         }
@@ -6074,7 +6074,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salsa",
             "count": 2
         },
-        "requiredLevel": 9,
+        "requiredLevel": 78,
         "ingredients": {
             "mc:tomato": 1,
             "mc:onion": 1,
@@ -6085,7 +6085,7 @@ export const CuttingBoardRecipes = {
     "rice_polished": {
         "name": "mc:rice_polished",
         "result": "mc:rice_polished",
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:rice": 1
         }
@@ -6096,7 +6096,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cucumber_slice",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cucumber": 1
         }
@@ -6118,7 +6118,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:lettuce_leaf",
             "count": 3
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lettuce": 1
         }
@@ -6129,7 +6129,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:eggplant_slice",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:eggplant": 1
         }
@@ -6151,7 +6151,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:leek_chopped",
             "count": 4
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:leek": 1
         }
@@ -6162,7 +6162,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:grated_ginger",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ginger": 1
         }
@@ -6173,7 +6173,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:lotus_root_slice",
             "count": 3
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lotus_root": 1
         }
@@ -6195,7 +6195,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:daikon_grated",
             "count": 3
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:daikon": 1
         }
@@ -6206,7 +6206,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:napa_cabbage_chopped",
             "count": 3
         },
-        "requiredLevel": 3,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:napa_cabbage": 1
         }
@@ -6217,7 +6217,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:shiso_leaf",
             "count": 4
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:shiso": 1
         }
@@ -6228,7 +6228,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:zucchini_slice",
             "count": 3
         },
-        "requiredLevel": 4,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:zucchini": 1
         }
@@ -6250,7 +6250,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:breadcrumbs",
             "count": 3
         },
-        "requiredLevel": 9,
+        "requiredLevel": 12,
         "ingredients": {
             "mc:shokupan": 1
         }
@@ -6261,7 +6261,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:algae_eater": 1
         }
@@ -6272,7 +6272,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:anemonefish": 1
         }
@@ -6283,7 +6283,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:angelfish": 1
         }
@@ -6294,7 +6294,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:archerfish": 1
         }
@@ -6305,7 +6305,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:arowana": 1
         }
@@ -6316,7 +6316,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:asiatic_glassfish": 1
         }
@@ -6327,7 +6327,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:banded_killifish": 1
         }
@@ -6338,7 +6338,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barbeled_dragonfish": 1
         }
@@ -6349,7 +6349,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barred_danio": 1
         }
@@ -6360,7 +6360,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:barreleye": 1
         }
@@ -6371,7 +6371,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:basking_shark": 1
         }
@@ -6382,7 +6382,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bat_ray": 1
         }
@@ -6393,7 +6393,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:batfish": 1
         }
@@ -6404,7 +6404,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bengal_danio": 1
         }
@@ -6415,7 +6415,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:betta": 1
         }
@@ -6426,7 +6426,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bichir": 1
         }
@@ -6437,7 +6437,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_angelfish": 1
         }
@@ -6448,7 +6448,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_dragonfish": 1
         }
@@ -6459,7 +6459,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_neon_tetra": 1
         }
@@ -6470,7 +6470,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_swallower": 1
         }
@@ -6481,7 +6481,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:black_tetra": 1
         }
@@ -6492,7 +6492,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blackchin": 1
         }
@@ -6503,7 +6503,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blind_goby": 1
         }
@@ -6514,7 +6514,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blobfish": 1
         }
@@ -6525,7 +6525,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_danio": 1
         }
@@ -6536,7 +6536,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_gourami": 1
         }
@@ -6547,7 +6547,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:blue_redstripe_danio": 1
         }
@@ -6558,7 +6558,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:boxfish": 1
         }
@@ -6569,7 +6569,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bristlemouth": 1
         }
@@ -6580,7 +6580,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bronze_corydoras": 1
         }
@@ -6591,7 +6591,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:bumblebee_goby": 1
         }
@@ -6602,7 +6602,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:burma_danio": 1
         }
@@ -6613,7 +6613,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:butterflyfish": 1
         }
@@ -6624,7 +6624,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:candiru": 1
         }
@@ -6635,7 +6635,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cardinal_tetra": 1
         }
@@ -6646,7 +6646,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cavefish": 1
         }
@@ -6657,7 +6657,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:celebes_rainbowfish": 1
         }
@@ -6668,7 +6668,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cherubfish": 1
         }
@@ -6679,7 +6679,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:clown_loach": 1
         }
@@ -6690,7 +6690,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:clown_triggerfish": 1
         }
@@ -6701,7 +6701,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:clownfish": 1
         }
@@ -6712,7 +6712,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coelacanth": 1
         }
@@ -6723,7 +6723,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coffinfish": 1
         }
@@ -6734,7 +6734,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:convict_cichlid": 1
         }
@@ -6745,7 +6745,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cookiecutter_shark": 1
         }
@@ -6756,7 +6756,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coolie_loach": 1
         }
@@ -6767,7 +6767,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cowfish": 1
         }
@@ -6778,7 +6778,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:damselfish": 1
         }
@@ -6789,7 +6789,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:danio": 1
         }
@@ -6800,7 +6800,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:death_valley_pupfish": 1
         }
@@ -6811,7 +6811,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:desert_pupfish": 1
         }
@@ -6822,7 +6822,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:devario": 1
         }
@@ -6833,7 +6833,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:devil_ray": 1
         }
@@ -6844,7 +6844,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:discus": 1
         }
@@ -6855,7 +6855,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dogteeth_tetra": 1
         }
@@ -6866,7 +6866,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dottyback": 1
         }
@@ -6877,7 +6877,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dragonfish": 1
         }
@@ -6888,7 +6888,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dwarf_gourami": 1
         }
@@ -6899,7 +6899,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:dwarf_loach": 1
         }
@@ -6910,7 +6910,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:electric_eel": 1
         }
@@ -6921,7 +6921,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:electric_ray": 1
         }
@@ -6932,7 +6932,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:elephantnose_fish": 1
         }
@@ -6943,7 +6943,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:emperor_angelfish": 1
         }
@@ -6954,7 +6954,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fangtooth": 1
         }
@@ -6965,7 +6965,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fire_bar_danio": 1
         }
@@ -6976,7 +6976,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:fire_goby": 1
         }
@@ -6987,7 +6987,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:firefish": 1
         }
@@ -6998,7 +6998,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flabby_whale_fish": 1
         }
@@ -7009,7 +7009,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:flashlight_fish": 1
         }
@@ -7020,7 +7020,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:footballfish": 1
         }
@@ -7031,7 +7031,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:four_eyed_fish": 1
         }
@@ -7042,7 +7042,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:french_angelfish": 1
         }
@@ -7053,7 +7053,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:freshwater_hatchetfish": 1
         }
@@ -7064,7 +7064,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:frilled_shark": 1
         }
@@ -7075,7 +7075,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:garibaldi": 1
         }
@@ -7086,7 +7086,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghost_pipefish": 1
         }
@@ -7097,7 +7097,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ghoul": 1
         }
@@ -7108,7 +7108,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:giant_danio": 1
         }
@@ -7119,7 +7119,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:giant_squid": 1
         }
@@ -7130,7 +7130,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:glass_catfish": 1
         }
@@ -7141,7 +7141,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:glass_knifefish": 1
         }
@@ -7152,7 +7152,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:glassfish": 1
         }
@@ -7163,7 +7163,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:glowlight_danio": 1
         }
@@ -7174,7 +7174,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goblin_shark": 1
         }
@@ -7185,7 +7185,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:golden_dojo": 1
         }
@@ -7196,7 +7196,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:golden_loach": 1
         }
@@ -7207,7 +7207,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:goldfish": 1
         }
@@ -7218,7 +7218,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gombessa": 1
         }
@@ -7229,7 +7229,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:great_white_shark": 1
         }
@@ -7240,7 +7240,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:green_spotted_puffer": 1
         }
@@ -7251,7 +7251,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:green_swordtail": 1
         }
@@ -7262,7 +7262,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gulper": 1
         }
@@ -7273,7 +7273,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:gulper_eel": 1
         }
@@ -7284,7 +7284,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:guppy": 1
         }
@@ -7295,7 +7295,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:handfish": 1
         }
@@ -7306,7 +7306,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hatchetfish": 1
         }
@@ -7317,7 +7317,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hawkfish": 1
         }
@@ -7328,7 +7328,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:hermit_crab": 1
         }
@@ -7339,7 +7339,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:horseshoe_crab": 1
         }
@@ -7350,7 +7350,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:humuhumunukunukuapua_a": 1
         }
@@ -7361,7 +7361,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jack_dempsey": 1
         }
@@ -7372,7 +7372,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jellyfish": 1
         }
@@ -7383,7 +7383,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jewel_tetra": 1
         }
@@ -7394,7 +7394,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:jewelfish": 1
         }
@@ -7405,7 +7405,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:koi": 1
         }
@@ -7416,7 +7416,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lanternfish": 1
         }
@@ -7427,7 +7427,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:leaffish": 1
         }
@@ -7438,7 +7438,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:lionfish": 1
         }
@@ -7449,7 +7449,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:longfin_dragonfish": 1
         }
@@ -7460,7 +7460,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:loosejaw": 1
         }
@@ -7471,7 +7471,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:manta_ray": 1
         }
@@ -7482,7 +7482,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:marine_hatchetfish": 1
         }
@@ -7493,7 +7493,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:medaka": 1
         }
@@ -7504,7 +7504,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:moorish_idol": 1
         }
@@ -7515,7 +7515,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:nautilus": 1
         }
@@ -7526,7 +7526,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:oscar": 1
         }
@@ -7537,7 +7537,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pacific_viperfish": 1
         }
@@ -7548,7 +7548,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pancake_batfish": 1
         }
@@ -7559,7 +7559,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:paradise_fish": 1
         }
@@ -7570,7 +7570,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:parasitic_catfish": 1
         }
@@ -7581,7 +7581,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pelican_gulper": 1
         }
@@ -7592,7 +7592,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:peppered_corydoras": 1
         }
@@ -7603,7 +7603,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:piranha": 1
         }
@@ -7614,7 +7614,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pleco": 1
         }
@@ -7625,7 +7625,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pupfish": 1
         }
@@ -7636,7 +7636,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:ropefish": 1
         }
@@ -7647,7 +7647,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sand_stargazer": 1
         }
@@ -7658,7 +7658,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sawfish": 1
         }
@@ -7669,7 +7669,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:scaly_dragonfish": 1
         }
@@ -7680,7 +7680,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:sea_dragon": 1
         }
@@ -7691,7 +7691,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:starfish": 1
         }
@@ -7702,7 +7702,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:viperfish": 1
         }
@@ -7713,7 +7713,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:warty_angler": 1
         }
@@ -7724,7 +7724,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fish_meal",
             "count": 2
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:whale_shark": 1
         }
@@ -7735,7 +7735,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:hamburger_patty",
             "count": 3
         },
-        "requiredLevel": 70,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:mixed_minced": 2,
             "mc:onion_mizin": 1,
@@ -7749,7 +7749,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:beef_patty",
             "count": 3
         },
-        "requiredLevel": 7,
+        "requiredLevel": 49,
         "ingredients": {
             "mc:beef_minced_meat": 2,
             "mc:salt": 1,
@@ -7759,7 +7759,7 @@ export const CuttingBoardRecipes = {
     "fried_chicken_fillet": {
         "name": "mc:fried_chicken_fillet",
         "result": "mc:fried_chicken_fillet",
-        "requiredLevel": 57,
+        "requiredLevel": 112,
         "ingredients": {
             "mc:chicken_thigh": 1,
             "mc:flour": 1,
@@ -7773,7 +7773,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:daikon_strip",
             "count": 4
         },
-        "requiredLevel": 2,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:daikon": 1
         }
@@ -7781,7 +7781,7 @@ export const CuttingBoardRecipes = {
     "hiyayakko": {
         "name": "mc:hiyayakko",
         "result": "mc:hiyayakko",
-        "requiredLevel": 107,
+        "requiredLevel": 82,
         "ingredients": {
             "mc:tofu": 1,
             "mc:syoyu": 1,
@@ -7792,7 +7792,7 @@ export const CuttingBoardRecipes = {
     "natto_gohan": {
         "name": "mc:natto_gohan",
         "result": "mc:natto_gohan",
-        "requiredLevel": 91,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:natto": 1,
@@ -7803,7 +7803,7 @@ export const CuttingBoardRecipes = {
     "tamago_kake_gohan": {
         "name": "mc:tamago_kake_gohan",
         "result": "mc:tamago_kake_gohan",
-        "requiredLevel": 38,
+        "requiredLevel": 86,
         "ingredients": {
             "mc:cooked_rice": 1,
             "minecraft:egg": 1,
@@ -7817,7 +7817,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:horenso_ohitashi",
             "count": 2
         },
-        "requiredLevel": 156,
+        "requiredLevel": 78,
         "ingredients": {
             "mc:spinach_chopped": 1,
             "mc:awase_dashi": 1,
@@ -7831,7 +7831,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:daikon_salad",
             "count": 2
         },
-        "requiredLevel": 242,
+        "requiredLevel": 84,
         "ingredients": {
             "mc:daikon": 1,
             "mc:mizuna": 1,
@@ -7845,7 +7845,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:yamaimo_tanzaku",
             "count": 2
         },
-        "requiredLevel": 15,
+        "requiredLevel": 29,
         "ingredients": {
             "mc:nagaimo": 1,
             "mc:syoyu": 1,
@@ -7855,7 +7855,7 @@ export const CuttingBoardRecipes = {
     "onigiri_ume": {
         "name": "mc:onigiri_ume",
         "result": "mc:onigiri_ume",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:umeboshi": 1,
@@ -7869,7 +7869,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_sake",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:sake_shioyaki": 1,
@@ -7883,7 +7883,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_konbu",
             "count": 2
         },
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:kombu": 1,
@@ -7897,7 +7897,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_okaka",
             "count": 2
         },
-        "requiredLevel": 116,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:katsuobushi": 1,
@@ -7911,7 +7911,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_tuna_mayo",
             "count": 2
         },
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:tuna_fillet": 1,
@@ -7925,7 +7925,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_mentaiko",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 79,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:mentaiko": 1,
@@ -7938,7 +7938,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:onigiri_tarako",
             "count": 2
         },
-        "requiredLevel": 51,
+        "requiredLevel": 69,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:tarako": 1,
@@ -7948,7 +7948,7 @@ export const CuttingBoardRecipes = {
     "shio_musubi": {
         "name": "mc:shio_musubi",
         "result": "mc:shio_musubi",
-        "requiredLevel": 15,
+        "requiredLevel": 34,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:salt": 1
@@ -7957,7 +7957,7 @@ export const CuttingBoardRecipes = {
     "tenmusu": {
         "name": "mc:tenmusu",
         "result": "mc:tenmusu",
-        "requiredLevel": 109,
+        "requiredLevel": 88,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:shrimp_tempra": 1,
@@ -7976,7 +7976,7 @@ export const CuttingBoardRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 126,
+        "requiredLevel": 99,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:sake_shioyaki": 1,
@@ -7996,7 +7996,7 @@ export const CuttingBoardRecipes = {
                 "count": 1
             }
         ],
-        "requiredLevel": 56,
+        "requiredLevel": 74,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:umeboshi": 1,
@@ -8010,7 +8010,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:inari_sushi",
             "count": 3
         },
-        "requiredLevel": 265,
+        "requiredLevel": 114,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:aburaage": 1,
@@ -8025,7 +8025,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:chirashi_sushi",
             "count": 2
         },
-        "requiredLevel": 279,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:egg_beaten": 1,
@@ -8042,7 +8042,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:saba_bozushi",
             "count": 3
         },
-        "requiredLevel": 268,
+        "requiredLevel": 134,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:blue_fish_fillet": 1,
@@ -8057,7 +8057,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:masu_zushi",
             "count": 3
         },
-        "requiredLevel": 265,
+        "requiredLevel": 115,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:cherry_salmon": 1,
@@ -8071,7 +8071,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:temari_sushi",
             "count": 3
         },
-        "requiredLevel": 266,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:salmon_fillet": 1,
@@ -8086,7 +8086,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sasa_sushi",
             "count": 3
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:salmon_fillet": 1,
@@ -8101,7 +8101,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:kakinoha_sushi",
             "count": 3
         },
-        "requiredLevel": 261,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:blue_fish_fillet": 1,
@@ -8115,7 +8115,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tako_wasa",
             "count": 2
         },
-        "requiredLevel": 42,
+        "requiredLevel": 50,
         "ingredients": {
             "mc:boiled_octopus": 1,
             "mc:grated_wasabi": 1,
@@ -8126,7 +8126,7 @@ export const CuttingBoardRecipes = {
     "hiyashi_tomato": {
         "name": "mc:hiyashi_tomato",
         "result": "mc:hiyashi_tomato",
-        "requiredLevel": 8,
+        "requiredLevel": 13,
         "ingredients": {
             "mc:tomato": 1,
             "mc:salt": 1,
@@ -8136,7 +8136,7 @@ export const CuttingBoardRecipes = {
     "moro_kyu": {
         "name": "mc:moro_kyu",
         "result": "mc:moro_kyu",
-        "requiredLevel": 9,
+        "requiredLevel": 13,
         "ingredients": {
             "mc:cucumber": 1,
             "mc:miso": 1,
@@ -8149,7 +8149,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:kohaku_namasu",
             "count": 3
         },
-        "requiredLevel": 226,
+        "requiredLevel": 57,
         "ingredients": {
             "mc:daikon": 1,
             "minecraft:carrot": 1,
@@ -8163,7 +8163,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:chirashi_hinamatsuri",
             "count": 2
         },
-        "requiredLevel": 277,
+        "requiredLevel": 178,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:egg_beaten": 1,
@@ -8176,7 +8176,7 @@ export const CuttingBoardRecipes = {
     "yakisoba_bread": {
         "name": "mc:yakisoba_bread",
         "result": "mc:yakisoba_bread",
-        "requiredLevel": 120,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:circle_bread": 1,
             "mc:yakisoba": 1
@@ -8188,7 +8188,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:caprese",
             "count": 2
         },
-        "requiredLevel": 74,
+        "requiredLevel": 90,
         "ingredients": {
             "mc:tomato_slice": 1,
             "mc:mozzarella": 1,
@@ -8203,7 +8203,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:caesar_salad",
             "count": 2
         },
-        "requiredLevel": 159,
+        "requiredLevel": 128,
         "ingredients": {
             "mc:lettuce_leaf": 2,
             "mc:parmesan": 1,
@@ -8219,7 +8219,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cucumber_salad",
             "count": 2
         },
-        "requiredLevel": 221,
+        "requiredLevel": 102,
         "ingredients": {
             "mc:cucumber_slice": 1,
             "mc:tomato_cut": 1,
@@ -8231,7 +8231,7 @@ export const CuttingBoardRecipes = {
     "gyudon_egg": {
         "name": "mc:gyudon_egg",
         "result": "mc:gyudon_egg",
-        "requiredLevel": 253,
+        "requiredLevel": 128,
         "ingredients": {
             "mc:gyudon": 1,
             "minecraft:egg": 1,
@@ -8241,7 +8241,7 @@ export const CuttingBoardRecipes = {
     "karaagedon": {
         "name": "mc:karaagedon",
         "result": "mc:karaagedon",
-        "requiredLevel": 262,
+        "requiredLevel": 153,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:karaage": 1,
@@ -8255,7 +8255,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:shiso_onigiri",
             "count": 2
         },
-        "requiredLevel": 51,
+        "requiredLevel": 66,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:shiso_leaf": 1,
@@ -8268,7 +8268,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_sushi",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:tuna_fillet": 1,
@@ -8281,7 +8281,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:salmon_sushi",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:salmon_fillet": 1,
@@ -8294,7 +8294,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tai_sushi",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:tai": 1,
@@ -8307,7 +8307,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:ikura_sushi",
             "count": 2
         },
-        "requiredLevel": 261,
+        "requiredLevel": 95,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:salmon_roe": 1,
@@ -8321,7 +8321,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:shrimp_tempra_sushi",
             "count": 2
         },
-        "requiredLevel": 263,
+        "requiredLevel": 104,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:shrimp_tempra": 1,
@@ -8335,7 +8335,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tekka_sushi",
             "count": 2
         },
-        "requiredLevel": 262,
+        "requiredLevel": 95,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:tuna_fillet": 1,
@@ -8346,7 +8346,7 @@ export const CuttingBoardRecipes = {
     "fruit_parfait": {
         "name": "mc:fruit_parfait",
         "result": "mc:fruit_parfait",
-        "requiredLevel": 148,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:whipped_cream": 1,
             "mc:straw_berry": 1,
@@ -8361,7 +8361,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:daifuku",
             "count": 2
         },
-        "requiredLevel": 87,
+        "requiredLevel": 59,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:anko": 1,
@@ -8374,7 +8374,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:straw_berry_daifuku",
             "count": 2
         },
-        "requiredLevel": 108,
+        "requiredLevel": 85,
         "ingredients": {
             "mc:mochi_dough": 1,
             "mc:koshian": 1,
@@ -8385,7 +8385,7 @@ export const CuttingBoardRecipes = {
     "chocolate_banana": {
         "name": "mc:chocolate_banana",
         "result": "mc:chocolate_banana",
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:banana": 1,
             "mc:black_chocolate": 1,
@@ -8398,7 +8398,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:blt_sandwich",
             "count": 2
         },
-        "requiredLevel": 112,
+        "requiredLevel": 138,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:bacon": 1,
@@ -8414,7 +8414,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:club_sandwich",
             "count": 2
         },
-        "requiredLevel": 170,
+        "requiredLevel": 191,
         "ingredients": {
             "mc:shokupan": 2,
             "mc:chicken_breast": 1,
@@ -8431,7 +8431,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:egg_sandwich",
             "count": 2
         },
-        "requiredLevel": 84,
+        "requiredLevel": 96,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:boiled_egg": 2,
@@ -8445,7 +8445,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:ham_cheese_sandwich",
             "count": 2
         },
-        "requiredLevel": 90,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:ham": 1,
@@ -8460,7 +8460,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:katsu_sando",
             "count": 2
         },
-        "requiredLevel": 223,
+        "requiredLevel": 167,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:tonkatsu": 1,
@@ -8475,7 +8475,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_sandwich",
             "count": 2
         },
-        "requiredLevel": 92,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:tuna_fillet": 1,
@@ -8490,7 +8490,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_sando",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -8502,7 +8502,7 @@ export const CuttingBoardRecipes = {
     "lobster_roll": {
         "name": "mc:lobster_roll",
         "result": "mc:lobster_roll",
-        "requiredLevel": 132,
+        "requiredLevel": 151,
         "ingredients": {
             "mc:circle_bread": 1,
             "mc:lobster": 1,
@@ -8517,7 +8517,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:cobb_salad",
             "count": 2
         },
-        "requiredLevel": 120,
+        "requiredLevel": 148,
         "ingredients": {
             "mc:lettuce_leaf": 2,
             "mc:chicken_breast": 1,
@@ -8534,7 +8534,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tai_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:tai": 1,
             "mc:plate": 1
@@ -8543,7 +8543,7 @@ export const CuttingBoardRecipes = {
     "tai_kaisendon": {
         "name": "mc:tai_kaisendon",
         "result": "mc:tai_kaisendon",
-        "requiredLevel": 271,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:tai": 1,
@@ -8556,12 +8556,35 @@ export const CuttingBoardRecipes = {
             "id": "mc:tai_carpaccio",
             "count": 2
         },
-        "requiredLevel": 67,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:tai": 1,
             "mc:ovlive_oil": 1,
             "mc:lemon_juice": 1,
             "mc:plate": 1
+        }
+    },
+    "tai_ochazuke": {
+        "name": "mc:tai_ochazuke",
+        "result": "mc:tai_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tai": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tai_chirashi": {
+        "name": "mc:tai_chirashi",
+        "result": "mc:tai_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tai": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
         }
     },
     "buri_sashimi": {
@@ -8570,7 +8593,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:buri_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:buri": 1,
             "mc:plate": 1
@@ -8582,7 +8605,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:buri_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:buri": 1,
@@ -8592,11 +8615,36 @@ export const CuttingBoardRecipes = {
     "buri_kaisendon": {
         "name": "mc:buri_kaisendon",
         "result": "mc:buri_kaisendon",
-        "requiredLevel": 270,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:buri": 1,
             "minecraft:bowl": 1
+        }
+    },
+    "buri_ochazuke": {
+        "name": "mc:buri_ochazuke",
+        "result": "mc:buri_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:buri": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "buri_carpaccio": {
+        "name": "mc:buri_carpaccio",
+        "result": {
+            "id": "mc:buri_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:buri": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
         }
     },
     "tuna_sashimi": {
@@ -8605,7 +8653,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:tuna": 1,
             "mc:plate": 1
@@ -8614,11 +8662,72 @@ export const CuttingBoardRecipes = {
     "tuna_kaisendon": {
         "name": "mc:tuna_kaisendon",
         "result": "mc:tuna_kaisendon",
-        "requiredLevel": 272,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:tuna": 1,
             "minecraft:bowl": 1
+        }
+    },
+    "tuna_ochazuke": {
+        "name": "mc:tuna_ochazuke",
+        "result": "mc:tuna_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tuna": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tuna_chirashi": {
+        "name": "mc:tuna_chirashi",
+        "result": "mc:tuna_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:tuna": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tuna_onigiri": {
+        "name": "mc:tuna_onigiri",
+        "result": "mc:tuna_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:tuna": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "tuna_yukhoe": {
+        "name": "mc:tuna_yukhoe",
+        "result": "mc:tuna_yukhoe",
+        "requiredLevel": 109,
+        "ingredients": {
+            "mc:tuna": 1,
+            "mc:gochujang": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:egg": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "tuna_carpaccio": {
+        "name": "mc:tuna_carpaccio",
+        "result": {
+            "id": "mc:tuna_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:tuna": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
+            "mc:plate": 1
         }
     },
     "skipjack_tuna_sashimi": {
@@ -8627,7 +8736,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:skipjack_tuna_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:skipjack_tuna": 1,
             "mc:plate": 1
@@ -8639,7 +8748,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:skipjack_tuna_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:skipjack_tuna": 1,
@@ -8649,10 +8758,46 @@ export const CuttingBoardRecipes = {
     "skipjack_tuna_kaisendon": {
         "name": "mc:skipjack_tuna_kaisendon",
         "result": "mc:skipjack_tuna_kaisendon",
-        "requiredLevel": 270,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:skipjack_tuna": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "skipjack_tuna_namerou": {
+        "name": "mc:skipjack_tuna_namerou",
+        "result": "mc:skipjack_tuna_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:skipjack_tuna": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "skipjack_tuna_onigiri": {
+        "name": "mc:skipjack_tuna_onigiri",
+        "result": "mc:skipjack_tuna_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:skipjack_tuna": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "skipjack_tuna_yukhoe": {
+        "name": "mc:skipjack_tuna_yukhoe",
+        "result": "mc:skipjack_tuna_yukhoe",
+        "requiredLevel": 109,
+        "ingredients": {
+            "mc:skipjack_tuna": 1,
+            "mc:gochujang": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:egg": 1,
             "minecraft:bowl": 1
         }
     },
@@ -8662,9 +8807,56 @@ export const CuttingBoardRecipes = {
             "id": "mc:mackerel_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
+            "mc:mackerel": 1,
+            "mc:plate": 1
+        }
+    },
+    "mackerel_namerou": {
+        "name": "mc:mackerel_namerou",
+        "result": "mc:mackerel_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:mackerel": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mackerel_ochazuke": {
+        "name": "mc:mackerel_ochazuke",
+        "result": "mc:mackerel_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:mackerel": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mackerel_onigiri": {
+        "name": "mc:mackerel_onigiri",
+        "result": "mc:mackerel_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:mackerel": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "mackerel_sashimi": {
+        "name": "mc:mackerel_sashimi",
+        "result": {
+            "id": "mc:mackerel_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 40,
+        "ingredients": {
             "mc:mackerel": 1,
             "mc:plate": 1
         }
@@ -8675,7 +8867,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:horse_mackerel_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:horse_mackerel": 1,
             "mc:plate": 1
@@ -8687,11 +8879,23 @@ export const CuttingBoardRecipes = {
             "id": "mc:horse_mackerel_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:horse_mackerel": 1,
             "mc:plate": 1
+        }
+    },
+    "horse_mackerel_namerou": {
+        "name": "mc:horse_mackerel_namerou",
+        "result": "mc:horse_mackerel_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
         }
     },
     "saury_nigiri": {
@@ -8700,7 +8904,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:saury_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:saury": 1,
@@ -8713,10 +8917,22 @@ export const CuttingBoardRecipes = {
             "id": "mc:saury_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:saury": 1,
             "mc:plate": 1
+        }
+    },
+    "saury_namerou": {
+        "name": "mc:saury_namerou",
+        "result": "mc:saury_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:saury": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
         }
     },
     "sardine_sashimi": {
@@ -8725,7 +8941,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sardine_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:sardine": 1,
             "mc:plate": 1
@@ -8737,10 +8953,34 @@ export const CuttingBoardRecipes = {
             "id": "mc:sardine_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:sardine": 1,
+            "mc:plate": 1
+        }
+    },
+    "sardine_namerou": {
+        "name": "mc:sardine_namerou",
+        "result": "mc:sardine_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:sardine": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "sardine_onigiri": {
+        "name": "mc:sardine_onigiri",
+        "result": "mc:sardine_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:sardine": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
             "mc:plate": 1
         }
     },
@@ -8750,7 +8990,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:flounder_sashimi",
             "count": 2
         },
-        "requiredLevel": 21,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:flounder": 1,
             "mc:plate": 1
@@ -8762,7 +9002,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:flounder_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:flounder": 1,
@@ -8775,7 +9015,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:flounder_carpaccio",
             "count": 2
         },
-        "requiredLevel": 65,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:flounder": 1,
             "mc:ovlive_oil": 1,
@@ -8789,7 +9029,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:spanish_mackerel_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:spanish_mackerel": 1,
             "mc:plate": 1
@@ -8801,7 +9041,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:spanish_mackerel_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:spanish_mackerel": 1,
@@ -8814,7 +9054,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:amberjack_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:amberjack": 1,
             "mc:plate": 1
@@ -8826,7 +9066,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:amberjack_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:amberjack": 1,
@@ -8836,7 +9076,7 @@ export const CuttingBoardRecipes = {
     "amberjack_kaisendon": {
         "name": "mc:amberjack_kaisendon",
         "result": "mc:amberjack_kaisendon",
-        "requiredLevel": 269,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:amberjack": 1,
@@ -8849,7 +9089,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:amberjack_carpaccio",
             "count": 2
         },
-        "requiredLevel": 65,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:amberjack": 1,
             "mc:ovlive_oil": 1,
@@ -8863,7 +9103,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:yellowtail_amberjack_sashimi",
             "count": 2
         },
-        "requiredLevel": 23,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:yellowtail_amberjack": 1,
             "mc:plate": 1
@@ -8875,7 +9115,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:yellowtail_amberjack_nigiri",
             "count": 2
         },
-        "requiredLevel": 259,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:yellowtail_amberjack": 1,
@@ -8885,7 +9125,7 @@ export const CuttingBoardRecipes = {
     "yellowtail_amberjack_kaisendon": {
         "name": "mc:yellowtail_amberjack_kaisendon",
         "result": "mc:yellowtail_amberjack_kaisendon",
-        "requiredLevel": 272,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:yellowtail_amberjack": 1,
@@ -8898,7 +9138,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:yellowtail_amberjack_carpaccio",
             "count": 2
         },
-        "requiredLevel": 68,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:yellowtail_amberjack": 1,
             "mc:ovlive_oil": 1,
@@ -8912,7 +9152,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sea_bass_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:sea_bass": 1,
             "mc:plate": 1
@@ -8924,7 +9164,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sea_bass_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:sea_bass": 1,
@@ -8937,7 +9177,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sea_bass_carpaccio",
             "count": 2
         },
-        "requiredLevel": 67,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:sea_bass": 1,
             "mc:ovlive_oil": 1,
@@ -8951,7 +9191,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sea_bass_ceviche",
             "count": 2
         },
-        "requiredLevel": 85,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:sea_bass": 1,
             "mc:lime": 1,
@@ -8960,17 +9200,40 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "rockfish_sashimi": {
+        "name": "mc:rockfish_sashimi",
+        "result": {
+            "id": "mc:rockfish_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 40,
+        "ingredients": {
+            "mc:rockfish": 1,
+            "mc:plate": 1
+        }
+    },
     "conger_eel_nigiri": {
         "name": "mc:conger_eel_nigiri",
         "result": {
             "id": "mc:conger_eel_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:conger_eel": 1,
             "mc:plate": 1
+        }
+    },
+    "conger_eel_ochazuke": {
+        "name": "mc:conger_eel_ochazuke",
+        "result": "mc:conger_eel_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:conger_eel": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
         }
     },
     "eel_nigiri": {
@@ -8979,11 +9242,22 @@ export const CuttingBoardRecipes = {
             "id": "mc:eel_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:eel": 1,
             "mc:plate": 1
+        }
+    },
+    "eel_ochazuke": {
+        "name": "mc:eel_ochazuke",
+        "result": "mc:eel_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:eel": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
         }
     },
     "rainbow_trout_carpaccio": {
@@ -8992,7 +9266,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:rainbow_trout_carpaccio",
             "count": 2
         },
-        "requiredLevel": 67,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:rainbow_trout": 1,
             "mc:ovlive_oil": 1,
@@ -9006,10 +9280,71 @@ export const CuttingBoardRecipes = {
             "id": "mc:cherry_salmon_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:cherry_salmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "cherry_salmon_ochazuke": {
+        "name": "mc:cherry_salmon_ochazuke",
+        "result": "mc:cherry_salmon_ochazuke",
+        "requiredLevel": 78,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:cherry_salmon": 1,
+            "mc:green_tea_leaves": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "cherry_salmon_chirashi": {
+        "name": "mc:cherry_salmon_chirashi",
+        "result": "mc:cherry_salmon_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:cherry_salmon": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "cherry_salmon_onigiri": {
+        "name": "mc:cherry_salmon_onigiri",
+        "result": "mc:cherry_salmon_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:cherry_salmon": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "cherry_salmon_sashimi": {
+        "name": "mc:cherry_salmon_sashimi",
+        "result": {
+            "id": "mc:cherry_salmon_sashimi",
+            "count": 2
+        },
+        "requiredLevel": 40,
+        "ingredients": {
+            "mc:cherry_salmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "cherry_salmon_carpaccio": {
+        "name": "mc:cherry_salmon_carpaccio",
+        "result": {
+            "id": "mc:cherry_salmon_carpaccio",
+            "count": 2
+        },
+        "requiredLevel": 80,
+        "ingredients": {
+            "mc:cherry_salmon": 1,
+            "mc:ovlive_oil": 1,
+            "mc:lemon_juice": 1,
             "mc:plate": 1
         }
     },
@@ -9019,9 +9354,33 @@ export const CuttingBoardRecipes = {
             "id": "mc:anchovy_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:anchovy": 1,
+            "mc:plate": 1
+        }
+    },
+    "anchovy_namerou": {
+        "name": "mc:anchovy_namerou",
+        "result": "mc:anchovy_namerou",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:anchovy": 1,
+            "mc:miso": 1,
+            "mc:green_onion": 1,
+            "mc:grated_ginger": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "anchovy_onigiri": {
+        "name": "mc:anchovy_onigiri",
+        "result": "mc:anchovy_onigiri",
+        "requiredLevel": 87,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:anchovy": 1,
+            "mc:nori": 1,
+            "mc:salt": 1,
             "mc:plate": 1
         }
     },
@@ -9031,7 +9390,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:filefish_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:filefish": 1,
             "mc:plate": 1
@@ -9043,7 +9402,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:halfbeak_sashimi",
             "count": 2
         },
-        "requiredLevel": 21,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:halfbeak": 1,
             "mc:plate": 1
@@ -9055,7 +9414,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:halfbeak_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:halfbeak": 1,
@@ -9068,7 +9427,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:blowfish_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:blowfish": 1,
             "mc:plate": 1
@@ -9080,7 +9439,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:octopus_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:octopus": 1,
             "mc:plate": 1
@@ -9092,7 +9451,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:octopus_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:octopus": 1,
@@ -9105,7 +9464,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:octopus_carpaccio",
             "count": 2
         },
-        "requiredLevel": 66,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:octopus": 1,
             "mc:ovlive_oil": 1,
@@ -9119,7 +9478,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:octopus_karashi_su_miso",
             "count": 2
         },
-        "requiredLevel": 248,
+        "requiredLevel": 111,
         "ingredients": {
             "mc:octopus": 1,
             "mc:sweet_miso": 1,
@@ -9134,11 +9493,38 @@ export const CuttingBoardRecipes = {
             "id": "mc:octopus_sunomono",
             "count": 2
         },
-        "requiredLevel": 242,
+        "requiredLevel": 84,
         "ingredients": {
             "mc:octopus": 1,
             "mc:cucumber_slice": 1,
             "mc:sweet_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "octopus_chirashi": {
+        "name": "mc:octopus_chirashi",
+        "result": "mc:octopus_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:octopus": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "octopus_ceviche": {
+        "name": "mc:octopus_ceviche",
+        "result": {
+            "id": "mc:octopus_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:octopus": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
             "minecraft:bowl": 1
         }
     },
@@ -9148,7 +9534,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:shrimp_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:shrimp": 1,
@@ -9161,7 +9547,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:shrimp_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:shrimp": 1,
             "mc:plate": 1
@@ -9173,12 +9559,24 @@ export const CuttingBoardRecipes = {
             "id": "mc:shrimp_ceviche",
             "count": 2
         },
-        "requiredLevel": 85,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:shrimp": 1,
             "mc:lime": 1,
             "mc:onion_slice": 1,
             "mc:cilantro": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "shrimp_chirashi": {
+        "name": "mc:shrimp_chirashi",
+        "result": "mc:shrimp_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:shrimp": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
             "minecraft:bowl": 1
         }
     },
@@ -9188,11 +9586,23 @@ export const CuttingBoardRecipes = {
             "id": "mc:crab_sunomono",
             "count": 2
         },
-        "requiredLevel": 241,
+        "requiredLevel": 84,
         "ingredients": {
             "mc:crab": 1,
             "mc:cucumber_slice": 1,
             "mc:sweet_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "crab_chirashi": {
+        "name": "mc:crab_chirashi",
+        "result": "mc:crab_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:crab": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
             "minecraft:bowl": 1
         }
     },
@@ -9202,7 +9612,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:scallop_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:scallop": 1,
             "mc:plate": 1
@@ -9214,7 +9624,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:scallop_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:scallop": 1,
@@ -9227,12 +9637,39 @@ export const CuttingBoardRecipes = {
             "id": "mc:scallop_carpaccio",
             "count": 2
         },
-        "requiredLevel": 67,
+        "requiredLevel": 80,
         "ingredients": {
             "mc:scallop": 1,
             "mc:ovlive_oil": 1,
             "mc:lemon_juice": 1,
             "mc:plate": 1
+        }
+    },
+    "scallop_chirashi": {
+        "name": "mc:scallop_chirashi",
+        "result": "mc:scallop_chirashi",
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:scallop": 1,
+            "mc:egg_beaten": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "scallop_ceviche": {
+        "name": "mc:scallop_ceviche",
+        "result": {
+            "id": "mc:scallop_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:scallop": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
         }
     },
     "abalone_sashimi": {
@@ -9241,7 +9678,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:abalone_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:abalone": 1,
             "mc:plate": 1
@@ -9253,7 +9690,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:abalone_nigiri",
             "count": 2
         },
-        "requiredLevel": 257,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:abalone": 1,
@@ -9266,7 +9703,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sea_urchin_gunkan",
             "count": 2
         },
-        "requiredLevel": 261,
+        "requiredLevel": 95,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:sea_urchin": 1,
@@ -9277,7 +9714,7 @@ export const CuttingBoardRecipes = {
     "sea_urchin_kaisendon": {
         "name": "mc:sea_urchin_kaisendon",
         "result": "mc:sea_urchin_kaisendon",
-        "requiredLevel": 270,
+        "requiredLevel": 131,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:sea_urchin": 1,
@@ -9290,11 +9727,26 @@ export const CuttingBoardRecipes = {
             "id": "mc:mantis_shrimp_nigiri",
             "count": 2
         },
-        "requiredLevel": 258,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:mantis_shrimp": 1,
             "mc:plate": 1
+        }
+    },
+    "mahi_mahi_ceviche": {
+        "name": "mc:mahi_mahi_ceviche",
+        "result": {
+            "id": "mc:mahi_mahi_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:mahi_mahi": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
         }
     },
     "snapper_ceviche": {
@@ -9303,7 +9755,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:snapper_ceviche",
             "count": 2
         },
-        "requiredLevel": 85,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:snapper": 1,
             "mc:lime": 1,
@@ -9318,7 +9770,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:grouper_sashimi",
             "count": 2
         },
-        "requiredLevel": 21,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:grouper": 1,
             "mc:plate": 1
@@ -9330,10 +9782,25 @@ export const CuttingBoardRecipes = {
             "id": "mc:carp_sashimi",
             "count": 2
         },
-        "requiredLevel": 20,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:carp": 1,
             "mc:plate": 1
+        }
+    },
+    "tilapia_ceviche": {
+        "name": "mc:tilapia_ceviche",
+        "result": {
+            "id": "mc:tilapia_ceviche",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:tilapia": 1,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:cilantro": 1,
+            "minecraft:bowl": 1
         }
     },
     "halibut_sashimi": {
@@ -9342,7 +9809,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:halibut_sashimi",
             "count": 2
         },
-        "requiredLevel": 22,
+        "requiredLevel": 40,
         "ingredients": {
             "mc:halibut": 1,
             "mc:plate": 1
@@ -9354,7 +9821,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_cabbage_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:cabbage": 1,
             "mc:lettuce_leaf": 1,
@@ -9364,13 +9831,41 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_cabbage_shiokombu": {
+        "name": "mc:veg_cabbage_shiokombu",
+        "result": {
+            "id": "mc:veg_cabbage_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:cabbage": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_napa_shiokombu": {
+        "name": "mc:veg_napa_shiokombu",
+        "result": {
+            "id": "mc:veg_napa_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:napa_cabbage": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_onion_salad": {
         "name": "mc:veg_onion_salad",
         "result": {
             "id": "mc:veg_onion_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:onion": 1,
             "mc:lettuce_leaf": 1,
@@ -9380,13 +9875,29 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_onion_marinade": {
+        "name": "mc:veg_onion_marinade",
+        "result": {
+            "id": "mc:veg_onion_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:onion": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_tomato_salad": {
         "name": "mc:veg_tomato_salad",
         "result": {
             "id": "mc:veg_tomato_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:tomato": 1,
             "mc:lettuce_leaf": 1,
@@ -9396,13 +9907,29 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_tomato_marinade": {
+        "name": "mc:veg_tomato_marinade",
+        "result": {
+            "id": "mc:veg_tomato_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:tomato": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_carrot_salad": {
         "name": "mc:veg_carrot_salad",
         "result": {
             "id": "mc:veg_carrot_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "minecraft:carrot": 1,
             "mc:lettuce_leaf": 1,
@@ -9412,20 +9939,80 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
-    "veg_daikon_salad": {
-        "name": "mc:veg_daikon_salad",
+    "veg_carrot_shiraae": {
+        "name": "mc:veg_carrot_shiraae",
         "result": {
-            "id": "mc:veg_daikon_salad",
+            "id": "mc:veg_carrot_shiraae",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 91,
         "ingredients": {
-            "mc:daikon": 1,
-            "mc:lettuce_leaf": 1,
+            "minecraft:carrot": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_carrot_marinade": {
+        "name": "mc:veg_carrot_marinade",
+        "result": {
+            "id": "mc:veg_carrot_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "minecraft:carrot": 1,
             "mc:ovlive_oil": 1,
             "mc:rice_vinegar": 1,
             "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_daikon_sunomono": {
+        "name": "mc:veg_daikon_sunomono",
+        "result": {
+            "id": "mc:veg_daikon_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:daikon": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
             "minecraft:bowl": 1
+        }
+    },
+    "veg_daikon_shiokombu": {
+        "name": "mc:veg_daikon_shiokombu",
+        "result": {
+            "id": "mc:veg_daikon_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:daikon": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_eggplant_marinade": {
+        "name": "mc:veg_eggplant_marinade",
+        "result": {
+            "id": "mc:veg_eggplant_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:eggplant": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
         }
     },
     "veg_cucumber_salad": {
@@ -9434,7 +10021,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_cucumber_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:cucumber": 1,
             "mc:lettuce_leaf": 1,
@@ -9450,11 +10037,55 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_cucumber_sumiso",
             "count": 2
         },
-        "requiredLevel": 234,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:cucumber": 1,
             "mc:sweet_miso": 1,
             "mc:rice_vinegar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cucumber_sunomono": {
+        "name": "mc:veg_cucumber_sunomono",
+        "result": {
+            "id": "mc:veg_cucumber_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:cucumber": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cucumber_shiokombu": {
+        "name": "mc:veg_cucumber_shiokombu",
+        "result": {
+            "id": "mc:veg_cucumber_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:cucumber": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_spinach_shiraae": {
+        "name": "mc:veg_spinach_shiraae",
+        "result": {
+            "id": "mc:veg_spinach_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:spinach": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
             "minecraft:bowl": 1
         }
     },
@@ -9464,7 +10095,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_pumpkin_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "minecraft:pumpkin": 1,
             "mc:mayonnaise": 1,
@@ -9478,7 +10109,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_corn_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:sweet_corn": 1,
             "mc:lettuce_leaf": 1,
@@ -9488,13 +10119,27 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_bell_pepper_shiokombu": {
+        "name": "mc:veg_bell_pepper_shiokombu",
+        "result": {
+            "id": "mc:veg_bell_pepper_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:bell_pepper": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_lettuce_salad": {
         "name": "mc:veg_lettuce_salad",
         "result": {
             "id": "mc:veg_lettuce_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:lettuce": 1,
             "mc:lettuce_leaf": 1,
@@ -9510,7 +10155,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_leek_sumiso",
             "count": 2
         },
-        "requiredLevel": 234,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:leek": 1,
             "mc:sweet_miso": 1,
@@ -9524,7 +10169,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_burdock_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "mc:burdock": 1,
             "mc:mayonnaise": 1,
@@ -9538,12 +10183,58 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_lotus_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "mc:lotus_root": 1,
             "mc:mayonnaise": 1,
             "mc:salt": 1,
             "minecraft:bowl": 1
+        }
+    },
+    "veg_lotus_sunomono": {
+        "name": "mc:veg_lotus_sunomono",
+        "result": {
+            "id": "mc:veg_lotus_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:lotus_root": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_asparagus_shiraae": {
+        "name": "mc:veg_asparagus_shiraae",
+        "result": {
+            "id": "mc:veg_asparagus_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:asparagus": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_zucchini_marinade": {
+        "name": "mc:veg_zucchini_marinade",
+        "result": {
+            "id": "mc:veg_zucchini_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:zucchini": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
         }
     },
     "veg_broccoli_mayo_salad": {
@@ -9552,11 +10243,59 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_broccoli_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "mc:broccoli": 1,
             "mc:mayonnaise": 1,
             "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_broccoli_shiraae": {
+        "name": "mc:veg_broccoli_shiraae",
+        "result": {
+            "id": "mc:veg_broccoli_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:broccoli": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cauliflower_marinade": {
+        "name": "mc:veg_cauliflower_marinade",
+        "result": {
+            "id": "mc:veg_cauliflower_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:cauliflower": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_komatsuna_shiraae": {
+        "name": "mc:veg_komatsuna_shiraae",
+        "result": {
+            "id": "mc:veg_komatsuna_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:komatsuna": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
             "minecraft:bowl": 1
         }
     },
@@ -9566,7 +10305,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_mizuna_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:mizuna": 1,
             "mc:lettuce_leaf": 1,
@@ -9576,13 +10315,57 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_mizuna_shiraae": {
+        "name": "mc:veg_mizuna_shiraae",
+        "result": {
+            "id": "mc:veg_mizuna_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:mizuna": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_mizuna_sunomono": {
+        "name": "mc:veg_mizuna_sunomono",
+        "result": {
+            "id": "mc:veg_mizuna_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:mizuna": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_mizuna_shiokombu": {
+        "name": "mc:veg_mizuna_shiokombu",
+        "result": {
+            "id": "mc:veg_mizuna_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:mizuna": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_shungiku_salad": {
         "name": "mc:veg_shungiku_salad",
         "result": {
             "id": "mc:veg_shungiku_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:shungiku": 1,
             "mc:lettuce_leaf": 1,
@@ -9592,13 +10375,91 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_shungiku_shiraae": {
+        "name": "mc:veg_shungiku_shiraae",
+        "result": {
+            "id": "mc:veg_shungiku_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shungiku": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_okra_shiraae": {
+        "name": "mc:veg_okra_shiraae",
+        "result": {
+            "id": "mc:veg_okra_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:okra": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_okra_sunomono": {
+        "name": "mc:veg_okra_sunomono",
+        "result": {
+            "id": "mc:veg_okra_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:okra": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_snow_peas_shiraae": {
+        "name": "mc:veg_snow_peas_shiraae",
+        "result": {
+            "id": "mc:veg_snow_peas_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:snow_peas": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_green_beans_shiraae": {
+        "name": "mc:veg_green_beans_shiraae",
+        "result": {
+            "id": "mc:veg_green_beans_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:green_beans": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_paprika_salad": {
         "name": "mc:veg_paprika_salad",
         "result": {
             "id": "mc:veg_paprika_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:paprika": 1,
             "mc:lettuce_leaf": 1,
@@ -9608,13 +10469,73 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_paprika_marinade": {
+        "name": "mc:veg_paprika_marinade",
+        "result": {
+            "id": "mc:veg_paprika_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:paprika": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_turnip_sunomono": {
+        "name": "mc:veg_turnip_sunomono",
+        "result": {
+            "id": "mc:veg_turnip_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:turnip": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_turnip_shiokombu": {
+        "name": "mc:veg_turnip_shiokombu",
+        "result": {
+            "id": "mc:veg_turnip_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:turnip": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_turnip_marinade": {
+        "name": "mc:veg_turnip_marinade",
+        "result": {
+            "id": "mc:veg_turnip_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:turnip": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_sweet_potato_mayo_salad": {
         "name": "mc:veg_sweet_potato_mayo_salad",
         "result": {
             "id": "mc:veg_sweet_potato_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "mc:sweet_potato": 1,
             "mc:mayonnaise": 1,
@@ -9628,7 +10549,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_taro_mayo_salad",
             "count": 2
         },
-        "requiredLevel": 52,
+        "requiredLevel": 63,
         "ingredients": {
             "mc:taro": 1,
             "mc:mayonnaise": 1,
@@ -9642,7 +10563,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:veg_celery_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:celery": 1,
             "mc:lettuce_leaf": 1,
@@ -9652,13 +10573,57 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_celery_sunomono": {
+        "name": "mc:veg_celery_sunomono",
+        "result": {
+            "id": "mc:veg_celery_sunomono",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:celery": 1,
+            "mc:sweet_vinegar": 1,
+            "mc:wakame": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_celery_shiokombu": {
+        "name": "mc:veg_celery_shiokombu",
+        "result": {
+            "id": "mc:veg_celery_shiokombu",
+            "count": 2
+        },
+        "requiredLevel": 60,
+        "ingredients": {
+            "mc:celery": 1,
+            "mc:kombu": 1,
+            "mc:sesame_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_shiitake_shiraae": {
+        "name": "mc:veg_shiitake_shiraae",
+        "result": {
+            "id": "mc:veg_shiitake_shiraae",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shiitake": 1,
+            "mc:tofu": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
     "veg_mushroom_salad": {
         "name": "mc:veg_mushroom_salad",
         "result": {
             "id": "mc:veg_mushroom_salad",
             "count": 2
         },
-        "requiredLevel": 228,
+        "requiredLevel": 113,
         "ingredients": {
             "minecraft:brown_mushroom": 1,
             "mc:lettuce_leaf": 1,
@@ -9668,13 +10633,29 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_mushroom_marinade": {
+        "name": "mc:veg_mushroom_marinade",
+        "result": {
+            "id": "mc:veg_mushroom_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "minecraft:brown_mushroom": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_beet_salad": {
         "name": "mc:veg_beet_salad",
         "result": {
             "id": "mc:veg_beet_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "minecraft:beetroot": 1,
             "mc:lettuce_leaf": 1,
@@ -9684,13 +10665,29 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
+    "veg_beet_marinade": {
+        "name": "mc:veg_beet_marinade",
+        "result": {
+            "id": "mc:veg_beet_marinade",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "minecraft:beetroot": 1,
+            "mc:ovlive_oil": 1,
+            "mc:rice_vinegar": 1,
+            "mc:salt": 1,
+            "mc:onion_slice": 1,
+            "mc:plate": 1
+        }
+    },
     "veg_avocado_salad": {
         "name": "mc:veg_avocado_salad",
         "result": {
             "id": "mc:veg_avocado_salad",
             "count": 2
         },
-        "requiredLevel": 227,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:avocado": 1,
             "mc:lettuce_leaf": 1,
@@ -9706,7 +10703,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_strawberry_sando",
             "count": 2
         },
-        "requiredLevel": 95,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9717,7 +10714,7 @@ export const CuttingBoardRecipes = {
     "fruit_strawberry_cut": {
         "name": "mc:fruit_strawberry_cut",
         "result": "mc:fruit_strawberry_cut",
-        "requiredLevel": 7,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:straw_berry": 1,
             "mc:plate": 1
@@ -9726,7 +10723,7 @@ export const CuttingBoardRecipes = {
     "fruit_mikan_cut": {
         "name": "mc:fruit_mikan_cut",
         "result": "mc:fruit_mikan_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mikan": 1,
             "mc:plate": 1
@@ -9738,7 +10735,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_mikan_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9749,8 +10746,22 @@ export const CuttingBoardRecipes = {
     "fruit_pineapple_cut": {
         "name": "mc:fruit_pineapple_cut",
         "result": "mc:fruit_pineapple_cut",
-        "requiredLevel": 7,
+        "requiredLevel": 1,
         "ingredients": {
+            "mc:pineapple": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_pineapple_sando": {
+        "name": "mc:fruit_pineapple_sando",
+        "result": {
+            "id": "mc:fruit_pineapple_sando",
+            "count": 2
+        },
+        "requiredLevel": 71,
+        "ingredients": {
+            "mc:shokupan": 1,
+            "mc:whipped_cream": 1,
             "mc:pineapple": 1,
             "mc:plate": 1
         }
@@ -9758,7 +10769,7 @@ export const CuttingBoardRecipes = {
     "fruit_apple_cut": {
         "name": "mc:fruit_apple_cut",
         "result": "mc:fruit_apple_cut",
-        "requiredLevel": 5,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:apple": 1,
             "mc:plate": 1
@@ -9767,7 +10778,7 @@ export const CuttingBoardRecipes = {
     "fruit_melon_cut": {
         "name": "mc:fruit_melon_cut",
         "result": "mc:fruit_melon_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:melon_slice": 1,
             "mc:plate": 1
@@ -9779,7 +10790,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_melon_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9790,7 +10801,7 @@ export const CuttingBoardRecipes = {
     "fruit_peach_cut": {
         "name": "mc:fruit_peach_cut",
         "result": "mc:fruit_peach_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:peach": 1,
             "mc:plate": 1
@@ -9802,7 +10813,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_peach_sando",
             "count": 2
         },
-        "requiredLevel": 95,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9813,7 +10824,7 @@ export const CuttingBoardRecipes = {
     "fruit_grape_cut": {
         "name": "mc:fruit_grape_cut",
         "result": "mc:fruit_grape_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:grape": 1,
             "mc:plate": 1
@@ -9825,7 +10836,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_grape_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9836,7 +10847,7 @@ export const CuttingBoardRecipes = {
     "fruit_banana_cut": {
         "name": "mc:fruit_banana_cut",
         "result": "mc:fruit_banana_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:banana": 1,
             "mc:plate": 1
@@ -9848,7 +10859,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_banana_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9859,7 +10870,7 @@ export const CuttingBoardRecipes = {
     "fruit_coconut_cut": {
         "name": "mc:fruit_coconut_cut",
         "result": "mc:fruit_coconut_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:coconut": 1,
             "mc:plate": 1
@@ -9868,7 +10879,7 @@ export const CuttingBoardRecipes = {
     "fruit_mango_cut": {
         "name": "mc:fruit_mango_cut",
         "result": "mc:fruit_mango_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:mango": 1,
             "mc:plate": 1
@@ -9880,7 +10891,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_mango_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9891,7 +10902,7 @@ export const CuttingBoardRecipes = {
     "fruit_kiwi_cut": {
         "name": "mc:fruit_kiwi_cut",
         "result": "mc:fruit_kiwi_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:kiwi": 1,
             "mc:plate": 1
@@ -9903,7 +10914,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:fruit_kiwi_sando",
             "count": 2
         },
-        "requiredLevel": 94,
+        "requiredLevel": 71,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:whipped_cream": 1,
@@ -9914,7 +10925,7 @@ export const CuttingBoardRecipes = {
     "fruit_cherry_cut": {
         "name": "mc:fruit_cherry_cut",
         "result": "mc:fruit_cherry_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:cherry": 1,
             "mc:plate": 1
@@ -9923,7 +10934,7 @@ export const CuttingBoardRecipes = {
     "fruit_persimmon_cut": {
         "name": "mc:fruit_persimmon_cut",
         "result": "mc:fruit_persimmon_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:persimmon": 1,
             "mc:plate": 1
@@ -9932,16 +10943,25 @@ export const CuttingBoardRecipes = {
     "fruit_pear_cut": {
         "name": "mc:fruit_pear_cut",
         "result": "mc:fruit_pear_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:pear": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_chestnut_cut": {
+        "name": "mc:fruit_chestnut_cut",
+        "result": "mc:fruit_chestnut_cut",
+        "requiredLevel": 1,
+        "ingredients": {
+            "mc:chestnut": 1,
             "mc:plate": 1
         }
     },
     "fruit_papaya_cut": {
         "name": "mc:fruit_papaya_cut",
         "result": "mc:fruit_papaya_cut",
-        "requiredLevel": 6,
+        "requiredLevel": 1,
         "ingredients": {
             "mc:papaya": 1,
             "mc:plate": 1
@@ -9950,7 +10970,7 @@ export const CuttingBoardRecipes = {
     "fruit_sweet_berry_cut": {
         "name": "mc:fruit_sweet_berry_cut",
         "result": "mc:fruit_sweet_berry_cut",
-        "requiredLevel": 7,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:sweet_berries": 1,
             "mc:plate": 1
@@ -9959,7 +10979,7 @@ export const CuttingBoardRecipes = {
     "fruit_watermelon_cut": {
         "name": "mc:fruit_watermelon_cut",
         "result": "mc:fruit_watermelon_cut",
-        "requiredLevel": 7,
+        "requiredLevel": 1,
         "ingredients": {
             "minecraft:melon_slice": 1,
             "mc:plate": 1
@@ -9968,7 +10988,7 @@ export const CuttingBoardRecipes = {
     "meat_beef_thin_onigiri": {
         "name": "mc:meat_beef_thin_onigiri",
         "result": "mc:meat_beef_thin_onigiri",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:beef_thin_slices": 1,
@@ -9983,7 +11003,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:meat_beef_loin_sandwich",
             "count": 2
         },
-        "requiredLevel": 90,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:beef_loin": 1,
@@ -9998,7 +11018,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:meat_pork_loin_sandwich",
             "count": 2
         },
-        "requiredLevel": 91,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:pork_loin": 1,
@@ -10013,7 +11033,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:meat_chicken_breast_sandwich",
             "count": 2
         },
-        "requiredLevel": 91,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:chicken_breast": 1,
@@ -10028,7 +11048,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:meat_bacon_sandwich",
             "count": 2
         },
-        "requiredLevel": 90,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:bacon": 1,
@@ -10043,7 +11063,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:meat_ham_sandwich",
             "count": 2
         },
-        "requiredLevel": 91,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:ham": 1,
@@ -10055,7 +11075,7 @@ export const CuttingBoardRecipes = {
     "meat_tofu_hiyayakko": {
         "name": "mc:meat_tofu_hiyayakko",
         "result": "mc:meat_tofu_hiyayakko",
-        "requiredLevel": 95,
+        "requiredLevel": 65,
         "ingredients": {
             "mc:tofu": 1,
             "mc:syoyu": 1,
@@ -10066,7 +11086,7 @@ export const CuttingBoardRecipes = {
     "onigiri_ikura": {
         "name": "mc:onigiri_ikura",
         "result": "mc:onigiri_ikura",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10078,7 +11098,7 @@ export const CuttingBoardRecipes = {
     "onigiri_takana": {
         "name": "mc:onigiri_takana",
         "result": "mc:onigiri_takana",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10090,7 +11110,7 @@ export const CuttingBoardRecipes = {
     "onigiri_shigure": {
         "name": "mc:onigiri_shigure",
         "result": "mc:onigiri_shigure",
-        "requiredLevel": 99,
+        "requiredLevel": 125,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10104,7 +11124,7 @@ export const CuttingBoardRecipes = {
     "onigiri_karaage": {
         "name": "mc:onigiri_karaage",
         "result": "mc:onigiri_karaage",
-        "requiredLevel": 99,
+        "requiredLevel": 125,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10118,7 +11138,7 @@ export const CuttingBoardRecipes = {
     "onigiri_egg_yolk_miso": {
         "name": "mc:onigiri_egg_yolk_miso",
         "result": "mc:onigiri_egg_yolk_miso",
-        "requiredLevel": 84,
+        "requiredLevel": 106,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10131,7 +11151,7 @@ export const CuttingBoardRecipes = {
     "onigiri_wakame": {
         "name": "mc:onigiri_wakame",
         "result": "mc:onigiri_wakame",
-        "requiredLevel": 67,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10143,7 +11163,7 @@ export const CuttingBoardRecipes = {
     "onigiri_spam": {
         "name": "mc:onigiri_spam",
         "result": "mc:onigiri_spam",
-        "requiredLevel": 84,
+        "requiredLevel": 106,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10156,7 +11176,7 @@ export const CuttingBoardRecipes = {
     "onigiri_kimchi": {
         "name": "mc:onigiri_kimchi",
         "result": "mc:onigiri_kimchi",
-        "requiredLevel": 116,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10168,7 +11188,7 @@ export const CuttingBoardRecipes = {
     "onigiri_natto": {
         "name": "mc:onigiri_natto",
         "result": "mc:onigiri_natto",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10180,7 +11200,7 @@ export const CuttingBoardRecipes = {
     "onigiri_cheese_okaka": {
         "name": "mc:onigiri_cheese_okaka",
         "result": "mc:onigiri_cheese_okaka",
-        "requiredLevel": 138,
+        "requiredLevel": 116,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10193,7 +11213,7 @@ export const CuttingBoardRecipes = {
     "onigiri_shirasu": {
         "name": "mc:onigiri_shirasu",
         "result": "mc:onigiri_shirasu",
-        "requiredLevel": 66,
+        "requiredLevel": 87,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -10205,7 +11225,7 @@ export const CuttingBoardRecipes = {
     "onigiri_tsukudani": {
         "name": "mc:onigiri_tsukudani",
         "result": "mc:onigiri_tsukudani",
-        "requiredLevel": 232,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 2,
@@ -10221,7 +11241,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_anko",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10235,7 +11255,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_matcha",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10249,7 +11269,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_chestnut",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10263,7 +11283,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_black_sesame",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10277,7 +11297,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_yuzu",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10291,7 +11311,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_vanilla",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10305,7 +11325,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_hojicha",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
@@ -10319,11 +11339,53 @@ export const CuttingBoardRecipes = {
             "id": "mc:sw_monaka_sweet_potato",
             "count": 2
         },
-        "requiredLevel": 83,
+        "requiredLevel": 55,
         "ingredients": {
             "mc:mochi_dough": 1,
             "minecraft:sugar": 1,
             "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_brown_sugar": {
+        "name": "mc:sw_monaka_brown_sugar",
+        "result": {
+            "id": "mc:sw_monaka_brown_sugar",
+            "count": 2
+        },
+        "requiredLevel": 55,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:brown_sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_kinako": {
+        "name": "mc:sw_monaka_kinako",
+        "result": {
+            "id": "mc:sw_monaka_kinako",
+            "count": 2
+        },
+        "requiredLevel": 55,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_monaka_pumpkin": {
+        "name": "mc:sw_monaka_pumpkin",
+        "result": {
+            "id": "mc:sw_monaka_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 55,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1,
             "mc:plate": 1
         }
     },
@@ -10333,7 +11395,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_kappa",
             "count": 2
         },
-        "requiredLevel": 261,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10347,7 +11409,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_kanpyo",
             "count": 2
         },
-        "requiredLevel": 267,
+        "requiredLevel": 136,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10363,7 +11425,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_natto",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10378,7 +11440,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_negitoro",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10393,7 +11455,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_salmon",
             "count": 2
         },
-        "requiredLevel": 261,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10407,7 +11469,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_tamago",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10422,7 +11484,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_oshinko",
             "count": 2
         },
-        "requiredLevel": 261,
+        "requiredLevel": 98,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10436,7 +11498,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_ume_shiso",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10451,7 +11513,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_california",
             "count": 2
         },
-        "requiredLevel": 272,
+        "requiredLevel": 156,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10468,7 +11530,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_spicy_tuna",
             "count": 2
         },
-        "requiredLevel": 268,
+        "requiredLevel": 136,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10484,27 +11546,12 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_salmon_avocado",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
             "mc:salmon_fillet": 1,
             "mc:avocado_slice": 1,
-            "mc:plate": 1
-        }
-    },
-    "maki_ebiten": {
-        "name": "mc:maki_ebiten",
-        "result": {
-            "id": "mc:maki_ebiten",
-            "count": 2
-        },
-        "requiredLevel": 265,
-        "ingredients": {
-            "mc:sushi_rice": 1,
-            "mc:nori": 1,
-            "mc:shrimp_tempra": 1,
-            "mc:mayonnaise": 1,
             "mc:plate": 1
         }
     },
@@ -10514,7 +11561,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_dragon",
             "count": 2
         },
-        "requiredLevel": 267,
+        "requiredLevel": 136,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10530,7 +11577,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_philadelphia",
             "count": 2
         },
-        "requiredLevel": 268,
+        "requiredLevel": 136,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10546,7 +11593,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_futomaki",
             "count": 2
         },
-        "requiredLevel": 276,
+        "requiredLevel": 176,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10564,7 +11611,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:maki_tekka_ikura",
             "count": 2
         },
-        "requiredLevel": 265,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:sushi_rice": 1,
             "mc:nori": 1,
@@ -10576,7 +11623,7 @@ export const CuttingBoardRecipes = {
     "set_karaage_teishoku": {
         "name": "mc:set_karaage_teishoku",
         "result": "mc:set_karaage_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:karaage": 1,
             "mc:cooked_rice": 1,
@@ -10588,7 +11635,7 @@ export const CuttingBoardRecipes = {
     "set_karaage_bento": {
         "name": "mc:set_karaage_bento",
         "result": "mc:set_karaage_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:karaage": 1,
             "mc:cooked_rice": 1,
@@ -10598,7 +11645,7 @@ export const CuttingBoardRecipes = {
     "set_ginger_pork_teishoku": {
         "name": "mc:set_ginger_pork_teishoku",
         "result": "mc:set_ginger_pork_teishoku",
-        "requiredLevel": 268,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:ginger_pork": 1,
             "mc:cooked_rice": 1,
@@ -10610,7 +11657,7 @@ export const CuttingBoardRecipes = {
     "set_ginger_pork_bento": {
         "name": "mc:set_ginger_pork_bento",
         "result": "mc:set_ginger_pork_bento",
-        "requiredLevel": 263,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:ginger_pork": 1,
             "mc:cooked_rice": 1,
@@ -10620,7 +11667,7 @@ export const CuttingBoardRecipes = {
     "set_tori_teriyaki_teishoku": {
         "name": "mc:set_tori_teriyaki_teishoku",
         "result": "mc:set_tori_teriyaki_teishoku",
-        "requiredLevel": 280,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:tori_teriyaki": 1,
             "mc:cooked_rice": 1,
@@ -10632,7 +11679,7 @@ export const CuttingBoardRecipes = {
     "set_tori_teriyaki_bento": {
         "name": "mc:set_tori_teriyaki_bento",
         "result": "mc:set_tori_teriyaki_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:tori_teriyaki": 1,
             "mc:cooked_rice": 1,
@@ -10642,7 +11689,7 @@ export const CuttingBoardRecipes = {
     "set_chicken_nanban_teishoku": {
         "name": "mc:set_chicken_nanban_teishoku",
         "result": "mc:set_chicken_nanban_teishoku",
-        "requiredLevel": 279,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:chicken_nanban": 1,
             "mc:cooked_rice": 1,
@@ -10654,7 +11701,7 @@ export const CuttingBoardRecipes = {
     "set_chicken_nanban_bento": {
         "name": "mc:set_chicken_nanban_bento",
         "result": "mc:set_chicken_nanban_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:chicken_nanban": 1,
             "mc:cooked_rice": 1,
@@ -10664,7 +11711,7 @@ export const CuttingBoardRecipes = {
     "set_tonkatsu_teishoku": {
         "name": "mc:set_tonkatsu_teishoku",
         "result": "mc:set_tonkatsu_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:tonkatsu": 1,
             "mc:cooked_rice": 1,
@@ -10676,7 +11723,7 @@ export const CuttingBoardRecipes = {
     "set_tonkatsu_bento": {
         "name": "mc:set_tonkatsu_bento",
         "result": "mc:set_tonkatsu_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:tonkatsu": 1,
             "mc:cooked_rice": 1,
@@ -10686,7 +11733,7 @@ export const CuttingBoardRecipes = {
     "set_hirekatsu_teishoku": {
         "name": "mc:set_hirekatsu_teishoku",
         "result": "mc:set_hirekatsu_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:hirekatsu": 1,
             "mc:cooked_rice": 1,
@@ -10698,7 +11745,7 @@ export const CuttingBoardRecipes = {
     "set_hirekatsu_bento": {
         "name": "mc:set_hirekatsu_bento",
         "result": "mc:set_hirekatsu_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:hirekatsu": 1,
             "mc:cooked_rice": 1,
@@ -10708,7 +11755,7 @@ export const CuttingBoardRecipes = {
     "set_menchi_katsu_teishoku": {
         "name": "mc:set_menchi_katsu_teishoku",
         "result": "mc:set_menchi_katsu_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:menchi_katsu": 1,
             "mc:cooked_rice": 1,
@@ -10720,7 +11767,7 @@ export const CuttingBoardRecipes = {
     "set_menchi_katsu_bento": {
         "name": "mc:set_menchi_katsu_bento",
         "result": "mc:set_menchi_katsu_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:menchi_katsu": 1,
             "mc:cooked_rice": 1,
@@ -10730,7 +11777,7 @@ export const CuttingBoardRecipes = {
     "set_croquette_teishoku": {
         "name": "mc:set_croquette_teishoku",
         "result": "mc:set_croquette_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:croquette": 1,
             "mc:cooked_rice": 1,
@@ -10742,7 +11789,7 @@ export const CuttingBoardRecipes = {
     "set_croquette_bento": {
         "name": "mc:set_croquette_bento",
         "result": "mc:set_croquette_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:croquette": 1,
             "mc:cooked_rice": 1,
@@ -10752,7 +11799,7 @@ export const CuttingBoardRecipes = {
     "set_hamburg_japanese_teishoku": {
         "name": "mc:set_hamburg_japanese_teishoku",
         "result": "mc:set_hamburg_japanese_teishoku",
-        "requiredLevel": 280,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:hamburg_japanese": 1,
             "mc:cooked_rice": 1,
@@ -10764,7 +11811,7 @@ export const CuttingBoardRecipes = {
     "set_hamburg_japanese_bento": {
         "name": "mc:set_hamburg_japanese_bento",
         "result": "mc:set_hamburg_japanese_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:hamburg_japanese": 1,
             "mc:cooked_rice": 1,
@@ -10774,7 +11821,7 @@ export const CuttingBoardRecipes = {
     "set_ebi_fry_teishoku": {
         "name": "mc:set_ebi_fry_teishoku",
         "result": "mc:set_ebi_fry_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:ebi_fry": 1,
             "mc:cooked_rice": 1,
@@ -10786,7 +11833,7 @@ export const CuttingBoardRecipes = {
     "set_ebi_fry_bento": {
         "name": "mc:set_ebi_fry_bento",
         "result": "mc:set_ebi_fry_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:ebi_fry": 1,
             "mc:cooked_rice": 1,
@@ -10796,7 +11843,7 @@ export const CuttingBoardRecipes = {
     "set_aji_fry_teishoku": {
         "name": "mc:set_aji_fry_teishoku",
         "result": "mc:set_aji_fry_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:aji_fry": 1,
             "mc:cooked_rice": 1,
@@ -10808,7 +11855,7 @@ export const CuttingBoardRecipes = {
     "set_aji_fry_bento": {
         "name": "mc:set_aji_fry_bento",
         "result": "mc:set_aji_fry_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:aji_fry": 1,
             "mc:cooked_rice": 1,
@@ -10818,7 +11865,7 @@ export const CuttingBoardRecipes = {
     "set_kaki_fry_teishoku": {
         "name": "mc:set_kaki_fry_teishoku",
         "result": "mc:set_kaki_fry_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:kaki_fry": 1,
             "mc:cooked_rice": 1,
@@ -10830,7 +11877,7 @@ export const CuttingBoardRecipes = {
     "set_saba_misoni_teishoku": {
         "name": "mc:set_saba_misoni_teishoku",
         "result": "mc:set_saba_misoni_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:saba_misoni": 1,
             "mc:cooked_rice": 1,
@@ -10842,7 +11889,7 @@ export const CuttingBoardRecipes = {
     "set_saba_misoni_bento": {
         "name": "mc:set_saba_misoni_bento",
         "result": "mc:set_saba_misoni_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:saba_misoni": 1,
             "mc:cooked_rice": 1,
@@ -10852,7 +11899,7 @@ export const CuttingBoardRecipes = {
     "set_saba_shioyaki_teishoku": {
         "name": "mc:set_saba_shioyaki_teishoku",
         "result": "mc:set_saba_shioyaki_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:saba_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -10864,7 +11911,7 @@ export const CuttingBoardRecipes = {
     "set_saba_shioyaki_bento": {
         "name": "mc:set_saba_shioyaki_bento",
         "result": "mc:set_saba_shioyaki_bento",
-        "requiredLevel": 122,
+        "requiredLevel": 146,
         "ingredients": {
             "mc:saba_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -10874,7 +11921,7 @@ export const CuttingBoardRecipes = {
     "set_sake_shioyaki_teishoku": {
         "name": "mc:set_sake_shioyaki_teishoku",
         "result": "mc:set_sake_shioyaki_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:sake_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -10886,7 +11933,7 @@ export const CuttingBoardRecipes = {
     "set_sake_shioyaki_bento": {
         "name": "mc:set_sake_shioyaki_bento",
         "result": "mc:set_sake_shioyaki_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:sake_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -10896,7 +11943,7 @@ export const CuttingBoardRecipes = {
     "set_buri_teriyaki_teishoku": {
         "name": "mc:set_buri_teriyaki_teishoku",
         "result": "mc:set_buri_teriyaki_teishoku",
-        "requiredLevel": 279,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:buri_teriyaki": 1,
             "mc:cooked_rice": 1,
@@ -10908,7 +11955,7 @@ export const CuttingBoardRecipes = {
     "set_buri_teriyaki_bento": {
         "name": "mc:set_buri_teriyaki_bento",
         "result": "mc:set_buri_teriyaki_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:buri_teriyaki": 1,
             "mc:cooked_rice": 1,
@@ -10918,7 +11965,7 @@ export const CuttingBoardRecipes = {
     "set_karei_nitsuke_teishoku": {
         "name": "mc:set_karei_nitsuke_teishoku",
         "result": "mc:set_karei_nitsuke_teishoku",
-        "requiredLevel": 268,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:karei_nitsuke": 1,
             "mc:cooked_rice": 1,
@@ -10930,7 +11977,7 @@ export const CuttingBoardRecipes = {
     "set_hokke_hiraki_teishoku": {
         "name": "mc:set_hokke_hiraki_teishoku",
         "result": "mc:set_hokke_hiraki_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:hokke_hiraki": 1,
             "mc:cooked_rice": 1,
@@ -10942,7 +11989,7 @@ export const CuttingBoardRecipes = {
     "set_sanma_shioyaki_teishoku": {
         "name": "mc:set_sanma_shioyaki_teishoku",
         "result": "mc:set_sanma_shioyaki_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:sanma_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -10954,7 +12001,7 @@ export const CuttingBoardRecipes = {
     "set_yasai_itame_teishoku": {
         "name": "mc:set_yasai_itame_teishoku",
         "result": "mc:set_yasai_itame_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:yasai_itame": 1,
             "mc:cooked_rice": 1,
@@ -10966,7 +12013,7 @@ export const CuttingBoardRecipes = {
     "set_yasai_itame_bento": {
         "name": "mc:set_yasai_itame_bento",
         "result": "mc:set_yasai_itame_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:yasai_itame": 1,
             "mc:cooked_rice": 1,
@@ -10976,7 +12023,7 @@ export const CuttingBoardRecipes = {
     "set_nira_reba_teishoku": {
         "name": "mc:set_nira_reba_teishoku",
         "result": "mc:set_nira_reba_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:nira_reba": 1,
             "mc:cooked_rice": 1,
@@ -10988,7 +12035,7 @@ export const CuttingBoardRecipes = {
     "set_hoikoro_teishoku": {
         "name": "mc:set_hoikoro_teishoku",
         "result": "mc:set_hoikoro_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:hoikoro": 1,
             "mc:cooked_rice": 1,
@@ -11000,7 +12047,7 @@ export const CuttingBoardRecipes = {
     "set_hoikoro_bento": {
         "name": "mc:set_hoikoro_bento",
         "result": "mc:set_hoikoro_bento",
-        "requiredLevel": 185,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:hoikoro": 1,
             "mc:cooked_rice": 1,
@@ -11010,7 +12057,7 @@ export const CuttingBoardRecipes = {
     "set_mapo_tofu_teishoku": {
         "name": "mc:set_mapo_tofu_teishoku",
         "result": "mc:set_mapo_tofu_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:mapo_tofu": 1,
             "mc:cooked_rice": 1,
@@ -11022,7 +12069,7 @@ export const CuttingBoardRecipes = {
     "set_kakuni_teishoku": {
         "name": "mc:set_kakuni_teishoku",
         "result": "mc:set_kakuni_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:kakuni": 1,
             "mc:cooked_rice": 1,
@@ -11034,7 +12081,7 @@ export const CuttingBoardRecipes = {
     "set_kakuni_bento": {
         "name": "mc:set_kakuni_bento",
         "result": "mc:set_kakuni_bento",
-        "requiredLevel": 185,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:kakuni": 1,
             "mc:cooked_rice": 1,
@@ -11044,7 +12091,7 @@ export const CuttingBoardRecipes = {
     "set_nikujaga_teishoku": {
         "name": "mc:set_nikujaga_teishoku",
         "result": "mc:set_nikujaga_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:nikujaga": 1,
             "mc:cooked_rice": 1,
@@ -11056,7 +12103,7 @@ export const CuttingBoardRecipes = {
     "set_nikujaga_bento": {
         "name": "mc:set_nikujaga_bento",
         "result": "mc:set_nikujaga_bento",
-        "requiredLevel": 247,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:nikujaga": 1,
             "mc:cooked_rice": 1,
@@ -11066,7 +12113,7 @@ export const CuttingBoardRecipes = {
     "set_tonteki_teishoku": {
         "name": "mc:set_tonteki_teishoku",
         "result": "mc:set_tonteki_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:tonteki": 1,
             "mc:cooked_rice": 1,
@@ -11078,7 +12125,7 @@ export const CuttingBoardRecipes = {
     "set_tonteki_bento": {
         "name": "mc:set_tonteki_bento",
         "result": "mc:set_tonteki_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:tonteki": 1,
             "mc:cooked_rice": 1,
@@ -11088,7 +12135,7 @@ export const CuttingBoardRecipes = {
     "set_gyutan_shioyaki_bento": {
         "name": "mc:set_gyutan_shioyaki_bento",
         "result": "mc:set_gyutan_shioyaki_bento",
-        "requiredLevel": 185,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:gyutan_shioyaki": 1,
             "mc:cooked_rice": 1,
@@ -11098,7 +12145,7 @@ export const CuttingBoardRecipes = {
     "set_yakiniku_karubi_teishoku": {
         "name": "mc:set_yakiniku_karubi_teishoku",
         "result": "mc:set_yakiniku_karubi_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:yakiniku_karubi": 1,
             "mc:cooked_rice": 1,
@@ -11110,7 +12157,7 @@ export const CuttingBoardRecipes = {
     "set_yakiniku_karubi_bento": {
         "name": "mc:set_yakiniku_karubi_bento",
         "result": "mc:set_yakiniku_karubi_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:yakiniku_karubi": 1,
             "mc:cooked_rice": 1,
@@ -11120,7 +12167,7 @@ export const CuttingBoardRecipes = {
     "set_buta_kimchi_teishoku": {
         "name": "mc:set_buta_kimchi_teishoku",
         "result": "mc:set_buta_kimchi_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:buta_kimchi": 1,
             "mc:cooked_rice": 1,
@@ -11132,7 +12179,7 @@ export const CuttingBoardRecipes = {
     "set_buta_kimchi_bento": {
         "name": "mc:set_buta_kimchi_bento",
         "result": "mc:set_buta_kimchi_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:buta_kimchi": 1,
             "mc:cooked_rice": 1,
@@ -11142,7 +12189,7 @@ export const CuttingBoardRecipes = {
     "set_ebi_chili_teishoku": {
         "name": "mc:set_ebi_chili_teishoku",
         "result": "mc:set_ebi_chili_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:ebi_chili": 1,
             "mc:cooked_rice": 1,
@@ -11154,7 +12201,7 @@ export const CuttingBoardRecipes = {
     "set_ebi_chili_bento": {
         "name": "mc:set_ebi_chili_bento",
         "result": "mc:set_ebi_chili_bento",
-        "requiredLevel": 185,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:ebi_chili": 1,
             "mc:cooked_rice": 1,
@@ -11164,7 +12211,7 @@ export const CuttingBoardRecipes = {
     "set_sweet_sour_pork_teishoku": {
         "name": "mc:set_sweet_sour_pork_teishoku",
         "result": "mc:set_sweet_sour_pork_teishoku",
-        "requiredLevel": 280,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:sweet_sour_pork": 1,
             "mc:cooked_rice": 1,
@@ -11176,7 +12223,7 @@ export const CuttingBoardRecipes = {
     "set_sweet_sour_pork_bento": {
         "name": "mc:set_sweet_sour_pork_bento",
         "result": "mc:set_sweet_sour_pork_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:sweet_sour_pork": 1,
             "mc:cooked_rice": 1,
@@ -11186,7 +12233,7 @@ export const CuttingBoardRecipes = {
     "set_chinjao_rosu_teishoku": {
         "name": "mc:set_chinjao_rosu_teishoku",
         "result": "mc:set_chinjao_rosu_teishoku",
-        "requiredLevel": 254,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:chinjao_rosu": 1,
             "mc:cooked_rice": 1,
@@ -11198,7 +12245,7 @@ export const CuttingBoardRecipes = {
     "set_chinjao_rosu_bento": {
         "name": "mc:set_chinjao_rosu_bento",
         "result": "mc:set_chinjao_rosu_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:chinjao_rosu": 1,
             "mc:cooked_rice": 1,
@@ -11208,7 +12255,7 @@ export const CuttingBoardRecipes = {
     "set_yurinchi_teishoku": {
         "name": "mc:set_yurinchi_teishoku",
         "result": "mc:set_yurinchi_teishoku",
-        "requiredLevel": 269,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:yurinchi": 1,
             "mc:cooked_rice": 1,
@@ -11220,7 +12267,7 @@ export const CuttingBoardRecipes = {
     "set_yurinchi_bento": {
         "name": "mc:set_yurinchi_bento",
         "result": "mc:set_yurinchi_bento",
-        "requiredLevel": 263,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:yurinchi": 1,
             "mc:cooked_rice": 1,
@@ -11230,7 +12277,7 @@ export const CuttingBoardRecipes = {
     "set_goya_champuru_teishoku": {
         "name": "mc:set_goya_champuru_teishoku",
         "result": "mc:set_goya_champuru_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:goya_champuru": 1,
             "mc:cooked_rice": 1,
@@ -11242,7 +12289,7 @@ export const CuttingBoardRecipes = {
     "set_goya_champuru_bento": {
         "name": "mc:set_goya_champuru_bento",
         "result": "mc:set_goya_champuru_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:goya_champuru": 1,
             "mc:cooked_rice": 1,
@@ -11252,7 +12299,7 @@ export const CuttingBoardRecipes = {
     "set_gyoza_teishoku": {
         "name": "mc:set_gyoza_teishoku",
         "result": "mc:set_gyoza_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:gyoza": 1,
             "mc:cooked_rice": 1,
@@ -11264,7 +12311,7 @@ export const CuttingBoardRecipes = {
     "set_gyoza_bento": {
         "name": "mc:set_gyoza_bento",
         "result": "mc:set_gyoza_bento",
-        "requiredLevel": 225,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:gyoza": 1,
             "mc:cooked_rice": 1,
@@ -11274,7 +12321,7 @@ export const CuttingBoardRecipes = {
     "set_eel_kabayaki_teishoku": {
         "name": "mc:set_eel_kabayaki_teishoku",
         "result": "mc:set_eel_kabayaki_teishoku",
-        "requiredLevel": 268,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:eel_kabayaki": 1,
             "mc:cooked_rice": 1,
@@ -11286,7 +12333,7 @@ export const CuttingBoardRecipes = {
     "set_eel_kabayaki_bento": {
         "name": "mc:set_eel_kabayaki_bento",
         "result": "mc:set_eel_kabayaki_bento",
-        "requiredLevel": 263,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:eel_kabayaki": 1,
             "mc:cooked_rice": 1,
@@ -11296,7 +12343,7 @@ export const CuttingBoardRecipes = {
     "set_jingisukan_teishoku": {
         "name": "mc:set_jingisukan_teishoku",
         "result": "mc:set_jingisukan_teishoku",
-        "requiredLevel": 255,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:jingisukan": 1,
             "mc:cooked_rice": 1,
@@ -11308,7 +12355,7 @@ export const CuttingBoardRecipes = {
     "set_zangi_teishoku": {
         "name": "mc:set_zangi_teishoku",
         "result": "mc:set_zangi_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:zangi": 1,
             "mc:cooked_rice": 1,
@@ -11320,7 +12367,7 @@ export const CuttingBoardRecipes = {
     "set_zangi_bento": {
         "name": "mc:set_zangi_bento",
         "result": "mc:set_zangi_bento",
-        "requiredLevel": 186,
+        "requiredLevel": 157,
         "ingredients": {
             "mc:zangi": 1,
             "mc:cooked_rice": 1,
@@ -11330,7 +12377,7 @@ export const CuttingBoardRecipes = {
     "set_miso_katsu_teishoku": {
         "name": "mc:set_miso_katsu_teishoku",
         "result": "mc:set_miso_katsu_teishoku",
-        "requiredLevel": 280,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:miso_katsu": 1,
             "mc:cooked_rice": 1,
@@ -11342,7 +12389,7 @@ export const CuttingBoardRecipes = {
     "set_miso_katsu_bento": {
         "name": "mc:set_miso_katsu_bento",
         "result": "mc:set_miso_katsu_bento",
-        "requiredLevel": 276,
+        "requiredLevel": 169,
         "ingredients": {
             "mc:miso_katsu": 1,
             "mc:cooked_rice": 1,
@@ -11352,7 +12399,7 @@ export const CuttingBoardRecipes = {
     "set_sukiyaki_teishoku": {
         "name": "mc:set_sukiyaki_teishoku",
         "result": "mc:set_sukiyaki_teishoku",
-        "requiredLevel": 256,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:sukiyaki": 1,
             "mc:cooked_rice": 1,
@@ -11364,7 +12411,7 @@ export const CuttingBoardRecipes = {
     "nori_bento": {
         "name": "mc:nori_bento",
         "result": "mc:nori_bento",
-        "requiredLevel": 245,
+        "requiredLevel": 230,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -11377,7 +12424,7 @@ export const CuttingBoardRecipes = {
     "makunouchi": {
         "name": "mc:makunouchi",
         "result": "mc:makunouchi",
-        "requiredLevel": 241,
+        "requiredLevel": 209,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:salmon_fillet": 1,
@@ -11389,7 +12436,7 @@ export const CuttingBoardRecipes = {
     "sanshoku_bento": {
         "name": "mc:sanshoku_bento",
         "result": "mc:sanshoku_bento",
-        "requiredLevel": 214,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:chicken_minced": 1,
@@ -11401,7 +12448,7 @@ export const CuttingBoardRecipes = {
     "shumai_bento": {
         "name": "mc:shumai_bento",
         "result": "mc:shumai_bento",
-        "requiredLevel": 233,
+        "requiredLevel": 189,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:shumai": 1,
@@ -11412,7 +12459,7 @@ export const CuttingBoardRecipes = {
     "ekiben_gyumeshi": {
         "name": "mc:ekiben_gyumeshi",
         "result": "mc:ekiben_gyumeshi",
-        "requiredLevel": 144,
+        "requiredLevel": 166,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:beef_thin_slices": 1,
@@ -11423,7 +12470,7 @@ export const CuttingBoardRecipes = {
     "kamameshi_ekiben": {
         "name": "mc:kamameshi_ekiben",
         "result": "mc:kamameshi_ekiben",
-        "requiredLevel": 244,
+        "requiredLevel": 230,
         "ingredients": {
             "mc:rice_polished": 1,
             "mc:chicken_thigh": 1,
@@ -11436,7 +12483,7 @@ export const CuttingBoardRecipes = {
     "hinomaru_bento": {
         "name": "mc:hinomaru_bento",
         "result": "mc:hinomaru_bento",
-        "requiredLevel": 102,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:umeboshi": 1
@@ -11445,7 +12492,7 @@ export const CuttingBoardRecipes = {
     "sandwich_box": {
         "name": "mc:sandwich_box",
         "result": "mc:sandwich_box",
-        "requiredLevel": 162,
+        "requiredLevel": 186,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:ham": 1,
@@ -11457,7 +12504,7 @@ export const CuttingBoardRecipes = {
     "kyaraben": {
         "name": "mc:kyaraben",
         "result": "mc:kyaraben",
-        "requiredLevel": 213,
+        "requiredLevel": 198,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -11469,7 +12516,7 @@ export const CuttingBoardRecipes = {
     "onigiri_set": {
         "name": "mc:onigiri_set",
         "result": "mc:onigiri_set",
-        "requiredLevel": 162,
+        "requiredLevel": 186,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -11481,7 +12528,7 @@ export const CuttingBoardRecipes = {
     "salad_nicoise": {
         "name": "mc:salad_nicoise",
         "result": "mc:salad_nicoise",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:tuna_fillet": 1,
@@ -11495,7 +12542,7 @@ export const CuttingBoardRecipes = {
     "salad_greek": {
         "name": "mc:salad_greek",
         "result": "mc:salad_greek",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:cucumber": 1,
@@ -11509,7 +12556,7 @@ export const CuttingBoardRecipes = {
     "salad_potato_german": {
         "name": "mc:salad_potato_german",
         "result": "mc:salad_potato_german",
-        "requiredLevel": 251,
+        "requiredLevel": 129,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "minecraft:potato": 1,
@@ -11523,7 +12570,7 @@ export const CuttingBoardRecipes = {
     "salad_chicken_sesame": {
         "name": "mc:salad_chicken_sesame",
         "result": "mc:salad_chicken_sesame",
-        "requiredLevel": 242,
+        "requiredLevel": 91,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:chicken_breast": 1,
@@ -11535,7 +12582,7 @@ export const CuttingBoardRecipes = {
     "salad_tofu": {
         "name": "mc:salad_tofu",
         "result": "mc:salad_tofu",
-        "requiredLevel": 246,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:tofu": 1,
@@ -11548,7 +12595,7 @@ export const CuttingBoardRecipes = {
     "salad_seaweed": {
         "name": "mc:salad_seaweed",
         "result": "mc:salad_seaweed",
-        "requiredLevel": 246,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:wakame": 1,
@@ -11561,7 +12608,7 @@ export const CuttingBoardRecipes = {
     "salad_salmon_carpaccio": {
         "name": "mc:salad_salmon_carpaccio",
         "result": "mc:salad_salmon_carpaccio",
-        "requiredLevel": 67,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:salmon_fillet": 1,
@@ -11574,7 +12621,7 @@ export const CuttingBoardRecipes = {
     "salad_shrimp_avocado": {
         "name": "mc:salad_shrimp_avocado",
         "result": "mc:salad_shrimp_avocado",
-        "requiredLevel": 51,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:peeled_shrimp": 1,
@@ -11586,7 +12633,7 @@ export const CuttingBoardRecipes = {
     "salad_chef": {
         "name": "mc:salad_chef",
         "result": "mc:salad_chef",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:ham": 1,
@@ -11600,7 +12647,7 @@ export const CuttingBoardRecipes = {
     "salad_waldorf": {
         "name": "mc:salad_waldorf",
         "result": "mc:salad_waldorf",
-        "requiredLevel": 67,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "minecraft:apple": 1,
@@ -11613,7 +12660,7 @@ export const CuttingBoardRecipes = {
     "salad_taco": {
         "name": "mc:salad_taco",
         "result": "mc:salad_taco",
-        "requiredLevel": 180,
+        "requiredLevel": 110,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:beef_minced_meat": 1,
@@ -11626,7 +12673,7 @@ export const CuttingBoardRecipes = {
     "salad_quinoa_bean": {
         "name": "mc:salad_quinoa_bean",
         "result": "mc:salad_quinoa_bean",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:chickpeas": 1,
@@ -11640,7 +12687,7 @@ export const CuttingBoardRecipes = {
     "salad_tabbouleh": {
         "name": "mc:salad_tabbouleh",
         "result": "mc:salad_tabbouleh",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:parsley": 2,
@@ -11654,7 +12701,7 @@ export const CuttingBoardRecipes = {
     "salad_som_tam": {
         "name": "mc:salad_som_tam",
         "result": "mc:salad_som_tam",
-        "requiredLevel": 85,
+        "requiredLevel": 107,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:papaya": 1,
@@ -11668,7 +12715,7 @@ export const CuttingBoardRecipes = {
     "salad_yam_woon_sen": {
         "name": "mc:salad_yam_woon_sen",
         "result": "mc:salad_yam_woon_sen",
-        "requiredLevel": 138,
+        "requiredLevel": 118,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:harusame": 1,
@@ -11682,7 +12729,7 @@ export const CuttingBoardRecipes = {
     "salad_lotus_root": {
         "name": "mc:salad_lotus_root",
         "result": "mc:salad_lotus_root",
-        "requiredLevel": 51,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:lotus_root_slice": 1,
@@ -11694,7 +12741,7 @@ export const CuttingBoardRecipes = {
     "salad_burdock": {
         "name": "mc:salad_burdock",
         "result": "mc:salad_burdock",
-        "requiredLevel": 67,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:burdock_shaved": 1,
@@ -11707,7 +12754,7 @@ export const CuttingBoardRecipes = {
     "salad_pumpkin": {
         "name": "mc:salad_pumpkin",
         "result": "mc:salad_pumpkin",
-        "requiredLevel": 51,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:pumpkin_dice": 1,
@@ -11719,7 +12766,7 @@ export const CuttingBoardRecipes = {
     "salad_mimosa": {
         "name": "mc:salad_mimosa",
         "result": "mc:salad_mimosa",
-        "requiredLevel": 51,
+        "requiredLevel": 70,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:boiled_egg": 1,
@@ -11731,7 +12778,7 @@ export const CuttingBoardRecipes = {
     "salad_radish": {
         "name": "mc:salad_radish",
         "result": "mc:salad_radish",
-        "requiredLevel": 67,
+        "requiredLevel": 89,
         "ingredients": {
             "mc:lettuce_leaf": 1,
             "mc:turnip": 1,
@@ -11741,21 +12788,10 @@ export const CuttingBoardRecipes = {
             "minecraft:bowl": 1
         }
     },
-    "sando_tamago": {
-        "name": "mc:sando_tamago",
-        "result": "mc:sando_tamago",
-        "requiredLevel": 57,
-        "ingredients": {
-            "mc:shokupan": 1,
-            "mc:boiled_egg": 1,
-            "mc:mayonnaise": 1,
-            "mc:plate": 1
-        }
-    },
     "sando_dashimaki": {
         "name": "mc:sando_dashimaki",
         "result": "mc:sando_dashimaki",
-        "requiredLevel": 188,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:shokupan": 1,
             "minecraft:egg": 2,
@@ -11767,7 +12803,7 @@ export const CuttingBoardRecipes = {
     "sando_monte_cristo": {
         "name": "mc:sando_monte_cristo",
         "result": "mc:sando_monte_cristo",
-        "requiredLevel": 103,
+        "requiredLevel": 133,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:ham": 1,
@@ -11781,7 +12817,7 @@ export const CuttingBoardRecipes = {
     "sando_cucumber": {
         "name": "mc:sando_cucumber",
         "result": "mc:sando_cucumber",
-        "requiredLevel": 126,
+        "requiredLevel": 106,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:cucumber": 1,
@@ -11793,7 +12829,7 @@ export const CuttingBoardRecipes = {
     "sando_teriyaki_chicken": {
         "name": "mc:sando_teriyaki_chicken",
         "result": "mc:sando_teriyaki_chicken",
-        "requiredLevel": 253,
+        "requiredLevel": 136,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:chicken_thigh": 1,
@@ -11806,7 +12842,7 @@ export const CuttingBoardRecipes = {
     "sando_ebi_katsu": {
         "name": "mc:sando_ebi_katsu",
         "result": "mc:sando_ebi_katsu",
-        "requiredLevel": 170,
+        "requiredLevel": 144,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:peeled_shrimp": 1,
@@ -11820,7 +12856,7 @@ export const CuttingBoardRecipes = {
     "sando_menchi": {
         "name": "mc:sando_menchi",
         "result": "mc:sando_menchi",
-        "requiredLevel": 188,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:menchi_katsu": 1,
@@ -11832,7 +12868,7 @@ export const CuttingBoardRecipes = {
     "sando_avocado_shrimp": {
         "name": "mc:sando_avocado_shrimp",
         "result": "mc:sando_avocado_shrimp",
-        "requiredLevel": 75,
+        "requiredLevel": 95,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:peeled_shrimp": 1,
@@ -11844,7 +12880,7 @@ export const CuttingBoardRecipes = {
     "sando_smoked_salmon": {
         "name": "mc:sando_smoked_salmon",
         "result": "mc:sando_smoked_salmon",
-        "requiredLevel": 126,
+        "requiredLevel": 106,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:salmon_fillet": 1,
@@ -11856,7 +12892,7 @@ export const CuttingBoardRecipes = {
     "sando_pb_jelly": {
         "name": "mc:sando_pb_jelly",
         "result": "mc:sando_pb_jelly",
-        "requiredLevel": 57,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:peanut_butter": 1,
@@ -11867,7 +12903,7 @@ export const CuttingBoardRecipes = {
     "sando_anko_butter": {
         "name": "mc:sando_anko_butter",
         "result": "mc:sando_anko_butter",
-        "requiredLevel": 57,
+        "requiredLevel": 77,
         "ingredients": {
             "mc:shokupan": 1,
             "mc:koshian": 1,
@@ -11881,7 +12917,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:bang_bang_chicken",
             "count": 2
         },
-        "requiredLevel": 148,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:chicken_breast": 1,
             "mc:cucumber": 1,
@@ -11896,7 +12932,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:kurage_salad",
             "count": 2
         },
-        "requiredLevel": 221,
+        "requiredLevel": 105,
         "ingredients": {
             "mc:kurage": 1,
             "mc:cucumber": 1,
@@ -11911,7 +12947,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:century_egg_tofu",
             "count": 2
         },
-        "requiredLevel": 115,
+        "requiredLevel": 95,
         "ingredients": {
             "mc:tofu": 1,
             "mc:century_egg": 1,
@@ -11926,7 +12962,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:smashed_cucumber",
             "count": 2
         },
-        "requiredLevel": 214,
+        "requiredLevel": 88,
         "ingredients": {
             "mc:cucumber": 2,
             "mc:garlic": 1,
@@ -11941,7 +12977,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:kimbap",
             "count": 2
         },
-        "requiredLevel": 212,
+        "requiredLevel": 195,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -11959,7 +12995,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tuna_kimbap",
             "count": 2
         },
-        "requiredLevel": 195,
+        "requiredLevel": 172,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -11976,7 +13012,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:sigeumchi_namul",
             "count": 2
         },
-        "requiredLevel": 101,
+        "requiredLevel": 78,
         "ingredients": {
             "mc:spinach_chopped": 1,
             "mc:sesame_oil": 1,
@@ -11991,7 +13027,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:som_tam",
             "count": 2
         },
-        "requiredLevel": 92,
+        "requiredLevel": 113,
         "ingredients": {
             "mc:papaya": 1,
             "mc:green_beans": 1,
@@ -12005,7 +13041,7 @@ export const CuttingBoardRecipes = {
     "banh_mi": {
         "name": "mc:banh_mi",
         "result": "mc:banh_mi",
-        "requiredLevel": 215,
+        "requiredLevel": 204,
         "ingredients": {
             "mc:francepan": 1,
             "mc:liver_pate": 1,
@@ -12023,7 +13059,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:goi_cuon",
             "count": 2
         },
-        "requiredLevel": 149,
+        "requiredLevel": 122,
         "ingredients": {
             "mc:rice_paper": 1,
             "mc:peeled_shrimp": 1,
@@ -12039,7 +13075,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:tabbouleh",
             "count": 2
         },
-        "requiredLevel": 86,
+        "requiredLevel": 107,
         "ingredients": {
             "minecraft:wheat": 1,
             "mc:parsley": 2,
@@ -12056,7 +13092,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:guacamole",
             "count": 2
         },
-        "requiredLevel": 34,
+        "requiredLevel": 84,
         "ingredients": {
             "mc:avocado": 2,
             "mc:lime": 1,
@@ -12072,7 +13108,7 @@ export const CuttingBoardRecipes = {
             "id": "mc:ceviche_peru",
             "count": 2
         },
-        "requiredLevel": 98,
+        "requiredLevel": 117,
         "ingredients": {
             "mc:white_fish_fillet": 1,
             "mc:lime": 2,
@@ -12085,7 +13121,7 @@ export const CuttingBoardRecipes = {
     "poke_bowl": {
         "name": "mc:poke_bowl",
         "result": "mc:poke_bowl",
-        "requiredLevel": 213,
+        "requiredLevel": 193,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:tuna_fillet": 1,
@@ -12099,7 +13135,7 @@ export const CuttingBoardRecipes = {
     "sea2_larb": {
         "name": "mc:sea2_larb",
         "result": "mc:sea2_larb",
-        "requiredLevel": 122,
+        "requiredLevel": 150,
         "ingredients": {
             "mc:pork_minced": 1,
             "mc:lime": 1,
@@ -12112,7 +13148,7 @@ export const CuttingBoardRecipes = {
     "latam2_ceviche": {
         "name": "mc:latam2_ceviche",
         "result": "mc:latam2_ceviche",
-        "requiredLevel": 113,
+        "requiredLevel": 141,
         "ingredients": {
             "mc:white_fish_fillet": 1,
             "mc:lime": 2,
@@ -12125,7 +13161,7 @@ export const CuttingBoardRecipes = {
     "eu2_vitello_tonnato": {
         "name": "mc:eu2_vitello_tonnato",
         "result": "mc:eu2_vitello_tonnato",
-        "requiredLevel": 98,
+        "requiredLevel": 121,
         "ingredients": {
             "mc:beef_loin": 1,
             "mc:tuna_fillet": 1,
@@ -12134,10 +13170,224 @@ export const CuttingBoardRecipes = {
             "mc:plate": 1
         }
     },
+    "w3_unohana": {
+        "name": "mc:w3_unohana",
+        "result": {
+            "id": "mc:w3_unohana",
+            "count": 2
+        },
+        "requiredLevel": 83,
+        "ingredients": {
+            "mc:okara": 1,
+            "mc:cucumber_slice": 1,
+            "mc:rice_vinegar": 1,
+            "minecraft:sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_mentai_don": {
+        "name": "mc:w3_mentai_don",
+        "result": "mc:w3_mentai_don",
+        "requiredLevel": 88,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:mentaiko": 1,
+            "mc:nori": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_temaki": {
+        "name": "mc:w3_temaki",
+        "result": {
+            "id": "mc:w3_temaki",
+            "count": 2
+        },
+        "requiredLevel": 123,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:nori": 1,
+            "mc:tuna_fillet": 1,
+            "mc:cucumber_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_chakin": {
+        "name": "mc:w3_chakin",
+        "result": {
+            "id": "mc:w3_chakin",
+            "count": 2
+        },
+        "requiredLevel": 108,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:egg_beaten": 1,
+            "mc:shiitake": 1,
+            "minecraft:carrot": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_oshizushi": {
+        "name": "mc:w3_oshizushi",
+        "result": {
+            "id": "mc:w3_oshizushi",
+            "count": 2
+        },
+        "requiredLevel": 126,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:blue_fish_fillet": 1,
+            "mc:rice_vinegar": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_masuzushi": {
+        "name": "mc:w3_masuzushi",
+        "result": {
+            "id": "mc:w3_masuzushi",
+            "count": 3
+        },
+        "requiredLevel": 115,
+        "ingredients": {
+            "mc:sushi_rice": 1,
+            "mc:river_fish_fillet": 1,
+            "mc:rice_vinegar": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_neko_manma": {
+        "name": "mc:w3_neko_manma",
+        "result": "mc:w3_neko_manma",
+        "requiredLevel": 79,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:katsuobushi": 1,
+            "mc:syoyu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_aji_tataki": {
+        "name": "mc:w3_aji_tataki",
+        "result": "mc:w3_aji_tataki",
+        "requiredLevel": 92,
+        "ingredients": {
+            "mc:horse_mackerel": 1,
+            "mc:grated_ginger": 1,
+            "mc:green_onion": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_ika_somen": {
+        "name": "mc:w3_ika_somen",
+        "result": "mc:w3_ika_somen",
+        "requiredLevel": 66,
+        "ingredients": {
+            "mc:squid_rings": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_fattoush": {
+        "name": "mc:w3_fattoush",
+        "result": {
+            "id": "mc:w3_fattoush",
+            "count": 2
+        },
+        "requiredLevel": 138,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:tomato": 1,
+            "mc:cucumber_slice": 1,
+            "mc:naan": 1,
+            "mc:lemon_juice": 1,
+            "mc:mint": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_salade_nicoise": {
+        "name": "mc:w3_salade_nicoise",
+        "result": "mc:w3_salade_nicoise",
+        "requiredLevel": 142,
+        "ingredients": {
+            "mc:lettuce_leaf": 1,
+            "mc:tuna_fillet": 1,
+            "mc:boiled_egg": 1,
+            "mc:green_beans": 1,
+            "mc:tomato": 1,
+            "mc:anchovy_fillet": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_tzatziki": {
+        "name": "mc:w3_tzatziki",
+        "result": {
+            "id": "mc:w3_tzatziki",
+            "count": 2
+        },
+        "requiredLevel": 62,
+        "ingredients": {
+            "mc:yogurt": 1,
+            "mc:cucumber_slice": 1,
+            "mc:garlic": 1,
+            "mc:ovlive_oil": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_guacamole": {
+        "name": "mc:w3_guacamole",
+        "result": {
+            "id": "mc:w3_guacamole",
+            "count": 2
+        },
+        "requiredLevel": 147,
+        "ingredients": {
+            "mc:avocado_slice": 2,
+            "mc:lime": 1,
+            "mc:onion_slice": 1,
+            "mc:tomato": 1,
+            "mc:cilantro": 1,
+            "mc:tortilla_chips": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_causa": {
+        "name": "mc:w3_causa",
+        "result": {
+            "id": "mc:w3_causa",
+            "count": 2
+        },
+        "requiredLevel": 151,
+        "ingredients": {
+            "minecraft:potato": 2,
+            "mc:lime": 1,
+            "mc:chili_pepper": 1,
+            "mc:chicken_breast": 1,
+            "mc:mayonnaise": 1,
+            "mc:avocado_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_spam_musubi": {
+        "name": "mc:w3_spam_musubi",
+        "result": {
+            "id": "mc:w3_spam_musubi",
+            "count": 2
+        },
+        "requiredLevel": 117,
+        "ingredients": {
+            "mc:cooked_rice": 1,
+            "mc:ham": 1,
+            "mc:nori": 1,
+            "mc:teriyaki_sauce": 1,
+            "mc:plate": 1
+        }
+    },
     "onigiri2_shigure": {
         "name": "mc:onigiri2_shigure",
         "result": "mc:onigiri2_shigure",
-        "requiredLevel": 91,
+        "requiredLevel": 116,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12151,7 +13401,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_nozawana": {
         "name": "mc:onigiri2_nozawana",
         "result": "mc:onigiri2_nozawana",
-        "requiredLevel": 57,
+        "requiredLevel": 79,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12163,7 +13413,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_shiso_konbu": {
         "name": "mc:onigiri2_shiso_konbu",
         "result": "mc:onigiri2_shiso_konbu",
-        "requiredLevel": 91,
+        "requiredLevel": 116,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12177,7 +13427,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_ebi_mayo": {
         "name": "mc:onigiri2_ebi_mayo",
         "result": "mc:onigiri2_ebi_mayo",
-        "requiredLevel": 75,
+        "requiredLevel": 97,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12190,7 +13440,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_spam_egg": {
         "name": "mc:onigiri2_spam_egg",
         "result": "mc:onigiri2_spam_egg",
-        "requiredLevel": 75,
+        "requiredLevel": 97,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12203,7 +13453,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_chirimen_sansho": {
         "name": "mc:onigiri2_chirimen_sansho",
         "result": "mc:onigiri2_chirimen_sansho",
-        "requiredLevel": 91,
+        "requiredLevel": 116,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12217,7 +13467,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_kombu_tsukudani": {
         "name": "mc:onigiri2_kombu_tsukudani",
         "result": "mc:onigiri2_kombu_tsukudani",
-        "requiredLevel": 235,
+        "requiredLevel": 138,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12231,7 +13481,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_salmon_flake": {
         "name": "mc:onigiri2_salmon_flake",
         "result": "mc:onigiri2_salmon_flake",
-        "requiredLevel": 57,
+        "requiredLevel": 79,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12243,7 +13493,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_bonito_butter": {
         "name": "mc:onigiri2_bonito_butter",
         "result": "mc:onigiri2_bonito_butter",
-        "requiredLevel": 150,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12257,7 +13507,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_mentaiko_mayo": {
         "name": "mc:onigiri2_mentaiko_mayo",
         "result": "mc:onigiri2_mentaiko_mayo",
-        "requiredLevel": 126,
+        "requiredLevel": 108,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12270,7 +13520,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_wasabi_nori": {
         "name": "mc:onigiri2_wasabi_nori",
         "result": "mc:onigiri2_wasabi_nori",
-        "requiredLevel": 75,
+        "requiredLevel": 97,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 2,
@@ -12283,7 +13533,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_sake_lees": {
         "name": "mc:onigiri2_sake_lees",
         "result": "mc:onigiri2_sake_lees",
-        "requiredLevel": 187,
+        "requiredLevel": 119,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12296,7 +13546,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_tai": {
         "name": "mc:onigiri2_tai",
         "result": "mc:onigiri2_tai",
-        "requiredLevel": 150,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12310,7 +13560,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_una": {
         "name": "mc:onigiri2_una",
         "result": "mc:onigiri2_una",
-        "requiredLevel": 235,
+        "requiredLevel": 138,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
@@ -12324,7 +13574,7 @@ export const CuttingBoardRecipes = {
     "onigiri2_tsunamayo_kimchi": {
         "name": "mc:onigiri2_tsunamayo_kimchi",
         "result": "mc:onigiri2_tsunamayo_kimchi",
-        "requiredLevel": 150,
+        "requiredLevel": 127,
         "ingredients": {
             "mc:cooked_rice": 1,
             "mc:nori": 1,
