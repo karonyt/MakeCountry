@@ -50,8 +50,7 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_sw_roll_bread_cinnamon",
-          "render_method": "alpha_test",
-          "ambient_occlusion": false
+          "render_method": "alpha_test"
         }
       }
     }

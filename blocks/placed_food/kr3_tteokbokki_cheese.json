@@ -50,8 +50,7 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_kr3_tteokbokki_cheese",
-          "render_method": "alpha_test",
-          "ambient_occlusion": false
+          "render_method": "alpha_test"
         }
       }
     }

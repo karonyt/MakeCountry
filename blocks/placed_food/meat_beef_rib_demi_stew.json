@@ -50,8 +50,7 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_meat_beef_rib_demi_stew",
-          "render_method": "alpha_test",
-          "ambient_occlusion": false
+          "render_method": "alpha_test"
         }
       }
     }

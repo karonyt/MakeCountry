@@ -50,8 +50,7 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "placed_food_miso_shiru_jagaimo",
-          "render_method": "alpha_test",
-          "ambient_occlusion": false
+          "render_method": "alpha_test"
         }
       }
     }
