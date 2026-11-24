@@ -65,9 +65,40 @@ function isLargeChest(block: Block): boolean {
  * ラージチェストのもう片方に、この人が触れない保護が掛かっていればその保護を返す。
  * 保護は片側だけに掛かっていることが多く、保護の無い側を開けると両方の中身が見えてしまう (#ticket-1309)
  */
+function chestFacing(block: Block): string | number | undefined {
+    try {
+        const states = block.permutation.getAllStates();
+        return (states['minecraft:cardinal_direction'] ?? states.facing_direction) as string | number | undefined;
+    } catch {
+        return undefined;
+    }
+}
+
+/**
+ * ラージチェストの相方になりうる隣。相方は向きに直角の軸の隣で、同じ向きのものだけ。
+ * 前後に並べた別のラージチェストを相方と取り違えると、共有した人が開けられない (#ticket-1449)。
+ * 向きが読めないときは、これまでどおり東西南北すべてを見る(開けられる側に倒さない)。
+ */
+function largeChestPartnerCandidates(block: Block): Block[] {
+    const facing = chestFacing(block);
+    const alongX = ['north', 'south', 2, 3].includes(facing as string | number);
+    const alongZ = ['east', 'west', 4, 5].includes(facing as string | number);
+    if (!alongX && !alongZ) return horizontalNeighbors(block);
+    const candidates: Block[] = [];
+    for (const step of alongX ? [() => block.east(), () => block.west()] : [() => block.north(), () => block.south()]) {
+        try {
+            const neighbor = step();
+            if (neighbor && chestFacing(neighbor) === facing) candidates.push(neighbor);
+        } catch {
+            // 読み込まれていないチャンクの隣は見ない
+        }
+    }
+    return candidates;
+}
+
 function lockedLargeChestPartner(block: Block, playerId: string): ChestLock | undefined {
     if (!isLargeChest(block)) return undefined;
-    for (const neighbor of horizontalNeighbors(block)) {
+    for (const neighbor of largeChestPartnerCandidates(block)) {
         if (neighbor.typeId !== block.typeId || !isLargeChest(neighbor)) continue;
         const lock = GetAndParsePropertyData(`chest_${neighbor.x}_${neighbor.y}_${neighbor.z}_${neighbor.dimension.id}`) as ChestLock | undefined;
         if (lock && !isChestLockMember(lock, playerId)) return lock;
