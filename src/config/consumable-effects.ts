@@ -12,6 +12,10 @@ export const CONSUMABLE_EFFECTS: Readonly<Record<string, readonly ConsumableEffe
         { effectId: "nausea", duration: 200, amplifier: 20 },
         { effectId: "regeneration", duration: 100, amplifier: 0 },
     ],
+    "mc:canned_beer": [
+        { effectId: "nausea", duration: 200, amplifier: 20 },
+        { effectId: "regeneration", duration: 100, amplifier: 0 },
+    ],
     "mc:white_wine": [
         { effectId: "nausea", duration: 400, amplifier: 20 },
         { effectId: "jump_boost", duration: 100, amplifier: 3 },

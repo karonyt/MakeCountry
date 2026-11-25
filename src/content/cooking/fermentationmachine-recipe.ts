@@ -597,6 +597,21 @@ export const FermentationMachineRecipes = {
             "mc:cup": 1
         }
     },
+    "canned_beer": {
+        "name": "mc:canned_beer",
+        "result": {
+            "id": "mc:canned_beer",
+            "count": 3
+        },
+        "requiredLevel": 44,
+        "ingredients": {
+            "mc:barley": 3,
+            "mc:hops": 1,
+            "mc:yeast": 1,
+            "minecraft:water_bucket": 1,
+            "mc:can": 1
+        }
+    },
     "red_wine": {
         "name": "mc:red_wine",
         "result": {

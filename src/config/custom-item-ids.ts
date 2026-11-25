@@ -1056,6 +1056,7 @@ export const customItemIds = [
   "mc:canned_coffee",
   "mc:canned_cola",
   "mc:canned_soda",
+  "mc:canned_beer",
   "mc:white_fryingpan",
   "mc:watermelon_ice",
   "mc:whale_shark",

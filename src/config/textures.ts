@@ -1491,6 +1491,7 @@ export const itemIdToPath = {
   'mc:canned_coffee': 'textures/items/drink/canned_coffee',
   'mc:canned_cola': 'textures/items/drink/canned_cola',
   'mc:canned_soda': 'textures/items/drink/canned_soda',
+  'mc:canned_beer': 'textures/items/drink/canned_beer',
   'mc:milk': 'textures/items/drink/milk',
   'mc:raw_milk': 'textures/items/drink/raw_milk',
 

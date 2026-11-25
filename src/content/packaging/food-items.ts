@@ -216,6 +216,7 @@ export const FOOD_PACKAGE_ITEMS = [
   "mc:canele",
   "mc:canned_aoziru",
   "mc:canned_apple_juice",
+  "mc:canned_beer",
   "mc:canned_black_tea",
   "mc:canned_coffee",
   "mc:canned_cola",

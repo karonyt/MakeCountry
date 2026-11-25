@@ -9,9 +9,7 @@
       }
     },
     "components": {
-      "minecraft:icon": {
-        "texture": "canned_black_tea"
-      },
+      "minecraft:icon": "canned_black_tea",
       "minecraft:use_modifiers": {
         "use_duration": 3,
         "movement_modifier": 0.35

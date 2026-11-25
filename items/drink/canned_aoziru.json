@@ -9,9 +9,7 @@
       }
     },
     "components": {
-      "minecraft:icon": {
-        "texture": "canned_aoziru"
-      },
+      "minecraft:icon": "canned_aoziru",
       "minecraft:use_modifiers": {
         "use_duration": 3,
         "movement_modifier": 0.35
