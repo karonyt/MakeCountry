@@ -15,7 +15,7 @@ import { JobLevel } from "@/domain/jobs/job-level.js";
 import { RewardBuff } from "@/domain/rewards/reward-buff.js";
 import { getRandomInteger, langChangeItemName } from "@/shared/utils/minecraft.js";
 import { getGameplayRandomValue } from "@/shared/utils/gameplay-random.js";
-import { createResultStacks, resolveRecipeResult } from "@/domain/recipes/recipe-result.js";
+import { createResultStacks, giveRecipeByproducts, resolveRecipeByproducts, resolveRecipeResult } from "@/domain/recipes/recipe-result.js";
 import { buildCookingEffectRawtext } from "@/domain/recipes/recipe-effect-lore.js";
 import { capCookingRankByRecipe } from "@/domain/cooking/quality-cap.js";
 import {
@@ -1012,7 +1012,7 @@ function finish(player: any) {
         return;
     }
 
-    const { minigameResult, rank, mul, itemId, totalCount } = pan.artisanFinish ??= (() => {
+    const { minigameResult, rank, mul, itemId, totalCount, byproducts } = pan.artisanFinish ??= (() => {
         const minigameResult = getComplexCookingResultInfo(player, "frying_pan", pan);
         const finalResult = calcRank({
             ...pan,
@@ -1024,7 +1024,8 @@ function finish(player: any) {
         const isFailure = rank === "F" && pan.phase === "burned";
         const itemId = isFailure ? "minecraft:charcoal" : resolved.id;
         const totalCount = isFailure ? pan.quantity : pan.quantity * resolved.count;
-        return { minigameResult, rank, mul, itemId, totalCount };
+        const byproducts = isFailure ? [] : resolveRecipeByproducts(recipe.result, pan.quantity);
+        return { minigameResult, rank, mul, itemId, totalCount, byproducts };
     })();
     if (!runArtisanCraft(player, pan, () => {
         if (!jobs_config.validity || !player.hasTag('mcjobs_chef')) return undefined;
@@ -1054,6 +1055,7 @@ function finish(player: any) {
 
         const inv = player.getComponent("inventory").container;
 
+        giveRecipeByproducts(player, byproducts);
         for (const item of createResultStacks(itemId, totalCount)) {
             item.setLore([
                 { rawtext: [{ text: '§r§a==============' }] },
