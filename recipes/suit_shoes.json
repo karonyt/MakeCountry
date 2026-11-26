@@ -8,11 +8,26 @@
       "crafting_table"
     ],
     "ingredients": [
-      { "item": "minecraft:leather", "count": 4 },
-      { "item": "minecraft:black_dye" }
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:black_dye"
+      }
     ],
     "unlock": [
-      { "item": "minecraft:leather" }
+      {
+        "item": "minecraft:leather"
+      }
     ],
     "result": {
       "item": "mc:suit_shoes",
