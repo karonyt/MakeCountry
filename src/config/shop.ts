@@ -173,6 +173,11 @@ export default [
             { id: `minecraft:brick`, price: 2 },
             { id: `minecraft:hay_block`, price: 2 },
             { id: `minecraft:pumpkin`, price: 2 },
+            { id: `minecraft:red_nether_brick`, price: 2 },
+            { id: `minecraft:dripstone_block`, price: 2 },
+            { id: `minecraft:end_rod`, price: 2 },
+            { id: `minecraft:iron_bars`, price: 2 },
+            { id: `minecraft:iron_chain`, price: 2 },
             { id: `minecraft:obsidian`, price: 2000 },
         ],
         lv: 0
