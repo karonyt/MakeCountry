@@ -1,4 +1,5 @@
 import { Player, world } from "@minecraft/server";
+import { isIdUsed } from "@/shared/storage/id-counter.js";
 import { DynamicProperties } from "@/shared/storage/dynamic-properties.js";
 import { CountryManager } from "@/domain/country/country-manager.js";
 import { PlotGroupData } from "@/types/legacy/plot";
@@ -131,6 +132,8 @@ export class PlotGroupManager {
      * @returns {number}
      */
     getPlotGroupNum() {
+        // 使われている番号は飛ばす (12/2 ワールドだけ戻して番号が古くなった件)
+        while (isIdUsed("plotgroupId", this.plotGroupNum)) this.plotGroupNum++;
         return this.plotGroupNum;
     }
 

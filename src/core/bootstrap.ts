@@ -13,6 +13,7 @@ import "@/maintenance/data-migration.js";
 import "@/maintenance/ops-chest-owner.js";
 import "@/maintenance/ops-country-owner.js";
 import "@/maintenance/ops-assign-chunk.js";
+import "@/maintenance/ops-id-counter.js";
 import "@/features/commands/register.js";
 import "@/features/smartphone/smartphone.js";
 import "@/domain/player/playtime.js";
