@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_oyster_sakamushi",
+      "minecraft:geometry": "geometry.food3d_clam_wine_steam",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_oyster_sakamushi",
+          "texture": "placed_food_clam_wine_steam",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_alfajores",
+      "minecraft:geometry": "geometry.food3d_w3_clam_chowder_bread",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_alfajores",
+          "texture": "placed_food_w3_clam_chowder_bread",
           "render_method": "alpha_test"
         }
       }

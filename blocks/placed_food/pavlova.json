@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_pavlova",
+      "minecraft:geometry": "geometry.food3d_yogashi_carrot_cake",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_pavlova",
+          "texture": "placed_food_yogashi_carrot_cake",
           "render_method": "alpha_test"
         }
       }

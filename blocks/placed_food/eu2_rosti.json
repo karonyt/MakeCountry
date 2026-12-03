@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_eu2_rosti",
+      "minecraft:geometry": "geometry.food3d_fruit_lemon_roll_cake",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_eu2_rosti",
+          "texture": "placed_food_fruit_lemon_roll_cake",
           "render_method": "alpha_test"
         }
       }

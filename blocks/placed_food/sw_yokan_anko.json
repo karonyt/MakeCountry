@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_yokan_anko",
+      "minecraft:geometry": "geometry.food3d_wagashi_mizu_yokan",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_yokan_anko",
+          "texture": "placed_food_wagashi_mizu_yokan",
           "render_method": "alpha_test"
         }
       }

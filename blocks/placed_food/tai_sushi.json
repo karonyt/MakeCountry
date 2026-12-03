@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_tai_sushi",
+      "minecraft:geometry": "geometry.food3d_salmon_sushi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_tai_sushi",
+          "texture": "placed_food_salmon_sushi",
           "render_method": "alpha_test"
         }
       }

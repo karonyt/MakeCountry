@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_muffin_black_sesame",
+      "minecraft:geometry": "geometry.food3d_sw_muffin_choco",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_muffin_black_sesame",
+          "texture": "placed_food_sw_muffin_choco",
           "render_method": "alpha_test"
         }
       }

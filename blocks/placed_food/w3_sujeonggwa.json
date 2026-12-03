@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_sujeonggwa",
+      "minecraft:geometry": "geometry.food3d_fruit_apple_milk",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_sujeonggwa",
+          "texture": "placed_food_fruit_apple_milk",
           "render_method": "blend"
         }
       }

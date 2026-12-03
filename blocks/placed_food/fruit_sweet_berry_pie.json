@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_sweet_berry_pie",
+      "minecraft:geometry": "geometry.food3d_sw_dorayaki_sweet_potato",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_sweet_berry_pie",
+          "texture": "placed_food_sw_dorayaki_sweet_potato",
           "render_method": "alpha_test"
         }
       }

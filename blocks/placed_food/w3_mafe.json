@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_mafe",
+      "minecraft:geometry": "geometry.food3d_soup_curry",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_mafe",
+          "texture": "placed_food_soup_curry",
           "render_method": "alpha_test"
         }
       }

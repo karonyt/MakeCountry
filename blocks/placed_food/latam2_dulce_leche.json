@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_latam2_dulce_leche",
+      "minecraft:geometry": "geometry.food3d_masala_dosa",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_latam2_dulce_leche",
+          "texture": "placed_food_masala_dosa",
           "render_method": "alpha_test"
         }
       }

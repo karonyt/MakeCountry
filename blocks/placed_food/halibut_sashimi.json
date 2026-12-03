@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_halibut_sashimi",
+      "minecraft:geometry": "geometry.food3d_rockfish_sashimi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_halibut_sashimi",
+          "texture": "placed_food_rockfish_sashimi",
           "render_method": "alpha_test"
         }
       }

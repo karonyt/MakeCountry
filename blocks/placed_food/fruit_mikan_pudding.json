@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_mikan_pudding",
+      "minecraft:geometry": "geometry.food3d_fruit_persimmon_pudding",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_mikan_pudding",
+          "texture": "placed_food_fruit_persimmon_pudding",
           "render_method": "alpha_test"
         }
       }

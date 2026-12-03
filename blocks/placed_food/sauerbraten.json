@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sauerbraten",
+      "minecraft:geometry": "geometry.food3d_risotto_milanese",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sauerbraten",
+          "texture": "placed_food_risotto_milanese",
           "render_method": "alpha_test"
         }
       }

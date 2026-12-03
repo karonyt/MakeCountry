@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_brown_sugar_boba",
+      "minecraft:geometry": "geometry.food3d_tapioca_milk_tea",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_brown_sugar_boba",
+          "texture": "placed_food_tapioca_milk_tea",
           "render_method": "blend"
         }
       }

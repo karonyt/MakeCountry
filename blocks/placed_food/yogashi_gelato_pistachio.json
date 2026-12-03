@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_yogashi_gelato_pistachio",
+      "minecraft:geometry": "geometry.food3d_fruit_mikan_sorbet",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_yogashi_gelato_pistachio",
+          "texture": "placed_food_fruit_mikan_sorbet",
           "render_method": "alpha_test"
         }
       }

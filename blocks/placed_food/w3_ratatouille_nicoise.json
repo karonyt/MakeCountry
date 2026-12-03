@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_ratatouille_nicoise",
+      "minecraft:geometry": "geometry.food3d_veg_eggplant_ratatouille",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_ratatouille_nicoise",
+          "texture": "placed_food_veg_eggplant_ratatouille",
           "render_method": "alpha_test"
         }
       }

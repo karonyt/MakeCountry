@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_focaccia",
+      "minecraft:geometry": "geometry.food3d_bun_kare_nan",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_focaccia",
+          "texture": "placed_food_bun_kare_nan",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_taro_ankake",
+      "minecraft:geometry": "geometry.food3d_veg_celery_shiokombu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_taro_ankake",
+          "texture": "placed_food_veg_celery_shiokombu",
           "render_method": "alpha_test"
         }
       }

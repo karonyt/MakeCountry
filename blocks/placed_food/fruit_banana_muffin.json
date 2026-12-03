@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_banana_muffin",
+      "minecraft:geometry": "geometry.food3d_sw_muffin_honey",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_banana_muffin",
+          "texture": "placed_food_sw_muffin_honey",
           "render_method": "alpha_test"
         }
       }

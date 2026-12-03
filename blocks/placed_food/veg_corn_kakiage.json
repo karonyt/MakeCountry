@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_corn_kakiage",
+      "minecraft:geometry": "geometry.food3d_veg_carrot_kakiage",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_corn_kakiage",
+          "texture": "placed_food_veg_carrot_kakiage",
           "render_method": "alpha_test"
         }
       }

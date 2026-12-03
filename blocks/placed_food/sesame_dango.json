@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sesame_dango",
+      "minecraft:geometry": "geometry.food3d_omochi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sesame_dango",
+          "texture": "placed_food_omochi",
           "render_method": "alpha_test"
         }
       }

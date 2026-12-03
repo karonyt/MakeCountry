@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_cocktx_amazake_ginger",
+      "minecraft:geometry": "geometry.food3d_sw_latte_kinako",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_cocktx_amazake_ginger",
+          "texture": "placed_food_sw_latte_kinako",
           "render_method": "alpha_test"
         }
       }

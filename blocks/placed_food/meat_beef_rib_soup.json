@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_beef_rib_soup",
+      "minecraft:geometry": "geometry.food3d_veg_shiitake_misosoup",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_beef_rib_soup",
+          "texture": "placed_food_veg_shiitake_misosoup",
           "render_method": "alpha_test"
         }
       }

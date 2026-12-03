@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_lassi_peach",
+      "minecraft:geometry": "geometry.food3d_fruit_coconut_juice",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_lassi_peach",
+          "texture": "placed_food_fruit_coconut_juice",
           "render_method": "blend"
         }
       }

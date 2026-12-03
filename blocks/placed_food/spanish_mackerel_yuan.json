@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_spanish_mackerel_yuan",
+      "minecraft:geometry": "geometry.food3d_cherry_salmon_kasuzuke",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_spanish_mackerel_yuan",
+          "texture": "placed_food_cherry_salmon_kasuzuke",
           "render_method": "alpha_test"
         }
       }

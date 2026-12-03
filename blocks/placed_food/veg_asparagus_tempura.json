@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_asparagus_tempura",
+      "minecraft:geometry": "geometry.food3d_veg_shiitake_tempura",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_asparagus_tempura",
+          "texture": "placed_food_veg_shiitake_tempura",
           "render_method": "alpha_test"
         }
       }

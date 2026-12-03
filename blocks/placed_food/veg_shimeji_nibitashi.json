@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_shimeji_nibitashi",
+      "minecraft:geometry": "geometry.food3d_konnyaku_ni",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_shimeji_nibitashi",
+          "texture": "placed_food_konnyaku_ni",
           "render_method": "alpha_test"
         }
       }

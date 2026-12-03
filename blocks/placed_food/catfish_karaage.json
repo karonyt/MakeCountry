@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_catfish_karaage",
+      "minecraft:geometry": "geometry.food3d_veg_onion_fry",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_catfish_karaage",
+          "texture": "placed_food_veg_onion_fry",
           "render_method": "alpha_test"
         }
       }

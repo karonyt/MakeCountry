@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_mussel_ajillo",
+      "minecraft:geometry": "geometry.food3d_gambas_ajillo",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_mussel_ajillo",
+          "texture": "placed_food_gambas_ajillo",
           "render_method": "alpha_test"
         }
       }

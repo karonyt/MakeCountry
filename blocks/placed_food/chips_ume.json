@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_chips_ume",
+      "minecraft:geometry": "geometry.food3d_okaki_karashi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_chips_ume",
+          "texture": "placed_food_okaki_karashi",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_bun_raisin",
+      "minecraft:geometry": "geometry.food3d_anpan",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_bun_raisin",
+          "texture": "placed_food_anpan",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_mushroom_quiche",
+      "minecraft:geometry": "geometry.food3d_veg_zucchini_quiche",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_mushroom_quiche",
+          "texture": "placed_food_veg_zucchini_quiche",
           "render_method": "alpha_test"
         }
       }

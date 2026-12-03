@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_raspberry_tart",
+      "minecraft:geometry": "geometry.food3d_fruit_sweet_berry_tart",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_raspberry_tart",
+          "texture": "placed_food_fruit_sweet_berry_tart",
           "render_method": "alpha_test"
         }
       }

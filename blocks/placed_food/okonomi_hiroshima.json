@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_okonomi_hiroshima",
+      "minecraft:geometry": "geometry.food3d_okonomi_mix",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_okonomi_hiroshima",
+          "texture": "placed_food_okonomi_mix",
           "render_method": "alpha_test"
         }
       }

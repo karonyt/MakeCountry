@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_dal_tadka",
+      "minecraft:geometry": "geometry.food3d_chana_masala",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_dal_tadka",
+          "texture": "placed_food_chana_masala",
           "render_method": "alpha_test"
         }
       }

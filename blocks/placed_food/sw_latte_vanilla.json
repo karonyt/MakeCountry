@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_latte_vanilla",
+      "minecraft:geometry": "geometry.food3d_sw_latte_hojicha",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_latte_vanilla",
+          "texture": "placed_food_sw_latte_hojicha",
           "render_method": "alpha_test"
         }
       }

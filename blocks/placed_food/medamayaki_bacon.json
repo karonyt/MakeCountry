@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_medamayaki_bacon",
+      "minecraft:geometry": "geometry.food3d_meat_ham_eggs_bacon",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_medamayaki_bacon",
+          "texture": "placed_food_meat_ham_eggs_bacon",
           "render_method": "alpha_test"
         }
       }

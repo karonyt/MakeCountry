@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_spanish_mackerel_foil_yaki",
+      "minecraft:geometry": "geometry.food3d_sea_bass_foil_yaki",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_spanish_mackerel_foil_yaki",
+          "texture": "placed_food_sea_bass_foil_yaki",
           "render_method": "alpha_test"
         }
       }

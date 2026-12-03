@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_banana_milk",
+      "minecraft:geometry": "geometry.food3d_fruit_mango_milk",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_banana_milk",
+          "texture": "placed_food_fruit_mango_milk",
           "render_method": "blend"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_lassi_raspberry",
+      "minecraft:geometry": "geometry.food3d_fruit_sweet_berry_smoothie",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_lassi_raspberry",
+          "texture": "placed_food_fruit_sweet_berry_smoothie",
           "render_method": "blend"
         }
       }

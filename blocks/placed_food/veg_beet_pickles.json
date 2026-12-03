@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_beet_pickles",
+      "minecraft:geometry": "geometry.food3d_hijiki_ni",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_beet_pickles",
+          "texture": "placed_food_hijiki_ni",
           "render_method": "alpha_test"
         }
       }

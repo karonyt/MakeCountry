@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_grape_mousse",
+      "minecraft:geometry": "geometry.food3d_fruit_blueberry_mousse",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_grape_mousse",
+          "texture": "placed_food_fruit_blueberry_mousse",
           "render_method": "blend"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_lo_mai_gai",
+      "minecraft:geometry": "geometry.food3d_dimsum_lo_mai_gai",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_lo_mai_gai",
+          "texture": "placed_food_dimsum_lo_mai_gai",
           "render_method": "alpha_test"
         }
       }

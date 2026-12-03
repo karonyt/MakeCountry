@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_karaage_curry",
+      "minecraft:geometry": "geometry.food3d_katsu_curry",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_karaage_curry",
+          "texture": "placed_food_katsu_curry",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_dulce_de_leche",
+      "minecraft:geometry": "geometry.food3d_imo_shochu_rock",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_dulce_de_leche",
+          "texture": "placed_food_imo_shochu_rock",
           "render_method": "blend"
         }
       }

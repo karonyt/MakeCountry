@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_kakitamajiru",
+      "minecraft:geometry": "geometry.food3d_tonjiru",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_kakitamajiru",
+          "texture": "placed_food_tonjiru",
           "render_method": "alpha_test"
         }
       }

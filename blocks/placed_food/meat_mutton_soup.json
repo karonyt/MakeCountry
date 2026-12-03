@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_mutton_soup",
+      "minecraft:geometry": "geometry.food3d_veg_tomato_consomme_soup",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_mutton_soup",
+          "texture": "placed_food_veg_tomato_consomme_soup",
           "render_method": "alpha_test"
         }
       }

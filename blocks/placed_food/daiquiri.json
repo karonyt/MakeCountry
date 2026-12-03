@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_daiquiri",
+      "minecraft:geometry": "geometry.food3d_martini",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_daiquiri",
+          "texture": "placed_food_martini",
           "render_method": "blend"
         }
       }

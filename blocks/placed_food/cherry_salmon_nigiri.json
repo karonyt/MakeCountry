@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_cherry_salmon_nigiri",
+      "minecraft:geometry": "geometry.food3d_masu_zushi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_cherry_salmon_nigiri",
+          "texture": "placed_food_masu_zushi",
           "render_method": "alpha_test"
         }
       }

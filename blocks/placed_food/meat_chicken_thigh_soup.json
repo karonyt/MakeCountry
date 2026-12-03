@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_chicken_thigh_soup",
+      "minecraft:geometry": "geometry.food3d_meat_rabbit_cream_stew",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_chicken_thigh_soup",
+          "texture": "placed_food_meat_rabbit_cream_stew",
           "render_method": "alpha_test"
         }
       }

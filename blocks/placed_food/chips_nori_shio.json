@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_chips_nori_shio",
+      "minecraft:geometry": "geometry.food3d_jibuni",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_chips_nori_shio",
+          "texture": "placed_food_jibuni",
           "render_method": "alpha_test"
         }
       }

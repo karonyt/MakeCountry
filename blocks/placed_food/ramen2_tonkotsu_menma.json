@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_ramen2_tonkotsu_menma",
+      "minecraft:geometry": "geometry.food3d_ramen2_shio_moyashi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_ramen2_tonkotsu_menma",
+          "texture": "placed_food_ramen2_shio_moyashi",
           "render_method": "alpha_test"
         }
       }

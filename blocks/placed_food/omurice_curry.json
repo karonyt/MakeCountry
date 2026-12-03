@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_omurice_curry",
+      "minecraft:geometry": "geometry.food3d_veg_nira_omelet",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_omurice_curry",
+          "texture": "placed_food_veg_nira_omelet",
           "render_method": "alpha_test"
         }
       }

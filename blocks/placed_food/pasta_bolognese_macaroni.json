@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_pasta_bolognese_macaroni",
+      "minecraft:geometry": "geometry.food3d_pasta_bolognese_linguine",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_pasta_bolognese_macaroni",
+          "texture": "placed_food_pasta_bolognese_linguine",
           "render_method": "alpha_test"
         }
       }

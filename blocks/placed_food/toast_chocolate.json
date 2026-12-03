@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_toast_chocolate",
+      "minecraft:geometry": "geometry.food3d_toast_ogura",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_toast_chocolate",
+          "texture": "placed_food_toast_ogura",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_ramen2_shio_wonton",
+      "minecraft:geometry": "geometry.food3d_ramen2_tonkotsu_wonton",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_ramen2_shio_wonton",
+          "texture": "placed_food_ramen2_tonkotsu_wonton",
           "render_method": "alpha_test"
         }
       }

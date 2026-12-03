@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_pork_rib_roast",
+      "minecraft:geometry": "geometry.food3d_meat_chicken_thigh_confit",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_pork_rib_roast",
+          "texture": "placed_food_meat_chicken_thigh_confit",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_cookie_coffee",
+      "minecraft:geometry": "geometry.food3d_sw_cookie_black_sesame",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_cookie_coffee",
+          "texture": "placed_food_sw_cookie_black_sesame",
           "render_method": "alpha_test"
         }
       }

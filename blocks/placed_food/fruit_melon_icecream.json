@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_melon_icecream",
+      "minecraft:geometry": "geometry.food3d_fruit_watermelon_sorbet",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_melon_icecream",
+          "texture": "placed_food_fruit_watermelon_sorbet",
           "render_method": "alpha_test"
         }
       }

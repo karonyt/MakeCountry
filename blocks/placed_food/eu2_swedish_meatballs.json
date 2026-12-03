@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_eu2_swedish_meatballs",
+      "minecraft:geometry": "geometry.food3d_goulash",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_eu2_swedish_meatballs",
+          "texture": "placed_food_goulash",
           "render_method": "alpha_test"
         }
       }

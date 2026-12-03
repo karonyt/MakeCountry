@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_snapper_saute",
+      "minecraft:geometry": "geometry.food3d_rainbow_trout_saute",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_snapper_saute",
+          "texture": "placed_food_rainbow_trout_saute",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_lassi_mikan",
+      "minecraft:geometry": "geometry.food3d_mango_lassi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_lassi_mikan",
+          "texture": "placed_food_mango_lassi",
           "render_method": "blend"
         }
       }

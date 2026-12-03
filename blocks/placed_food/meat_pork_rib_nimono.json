@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_pork_rib_nimono",
+      "minecraft:geometry": "geometry.food3d_veg_carrot_pickles",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_pork_rib_nimono",
+          "texture": "placed_food_veg_carrot_pickles",
           "render_method": "alpha_test"
         }
       }

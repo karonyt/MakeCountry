@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_teax_mint_tea",
+      "minecraft:geometry": "geometry.food3d_teax_sage_tea",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_teax_mint_tea",
+          "texture": "placed_food_teax_sage_tea",
           "render_method": "alpha_test"
         }
       }

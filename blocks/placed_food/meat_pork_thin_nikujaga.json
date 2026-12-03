@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_pork_thin_nikujaga",
+      "minecraft:geometry": "geometry.food3d_meat_pork_shoulder_pot_au_feu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_pork_thin_nikujaga",
+          "texture": "placed_food_meat_pork_shoulder_pot_au_feu",
           "render_method": "alpha_test"
         }
       }

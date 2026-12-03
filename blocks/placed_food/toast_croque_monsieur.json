@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_toast_croque_monsieur",
+      "minecraft:geometry": "geometry.food3d_fruit_apple_jam_toast",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_toast_croque_monsieur",
+          "texture": "placed_food_fruit_apple_jam_toast",
           "render_method": "alpha_test"
         }
       }

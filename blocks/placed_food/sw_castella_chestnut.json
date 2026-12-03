@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_castella_chestnut",
+      "minecraft:geometry": "geometry.food3d_sw_castella_matcha",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_castella_chestnut",
+          "texture": "placed_food_sw_castella_matcha",
           "render_method": "alpha_test"
         }
       }

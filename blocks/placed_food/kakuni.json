@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_kakuni",
+      "minecraft:geometry": "geometry.food3d_goulash",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_kakuni",
+          "texture": "placed_food_goulash",
           "render_method": "alpha_test"
         }
       }

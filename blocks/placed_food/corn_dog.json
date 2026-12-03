@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_corn_dog",
+      "minecraft:geometry": "geometry.food3d_korean_corn_dog",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_corn_dog",
+          "texture": "placed_food_korean_corn_dog",
           "render_method": "alpha_test"
         }
       }

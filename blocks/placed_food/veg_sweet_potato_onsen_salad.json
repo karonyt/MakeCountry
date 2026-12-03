@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_sweet_potato_onsen_salad",
+      "minecraft:geometry": "geometry.food3d_veg_sweet_potato_mayo_salad",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_sweet_potato_onsen_salad",
+          "texture": "placed_food_veg_sweet_potato_mayo_salad",
           "render_method": "alpha_test"
         }
       }

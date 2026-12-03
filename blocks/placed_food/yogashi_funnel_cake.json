@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_yogashi_funnel_cake",
+      "minecraft:geometry": "geometry.food3d_pasta_penne_tomato",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_yogashi_funnel_cake",
+          "texture": "placed_food_pasta_penne_tomato",
           "render_method": "alpha_test"
         }
       }

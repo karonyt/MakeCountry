@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_paprika_kinpira",
+      "minecraft:geometry": "geometry.food3d_veg_eggplant_nukazuke",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_paprika_kinpira",
+          "texture": "placed_food_veg_eggplant_nukazuke",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_w3_okara_ni",
+      "minecraft:geometry": "geometry.food3d_veg_eggplant_nukazuke",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_w3_okara_ni",
+          "texture": "placed_food_veg_eggplant_nukazuke",
           "render_method": "alpha_test"
         }
       }

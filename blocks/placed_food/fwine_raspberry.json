@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fwine_raspberry",
+      "minecraft:geometry": "geometry.food3d_fwine_cherry",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fwine_raspberry",
+          "texture": "placed_food_fwine_cherry",
           "render_method": "blend"
         }
       }

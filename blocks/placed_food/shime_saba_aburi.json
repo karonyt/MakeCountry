@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_shime_saba_aburi",
+      "minecraft:geometry": "geometry.food3d_w3_gravlax",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_shime_saba_aburi",
+          "texture": "placed_food_w3_gravlax",
           "render_method": "alpha_test"
         }
       }

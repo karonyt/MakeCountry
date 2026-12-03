@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_curry_ebi_fry",
+      "minecraft:geometry": "geometry.food3d_curry_seafood_cheese",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_curry_ebi_fry",
+          "texture": "placed_food_curry_seafood_cheese",
           "render_method": "alpha_test"
         }
       }

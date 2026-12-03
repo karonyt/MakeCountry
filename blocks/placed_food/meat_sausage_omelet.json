@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_sausage_omelet",
+      "minecraft:geometry": "geometry.food3d_veg_paprika_omelet",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_sausage_omelet",
+          "texture": "placed_food_veg_paprika_omelet",
           "render_method": "alpha_test"
         }
       }

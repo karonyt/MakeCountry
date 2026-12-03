@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_zosui",
+      "minecraft:geometry": "geometry.food3d_okayu_ume",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_zosui",
+          "texture": "placed_food_okayu_ume",
           "render_method": "alpha_test"
         }
       }

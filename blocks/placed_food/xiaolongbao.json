@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_xiaolongbao",
+      "minecraft:geometry": "geometry.food3d_momo",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_xiaolongbao",
+          "texture": "placed_food_momo",
           "render_method": "alpha_test"
         }
       }

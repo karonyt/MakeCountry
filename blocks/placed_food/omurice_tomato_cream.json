@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_omurice_tomato_cream",
+      "minecraft:geometry": "geometry.food3d_western_omelet",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_omurice_tomato_cream",
+          "texture": "placed_food_western_omelet",
           "render_method": "alpha_test"
         }
       }

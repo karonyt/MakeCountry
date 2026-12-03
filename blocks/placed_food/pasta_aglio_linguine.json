@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_pasta_aglio_linguine",
+      "minecraft:geometry": "geometry.food3d_mussel_pasta",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_pasta_aglio_linguine",
+          "texture": "placed_food_mussel_pasta",
           "render_method": "alpha_test"
         }
       }

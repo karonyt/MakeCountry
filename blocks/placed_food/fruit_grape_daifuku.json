@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_grape_daifuku",
+      "minecraft:geometry": "geometry.food3d_wagashi_kibi_dango",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_grape_daifuku",
+          "texture": "placed_food_wagashi_kibi_dango",
           "render_method": "alpha_test"
         }
       }

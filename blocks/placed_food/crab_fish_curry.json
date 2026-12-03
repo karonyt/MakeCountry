@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_crab_fish_curry",
+      "minecraft:geometry": "geometry.food3d_niku_dofu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_crab_fish_curry",
+          "texture": "placed_food_niku_dofu",
           "render_method": "alpha_test"
         }
       }

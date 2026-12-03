@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_dimsum_char_siu_bao",
+      "minecraft:geometry": "geometry.food3d_momo",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_dimsum_char_siu_bao",
+          "texture": "placed_food_momo",
           "render_method": "alpha_test"
         }
       }

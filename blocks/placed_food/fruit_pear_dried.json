@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_pear_dried",
+      "minecraft:geometry": "geometry.food3d_veg_taro_dengaku",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_pear_dried",
+          "texture": "placed_food_veg_taro_dengaku",
           "render_method": "alpha_test"
         }
       }

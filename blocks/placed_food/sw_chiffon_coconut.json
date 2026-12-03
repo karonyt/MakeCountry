@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_chiffon_coconut",
+      "minecraft:geometry": "geometry.food3d_sw_chiffon_milk",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_chiffon_coconut",
+          "texture": "placed_food_sw_chiffon_milk",
           "render_method": "alpha_test"
         }
       }

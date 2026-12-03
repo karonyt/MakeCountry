@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_pasta_bolognese_penne",
+      "minecraft:geometry": "geometry.food3d_pasta_pesto_fettuccine",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_pasta_bolognese_penne",
+          "texture": "placed_food_pasta_pesto_fettuccine",
           "render_method": "alpha_test"
         }
       }

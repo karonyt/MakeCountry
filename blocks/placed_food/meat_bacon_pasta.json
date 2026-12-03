@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_bacon_pasta",
+      "minecraft:geometry": "geometry.food3d_meat_mince_pasta",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_bacon_pasta",
+          "texture": "placed_food_meat_mince_pasta",
           "render_method": "alpha_test"
         }
       }

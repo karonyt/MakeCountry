@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_popcorn_matcha",
+      "minecraft:geometry": "geometry.food3d_popcorn_chili",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_popcorn_matcha",
+          "texture": "placed_food_popcorn_chili",
           "render_method": "alpha_test"
         }
       }

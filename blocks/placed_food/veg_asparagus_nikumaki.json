@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_asparagus_nikumaki",
+      "minecraft:geometry": "geometry.food3d_veg_potato_bacon_roll",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_asparagus_nikumaki",
+          "texture": "placed_food_veg_potato_bacon_roll",
           "render_method": "alpha_test"
         }
       }

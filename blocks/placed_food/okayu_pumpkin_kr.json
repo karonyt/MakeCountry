@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_okayu_pumpkin_kr",
+      "minecraft:geometry": "geometry.food3d_okayu_tamago",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_okayu_pumpkin_kr",
+          "texture": "placed_food_okayu_tamago",
           "render_method": "alpha_test"
         }
       }

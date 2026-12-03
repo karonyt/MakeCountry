@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_ham_katsu",
+      "minecraft:geometry": "geometry.food3d_meat_chicken_thigh_katsu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_ham_katsu",
+          "texture": "placed_food_meat_chicken_thigh_katsu",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_dango_sweet_potato",
+      "minecraft:geometry": "geometry.food3d_sw_dango_yuzu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_dango_sweet_potato",
+          "texture": "placed_food_sw_dango_yuzu",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_toso",
+      "minecraft:geometry": "geometry.food3d_tamagozake",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_toso",
+          "texture": "placed_food_tamagozake",
           "render_method": "alpha_test"
         }
       }

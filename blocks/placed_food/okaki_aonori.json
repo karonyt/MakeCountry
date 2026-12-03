@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_okaki_aonori",
+      "minecraft:geometry": "geometry.food3d_hijiki_ni",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_okaki_aonori",
+          "texture": "placed_food_hijiki_ni",
           "render_method": "alpha_test"
         }
       }

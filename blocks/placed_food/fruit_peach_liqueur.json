@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_fruit_peach_liqueur",
+      "minecraft:geometry": "geometry.food3d_coffee_milk",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_fruit_peach_liqueur",
+          "texture": "placed_food_coffee_milk",
           "render_method": "blend"
         }
       }

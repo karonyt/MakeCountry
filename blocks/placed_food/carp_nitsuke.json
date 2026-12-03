@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_carp_nitsuke",
+      "minecraft:geometry": "geometry.food3d_grouper_nitsuke",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_carp_nitsuke",
+          "texture": "placed_food_grouper_nitsuke",
           "render_method": "alpha_test"
         }
       }

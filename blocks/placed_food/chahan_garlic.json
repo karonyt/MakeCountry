@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_chahan_garlic",
+      "minecraft:geometry": "geometry.food3d_sw_karinto_sweet_potato",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_chahan_garlic",
+          "texture": "placed_food_sw_karinto_sweet_potato",
           "render_method": "alpha_test"
         }
       }

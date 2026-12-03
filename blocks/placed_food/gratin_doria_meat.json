@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_gratin_doria_meat",
+      "minecraft:geometry": "geometry.food3d_veg_zucchini_ajillo",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_gratin_doria_meat",
+          "texture": "placed_food_veg_zucchini_ajillo",
           "render_method": "alpha_test"
         }
       }

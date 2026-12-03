@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_soupx_cabbage_bacon",
+      "minecraft:geometry": "geometry.food3d_veg_celery_soup_chinese",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_soupx_cabbage_bacon",
+          "texture": "placed_food_veg_celery_soup_chinese",
           "render_method": "alpha_test"
         }
       }

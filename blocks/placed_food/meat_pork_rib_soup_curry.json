@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_pork_rib_soup_curry",
+      "minecraft:geometry": "geometry.food3d_w3_vindaloo",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_pork_rib_soup_curry",
+          "texture": "placed_food_w3_vindaloo",
           "render_method": "alpha_test"
         }
       }

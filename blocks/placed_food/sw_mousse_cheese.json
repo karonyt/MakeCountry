@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_mousse_cheese",
+      "minecraft:geometry": "geometry.food3d_fruit_coconut_jelly",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_mousse_cheese",
+          "texture": "placed_food_fruit_coconut_jelly",
           "render_method": "blend"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_bbq_ribs",
+      "minecraft:geometry": "geometry.food3d_w3_steak_frites",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_bbq_ribs",
+          "texture": "placed_food_w3_steak_frites",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_iced_coffee",
+      "minecraft:geometry": "geometry.food3d_irish_coffee",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_iced_coffee",
+          "texture": "placed_food_irish_coffee",
           "render_method": "blend"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_buri_nitsuke",
+      "minecraft:geometry": "geometry.food3d_saury_nitsuke",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_buri_nitsuke",
+          "texture": "placed_food_saury_nitsuke",
           "render_method": "alpha_test"
         }
       }

@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_veg_okra_gomaae",
+      "minecraft:geometry": "geometry.food3d_veg_carrot_kinpira",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_veg_okra_gomaae",
+          "texture": "placed_food_veg_carrot_kinpira",
           "render_method": "alpha_test"
         }
       }

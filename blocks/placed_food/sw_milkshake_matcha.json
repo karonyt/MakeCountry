@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_milkshake_matcha",
+      "minecraft:geometry": "geometry.food3d_cream_soda",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_milkshake_matcha",
+          "texture": "placed_food_cream_soda",
           "render_method": "blend"
         }
       }

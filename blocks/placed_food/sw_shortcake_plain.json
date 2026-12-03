@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sw_shortcake_plain",
+      "minecraft:geometry": "geometry.food3d_yogashi_baked_alaska",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sw_shortcake_plain",
+          "texture": "placed_food_yogashi_baked_alaska",
           "render_method": "alpha_test"
         }
       }

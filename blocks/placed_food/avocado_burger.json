@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_avocado_burger",
+      "minecraft:geometry": "geometry.food3d_lamb_burger",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_avocado_burger",
+          "texture": "placed_food_lamb_burger",
           "render_method": "alpha_test"
         }
       }

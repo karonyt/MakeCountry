@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_sea_urchin_gunkan",
+      "minecraft:geometry": "geometry.food3d_ikura_sushi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_sea_urchin_gunkan",
+          "texture": "placed_food_ikura_sushi",
           "render_method": "alpha_test"
         }
       }

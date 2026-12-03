@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_hong_kong_milk_tea",
+      "minecraft:geometry": "geometry.food3d_coffx_cafe_de_olla",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_hong_kong_milk_tea",
+          "texture": "placed_food_coffx_cafe_de_olla",
           "render_method": "alpha_test"
         }
       }

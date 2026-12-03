@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_set_hoikoro_teishoku",
+      "minecraft:geometry": "geometry.food3d_set_tonteki_teishoku",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_set_hoikoro_teishoku",
+          "texture": "placed_food_set_tonteki_teishoku",
           "render_method": "alpha_test"
         }
       }

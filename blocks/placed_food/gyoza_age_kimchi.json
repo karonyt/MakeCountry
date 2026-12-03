@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_gyoza_age_kimchi",
+      "minecraft:geometry": "geometry.food3d_gyoza_age_shiso",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_gyoza_age_kimchi",
+          "texture": "placed_food_gyoza_age_shiso",
           "render_method": "alpha_test"
         }
       }

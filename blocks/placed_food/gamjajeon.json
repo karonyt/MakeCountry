@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_gamjajeon",
+      "minecraft:geometry": "geometry.food3d_croquette",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_gamjajeon",
+          "texture": "placed_food_croquette",
           "render_method": "alpha_test"
         }
       }

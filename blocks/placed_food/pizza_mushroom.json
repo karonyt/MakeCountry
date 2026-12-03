@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_pizza_mushroom",
+      "minecraft:geometry": "geometry.food3d_hawaiian_pizza",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_pizza_mushroom",
+          "texture": "placed_food_hawaiian_pizza",
           "render_method": "alpha_test"
         }
       }

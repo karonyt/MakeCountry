@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_meat_pork_loin_kushikatsu",
+      "minecraft:geometry": "geometry.food3d_meat_chicken_breast_kushikatsu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_meat_pork_loin_kushikatsu",
+          "texture": "placed_food_meat_chicken_breast_kushikatsu",
           "render_method": "alpha_test"
         }
       }

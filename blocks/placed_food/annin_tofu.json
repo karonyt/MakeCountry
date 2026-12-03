@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_annin_tofu",
+      "minecraft:geometry": "geometry.food3d_fruit_peach_compote",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_annin_tofu",
+          "texture": "placed_food_fruit_peach_compote",
           "render_method": "blend"
         }
       }

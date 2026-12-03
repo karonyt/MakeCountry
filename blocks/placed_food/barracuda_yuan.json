@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_barracuda_yuan",
+      "minecraft:geometry": "geometry.food3d_tai_yuan",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_barracuda_yuan",
+          "texture": "placed_food_tai_yuan",
           "render_method": "alpha_test"
         }
       }

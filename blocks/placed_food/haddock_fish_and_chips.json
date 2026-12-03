@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_haddock_fish_and_chips",
+      "minecraft:geometry": "geometry.food3d_pollock_fish_and_chips",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_haddock_fish_and_chips",
+          "texture": "placed_food_pollock_fish_and_chips",
           "render_method": "alpha_test"
         }
       }

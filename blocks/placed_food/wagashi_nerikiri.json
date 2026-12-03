@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_wagashi_nerikiri",
+      "minecraft:geometry": "geometry.food3d_meat_chicken_wing_tandoori",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_wagashi_nerikiri",
+          "texture": "placed_food_meat_chicken_wing_tandoori",
           "render_method": "alpha_test"
         }
       }

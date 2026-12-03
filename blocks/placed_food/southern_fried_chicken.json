@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_southern_fried_chicken",
+      "minecraft:geometry": "geometry.food3d_onion_rings",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_southern_fried_chicken",
+          "texture": "placed_food_onion_rings",
           "render_method": "alpha_test"
         }
       }

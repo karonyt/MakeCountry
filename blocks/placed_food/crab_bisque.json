@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_crab_bisque",
+      "minecraft:geometry": "geometry.food3d_veg_beet_potage",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_crab_bisque",
+          "texture": "placed_food_veg_beet_potage",
           "render_method": "alpha_test"
         }
       }

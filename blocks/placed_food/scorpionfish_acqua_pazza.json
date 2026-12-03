@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_scorpionfish_acqua_pazza",
+      "minecraft:geometry": "geometry.food3d_tai_acqua_pazza",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_scorpionfish_acqua_pazza",
+          "texture": "placed_food_tai_acqua_pazza",
           "render_method": "alpha_test"
         }
       }

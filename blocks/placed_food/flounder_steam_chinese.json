@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_flounder_steam_chinese",
+      "minecraft:geometry": "geometry.food3d_sea_bass_steam_chinese",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_flounder_steam_chinese",
+          "texture": "placed_food_sea_bass_steam_chinese",
           "render_method": "alpha_test"
         }
       }

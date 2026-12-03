@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_crab_aqua_rice",
+      "minecraft:geometry": "geometry.food3d_lobster_aqua_rice",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_crab_aqua_rice",
+          "texture": "placed_food_lobster_aqua_rice",
           "render_method": "alpha_test"
         }
       }

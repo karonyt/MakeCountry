@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_oolong_hai",
+      "minecraft:geometry": "geometry.food3d_sour_yuzu",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_oolong_hai",
+          "texture": "placed_food_sour_yuzu",
           "render_method": "blend"
         }
       }

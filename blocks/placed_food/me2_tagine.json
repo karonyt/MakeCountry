@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_me2_tagine",
+      "minecraft:geometry": "geometry.food3d_w3_acai_bowl",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_me2_tagine",
+          "texture": "placed_food_w3_acai_bowl",
           "render_method": "alpha_test"
         }
       }

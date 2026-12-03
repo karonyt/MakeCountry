@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_grouper_sashimi",
+      "minecraft:geometry": "geometry.food3d_rockfish_sashimi",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_grouper_sashimi",
+          "texture": "placed_food_rockfish_sashimi",
           "render_method": "alpha_test"
         }
       }

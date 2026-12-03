@@ -46,10 +46,10 @@
         ]
       },
       "minecraft:light_dampening": 0,
-      "minecraft:geometry": "geometry.food3d_karaage",
+      "minecraft:geometry": "geometry.food3d_veg_burdock_karaage",
       "minecraft:material_instances": {
         "*": {
-          "texture": "placed_food_karaage",
+          "texture": "placed_food_veg_burdock_karaage",
           "render_method": "alpha_test"
         }
       }
