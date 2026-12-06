@@ -51,6 +51,8 @@ function denied(player: Player, block: Block, permission: 'place' | 'break') {
 }
 
 function place(player: Player, below: Block, slot: number, held: ItemStack) {
+    const mode = player.getGameMode();
+    if (mode === GameMode.Adventure || mode === GameMode.Spectator) return;
     const blockId = PLACEABLE_FOOD_BLOCKS[held.typeId];
     const target = below.above();
     if (!blockId || !target || !target.isAir) return;
@@ -102,6 +104,9 @@ world.beforeEvents.playerInteractWithBlock.subscribe((event) => {
     const item = event.itemStack;
     if (!event.isFirstEvent || !item || !PLACEABLE_FOOD_BLOCKS[item.typeId]) return;
     if (!event.player.isSneaking || event.blockFace !== Direction.Up) return;
+    // 冒険・観戦モード (ロビーなど) では置かない。置けても本人が壊せず残ってしまう (2026-12-07 #1513)。そのまま食べる動きに任せる
+    const mode = event.player.getGameMode();
+    if (mode === GameMode.Adventure || mode === GameMode.Spectator) return;
     event.cancel = true;
     const { player, block } = event;
     const slot = player.selectedSlotIndex;
