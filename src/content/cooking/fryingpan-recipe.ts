@@ -27,8 +27,8 @@ export const FryingPanRecipes = {
         result: "minecraft:cooked_beef",
         needHeat: [50, 80],
         maxSeasonings: 5,
-        baseMoney: 0.5,
-        baseXp: 0.05,
+        baseMoney: 5,
+        baseXp: 5,
         baseActions: 7,
         requiredLevel: 1
     },
@@ -45,8 +45,8 @@ export const FryingPanRecipes = {
         result: "minecraft:cooked_porkchop",
         needHeat: [65, 95],
         maxSeasonings: 5,
-        baseMoney: 0.5,
-        baseXp: 0.05,
+        baseMoney: 5,
+        baseXp: 5,
         baseActions: 7,
         requiredLevel: 1
     },
@@ -63,8 +63,8 @@ export const FryingPanRecipes = {
         , result: "minecraft:cooked_cod",
         needHeat: [40, 70],
         maxSeasonings: 5,
-        baseMoney: 0.5,
-        baseXp: 0.05,
+        baseMoney: 5,
+        baseXp: 5,
         baseActions: 5,
         requiredLevel: 3
     },
@@ -87,8 +87,8 @@ export const FryingPanRecipes = {
         , result: "mc:meatsauce",
         needHeat: [115, 145],
         maxSeasonings: 5,
-        baseMoney: 2,
-        baseXp: 0.5,
+        baseMoney: 20,
+        baseXp: 50,
         baseActions: 9,
         requiredLevel: 4
     },

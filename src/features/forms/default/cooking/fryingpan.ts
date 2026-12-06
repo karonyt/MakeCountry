@@ -1045,9 +1045,9 @@ function finish(player: any) {
                 random *
                 job.getReward(level) *
                 buff.getMultiplier("chef") *
-                50
+                5 // 11/24 の料理の作り直しで baseMoney/baseXp が他の調理器具と同じ桁になったので、昔の ×50・×100 をやめてオーブン・鍋とそろえる (2026-12-06)
             ) / 100;
-        const xpReward = recipe.baseXp * mul * 100 * Math.min(pan.quantity, 25) * buff.getMultiplier("chef"); // 職業ブーストを経験値にも (2026-11-21)
+        const xpReward = recipe.baseXp * mul * Math.min(pan.quantity, 25) * buff.getMultiplier("chef"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "chef", money: reward, xp: xpReward, rank, display: "cooking" };
     }, () => {
         consume(player, pan.scaledIngredients);
