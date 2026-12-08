@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:buckwheat",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "catalog_buckwheat"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:buckwheat_crop",
+        "use_on": [
+          "farmland"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:copper_spring",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "copper_spring",
+      "minecraft:display_name": {
+        "value": "item.mc:copper_spring"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:use_modifiers": {
+        "use_duration": 0.1,
+        "movement_modifier": 1
+      },
+      "minecraft:interact_button": true
+    }
+  }
+}

@@ -581,5 +581,160 @@ export const MineralChemistryRecipes = {
     "targetPH": 7,
     "baseMoney": 70,
     "baseXp": 42
+  },
+  "redstone_paste": {
+    "name": "mc:redstone_paste",
+    "result": {
+      "id": "mc:redstone_paste",
+      "count": 4
+    },
+    "reactionType": "precipitation",
+    "requiredLevel": 10,
+    "baseActions": 22,
+    "ingredients": {
+      "minecraft:redstone": 16,
+      "mc:gold_leaf": 1,
+      "mc:water_beaker": 1
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "targetPH": 7,
+    "baseMoney": 20,
+    "baseXp": 60
+  },
+  "gold_catalyst": {
+    "name": "mc:gold_catalyst",
+    "result": {
+      "id": "mc:gold_catalyst",
+      "count": 2
+    },
+    "reactionType": "reduction",
+    "requiredLevel": 14,
+    "baseActions": 26,
+    "ingredients": {
+      "minecraft:gold_block": 40,
+      "minecraft:redstone": 6,
+      "minecraft:quartz": 1
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "baseMoney": 28,
+    "baseXp": 84
+  },
+  "diamond_grit": {
+    "name": "mc:diamond_grit",
+    "result": {
+      "id": "mc:diamond_grit",
+      "count": 3
+    },
+    "reactionType": "decomposition",
+    "requiredLevel": 18,
+    "baseActions": 28,
+    "ingredients": {
+      "minecraft:diamond": 2
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "baseMoney": 36,
+    "baseXp": 108
+  },
+  "calcined_flint": {
+    "name": "mc:calcined_flint",
+    "result": {
+      "id": "mc:calcined_flint",
+      "count": 4
+    },
+    "reactionType": "decomposition",
+    "requiredLevel": 4,
+    "baseActions": 16,
+    "ingredients": {
+      "minecraft:flint": 8
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "baseMoney": 8,
+    "baseXp": 24
+  },
+  "amethyst_resonator": {
+    "name": "mc:amethyst_resonator",
+    "result": {
+      "id": "mc:amethyst_resonator",
+      "count": 2
+    },
+    "reactionType": "precipitation",
+    "requiredLevel": 16,
+    "baseActions": 28,
+    "ingredients": {
+      "minecraft:amethyst_shard": 12,
+      "minecraft:redstone": 4,
+      "mc:water_beaker": 1
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "targetPH": 7,
+    "baseMoney": 32,
+    "baseXp": 96
+  },
+  "circuit_board": {
+    "name": "mc:circuit_board",
+    "result": {
+      "id": "mc:circuit_board",
+      "count": 1
+    },
+    "reactionType": "polymerization",
+    "requiredLevel": 22,
+    "baseActions": 28,
+    "ingredients": {
+      "mc:copper_wire": 4,
+      "mc:gold_contact": 2,
+      "mc:redstone_paste": 2,
+      "mc:polyethylene_pellet": 2
+    },
+    "catalysts": {
+      "mc:silver_catalyst": 3,
+      "mc:platinum_catalyst": 5
+    },
+    "maxCatalysts": 1,
+    "optimalTemperature": [
+      80,
+      120
+    ],
+    "baseMoney": 44,
+    "baseXp": 132
   }
 };

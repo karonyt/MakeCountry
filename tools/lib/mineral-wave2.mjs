@@ -32,6 +32,18 @@ export const extraMaterials = {
   glow_pigment:['発光顔料','Luminous Pigment',[141,202,229]],
   garnet_abrasive:['柘榴石研磨材','Garnet Abrasive',[188,84,100]],
   abrasive_steel:['研磨強化鋼','Abrasive Steel',[161,114,135]],
+  // Precious-material sinks (2026-11-18): gold, copper, redstone and diamond pile up unused.
+  copper_wire:['銅線','Copper Wire',[196,112,64]],
+  gold_leaf:['金箔','Gold Leaf',[236,196,70]],
+  gold_contact:['金の接点','Gold Contact',[222,178,60]],
+  gold_brazing_alloy:['金銅ろう合金','Gold-Copper Brazing Alloy',[221,150,70]],
+  gold_catalyst:['金触媒','Gold Catalyst',[240,205,90]],
+  redstone_paste:['導電ペースト','Conductive Paste',[190,40,40]],
+  circuit_board:['回路基板','Circuit Board',[52,120,72]],
+  diamond_grit:['ダイヤ砥粒','Diamond Grit',[120,225,220]],
+  calcined_flint:['焼成火打石','Calcined Flint',[200,200,190]],
+  amethyst_resonator:['アメジスト共鳴結晶','Amethyst Resonator',[170,110,220]],
+  netherite_temper:['ネザライト焼入れ剤','Netherite Tempering Agent',[80,70,75]],
 };
 export const extraTerrain = {
   sulfur_stone:['硫黄石','Sulfur Stone',[170,158,75]], sulfur_stone_bricks:['硫黄石レンガ','Sulfur Stone Bricks',[170,158,75],'bricks'],
@@ -96,6 +108,11 @@ export const extraForge = [
  ['fluorite_heatproof_glass','borosilicate_glass',14,[['silica_powder',3],['fluorspar_flux',1]],6],
  ['fluorite_stainless','stainless_steel',22,[['chromium_ingot',1],['nickel_ingot',1],['iron_alloy',3],['fluorspar_flux',1]],5],
  ['porcelain_beaker','beaker',12,[['porcelain_mix',2]],4],
+ ['copper_wire','copper_wire',6,[['minecraft:copper_ingot',6]],4],
+ ['gold_leaf','gold_leaf',8,[['minecraft:gold_block',48]],4],
+ ['gold_brazing_alloy','gold_brazing_alloy',12,[['minecraft:gold_block',32],['minecraft:copper_ingot',8],['calcined_flint',2]],2],
+ ['gold_contact','gold_contact',14,[['gold_leaf',2],['copper_wire',2],['minecraft:gold_block',16]],2],
+ ['netherite_temper','netherite_temper',30,[['minecraft:netherite_ingot',1],['minecraft:gold_block',16],['diamond_grit',1]],3],
 ];
 export const extraChemistry = [
  ['pyrite_sulfur','sulfur',8,[['pyrite',2],['oxygen_gas',1]],3,'decomposition'],
@@ -112,4 +129,34 @@ export const extraChemistry = [
  ['lithium_catalyst','lithium_catalyst',24,[['lithium_ingot',1],['silica_powder',2]],6,'decomposition'],
  ['lithium_polymer','polyethylene_pellet',30,[['ethylene',4],['lithium_catalyst',1]],14,'polymerization'],
  ['gypsum_fertilizer','phosphate_fertilizer',14,[['apatite',2],['fine_plaster',2],['sulfuric_acid',1]],6,'neutralization'],
+ ['redstone_paste','redstone_paste',10,[['minecraft:redstone',16],['gold_leaf',1],['water_beaker',1]],4,'precipitation'],
+ ['gold_catalyst','gold_catalyst',14,[['minecraft:gold_block',40],['minecraft:redstone',6],['minecraft:quartz',1]],2,'reduction'],
+ ['diamond_grit','diamond_grit',18,[['minecraft:diamond',2]],3,'decomposition'],
+ ['calcined_flint','calcined_flint',4,[['minecraft:flint',8]],4,'decomposition'],
+ ['amethyst_resonator','amethyst_resonator',16,[['minecraft:amethyst_shard',12],['minecraft:redstone',4],['water_beaker',1]],2,'precipitation'],
+ ['circuit_board','circuit_board',22,[['copper_wire',4],['gold_contact',2],['redstone_paste',2],['polyethylene_pellet',2]],1,'polymerization'],
 ];
+// Everyday consumables (2026-11-18). Behaviour: src/features/items/everyday-tools.ts.
+export const utilityItems = {
+  gold_magnet:['金の磁石','Gold Magnet',[236,196,70],'magnet'],
+  redstone_accelerator:['俊足の加速器','Swiftness Accelerator',[200,40,40],'device'],
+  diamond_ward_charm:['ダイヤの守り護符','Diamond Ward Charm',[110,220,215],'charm'],
+  netherite_repair_kit:['ネザライトの万能修理キット','Netherite Repair Kit',[85,72,78],'kit'],
+  copper_spring:['銅のばね','Copper Spring',[196,112,64],'spring'],
+  gold_night_goggles:['金縁の暗視ゴーグル','Gold-Rimmed Night Goggles',[232,190,60],'goggles'],
+  conduit_lamp:['潮の導灯','Tide Lamp',[60,170,230],'device'],
+  // 2026-11-18 要望: 整地用の重いコストの採掘道具（3x3・燃料は導電ペースト）
+  redstone_drill_pickaxe:['レッドストーンドリル','Redstone Drill',[200,40,40],'drill'],
+};
+extraForge.push(
+ ['gold_magnet','gold_magnet',16,[['minecraft:gold_block',32],['copper_wire',4],['redstone_paste',2],['circuit_board',1]],4],
+ ['redstone_accelerator','redstone_accelerator',14,[['minecraft:redstone',24],['minecraft:gold_block',16],['copper_wire',2],['circuit_board',1]],2],
+ ['diamond_ward_charm','diamond_ward_charm',20,[['diamond_grit',3],['minecraft:gold_block',24],['calcined_flint',4],['circuit_board',1]],2],
+ ['netherite_repair_kit','netherite_repair_kit',32,[['minecraft:netherite_ingot',1],['netherite_temper',1],['minecraft:gold_block',32],['diamond_grit',2],['circuit_board',1]],2],
+ ['copper_spring','copper_spring',10,[['minecraft:copper_ingot',16],['minecraft:redstone',8],['calcined_flint',2],['circuit_board',1]],2],
+ ['gold_night_goggles','gold_night_goggles',12,[['minecraft:gold_block',24],['minecraft:glass',2],['minecraft:redstone',6],['circuit_board',1]],2],
+ ['conduit_lamp','conduit_lamp',24,[['diamond_grit',1],['minecraft:gold_block',16],['copper_wire',4],['redstone_paste',1],['circuit_board',1]],2],
+ ['redstone_drill_pickaxe','redstone_drill_pickaxe',40,[['minecraft:netherite_ingot',2],['circuit_board',4],['netherite_temper',2],['diamond_grit',4],['copper_spring',2],['minecraft:gold_block',64]],1],
+);
+// These sinks reward profession XP rather than money so melting surplus metal does not print currency.
+export const preciousSinkRecipeIds = ['copper_wire','gold_leaf','gold_brazing_alloy','gold_contact','redstone_paste','gold_catalyst','diamond_grit','circuit_board','calcined_flint','amethyst_resonator','netherite_temper',...Object.keys(utilityItems)];

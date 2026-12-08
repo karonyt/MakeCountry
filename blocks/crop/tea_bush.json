@@ -1,0 +1,118 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mc:tea_bush",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      },
+      "states": {
+        "mc:growth_stage": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.6
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:flammable": {
+        "catch_chance_modifier": 30,
+        "destroy_chance_modifier": 60
+      },
+      "minecraft:light_dampening": 1,
+      "minecraft:map_color": "#2c6427",
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": [
+              "up"
+            ],
+            "block_filter": [
+              "grass_block",
+              "dirt",
+              "farmland",
+              "podzol"
+            ]
+          }
+        ]
+      },
+      "minecraft:loot": "loot_tables/blocks/tea_bush.json",
+      "minecraft:custom_components": [
+        "mc:grow",
+        "mc:tea_bush"
+      ]
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('mc:growth_stage') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "tea_bush_side",
+              "render_method": "alpha_test"
+            },
+            "up": {
+              "texture": "tea_bush_top_0",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('mc:growth_stage') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "tea_bush_side",
+              "render_method": "alpha_test"
+            },
+            "up": {
+              "texture": "tea_bush_top_1",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('mc:growth_stage') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "tea_bush_side",
+              "render_method": "alpha_test"
+            },
+            "up": {
+              "texture": "tea_bush_top_2",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('mc:growth_stage') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "tea_bush_side_buds",
+              "render_method": "alpha_test"
+            },
+            "up": {
+              "texture": "tea_bush_top_3",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:loot": "loot_tables/blocks/tea_bush_mature.json"
+        }
+      }
+    ]
+  }
+}

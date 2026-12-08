@@ -1,3 +1,4 @@
+import { resolveConsumptionTax } from "@/domain/country/plot-tax.js";
 import { cancelGateTerrainInteraction } from "@/shared/integration/standalone.js";
 import { CommerceActionFormData as ActionFormData, CommerceModalFormData as ModalFormData } from "@/shared/ui/purpose-forms.js";
 import { cancelIncident16BlockEvent } from "@/domain/protection/incident16.js";
@@ -1864,7 +1865,12 @@ function completeShopPurchase(player: Player, barrel: any, dbKey: string, index:
             const countryKey = `country_${chunk.countryId}`;
             const rawCountry = chunk.countryId > 0 ? countries.get(countryKey) : undefined;
             if (rawCountry) {
-                const country = JSON.parse(rawCountry), rate = country.consumptionTax ?? 0;
+                const country = JSON.parse(rawCountry);
+                // プロット・グループに消費税が決めてあれば、国の税率の代わりにそれを使う
+                const rate = resolveConsumptionTax(chunk, country, (id) => {
+                    const rawGroup = new DynamicProperties('plotgroup').get(`plotgroup_${id}`);
+                    return rawGroup ? JSON.parse(rawGroup) : undefined;
+                }).rate;
                 if (typeof rate !== 'number' || !Number.isFinite(rate) || rate < 0 || rate > 100) throw Error('invalid_consumption_tax');
                 taxCents = shopMoneyCents(parseMoneyInput((costCents / 10000) * rate));
                 if (taxCents > costCents) throw Error('barrel_tax_overflow');

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "mc:dark_tea_bag_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "mc:dark_tea_leaves",
+        "count": 2
+      },
+      {
+        "item": "minecraft:paper"
+      },
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "mc:dark_tea_bag",
+      "count": 2
+    }
+  }
+}

@@ -13,6 +13,7 @@ import { applyCountryOwnerChange } from "@/domain/country/relationships/owner.js
 import { deniesIncident16, noticeIncident16 } from "@/domain/protection/incident16.js";
 import { runWithGateTerritoryCheck } from "@/domain/country/gate-territory.js";
 import { deniesNewTerritory } from "@/domain/country/territory-rules-gate.js";
+import { takeFreeIds } from "@/shared/storage/id-counter.js";
 
 function getCountryMemberIds(playerDB: any, countryId: any, listedMembers: any[] = []): string[] {
     const memberIds = new Set(listedMembers.map(String));
@@ -101,9 +102,8 @@ function makeCountryAfterGateCheck(owner: any, reason: any, name: string, invite
         owner.sendMessage({ translate: `not.enough.makecountry.money`, with: [`${config.MoneyName} ${config.MakeCountryCost - ownerData.money}`] });
         return;
     };
-    const idString = world.getDynamicProperty(`countryId`) ?? "1"
-    let id = Number(idString);
-    world.setDynamicProperty(`countryId`, `${id + 1}`);
+    // 使われている番号は飛ばす (12/2 ワールドだけ戻して国 319 が上書きされた)
+    let id = takeFreeIds("countryId")[0];
     // @ts-ignore TS(2345): Argument of type 'number' is not assignable to par... Remove this comment to see the full error message
     if (!chunkData) chunkData = GenerateChunkData(x, z, dimensionId, undefined, id, undefined, false);
     chunkData.countryId = id;
@@ -606,10 +606,11 @@ export function CreateRoleToCountry(countryId: any, name: any, permissions = [],
  * @returns {string} RoleId
  */
 export function CreateRole(roleDatas = [{ name: ``, permissions: [], iconTextureId: `stone`, color: `e` }]) {
-    const roleIdString = world.getDynamicProperty(`roleId`) ?? "1";
-    let id = Number(roleIdString);
+    // 使われている番号は飛ばす (12/2 ワールドだけ戻して役職 1052〜1054 が上書きされた)
+    const ids = takeFreeIds("roleId", roleDatas.length);
     let returns: any = [];
-    roleDatas.forEach(role => {
+    roleDatas.forEach((role, index) => {
+        const id = ids[index];
         const roleData = {
             name: role.name,
             color: `§${role.color}`,
@@ -625,9 +626,7 @@ export function CreateRole(roleDatas = [{ name: ``, permissions: [], iconTexture
         };
         StringifyAndSavePropertyData(`role_${id}`, roleData);
         returns.push(roleData.id);
-        id++
     });
-    world.setDynamicProperty(`roleId`, `${id++}`);
     return returns;
 };
 
@@ -1230,9 +1229,7 @@ export function createPlotGroup(player: any, country: any, name: any, type = "pu
         player.sendMessage({ translate: `cannnot.use.nojoin.country` });
         return;
     };
-    const idString = world.getDynamicProperty(`plotgroupId`) ?? "1"
-    let id = Number(idString);
-    world.setDynamicProperty(`plotgroupId`, `${id + 1}`);
+    let id = takeFreeIds("plotgroupId")[0];
     let countryData = GetAndParsePropertyData(`country_${country}`);
     const plotGroup = countryData?.plotgroup ?? [];
     const plotGroupData = {

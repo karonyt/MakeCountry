@@ -1,1894 +1,2422 @@
 export const SteamerRecipes = {
-    "omochi": {
-        name: "mc:omochi",
-        result: "mc:omochi",
-        requiredLevel: 2,
-        ingredients: { "mc:rice_powder": 2, "mc:water_cup": 1 },
+    // 製茶 1: 摘んだ新芽を蒸気で加熱して、葉の変色(酸化)を止める
+    "steamed_tea_leaves": {
+        name: "mc:steamed_tea_leaves",
+        result: "mc:steamed_tea_leaves",
+        requiredLevel: 1,
+        ingredients: { "mc:tea_shoot": 4 },
+    },
+    // Food catalog start
+    "kamaboko": {
+        "name": "mc:kamaboko",
+        "result": {
+            "id": "mc:kamaboko",
+            "count": 2
+        },
+        "requiredLevel": 86,
+        "ingredients": {
+            "mc:fish_paste": 1
+        }
+    },
+    "naruto": {
+        "name": "mc:naruto",
+        "result": {
+            "id": "mc:naruto",
+            "count": 3
+        },
+        "requiredLevel": 117,
+        "ingredients": {
+            "mc:fish_paste": 1,
+            "minecraft:beetroot": 1
+        }
+    },
+    "rice_paper": {
+        "name": "mc:rice_paper",
+        "result": [
+            {
+                "id": "mc:rice_paper",
+                "count": 6
+            },
+            {
+                "id": "mc:cup",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 99,
+        "ingredients": {
+            "mc:joshinko": 2,
+            "mc:water_cup": 1
+        }
+    },
+    "dango_dough": {
+        "name": "mc:dango_dough",
+        "result": [
+            {
+                "id": "mc:dango_dough",
+                "count": 4
+            },
+            {
+                "id": "mc:cup",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 99,
+        "ingredients": {
+            "mc:joshinko": 2,
+            "mc:water_cup": 1
+        }
+    },
+    "cooked_glutinous_rice": {
+        "name": "mc:cooked_glutinous_rice",
+        "result": [
+            {
+                "id": "mc:cooked_glutinous_rice",
+                "count": 2
+            },
+            {
+                "id": "mc:cup",
+                "count": 1
+            }
+        ],
+        "requiredLevel": 82,
+        "ingredients": {
+            "mc:glutinous_rice": 2,
+            "mc:water_cup": 1
+        }
+    },
+    "rice_cake": {
+        "name": "mc:rice_cake",
+        "result": {
+            "id": "mc:rice_cake",
+            "count": 3
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "mc:joshinko": 2,
+            "mc:salt": 1
+        }
+    },
+    "chawanmushi": {
+        "name": "mc:chawanmushi",
+        "result": {
+            "id": "mc:chawanmushi",
+            "count": 2
+        },
+        "requiredLevel": 175,
+        "ingredients": {
+            "mc:egg_beaten": 1,
+            "mc:awase_dashi": 1,
+            "mc:chicken_breast": 1,
+            "mc:shiitake": 1,
+            "mc:kamaboko": 1,
+            "mc:cup": 1
+        }
+    },
+    "sekihan": {
+        "name": "mc:sekihan",
+        "result": {
+            "id": "mc:sekihan",
+            "count": 2
+        },
+        "requiredLevel": 107,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:adzuki_beans": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "ankimo": {
+        "name": "mc:ankimo",
+        "result": {
+            "id": "mc:ankimo",
+            "count": 2
+        },
+        "requiredLevel": 133,
+        "ingredients": {
+            "mc:anglerfish": 1,
+            "mc:cooking_sake": 1,
+            "mc:ponzu": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "potato_butter_shiokara": {
+        "name": "mc:potato_butter_shiokara",
+        "result": "mc:potato_butter_shiokara",
+        "requiredLevel": 119,
+        "ingredients": {
+            "minecraft:potato": 1,
+            "mc:butter": 1,
+            "mc:shiokara": 1,
+            "mc:plate": 1
+        }
+    },
+    "kashiwa_mochi": {
+        "name": "mc:kashiwa_mochi",
+        "result": {
+            "id": "mc:kashiwa_mochi",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:joshinko": 1,
+            "mc:koshian": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "sakura_mochi": {
+        "name": "mc:sakura_mochi",
+        "result": {
+            "id": "mc:sakura_mochi",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:koshian": 1,
+            "minecraft:sugar": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "chimaki": {
+        "name": "mc:chimaki",
+        "result": {
+            "id": "mc:chimaki",
+            "count": 2
+        },
+        "requiredLevel": 158,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:pork_thin_slices": 1,
+            "mc:shiitake": 1,
+            "mc:bamboo_shoot": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "tsukimi_dango": {
+        "name": "mc:tsukimi_dango",
+        "result": {
+            "id": "mc:tsukimi_dango",
+            "count": 3
+        },
+        "requiredLevel": 73,
+        "ingredients": {
+            "mc:shiratamako": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "ohagi": {
+        "name": "mc:ohagi",
+        "result": {
+            "id": "mc:ohagi",
+            "count": 3
+        },
+        "requiredLevel": 100,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:koshian": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "kinako_ohagi": {
+        "name": "mc:kinako_ohagi",
+        "result": {
+            "id": "mc:kinako_ohagi",
+            "count": 3
+        },
+        "requiredLevel": 100,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:kinako": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
     },
     "steamed_bread": {
-        name: "mc:steamed_bread",
-        result: "mc:steamed_bread",
-        requiredLevel: 100,
-        ingredients: { "minecraft:egg": 1, "mc:bread_material": 1, "minecraft:sugar": 1, "minecraft:potion": 1 },
-    },
-    // Generated food expansion start
-    "steamer_cabbage_wrapped_steam": {
-            "name": "mc:steamer_cabbage_wrapped_steam",
-            "result": "mc:steamer_cabbage_wrapped_steam",
-            "requiredLevel": 283,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_bell_pepper_steam_cake": {
-            "name": "mc:steamer_bell_pepper_steam_cake",
-            "result": "mc:steamer_bell_pepper_steam_cake",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_chicken_steamed_bun": {
-            "name": "mc:steamer_chicken_steamed_bun",
-            "result": "mc:steamer_chicken_steamed_bun",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_chili_dumpling": {
-            "name": "mc:steamer_chili_dumpling",
-            "result": "mc:steamer_chili_dumpling",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_eggplant_mushi_yaki": {
-            "name": "mc:steamer_eggplant_mushi_yaki",
-            "result": "mc:steamer_eggplant_mushi_yaki",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_garlic_shumai": {
-            "name": "mc:steamer_garlic_shumai",
-            "result": "mc:steamer_garlic_shumai",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_ginger_bao": {
-            "name": "mc:steamer_ginger_bao",
-            "result": "mc:steamer_ginger_bao",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_leek_chawanmushi": {
-            "name": "mc:steamer_leek_chawanmushi",
-            "result": "mc:steamer_leek_chawanmushi",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_onion_soft_pudding": {
-            "name": "mc:steamer_onion_soft_pudding",
-            "result": "mc:steamer_onion_soft_pudding",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_spinach_mochi": {
-            "name": "mc:steamer_spinach_mochi",
-            "result": "mc:steamer_spinach_mochi",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_tomato_steamed_bun": {
-            "name": "mc:steamer_tomato_steamed_bun",
-            "result": "mc:steamer_tomato_steamed_bun",
-            "requiredLevel": 284,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bell_pepper_mushi_yaki": {
-            "name": "mc:steamer_bell_pepper_mushi_yaki",
-            "result": "mc:steamer_bell_pepper_mushi_yaki",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_cabbage_soft_pudding": {
-            "name": "mc:steamer_cabbage_soft_pudding",
-            "result": "mc:steamer_cabbage_soft_pudding",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_chicken_dumpling": {
-            "name": "mc:steamer_chicken_dumpling",
-            "result": "mc:steamer_chicken_dumpling",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_chili_shumai": {
-            "name": "mc:steamer_chili_shumai",
-            "result": "mc:steamer_chili_shumai",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_curry_steamed_bun": {
-            "name": "mc:steamer_curry_steamed_bun",
-            "result": "mc:steamer_curry_steamed_bun",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_eggplant_mochi": {
-            "name": "mc:steamer_eggplant_mochi",
-            "result": "mc:steamer_eggplant_mochi",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_garlic_bao": {
-            "name": "mc:steamer_garlic_bao",
-            "result": "mc:steamer_garlic_bao",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_ginger_chawanmushi": {
-            "name": "mc:steamer_ginger_chawanmushi",
-            "result": "mc:steamer_ginger_chawanmushi",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_leek_steam_cake": {
-            "name": "mc:steamer_leek_steam_cake",
-            "result": "mc:steamer_leek_steam_cake",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_pork_steamed_bun": {
-            "name": "mc:steamer_pork_steamed_bun",
-            "result": "mc:steamer_pork_steamed_bun",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_spinach_wrapped_steam": {
-            "name": "mc:steamer_spinach_wrapped_steam",
-            "result": "mc:steamer_spinach_wrapped_steam",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_tomato_dumpling": {
-            "name": "mc:steamer_tomato_dumpling",
-            "result": "mc:steamer_tomato_dumpling",
-            "requiredLevel": 285,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_beef_steamed_bun": {
-            "name": "mc:steamer_beef_steamed_bun",
-            "result": "mc:steamer_beef_steamed_bun",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bell_pepper_mochi": {
-            "name": "mc:steamer_bell_pepper_mochi",
-            "result": "mc:steamer_bell_pepper_mochi",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_chicken_shumai": {
-            "name": "mc:steamer_chicken_shumai",
-            "result": "mc:steamer_chicken_shumai",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_chili_bao": {
-            "name": "mc:steamer_chili_bao",
-            "result": "mc:steamer_chili_bao",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_eggplant_wrapped_steam": {
-            "name": "mc:steamer_eggplant_wrapped_steam",
-            "result": "mc:steamer_eggplant_wrapped_steam",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_leek_mushi_yaki": {
-            "name": "mc:steamer_leek_mushi_yaki",
-            "result": "mc:steamer_leek_mushi_yaki",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_tomato_shumai": {
-            "name": "mc:steamer_tomato_shumai",
-            "result": "mc:steamer_tomato_shumai",
-            "requiredLevel": 286,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_bacon_steamed_bun": {
-            "name": "mc:steamer_bacon_steamed_bun",
-            "result": "mc:steamer_bacon_steamed_bun",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bell_pepper_wrapped_steam": {
-            "name": "mc:steamer_bell_pepper_wrapped_steam",
-            "result": "mc:steamer_bell_pepper_wrapped_steam",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_chicken_bao": {
-            "name": "mc:steamer_chicken_bao",
-            "result": "mc:steamer_chicken_bao",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_curry_dumpling": {
-            "name": "mc:steamer_curry_dumpling",
-            "result": "mc:steamer_curry_dumpling",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_garlic_chawanmushi": {
-            "name": "mc:steamer_garlic_chawanmushi",
-            "result": "mc:steamer_garlic_chawanmushi",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_ginger_steam_cake": {
-            "name": "mc:steamer_ginger_steam_cake",
-            "result": "mc:steamer_ginger_steam_cake",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_pork_dumpling": {
-            "name": "mc:steamer_pork_dumpling",
-            "result": "mc:steamer_pork_dumpling",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_spinach_soft_pudding": {
-            "name": "mc:steamer_spinach_soft_pudding",
-            "result": "mc:steamer_spinach_soft_pudding",
-            "requiredLevel": 287,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_beef_dumpling": {
-            "name": "mc:steamer_beef_dumpling",
-            "result": "mc:steamer_beef_dumpling",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_chili_chawanmushi": {
-            "name": "mc:steamer_chili_chawanmushi",
-            "result": "mc:steamer_chili_chawanmushi",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_curry_shumai": {
-            "name": "mc:steamer_curry_shumai",
-            "result": "mc:steamer_curry_shumai",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_eggplant_soft_pudding": {
-            "name": "mc:steamer_eggplant_soft_pudding",
-            "result": "mc:steamer_eggplant_soft_pudding",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_garlic_steam_cake": {
-            "name": "mc:steamer_garlic_steam_cake",
-            "result": "mc:steamer_garlic_steam_cake",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_ginger_mushi_yaki": {
-            "name": "mc:steamer_ginger_mushi_yaki",
-            "result": "mc:steamer_ginger_mushi_yaki",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_leek_mochi": {
-            "name": "mc:steamer_leek_mochi",
-            "result": "mc:steamer_leek_mochi",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_pork_shumai": {
-            "name": "mc:steamer_pork_shumai",
-            "result": "mc:steamer_pork_shumai",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_tomato_bao": {
-            "name": "mc:steamer_tomato_bao",
-            "result": "mc:steamer_tomato_bao",
-            "requiredLevel": 288,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bacon_dumpling": {
-            "name": "mc:steamer_bacon_dumpling",
-            "result": "mc:steamer_bacon_dumpling",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_beef_shumai": {
-            "name": "mc:steamer_beef_shumai",
-            "result": "mc:steamer_beef_shumai",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_bell_pepper_soft_pudding": {
-            "name": "mc:steamer_bell_pepper_soft_pudding",
-            "result": "mc:steamer_bell_pepper_soft_pudding",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_chicken_chawanmushi": {
-            "name": "mc:steamer_chicken_chawanmushi",
-            "result": "mc:steamer_chicken_chawanmushi",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_chili_steam_cake": {
-            "name": "mc:steamer_chili_steam_cake",
-            "result": "mc:steamer_chili_steam_cake",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_curry_bao": {
-            "name": "mc:steamer_curry_bao",
-            "result": "mc:steamer_curry_bao",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_egg_steamed_bun": {
-            "name": "mc:steamer_egg_steamed_bun",
-            "result": "mc:steamer_egg_steamed_bun",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_garlic_mushi_yaki": {
-            "name": "mc:steamer_garlic_mushi_yaki",
-            "result": "mc:steamer_garlic_mushi_yaki",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_ginger_mochi": {
-            "name": "mc:steamer_ginger_mochi",
-            "result": "mc:steamer_ginger_mochi",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_leek_wrapped_steam": {
-            "name": "mc:steamer_leek_wrapped_steam",
-            "result": "mc:steamer_leek_wrapped_steam",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_pork_bao": {
-            "name": "mc:steamer_pork_bao",
-            "result": "mc:steamer_pork_bao",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_tomato_chawanmushi": {
-            "name": "mc:steamer_tomato_chawanmushi",
-            "result": "mc:steamer_tomato_chawanmushi",
-            "requiredLevel": 289,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_bacon_bao": {
-            "name": "mc:steamer_bacon_bao",
-            "result": "mc:steamer_bacon_bao",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_beef_chawanmushi": {
-            "name": "mc:steamer_beef_chawanmushi",
-            "result": "mc:steamer_beef_chawanmushi",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_cheese_dumpling": {
-            "name": "mc:steamer_cheese_dumpling",
-            "result": "mc:steamer_cheese_dumpling",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_chicken_mushi_yaki": {
-            "name": "mc:steamer_chicken_mushi_yaki",
-            "result": "mc:steamer_chicken_mushi_yaki",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_chili_mochi": {
-            "name": "mc:steamer_chili_mochi",
-            "result": "mc:steamer_chili_mochi",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_egg_shumai": {
-            "name": "mc:steamer_egg_shumai",
-            "result": "mc:steamer_egg_shumai",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_garlic_wrapped_steam": {
-            "name": "mc:steamer_garlic_wrapped_steam",
-            "result": "mc:steamer_garlic_wrapped_steam",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_mushroom_steamed_bun": {
-            "name": "mc:steamer_mushroom_steamed_bun",
-            "result": "mc:steamer_mushroom_steamed_bun",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_tomato_mushi_yaki": {
-            "name": "mc:steamer_tomato_mushi_yaki",
-            "result": "mc:steamer_tomato_mushi_yaki",
-            "requiredLevel": 290,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_bacon_shumai": {
-            "name": "mc:steamer_bacon_shumai",
-            "result": "mc:steamer_bacon_shumai",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_beef_bao": {
-            "name": "mc:steamer_beef_bao",
-            "result": "mc:steamer_beef_bao",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cheese_steamed_bun": {
-            "name": "mc:steamer_cheese_steamed_bun",
-            "result": "mc:steamer_cheese_steamed_bun",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_chili_mushi_yaki": {
-            "name": "mc:steamer_chili_mushi_yaki",
-            "result": "mc:steamer_chili_mushi_yaki",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_curry_steam_cake": {
-            "name": "mc:steamer_curry_steam_cake",
-            "result": "mc:steamer_curry_steam_cake",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_garlic_mochi": {
-            "name": "mc:steamer_garlic_mochi",
-            "result": "mc:steamer_garlic_mochi",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_ginger_soft_pudding": {
-            "name": "mc:steamer_ginger_soft_pudding",
-            "result": "mc:steamer_ginger_soft_pudding",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_pork_steam_cake": {
-            "name": "mc:steamer_pork_steam_cake",
-            "result": "mc:steamer_pork_steam_cake",
-            "requiredLevel": 291,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_chicken_steam_cake": {
-            "name": "mc:steamer_chicken_steam_cake",
-            "result": "mc:steamer_chicken_steam_cake",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_curry_chawanmushi": {
-            "name": "mc:steamer_curry_chawanmushi",
-            "result": "mc:steamer_curry_chawanmushi",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_egg_dumpling": {
-            "name": "mc:steamer_egg_dumpling",
-            "result": "mc:steamer_egg_dumpling",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_ginger_wrapped_steam": {
-            "name": "mc:steamer_ginger_wrapped_steam",
-            "result": "mc:steamer_ginger_wrapped_steam",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_leek_soft_pudding": {
-            "name": "mc:steamer_leek_soft_pudding",
-            "result": "mc:steamer_leek_soft_pudding",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_pork_chawanmushi": {
-            "name": "mc:steamer_pork_chawanmushi",
-            "result": "mc:steamer_pork_chawanmushi",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_tomato_steam_cake": {
-            "name": "mc:steamer_tomato_steam_cake",
-            "result": "mc:steamer_tomato_steam_cake",
-            "requiredLevel": 292,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_bacon_chawanmushi": {
-            "name": "mc:steamer_bacon_chawanmushi",
-            "result": "mc:steamer_bacon_chawanmushi",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_beef_steam_cake": {
-            "name": "mc:steamer_beef_steam_cake",
-            "result": "mc:steamer_beef_steam_cake",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_cheese_shumai": {
-            "name": "mc:steamer_cheese_shumai",
-            "result": "mc:steamer_cheese_shumai",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_chicken_mochi": {
-            "name": "mc:steamer_chicken_mochi",
-            "result": "mc:steamer_chicken_mochi",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_chili_wrapped_steam": {
-            "name": "mc:steamer_chili_wrapped_steam",
-            "result": "mc:steamer_chili_wrapped_steam",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_curry_mushi_yaki": {
-            "name": "mc:steamer_curry_mushi_yaki",
-            "result": "mc:steamer_curry_mushi_yaki",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_egg_bao": {
-            "name": "mc:steamer_egg_bao",
-            "result": "mc:steamer_egg_bao",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_garlic_soft_pudding": {
-            "name": "mc:steamer_garlic_soft_pudding",
-            "result": "mc:steamer_garlic_soft_pudding",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_mushroom_dumpling": {
-            "name": "mc:steamer_mushroom_dumpling",
-            "result": "mc:steamer_mushroom_dumpling",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_pork_mushi_yaki": {
-            "name": "mc:steamer_pork_mushi_yaki",
-            "result": "mc:steamer_pork_mushi_yaki",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_potato_steamed_bun": {
-            "name": "mc:steamer_potato_steamed_bun",
-            "result": "mc:steamer_potato_steamed_bun",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_tomato_mochi": {
-            "name": "mc:steamer_tomato_mochi",
-            "result": "mc:steamer_tomato_mochi",
-            "requiredLevel": 293,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_bacon_steam_cake": {
-            "name": "mc:steamer_bacon_steam_cake",
-            "result": "mc:steamer_bacon_steam_cake",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_beef_mushi_yaki": {
-            "name": "mc:steamer_beef_mushi_yaki",
-            "result": "mc:steamer_beef_mushi_yaki",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_carrot_steamed_bun": {
-            "name": "mc:steamer_carrot_steamed_bun",
-            "result": "mc:steamer_carrot_steamed_bun",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cheese_bao": {
-            "name": "mc:steamer_cheese_bao",
-            "result": "mc:steamer_cheese_bao",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_chicken_wrapped_steam": {
-            "name": "mc:steamer_chicken_wrapped_steam",
-            "result": "mc:steamer_chicken_wrapped_steam",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_curry_mochi": {
-            "name": "mc:steamer_curry_mochi",
-            "result": "mc:steamer_curry_mochi",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_egg_chawanmushi": {
-            "name": "mc:steamer_egg_chawanmushi",
-            "result": "mc:steamer_egg_chawanmushi",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "minecraft:egg": 3,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_mushroom_shumai": {
-            "name": "mc:steamer_mushroom_shumai",
-            "result": "mc:steamer_mushroom_shumai",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_pork_mochi": {
-            "name": "mc:steamer_pork_mochi",
-            "result": "mc:steamer_pork_mochi",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_tomato_wrapped_steam": {
-            "name": "mc:steamer_tomato_wrapped_steam",
-            "result": "mc:steamer_tomato_wrapped_steam",
-            "requiredLevel": 294,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_bacon_mushi_yaki": {
-            "name": "mc:steamer_bacon_mushi_yaki",
-            "result": "mc:steamer_bacon_mushi_yaki",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_beef_mochi": {
-            "name": "mc:steamer_beef_mochi",
-            "result": "mc:steamer_beef_mochi",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_chili_soft_pudding": {
-            "name": "mc:steamer_chili_soft_pudding",
-            "result": "mc:steamer_chili_soft_pudding",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_curry_wrapped_steam": {
-            "name": "mc:steamer_curry_wrapped_steam",
-            "result": "mc:steamer_curry_wrapped_steam",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_onion_steamed_bun": {
-            "name": "mc:steamer_onion_steamed_bun",
-            "result": "mc:steamer_onion_steamed_bun",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_pork_wrapped_steam": {
-            "name": "mc:steamer_pork_wrapped_steam",
-            "result": "mc:steamer_pork_wrapped_steam",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_potato_dumpling": {
-            "name": "mc:steamer_potato_dumpling",
-            "result": "mc:steamer_potato_dumpling",
-            "requiredLevel": 295,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_carrot_dumpling": {
-            "name": "mc:steamer_carrot_dumpling",
-            "result": "mc:steamer_carrot_dumpling",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_cheese_chawanmushi": {
-            "name": "mc:steamer_cheese_chawanmushi",
-            "result": "mc:steamer_cheese_chawanmushi",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_chicken_soft_pudding": {
-            "name": "mc:steamer_chicken_soft_pudding",
-            "result": "mc:steamer_chicken_soft_pudding",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "minecraft:chicken": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_egg_steam_cake": {
-            "name": "mc:steamer_egg_steam_cake",
-            "result": "mc:steamer_egg_steam_cake",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_mushroom_bao": {
-            "name": "mc:steamer_mushroom_bao",
-            "result": "mc:steamer_mushroom_bao",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_potato_shumai": {
-            "name": "mc:steamer_potato_shumai",
-            "result": "mc:steamer_potato_shumai",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_tomato_soft_pudding": {
-            "name": "mc:steamer_tomato_soft_pudding",
-            "result": "mc:steamer_tomato_soft_pudding",
-            "requiredLevel": 296,
-            "ingredients": {
-                    "mc:tomato_sauce": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_bacon_mochi": {
-            "name": "mc:steamer_bacon_mochi",
-            "result": "mc:steamer_bacon_mochi",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_beef_wrapped_steam": {
-            "name": "mc:steamer_beef_wrapped_steam",
-            "result": "mc:steamer_beef_wrapped_steam",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_cabbage_steamed_bun": {
-            "name": "mc:steamer_cabbage_steamed_bun",
-            "result": "mc:steamer_cabbage_steamed_bun",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_carrot_shumai": {
-            "name": "mc:steamer_carrot_shumai",
-            "result": "mc:steamer_carrot_shumai",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_cheese_steam_cake": {
-            "name": "mc:steamer_cheese_steam_cake",
-            "result": "mc:steamer_cheese_steam_cake",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_curry_soft_pudding": {
-            "name": "mc:steamer_curry_soft_pudding",
-            "result": "mc:steamer_curry_soft_pudding",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:curry_powder": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_egg_mushi_yaki": {
-            "name": "mc:steamer_egg_mushi_yaki",
-            "result": "mc:steamer_egg_mushi_yaki",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_mushroom_chawanmushi": {
-            "name": "mc:steamer_mushroom_chawanmushi",
-            "result": "mc:steamer_mushroom_chawanmushi",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_onion_dumpling": {
-            "name": "mc:steamer_onion_dumpling",
-            "result": "mc:steamer_onion_dumpling",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_pork_soft_pudding": {
-            "name": "mc:steamer_pork_soft_pudding",
-            "result": "mc:steamer_pork_soft_pudding",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "mc:pork_chop": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_potato_bao": {
-            "name": "mc:steamer_potato_bao",
-            "result": "mc:steamer_potato_bao",
-            "requiredLevel": 297,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bacon_soft_pudding": {
-            "name": "mc:steamer_bacon_soft_pudding",
-            "result": "mc:steamer_bacon_soft_pudding",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_cabbage_shumai": {
-            "name": "mc:steamer_cabbage_shumai",
-            "result": "mc:steamer_cabbage_shumai",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_carrot_chawanmushi": {
-            "name": "mc:steamer_carrot_chawanmushi",
-            "result": "mc:steamer_carrot_chawanmushi",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_cheese_mochi": {
-            "name": "mc:steamer_cheese_mochi",
-            "result": "mc:steamer_cheese_mochi",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_egg_wrapped_steam": {
-            "name": "mc:steamer_egg_wrapped_steam",
-            "result": "mc:steamer_egg_wrapped_steam",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_eggplant_steamed_bun": {
-            "name": "mc:steamer_eggplant_steamed_bun",
-            "result": "mc:steamer_eggplant_steamed_bun",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_mushroom_mushi_yaki": {
-            "name": "mc:steamer_mushroom_mushi_yaki",
-            "result": "mc:steamer_mushroom_mushi_yaki",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_onion_bao": {
-            "name": "mc:steamer_onion_bao",
-            "result": "mc:steamer_onion_bao",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_potato_steam_cake": {
-            "name": "mc:steamer_potato_steam_cake",
-            "result": "mc:steamer_potato_steam_cake",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_spinach_dumpling": {
-            "name": "mc:steamer_spinach_dumpling",
-            "result": "mc:steamer_spinach_dumpling",
-            "requiredLevel": 298,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_bacon_wrapped_steam": {
-            "name": "mc:steamer_bacon_wrapped_steam",
-            "result": "mc:steamer_bacon_wrapped_steam",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:bacon": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_beef_soft_pudding": {
-            "name": "mc:steamer_beef_soft_pudding",
-            "result": "mc:steamer_beef_soft_pudding",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:beef_loin": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_cabbage_dumpling": {
-            "name": "mc:steamer_cabbage_dumpling",
-            "result": "mc:steamer_cabbage_dumpling",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_carrot_bao": {
-            "name": "mc:steamer_carrot_bao",
-            "result": "mc:steamer_carrot_bao",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cheese_mushi_yaki": {
-            "name": "mc:steamer_cheese_mushi_yaki",
-            "result": "mc:steamer_cheese_mushi_yaki",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_egg_mochi": {
-            "name": "mc:steamer_egg_mochi",
-            "result": "mc:steamer_egg_mochi",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "minecraft:egg": 2,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_mushroom_steam_cake": {
-            "name": "mc:steamer_mushroom_steam_cake",
-            "result": "mc:steamer_mushroom_steam_cake",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_onion_shumai": {
-            "name": "mc:steamer_onion_shumai",
-            "result": "mc:steamer_onion_shumai",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_potato_chawanmushi": {
-            "name": "mc:steamer_potato_chawanmushi",
-            "result": "mc:steamer_potato_chawanmushi",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_spinach_steamed_bun": {
-            "name": "mc:steamer_spinach_steamed_bun",
-            "result": "mc:steamer_spinach_steamed_bun",
-            "requiredLevel": 299,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bell_pepper_steamed_bun": {
-            "name": "mc:steamer_bell_pepper_steamed_bun",
-            "result": "mc:steamer_bell_pepper_steamed_bun",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cabbage_bao": {
-            "name": "mc:steamer_cabbage_bao",
-            "result": "mc:steamer_cabbage_bao",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cheese_wrapped_steam": {
-            "name": "mc:steamer_cheese_wrapped_steam",
-            "result": "mc:steamer_cheese_wrapped_steam",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_egg_soft_pudding": {
-            "name": "mc:steamer_egg_soft_pudding",
-            "result": "mc:steamer_egg_soft_pudding",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "minecraft:egg": 3,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_eggplant_dumpling": {
-            "name": "mc:steamer_eggplant_dumpling",
-            "result": "mc:steamer_eggplant_dumpling",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_mushroom_mochi": {
-            "name": "mc:steamer_mushroom_mochi",
-            "result": "mc:steamer_mushroom_mochi",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_potato_mushi_yaki": {
-            "name": "mc:steamer_potato_mushi_yaki",
-            "result": "mc:steamer_potato_mushi_yaki",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_spinach_shumai": {
-            "name": "mc:steamer_spinach_shumai",
-            "result": "mc:steamer_spinach_shumai",
-            "requiredLevel": 300,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_carrot_mushi_yaki": {
-            "name": "mc:steamer_carrot_mushi_yaki",
-            "result": "mc:steamer_carrot_mushi_yaki",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_carrot_steam_cake": {
-            "name": "mc:steamer_carrot_steam_cake",
-            "result": "mc:steamer_carrot_steam_cake",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_eggplant_shumai": {
-            "name": "mc:steamer_eggplant_shumai",
-            "result": "mc:steamer_eggplant_shumai",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_leek_steamed_bun": {
-            "name": "mc:steamer_leek_steamed_bun",
-            "result": "mc:steamer_leek_steamed_bun",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_mushroom_wrapped_steam": {
-            "name": "mc:steamer_mushroom_wrapped_steam",
-            "result": "mc:steamer_mushroom_wrapped_steam",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_onion_chawanmushi": {
-            "name": "mc:steamer_onion_chawanmushi",
-            "result": "mc:steamer_onion_chawanmushi",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_potato_mochi": {
-            "name": "mc:steamer_potato_mochi",
-            "result": "mc:steamer_potato_mochi",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_spinach_bao": {
-            "name": "mc:steamer_spinach_bao",
-            "result": "mc:steamer_spinach_bao",
-            "requiredLevel": 301,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_bell_pepper_dumpling": {
-            "name": "mc:steamer_bell_pepper_dumpling",
-            "result": "mc:steamer_bell_pepper_dumpling",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_bell_pepper_shumai": {
-            "name": "mc:steamer_bell_pepper_shumai",
-            "result": "mc:steamer_bell_pepper_shumai",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_cabbage_chawanmushi": {
-            "name": "mc:steamer_cabbage_chawanmushi",
-            "result": "mc:steamer_cabbage_chawanmushi",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_carrot_mochi": {
-            "name": "mc:steamer_carrot_mochi",
-            "result": "mc:steamer_carrot_mochi",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_cheese_soft_pudding": {
-            "name": "mc:steamer_cheese_soft_pudding",
-            "result": "mc:steamer_cheese_soft_pudding",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:cheese": 1,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_eggplant_bao": {
-            "name": "mc:steamer_eggplant_bao",
-            "result": "mc:steamer_eggplant_bao",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_ginger_steamed_bun": {
-            "name": "mc:steamer_ginger_steamed_bun",
-            "result": "mc:steamer_ginger_steamed_bun",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_onion_mushi_yaki": {
-            "name": "mc:steamer_onion_mushi_yaki",
-            "result": "mc:steamer_onion_mushi_yaki",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_onion_steam_cake": {
-            "name": "mc:steamer_onion_steam_cake",
-            "result": "mc:steamer_onion_steam_cake",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_potato_wrapped_steam": {
-            "name": "mc:steamer_potato_wrapped_steam",
-            "result": "mc:steamer_potato_wrapped_steam",
-            "requiredLevel": 302,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_bell_pepper_bao": {
-            "name": "mc:steamer_bell_pepper_bao",
-            "result": "mc:steamer_bell_pepper_bao",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_cabbage_mushi_yaki": {
-            "name": "mc:steamer_cabbage_mushi_yaki",
-            "result": "mc:steamer_cabbage_mushi_yaki",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "minecraft:potion": 1
-            }
-    },
-    "steamer_cabbage_steam_cake": {
-            "name": "mc:steamer_cabbage_steam_cake",
-            "result": "mc:steamer_cabbage_steam_cake",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_garlic_steamed_bun": {
-            "name": "mc:steamer_garlic_steamed_bun",
-            "result": "mc:steamer_garlic_steamed_bun",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_leek_dumpling": {
-            "name": "mc:steamer_leek_dumpling",
-            "result": "mc:steamer_leek_dumpling",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_leek_shumai": {
-            "name": "mc:steamer_leek_shumai",
-            "result": "mc:steamer_leek_shumai",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_mushroom_soft_pudding": {
-            "name": "mc:steamer_mushroom_soft_pudding",
-            "result": "mc:steamer_mushroom_soft_pudding",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "minecraft:brown_mushroom": 2,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_onion_mochi": {
-            "name": "mc:steamer_onion_mochi",
-            "result": "mc:steamer_onion_mochi",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_spinach_chawanmushi": {
-            "name": "mc:steamer_spinach_chawanmushi",
-            "result": "mc:steamer_spinach_chawanmushi",
-            "requiredLevel": 303,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_cabbage_mochi": {
-            "name": "mc:steamer_cabbage_mochi",
-            "result": "mc:steamer_cabbage_mochi",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:cabbage_chopped": 1,
-                    "mc:rice_powder": 1
-            }
-    },
-    "steamer_carrot_wrapped_steam": {
-            "name": "mc:steamer_carrot_wrapped_steam",
-            "result": "mc:steamer_carrot_wrapped_steam",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_chili_steamed_bun": {
-            "name": "mc:steamer_chili_steamed_bun",
-            "result": "mc:steamer_chili_steamed_bun",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:chili_powder": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_eggplant_chawanmushi": {
-            "name": "mc:steamer_eggplant_chawanmushi",
-            "result": "mc:steamer_eggplant_chawanmushi",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_ginger_dumpling": {
-            "name": "mc:steamer_ginger_dumpling",
-            "result": "mc:steamer_ginger_dumpling",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_ginger_shumai": {
-            "name": "mc:steamer_ginger_shumai",
-            "result": "mc:steamer_ginger_shumai",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:grated_ginger": 1,
-                    "mc:flour": 1
-            }
-    },
-    "steamer_potato_soft_pudding": {
-            "name": "mc:steamer_potato_soft_pudding",
-            "result": "mc:steamer_potato_soft_pudding",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "minecraft:potato": 2,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_spinach_steam_cake": {
-            "name": "mc:steamer_spinach_steam_cake",
-            "result": "mc:steamer_spinach_steam_cake",
-            "requiredLevel": 304,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_bell_pepper_chawanmushi": {
-            "name": "mc:steamer_bell_pepper_chawanmushi",
-            "result": "mc:steamer_bell_pepper_chawanmushi",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:bell_pepper_slice": 1,
-                    "minecraft:egg": 1,
-                    "mc:dashi": 1
-            }
-    },
-    "steamer_carrot_soft_pudding": {
-            "name": "mc:steamer_carrot_soft_pudding",
-            "result": "mc:steamer_carrot_soft_pudding",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "minecraft:carrot": 2,
-                    "minecraft:egg": 1,
-                    "mc:milk": 1
-            }
-    },
-    "steamer_eggplant_steam_cake": {
-            "name": "mc:steamer_eggplant_steam_cake",
-            "result": "mc:steamer_eggplant_steam_cake",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:eggplant_slice": 1,
-                    "mc:flour": 1,
-                    "minecraft:sugar": 1
-            }
-    },
-    "steamer_garlic_dumpling": {
-            "name": "mc:steamer_garlic_dumpling",
-            "result": "mc:steamer_garlic_dumpling",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:garlic_mizin": 1,
-                    "mc:flour": 1,
-                    "mc:water_cup": 1
-            }
-    },
-    "steamer_leek_bao": {
-            "name": "mc:steamer_leek_bao",
-            "result": "mc:steamer_leek_bao",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:leek_chopped": 1,
-                    "mc:bread_material": 1
-            }
-    },
-    "steamer_onion_wrapped_steam": {
-            "name": "mc:steamer_onion_wrapped_steam",
-            "result": "mc:steamer_onion_wrapped_steam",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:onion": 1,
-                    "minecraft:paper": 1
-            }
-    },
-    "steamer_spinach_mushi_yaki": {
-            "name": "mc:steamer_spinach_mushi_yaki",
-            "result": "mc:steamer_spinach_mushi_yaki",
-            "requiredLevel": 305,
-            "ingredients": {
-                    "mc:spinach_chopped": 1,
-                    "minecraft:potion": 1
-            }
+        "name": "mc:steamed_bread",
+        "result": {
+            "id": "mc:steamed_bread",
+            "count": 3
+        },
+        "requiredLevel": 135,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "minecraft:milk_bucket": 1
+        }
+    },
+    "shumai": {
+        "name": "mc:shumai",
+        "result": {
+            "id": "mc:shumai",
+            "count": 2
+        },
+        "requiredLevel": 148,
+        "ingredients": {
+            "mc:gyoza_wrapper": 1,
+            "mc:pork_minced": 1,
+            "mc:onion_mizin": 1,
+            "mc:potato_starch": 1
+        }
+    },
+    "nikuman": {
+        "name": "mc:nikuman",
+        "result": {
+            "id": "mc:nikuman",
+            "count": 2
+        },
+        "requiredLevel": 168,
+        "ingredients": {
+            "mc:bread_material": 1,
+            "mc:pork_minced": 1,
+            "mc:onion_mizin": 1,
+            "mc:bamboo_shoot": 1
+        }
+    },
+    "pudding": {
+        "name": "mc:pudding",
+        "result": {
+            "id": "mc:pudding",
+            "count": 3
+        },
+        "requiredLevel": 141,
+        "ingredients": {
+            "minecraft:egg": 2,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:caramel_sauce": 1,
+            "mc:plate": 1
+        }
+    },
+    "tai_steam_chinese": {
+        "name": "mc:tai_steam_chinese",
+        "result": "mc:tai_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "tai_sakamushi": {
+        "name": "mc:tai_sakamushi",
+        "result": "mc:tai_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:tai": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "flounder_steam_chinese": {
+        "name": "mc:flounder_steam_chinese",
+        "result": "mc:flounder_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:flounder": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "sea_bass_steam_chinese": {
+        "name": "mc:sea_bass_steam_chinese",
+        "result": "mc:sea_bass_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:sea_bass": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "rockfish_steam_chinese": {
+        "name": "mc:rockfish_steam_chinese",
+        "result": "mc:rockfish_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:rockfish": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "clam_sakamushi": {
+        "name": "mc:clam_sakamushi",
+        "result": "mc:clam_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:clam": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "clam_wine_steam": {
+        "name": "mc:clam_wine_steam",
+        "result": "mc:clam_wine_steam",
+        "requiredLevel": 157,
+        "ingredients": {
+            "mc:clam": 1,
+            "mc:white_wine": 1,
+            "mc:garlic_mizin": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "oyster_sakamushi": {
+        "name": "mc:oyster_sakamushi",
+        "result": "mc:oyster_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:oyster": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "abalone_sakamushi": {
+        "name": "mc:abalone_sakamushi",
+        "result": "mc:abalone_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:abalone": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "snapper_steam_chinese": {
+        "name": "mc:snapper_steam_chinese",
+        "result": "mc:snapper_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:snapper": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "grouper_steam_chinese": {
+        "name": "mc:grouper_steam_chinese",
+        "result": "mc:grouper_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:grouper": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "carp_steam_chinese": {
+        "name": "mc:carp_steam_chinese",
+        "result": "mc:carp_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:carp": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "tilapia_steam_chinese": {
+        "name": "mc:tilapia_steam_chinese",
+        "result": "mc:tilapia_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:tilapia": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "mussel_wine_steam": {
+        "name": "mc:mussel_wine_steam",
+        "result": "mc:mussel_wine_steam",
+        "requiredLevel": 157,
+        "ingredients": {
+            "mc:mussel": 1,
+            "mc:white_wine": 1,
+            "mc:garlic_mizin": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "mussel_sakamushi": {
+        "name": "mc:mussel_sakamushi",
+        "result": "mc:mussel_sakamushi",
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:mussel": 1,
+            "mc:cooking_sake": 1,
+            "mc:kombu": 1,
+            "mc:plate": 1
+        }
+    },
+    "halibut_steam_chinese": {
+        "name": "mc:halibut_steam_chinese",
+        "result": "mc:halibut_steam_chinese",
+        "requiredLevel": 192,
+        "ingredients": {
+            "mc:halibut": 1,
+            "mc:leek": 1,
+            "mc:grated_ginger": 1,
+            "mc:syoyu": 1,
+            "mc:sesame_oil": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_cabbage_steamed": {
+        "name": "mc:veg_cabbage_steamed",
+        "result": "mc:veg_cabbage_steamed",
+        "requiredLevel": 68,
+        "ingredients": {
+            "mc:cabbage": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "veg_cabbage_onsen_salad": {
+        "name": "mc:veg_cabbage_onsen_salad",
+        "result": {
+            "id": "mc:veg_cabbage_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cabbage": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_potato_onsen_salad": {
+        "name": "mc:veg_potato_onsen_salad",
+        "result": {
+            "id": "mc:veg_potato_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "minecraft:potato": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_pumpkin_onsen_salad": {
+        "name": "mc:veg_pumpkin_onsen_salad",
+        "result": {
+            "id": "mc:veg_pumpkin_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "minecraft:pumpkin": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_asparagus_onsen_salad": {
+        "name": "mc:veg_asparagus_onsen_salad",
+        "result": {
+            "id": "mc:veg_asparagus_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:asparagus": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_broccoli_onsen_salad": {
+        "name": "mc:veg_broccoli_onsen_salad",
+        "result": {
+            "id": "mc:veg_broccoli_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:broccoli": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_cauliflower_onsen_salad": {
+        "name": "mc:veg_cauliflower_onsen_salad",
+        "result": {
+            "id": "mc:veg_cauliflower_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:cauliflower": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_green_beans_onsen_salad": {
+        "name": "mc:veg_green_beans_onsen_salad",
+        "result": {
+            "id": "mc:veg_green_beans_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:green_beans": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_turnip_onsen_salad": {
+        "name": "mc:veg_turnip_onsen_salad",
+        "result": {
+            "id": "mc:veg_turnip_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:turnip": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_sweet_potato_onsen_salad": {
+        "name": "mc:veg_sweet_potato_onsen_salad",
+        "result": {
+            "id": "mc:veg_sweet_potato_onsen_salad",
+            "count": 2
+        },
+        "requiredLevel": 116,
+        "ingredients": {
+            "mc:sweet_potato": 1,
+            "minecraft:carrot": 1,
+            "mc:mayonnaise": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "veg_taro_steamed": {
+        "name": "mc:veg_taro_steamed",
+        "result": "mc:veg_taro_steamed",
+        "requiredLevel": 68,
+        "ingredients": {
+            "mc:taro": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_strawberry_pudding": {
+        "name": "mc:fruit_strawberry_pudding",
+        "result": {
+            "id": "mc:fruit_strawberry_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:straw_berry": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_mikan_daifuku": {
+        "name": "mc:fruit_mikan_daifuku",
+        "result": {
+            "id": "mc:fruit_mikan_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:mikan": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_mikan_pudding": {
+        "name": "mc:fruit_mikan_pudding",
+        "result": {
+            "id": "mc:fruit_mikan_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:mikan": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_apple_pudding": {
+        "name": "mc:fruit_apple_pudding",
+        "result": {
+            "id": "mc:fruit_apple_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "minecraft:apple": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_pudding": {
+        "name": "mc:fruit_melon_pudding",
+        "result": {
+            "id": "mc:fruit_melon_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "minecraft:melon_slice": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_melon_daifuku": {
+        "name": "mc:fruit_melon_daifuku",
+        "result": {
+            "id": "mc:fruit_melon_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "minecraft:melon_slice": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_yuzu_daifuku": {
+        "name": "mc:fruit_yuzu_daifuku",
+        "result": {
+            "id": "mc:fruit_yuzu_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:yuzu": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_yuzu_pudding": {
+        "name": "mc:fruit_yuzu_pudding",
+        "result": {
+            "id": "mc:fruit_yuzu_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:yuzu": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_ume_daifuku": {
+        "name": "mc:fruit_ume_daifuku",
+        "result": {
+            "id": "mc:fruit_ume_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:ume": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_peach_daifuku": {
+        "name": "mc:fruit_peach_daifuku",
+        "result": {
+            "id": "mc:fruit_peach_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:peach": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_peach_pudding": {
+        "name": "mc:fruit_peach_pudding",
+        "result": {
+            "id": "mc:fruit_peach_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:peach": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_grape_daifuku": {
+        "name": "mc:fruit_grape_daifuku",
+        "result": {
+            "id": "mc:fruit_grape_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:grape": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_grape_pudding": {
+        "name": "mc:fruit_grape_pudding",
+        "result": {
+            "id": "mc:fruit_grape_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:grape": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_banana_pudding": {
+        "name": "mc:fruit_banana_pudding",
+        "result": {
+            "id": "mc:fruit_banana_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:banana": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_coconut_pudding": {
+        "name": "mc:fruit_coconut_pudding",
+        "result": {
+            "id": "mc:fruit_coconut_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:coconut": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_mango_daifuku": {
+        "name": "mc:fruit_mango_daifuku",
+        "result": {
+            "id": "mc:fruit_mango_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:mango": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_kiwi_daifuku": {
+        "name": "mc:fruit_kiwi_daifuku",
+        "result": {
+            "id": "mc:fruit_kiwi_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:kiwi": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_persimmon_pudding": {
+        "name": "mc:fruit_persimmon_pudding",
+        "result": {
+            "id": "mc:fruit_persimmon_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:persimmon": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_persimmon_daifuku": {
+        "name": "mc:fruit_persimmon_daifuku",
+        "result": {
+            "id": "mc:fruit_persimmon_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:persimmon": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_chestnut_daifuku": {
+        "name": "mc:fruit_chestnut_daifuku",
+        "result": {
+            "id": "mc:fruit_chestnut_daifuku",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:koshian": 1,
+            "mc:chestnut": 1,
+            "mc:plate": 1
+        }
+    },
+    "fruit_chestnut_pudding": {
+        "name": "mc:fruit_chestnut_pudding",
+        "result": {
+            "id": "mc:fruit_chestnut_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:chestnut": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_papaya_pudding": {
+        "name": "mc:fruit_papaya_pudding",
+        "result": {
+            "id": "mc:fruit_papaya_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "mc:papaya": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "fruit_glow_berry_pudding": {
+        "name": "mc:fruit_glow_berry_pudding",
+        "result": {
+            "id": "mc:fruit_glow_berry_pudding",
+            "count": 2
+        },
+        "requiredLevel": 105,
+        "ingredients": {
+            "minecraft:glow_berries": 1,
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "meat_chicken_thigh_chawanmushi": {
+        "name": "mc:meat_chicken_thigh_chawanmushi",
+        "result": {
+            "id": "mc:meat_chicken_thigh_chawanmushi",
+            "count": 2
+        },
+        "requiredLevel": 124,
+        "ingredients": {
+            "mc:chicken_thigh": 1,
+            "minecraft:egg": 1,
+            "mc:awase_dashi": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_plain": {
+        "name": "mc:sw_pudding_plain",
+        "result": {
+            "id": "mc:sw_pudding_plain",
+            "count": 2
+        },
+        "requiredLevel": 81,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_choco": {
+        "name": "mc:sw_pudding_choco",
+        "result": {
+            "id": "mc:sw_pudding_choco",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cocoa_powder": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_matcha": {
+        "name": "mc:sw_pudding_matcha",
+        "result": {
+            "id": "mc:sw_pudding_matcha",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:matcha": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_caramel": {
+        "name": "mc:sw_pudding_caramel",
+        "result": {
+            "id": "mc:sw_pudding_caramel",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:caramel_sauce": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_hojicha": {
+        "name": "mc:sw_pudding_hojicha",
+        "result": {
+            "id": "mc:sw_pudding_hojicha",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:green_tea_leaves": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_coffee": {
+        "name": "mc:sw_pudding_coffee",
+        "result": {
+            "id": "mc:sw_pudding_coffee",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:roasted_coffee_beans": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_pumpkin": {
+        "name": "mc:sw_pudding_pumpkin",
+        "result": {
+            "id": "mc:sw_pudding_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_sweet_potato": {
+        "name": "mc:sw_pudding_sweet_potato",
+        "result": {
+            "id": "mc:sw_pudding_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_milk": {
+        "name": "mc:sw_pudding_milk",
+        "result": {
+            "id": "mc:sw_pudding_milk",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:condensed_milk": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_black_sesame": {
+        "name": "mc:sw_pudding_black_sesame",
+        "result": {
+            "id": "mc:sw_pudding_black_sesame",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_kinako": {
+        "name": "mc:sw_pudding_kinako",
+        "result": {
+            "id": "mc:sw_pudding_kinako",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_earl_grey": {
+        "name": "mc:sw_pudding_earl_grey",
+        "result": {
+            "id": "mc:sw_pudding_earl_grey",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:black_tea_leaves": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_brown_sugar": {
+        "name": "mc:sw_pudding_brown_sugar",
+        "result": {
+            "id": "mc:sw_pudding_brown_sugar",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:brown_sugar": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_cheese": {
+        "name": "mc:sw_pudding_cheese",
+        "result": {
+            "id": "mc:sw_pudding_cheese",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:cream_cheese": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_salt": {
+        "name": "mc:sw_pudding_salt",
+        "result": {
+            "id": "mc:sw_pudding_salt",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "mc:salt": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_pudding_honey": {
+        "name": "mc:sw_pudding_honey",
+        "result": {
+            "id": "mc:sw_pudding_honey",
+            "count": 2
+        },
+        "requiredLevel": 99,
+        "ingredients": {
+            "minecraft:egg": 1,
+            "minecraft:milk_bucket": 1,
+            "minecraft:sugar": 1,
+            "minecraft:honey_bottle": 1,
+            "mc:cup": 1
+        }
+    },
+    "sw_dango_anko": {
+        "name": "mc:sw_dango_anko",
+        "result": {
+            "id": "mc:sw_dango_anko",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:koshian": 1
+        }
+    },
+    "sw_dango_kinako": {
+        "name": "mc:sw_dango_kinako",
+        "result": {
+            "id": "mc:sw_dango_kinako",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:kinako": 1
+        }
+    },
+    "sw_dango_black_sesame": {
+        "name": "mc:sw_dango_black_sesame",
+        "result": {
+            "id": "mc:sw_dango_black_sesame",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:sesame_seed_powder": 1
+        }
+    },
+    "sw_dango_matcha": {
+        "name": "mc:sw_dango_matcha",
+        "result": {
+            "id": "mc:sw_dango_matcha",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:matcha": 1
+        }
+    },
+    "sw_dango_miso": {
+        "name": "mc:sw_dango_miso",
+        "result": {
+            "id": "mc:sw_dango_miso",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:sweet_miso": 1
+        }
+    },
+    "sw_dango_yuzu": {
+        "name": "mc:sw_dango_yuzu",
+        "result": {
+            "id": "mc:sw_dango_yuzu",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:yuzu_peel": 1
+        }
+    },
+    "sw_dango_brown_sugar": {
+        "name": "mc:sw_dango_brown_sugar",
+        "result": {
+            "id": "mc:sw_dango_brown_sugar",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:brown_sugar": 1
+        }
+    },
+    "sw_dango_sweet_potato": {
+        "name": "mc:sw_dango_sweet_potato",
+        "result": {
+            "id": "mc:sw_dango_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:mashed_sweet_potato": 1
+        }
+    },
+    "sw_dango_pumpkin": {
+        "name": "mc:sw_dango_pumpkin",
+        "result": {
+            "id": "mc:sw_dango_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:pumpkin_dice": 1
+        }
+    },
+    "sw_dango_walnut": {
+        "name": "mc:sw_dango_walnut",
+        "result": {
+            "id": "mc:sw_dango_walnut",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:chopped_walnuts": 1
+        }
+    },
+    "sw_dango_chestnut": {
+        "name": "mc:sw_dango_chestnut",
+        "result": {
+            "id": "mc:sw_dango_chestnut",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "minecraft:stick": 2,
+            "mc:chestnut_paste": 1
+        }
+    },
+    "sw_daifuku_anko": {
+        "name": "mc:sw_daifuku_anko",
+        "result": {
+            "id": "mc:sw_daifuku_anko",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_matcha": {
+        "name": "mc:sw_daifuku_matcha",
+        "result": {
+            "id": "mc:sw_daifuku_matcha",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:matcha": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_black_sesame": {
+        "name": "mc:sw_daifuku_black_sesame",
+        "result": {
+            "id": "mc:sw_daifuku_black_sesame",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:sesame_seed_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_kinako": {
+        "name": "mc:sw_daifuku_kinako",
+        "result": {
+            "id": "mc:sw_daifuku_kinako",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_hojicha": {
+        "name": "mc:sw_daifuku_hojicha",
+        "result": {
+            "id": "mc:sw_daifuku_hojicha",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:green_tea_leaves": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_sweet_potato": {
+        "name": "mc:sw_daifuku_sweet_potato",
+        "result": {
+            "id": "mc:sw_daifuku_sweet_potato",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_pumpkin": {
+        "name": "mc:sw_daifuku_pumpkin",
+        "result": {
+            "id": "mc:sw_daifuku_pumpkin",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_cheese": {
+        "name": "mc:sw_daifuku_cheese",
+        "result": {
+            "id": "mc:sw_daifuku_cheese",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:cream_cheese": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_coffee": {
+        "name": "mc:sw_daifuku_coffee",
+        "result": {
+            "id": "mc:sw_daifuku_coffee",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:roasted_coffee_beans": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_brown_sugar": {
+        "name": "mc:sw_daifuku_brown_sugar",
+        "result": {
+            "id": "mc:sw_daifuku_brown_sugar",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:brown_sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_choco": {
+        "name": "mc:sw_daifuku_choco",
+        "result": {
+            "id": "mc:sw_daifuku_choco",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:cocoa_powder": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_caramel": {
+        "name": "mc:sw_daifuku_caramel",
+        "result": {
+            "id": "mc:sw_daifuku_caramel",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:caramel_sauce": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_daifuku_salt": {
+        "name": "mc:sw_daifuku_salt",
+        "result": {
+            "id": "mc:sw_daifuku_salt",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "minecraft:sugar": 1,
+            "mc:salt": 1,
+            "mc:plate": 1
+        }
+    },
+    "sw_manju_anko": {
+        "name": "mc:sw_manju_anko",
+        "result": {
+            "id": "mc:sw_manju_anko",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:koshian": 1
+        }
+    },
+    "sw_manju_brown_sugar": {
+        "name": "mc:sw_manju_brown_sugar",
+        "result": {
+            "id": "mc:sw_manju_brown_sugar",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:brown_sugar": 1
+        }
+    },
+    "sw_manju_chestnut": {
+        "name": "mc:sw_manju_chestnut",
+        "result": {
+            "id": "mc:sw_manju_chestnut",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:chestnut_paste": 1
+        }
+    },
+    "sw_manju_matcha": {
+        "name": "mc:sw_manju_matcha",
+        "result": {
+            "id": "mc:sw_manju_matcha",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:matcha": 1
+        }
+    },
+    "sw_manju_sweet_potato": {
+        "name": "mc:sw_manju_sweet_potato",
+        "result": {
+            "id": "mc:sw_manju_sweet_potato",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:mashed_sweet_potato": 1
+        }
+    },
+    "sw_manju_cheese": {
+        "name": "mc:sw_manju_cheese",
+        "result": {
+            "id": "mc:sw_manju_cheese",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:cream_cheese": 1
+        }
+    },
+    "sw_manju_pumpkin": {
+        "name": "mc:sw_manju_pumpkin",
+        "result": {
+            "id": "mc:sw_manju_pumpkin",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:pumpkin_dice": 1
+        }
+    },
+    "sw_manju_black_sesame": {
+        "name": "mc:sw_manju_black_sesame",
+        "result": {
+            "id": "mc:sw_manju_black_sesame",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:sesame_seed_powder": 1
+        }
+    },
+    "sw_manju_miso": {
+        "name": "mc:sw_manju_miso",
+        "result": {
+            "id": "mc:sw_manju_miso",
+            "count": 3
+        },
+        "requiredLevel": 132,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:sweet_miso": 1
+        }
+    },
+    "sw_manju_yuzu": {
+        "name": "mc:sw_manju_yuzu",
+        "result": {
+            "id": "mc:sw_manju_yuzu",
+            "count": 3
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1,
+            "mc:yuzu_peel": 1
+        }
+    },
+    "wagashi_mitarashi": {
+        "name": "mc:wagashi_mitarashi",
+        "result": {
+            "id": "mc:wagashi_mitarashi",
+            "count": 2
+        },
+        "requiredLevel": 140,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "mc:syoyu": 1,
+            "minecraft:sugar": 1,
+            "mc:potato_starch": 1,
+            "minecraft:stick": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_hanami_dango": {
+        "name": "mc:wagashi_hanami_dango",
+        "result": {
+            "id": "mc:wagashi_hanami_dango",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:dango_dough": 1,
+            "mc:matcha": 1,
+            "minecraft:sweet_berries": 1,
+            "minecraft:stick": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kibi_dango": {
+        "name": "mc:wagashi_kibi_dango",
+        "result": {
+            "id": "mc:wagashi_kibi_dango",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shiratamako": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_warabi": {
+        "name": "mc:wagashi_warabi",
+        "result": {
+            "id": "mc:wagashi_warabi",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:potato_starch": 1,
+            "minecraft:sugar": 1,
+            "mc:kinako": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kuzu": {
+        "name": "mc:wagashi_kuzu",
+        "result": {
+            "id": "mc:wagashi_kuzu",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:potato_starch": 1,
+            "mc:kinako": 1,
+            "mc:brown_sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kuzukiri": {
+        "name": "mc:wagashi_kuzukiri",
+        "result": {
+            "id": "mc:wagashi_kuzukiri",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:potato_starch": 1,
+            "mc:brown_sugar": 1,
+            "minecraft:ice": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_tokoroten": {
+        "name": "mc:wagashi_tokoroten",
+        "result": {
+            "id": "mc:wagashi_tokoroten",
+            "count": 2
+        },
+        "requiredLevel": 132,
+        "ingredients": {
+            "mc:kanten": 1,
+            "mc:rice_vinegar": 1,
+            "mc:syoyu": 1,
+            "mc:karashi": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_anmitsu": {
+        "name": "mc:wagashi_anmitsu",
+        "result": {
+            "id": "mc:wagashi_anmitsu",
+            "count": 2
+        },
+        "requiredLevel": 129,
+        "ingredients": {
+            "mc:kanten": 1,
+            "mc:koshian": 1,
+            "mc:mikan": 1,
+            "mc:brown_sugar": 1,
+            "mc:shiratamako": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_cream_anmitsu": {
+        "name": "mc:wagashi_cream_anmitsu",
+        "result": {
+            "id": "mc:wagashi_cream_anmitsu",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:kanten": 1,
+            "mc:koshian": 1,
+            "mc:whipped_cream": 1,
+            "mc:brown_sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_mitsumame": {
+        "name": "mc:wagashi_mitsumame",
+        "result": {
+            "id": "mc:wagashi_mitsumame",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "mc:kanten": 1,
+            "mc:adzuki_beans": 1,
+            "mc:peach_slice": 1,
+            "mc:brown_sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kintsuba": {
+        "name": "mc:wagashi_kintsuba",
+        "result": {
+            "id": "mc:wagashi_kintsuba",
+            "count": 2
+        },
+        "requiredLevel": 81,
+        "ingredients": {
+            "mc:adzuki_beans": 1,
+            "mc:flour": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_nerikiri": {
+        "name": "mc:wagashi_nerikiri",
+        "result": {
+            "id": "mc:wagashi_nerikiri",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:white_bean_paste": 1,
+            "mc:shiratamako": 1,
+            "minecraft:sweet_berries": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_jo_namagashi_kiku": {
+        "name": "mc:wagashi_jo_namagashi_kiku",
+        "result": {
+            "id": "mc:wagashi_jo_namagashi_kiku",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:white_bean_paste": 1,
+            "mc:shiratamako": 1,
+            "mc:mikan": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kashiwa_miso": {
+        "name": "mc:wagashi_kashiwa_miso",
+        "result": {
+            "id": "mc:wagashi_kashiwa_miso",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:joshinko": 1,
+            "mc:white_bean_paste": 1,
+            "mc:sweet_miso": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_manju_onsen": {
+        "name": "mc:wagashi_manju_onsen",
+        "result": {
+            "id": "mc:wagashi_manju_onsen",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:brown_sugar": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_manju_saka": {
+        "name": "mc:wagashi_manju_saka",
+        "result": {
+            "id": "mc:wagashi_manju_saka",
+            "count": 2
+        },
+        "requiredLevel": 113,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:sake_lees": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_karukan": {
+        "name": "mc:wagashi_karukan",
+        "result": {
+            "id": "mc:wagashi_karukan",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:grated_nagaimo": 1,
+            "mc:joshinko": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_yatsuhashi": {
+        "name": "mc:wagashi_yatsuhashi",
+        "result": {
+            "id": "mc:wagashi_yatsuhashi",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:shiratamako": 1,
+            "mc:cinnamon_powder": 1,
+            "mc:koshian": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kompeito": {
+        "name": "mc:wagashi_kompeito",
+        "result": {
+            "id": "mc:wagashi_kompeito",
+            "count": 2
+        },
+        "requiredLevel": 46,
+        "ingredients": {
+            "minecraft:sugar": 2,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_sakura_mochi_kanto": {
+        "name": "mc:wagashi_sakura_mochi_kanto",
+        "result": {
+            "id": "mc:wagashi_sakura_mochi_kanto",
+            "count": 2
+        },
+        "requiredLevel": 91,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:koshian": 1,
+            "minecraft:sweet_berries": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_yaki_mochi": {
+        "name": "mc:wagashi_yaki_mochi",
+        "result": {
+            "id": "mc:wagashi_yaki_mochi",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:syoyu": 1,
+            "mc:nori": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_kinako_mochi": {
+        "name": "mc:wagashi_kinako_mochi",
+        "result": {
+            "id": "mc:wagashi_kinako_mochi",
+            "count": 2
+        },
+        "requiredLevel": 102,
+        "ingredients": {
+            "mc:mochi_dough": 1,
+            "mc:kinako": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "wagashi_oshiruko_cold": {
+        "name": "mc:wagashi_oshiruko_cold",
+        "result": {
+            "id": "mc:wagashi_oshiruko_cold",
+            "count": 2
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "mc:adzuki_beans": 2,
+            "minecraft:sugar": 1,
+            "mc:shiratamako": 1,
+            "minecraft:ice": 1,
+            "mc:plate": 1
+        }
+    },
+    "yogashi_profiteroles": {
+        "name": "mc:yogashi_profiteroles",
+        "result": {
+            "id": "mc:yogashi_profiteroles",
+            "count": 2
+        },
+        "requiredLevel": 121,
+        "ingredients": {
+            "mc:choux_shell": 2,
+            "mc:custard_cream": 1,
+            "mc:chocolate_ganache": 1,
+            "mc:plate": 1
+        }
+    },
+    "xiaolongbao": {
+        "name": "mc:xiaolongbao",
+        "result": {
+            "id": "mc:xiaolongbao",
+            "count": 2
+        },
+        "requiredLevel": 157,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:pork_minced": 1,
+            "mc:gelatin": 1,
+            "mc:grated_ginger": 1
+        }
+    },
+    "har_gow": {
+        "name": "mc:har_gow",
+        "result": {
+            "id": "mc:har_gow",
+            "count": 2
+        },
+        "requiredLevel": 128,
+        "ingredients": {
+            "mc:potato_starch": 1,
+            "mc:peeled_shrimp": 2,
+            "mc:bamboo_shoot": 1
+        }
+    },
+    "char_siu_bao": {
+        "name": "mc:char_siu_bao",
+        "result": {
+            "id": "mc:char_siu_bao",
+            "count": 2
+        },
+        "requiredLevel": 168,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "mc:chashu": 1,
+            "mc:oyster_sauce": 1
+        }
+    },
+    "anman": {
+        "name": "mc:anman",
+        "result": {
+            "id": "mc:anman",
+            "count": 2
+        },
+        "requiredLevel": 128,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "mc:koshian": 1
+        }
+    },
+    "cheung_fun": {
+        "name": "mc:cheung_fun",
+        "result": {
+            "id": "mc:cheung_fun",
+            "count": 2
+        },
+        "requiredLevel": 114,
+        "ingredients": {
+            "mc:joshinko": 1,
+            "mc:peeled_shrimp": 1,
+            "mc:syoyu": 1,
+            "mc:plate": 1
+        }
+    },
+    "lo_mai_gai": {
+        "name": "mc:lo_mai_gai",
+        "result": "mc:lo_mai_gai",
+        "requiredLevel": 154,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:chicken_thigh": 1,
+            "mc:shiitake": 1,
+            "mc:oyster_sauce": 1
+        }
+    },
+    "gyeran_jjim": {
+        "name": "mc:gyeran_jjim",
+        "result": {
+            "id": "mc:gyeran_jjim",
+            "count": 2
+        },
+        "requiredLevel": 127,
+        "ingredients": {
+            "minecraft:egg": 3,
+            "mc:awase_dashi": 1,
+            "mc:salt": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "mango_sticky_rice": {
+        "name": "mc:mango_sticky_rice",
+        "result": "mc:mango_sticky_rice",
+        "requiredLevel": 127,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:mango_dice": 1,
+            "mc:coconut_milk": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "idli_sambar": {
+        "name": "mc:idli_sambar",
+        "result": {
+            "id": "mc:idli_sambar",
+            "count": 2
+        },
+        "requiredLevel": 151,
+        "ingredients": {
+            "mc:joshinko": 1,
+            "mc:lentils": 2,
+            "mc:tamarind": 1,
+            "mc:tomato_cut": 1,
+            "mc:plate": 1
+        }
+    },
+    "momo": {
+        "name": "mc:momo",
+        "result": {
+            "id": "mc:momo",
+            "count": 2
+        },
+        "requiredLevel": 162,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chicken_minced": 1,
+            "mc:onion_mizin": 1,
+            "mc:grated_ginger": 1
+        }
+    },
+    "couscous": {
+        "name": "mc:couscous",
+        "result": {
+            "id": "mc:couscous",
+            "count": 2
+        },
+        "requiredLevel": 210,
+        "ingredients": {
+            "minecraft:wheat": 1,
+            "mc:chickpeas": 1,
+            "minecraft:carrot": 1,
+            "mc:zucchini_slice": 1,
+            "mc:lamb": 1,
+            "mc:consomme": 1,
+            "mc:plate": 1
+        }
+    },
+    "dimsum_char_siu_bao": {
+        "name": "mc:dimsum_char_siu_bao",
+        "result": {
+            "id": "mc:dimsum_char_siu_bao",
+            "count": 2
+        },
+        "requiredLevel": 150,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chashu": 1,
+            "mc:oyster_sauce": 1,
+            "mc:baking_powder": 1
+        }
+    },
+    "dimsum_lo_mai_gai": {
+        "name": "mc:dimsum_lo_mai_gai",
+        "result": {
+            "id": "mc:dimsum_lo_mai_gai",
+            "count": 2
+        },
+        "requiredLevel": 127,
+        "ingredients": {
+            "mc:cooked_glutinous_rice": 1,
+            "mc:chicken_thigh": 1,
+            "mc:shiitake": 1,
+            "mc:lotus_root": 1
+        }
+    },
+    "dimsum_phoenix_claw": {
+        "name": "mc:dimsum_phoenix_claw",
+        "result": {
+            "id": "mc:dimsum_phoenix_claw",
+            "count": 2
+        },
+        "requiredLevel": 130,
+        "ingredients": {
+            "minecraft:chicken": 1,
+            "mc:syoyu": 1,
+            "mc:chili_oil": 1
+        }
+    },
+    "dimsum_custard_bun": {
+        "name": "mc:dimsum_custard_bun",
+        "result": {
+            "id": "mc:dimsum_custard_bun",
+            "count": 2
+        },
+        "requiredLevel": 108,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:custard_cream": 1,
+            "minecraft:egg": 1
+        }
+    },
+    "dimsum_lotus_bun": {
+        "name": "mc:dimsum_lotus_bun",
+        "result": {
+            "id": "mc:dimsum_lotus_bun",
+            "count": 2
+        },
+        "requiredLevel": 98,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:lotus_root": 1,
+            "minecraft:sugar": 1
+        }
+    },
+    "cn2_tangyuan": {
+        "name": "mc:cn2_tangyuan",
+        "result": "mc:cn2_tangyuan",
+        "requiredLevel": 164,
+        "ingredients": {
+            "mc:shiratamako": 1,
+            "mc:sesame_paste": 1,
+            "minecraft:sugar": 1,
+            "mc:plate": 1
+        }
+    },
+    "in2_idli": {
+        "name": "mc:in2_idli",
+        "result": "mc:in2_idli",
+        "requiredLevel": 152,
+        "ingredients": {
+            "mc:rice_polished": 1,
+            "mc:lentils": 1,
+            "mc:coconut_chutney": 1,
+            "mc:plate": 1
+        }
+    },
+    "me2_turkish_delight": {
+        "name": "mc:me2_turkish_delight",
+        "result": "mc:me2_turkish_delight",
+        "requiredLevel": 134,
+        "ingredients": {
+            "mc:corn_starch": 1,
+            "minecraft:sugar": 1,
+            "mc:lemon": 1,
+            "mc:plate": 1
+        }
+    },
+    "latam2_tacos_carnitas": {
+        "name": "mc:latam2_tacos_carnitas",
+        "result": "mc:latam2_tacos_carnitas",
+        "requiredLevel": 174,
+        "ingredients": {
+            "mc:corn_tortilla": 1,
+            "mc:pork_shoulder_loin": 1,
+            "mc:lime": 1,
+            "mc:salsa": 1,
+            "mc:plate": 1
+        }
+    },
+    "latam2_fish_tacos": {
+        "name": "mc:latam2_fish_tacos",
+        "result": "mc:latam2_fish_tacos",
+        "requiredLevel": 174,
+        "ingredients": {
+            "mc:corn_tortilla": 1,
+            "mc:white_fish_fillet": 1,
+            "mc:cabbage_shredded": 1,
+            "mc:sour_cream": 1,
+            "mc:plate": 1
+        }
+    },
+    "latam2_tamales": {
+        "name": "mc:latam2_tamales",
+        "result": "mc:latam2_tamales",
+        "requiredLevel": 163,
+        "ingredients": {
+            "mc:cornmeal": 1,
+            "mc:pork_shoulder_loin": 1,
+            "mc:chili_powder": 1,
+            "mc:sweet_corn": 1,
+            "mc:plate": 1
+        }
+    },
+    "latam2_brigadeiro": {
+        "name": "mc:latam2_brigadeiro",
+        "result": "mc:latam2_brigadeiro",
+        "requiredLevel": 143,
+        "ingredients": {
+            "mc:condensed_milk": 1,
+            "mc:cocoa_powder": 1,
+            "mc:butter": 1,
+            "mc:plate": 1
+        }
+    },
+    "w3_mantou": {
+        "name": "mc:w3_mantou",
+        "result": {
+            "id": "mc:w3_mantou",
+            "count": 3
+        },
+        "requiredLevel": 110,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:baking_powder": 1,
+            "minecraft:sugar": 1
+        }
+    },
+    "w3_huajuan": {
+        "name": "mc:w3_huajuan",
+        "result": {
+            "id": "mc:w3_huajuan",
+            "count": 3
+        },
+        "requiredLevel": 129,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:green_onion": 1,
+            "mc:sesame_oil": 1,
+            "mc:baking_powder": 1
+        }
+    },
+    "w3_douhua": {
+        "name": "mc:w3_douhua",
+        "result": {
+            "id": "mc:w3_douhua",
+            "count": 2
+        },
+        "requiredLevel": 97,
+        "ingredients": {
+            "mc:soy_milk": 1,
+            "mc:gelatin": 1,
+            "mc:brown_sugar": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_amok": {
+        "name": "mc:w3_amok",
+        "result": "mc:w3_amok",
+        "requiredLevel": 163,
+        "ingredients": {
+            "mc:white_fish_fillet": 1,
+            "mc:coconut_milk": 1,
+            "mc:red_curry_paste": 1,
+            "minecraft:egg": 1,
+            "minecraft:bowl": 1
+        }
+    },
+    "w3_momo": {
+        "name": "mc:w3_momo",
+        "result": {
+            "id": "mc:w3_momo",
+            "count": 2
+        },
+        "requiredLevel": 156,
+        "ingredients": {
+            "mc:flour": 1,
+            "mc:chicken_minced": 1,
+            "mc:onion_mizin": 1,
+            "mc:cumin": 1
+        }
+    },
+    "w3_haggis_neeps": {
+        "name": "mc:w3_haggis_neeps",
+        "result": "mc:w3_haggis_neeps",
+        "requiredLevel": 211,
+        "ingredients": {
+            "minecraft:mutton": 1,
+            "mc:liver": 1,
+            "mc:flour": 1,
+            "mc:turnip": 1,
+            "mc:mashed_potato": 1,
+            "mc:plate": 1
+        }
     }
-    // Generated food expansion end
+    // Food catalog end
 };

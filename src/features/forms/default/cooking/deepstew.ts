@@ -15,7 +15,7 @@ import { JobLevel } from "@/domain/jobs/job-level.js";
 import { RewardBuff } from "@/domain/rewards/reward-buff.js";
 import { getRandomInteger, langChangeItemName } from "@/shared/utils/minecraft.js";
 import { getGameplayRandomValue } from "@/shared/utils/gameplay-random.js";
-import { createResultStacks, resolveRecipeResult } from "@/domain/recipes/recipe-result.js";
+import { createResultStacks, giveRecipeByproducts, resolveRecipeByproducts, resolveRecipeResult } from "@/domain/recipes/recipe-result.js";
 import { buildCookingEffectRawtext } from "@/domain/recipes/recipe-effect-lore.js";
 import { capCookingRankByRecipe } from "@/domain/cooking/quality-cap.js";
 import {
@@ -1229,7 +1229,7 @@ function finish(player: any) {
         return;
     }
 
-    const { minigameResult, rank, mul, itemId, totalCount } = pot.artisanFinish ??= (() => {
+    const { minigameResult, rank, mul, itemId, totalCount, byproducts } = pot.artisanFinish ??= (() => {
         const minigameResult = getComplexCookingResultInfo(player, "deep_stew", pot);
         const finalResult = calcRank({
             ...pot,
@@ -1246,7 +1246,8 @@ function finish(player: any) {
         const isFailure = rank === "F" && pot.phase === "burned";
         const itemId = isFailure ? "minecraft:charcoal" : resolved.id;
         const totalCount = isFailure ? pot.quantity : pot.quantity * resolved.count;
-        return { minigameResult, rank, mul, itemId, totalCount };
+        const byproducts = isFailure ? [] : resolveRecipeByproducts(recipe.result, pot.quantity);
+        return { minigameResult, rank, mul, itemId, totalCount, byproducts };
     })();
     if (!runArtisanCraft(player, pot, () => {
         if (!jobs_config.validity || !player.hasTag('mcjobs_chef')) return undefined;
@@ -1268,7 +1269,7 @@ function finish(player: any) {
                 buff.getMultiplier("chef") *
                 6
             ) / 100;
-        const xpReward = recipe.baseXp * mul * 1.5 * Math.min(pot.quantity, 25);
+        const xpReward = recipe.baseXp * mul * 1.5 * Math.min(pot.quantity, 25) * buff.getMultiplier("chef"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "chef", money: reward, xp: xpReward, rank, display: "cooking" };
     }, () => {
         consume(player, pot.scaledIngredients);
@@ -1276,6 +1277,7 @@ function finish(player: any) {
 
         const inv = player.getComponent("inventory").container;
 
+        giveRecipeByproducts(player, byproducts);
         for (const item of createResultStacks(itemId, totalCount)) {
             item.setLore([
                 { rawtext: [{ text: '§r§3==============' }] },

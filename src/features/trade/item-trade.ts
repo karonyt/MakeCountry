@@ -8,6 +8,9 @@ import { itemIdToPath } from "@/config/textures.js";
 import { langChangeItemName } from "@/shared/utils/minecraft.js";
 import { readItemStackPotionData } from "@/shared/minecraft/item-presentation.js";
 import { ChestFormData } from "@/shared/ui/chest-form.js";
+import config from "@/config/server.js";
+import { changeOwnMoney, getMoneyTransferBalance } from "@/domain/player/money-transfer.js";
+import { tradeMoneyText } from '../../../localization/trade-money-text.js';
 
 
 const ActionFormData = ActionForm;
@@ -18,6 +21,9 @@ const TRADE_ID_KEY = "item_trade_next_id";
 const PAGE_SIZE = 45;
 const MAX_LISTINGS_PER_PLAYER = 20;
 const tradeLocks = new Set<number>();
+// 2026-11-21 お金の預かり取引（#1433・#1434 の不払いの再発防止）。上限は /pay と同じ。
+export const MAX_TRADE_PRICE = 1000000000000;
+const MAX_TARGET_NAME = 32;
 
 // バックパックと同様、内部データを完全復元できないアイテムだけを除外する。
 const unsupportedTradeItems = new Set([
@@ -54,14 +60,21 @@ type TradeListing = {
     ownerId: string;
     ownerName: string;
     offered: TradeItem;
-    requested: TradeItem;
+    /** Item asked for. Exactly one of requested / price is set. */
+    requested?: TradeItem;
+    /** Whole money asked for (お金で売る). */
+    price?: number;
+    /** Only this player (case-insensitive name) can buy. */
+    targetName?: string;
     createdAt: number;
 };
 
 type TradeReceipt = {
     listingId: number;
     buyerName: string;
-    item: TradeItem;
+    /** Exactly one of item / money is set. */
+    item?: TradeItem;
+    money?: number;
     completedAt: number;
 };
 
@@ -107,6 +120,33 @@ function validTradeItem(value: unknown): value is TradeItem {
         && (item.lore === undefined || Array.isArray(item.lore));
 }
 
+export function validPrice(value: unknown): value is number {
+    return typeof value === 'number' && Number.isSafeInteger(value) && value >= 1 && value <= MAX_TRADE_PRICE;
+}
+
+function validRequest(row: TradeListing) {
+    if ((row.requested !== undefined) === (row.price !== undefined)) return false;
+    if (row.requested !== undefined && !validTradeItem(row.requested)) return false;
+    if (row.price !== undefined && !validPrice(row.price)) return false;
+    return row.targetName === undefined || (typeof row.targetName === 'string' && row.targetName.length > 0 && row.targetName.length <= MAX_TARGET_NAME);
+}
+
+/** Targeted listings are shown only to that player. */
+export function listingVisibleTo(listing: TradeListing, playerName: string) {
+    return listing.targetName === undefined || listing.targetName.toLowerCase() === playerName.toLowerCase();
+}
+
+function moneyLabel(amount: number) {
+    return `${config.MoneyName} ${amount}`;
+}
+
+/** The 求 line. Item listings keep the existing (already translated) text; money listings use the price line. */
+function requestLine(listing: TradeListing, viewer: Player) {
+    return listing.price !== undefined
+        ? tradeMoneyText(viewer, "trade.money.price.line", [moneyLabel(listing.price)])
+        : `§e求: ${displayName(listing.requested!)} ×${listing.requested!.amount}`;
+}
+
 function readListings(player: Player): TradeListing[] | undefined {
     const rows = readJson<TradeListing[]>(TRADE_LIST_KEY, [], player);
     if (!rows) return undefined;
@@ -114,7 +154,7 @@ function readListings(player: Player): TradeListing[] | undefined {
     for (const row of rows) {
         if (!row || !Number.isSafeInteger(row.id) || row.id < 1 || ids.has(row.id)
             || typeof row.ownerId !== 'string' || !row.ownerId
-            || !validTradeItem(row.offered) || !validTradeItem(row.requested)) {
+            || !validTradeItem(row.offered) || !validRequest(row)) {
             reportUnreadableTradeData(player, TRADE_LIST_KEY);
             return undefined;
         }
@@ -129,7 +169,9 @@ function readReceipts(player: Player, ownerId = player.id): TradeReceipt[] | und
     if (!rows) return undefined;
     const ids = new Set<number>();
     for (const row of rows) {
-        if (!row || !Number.isSafeInteger(row.listingId) || row.listingId < 1 || ids.has(row.listingId) || !validTradeItem(row.item)) {
+        if (!row || !Number.isSafeInteger(row.listingId) || row.listingId < 1 || ids.has(row.listingId)
+            || (row.item !== undefined) === (row.money !== undefined)
+            || (row.item !== undefined && !validTradeItem(row.item)) || (row.money !== undefined && !validPrice(row.money))) {
             reportUnreadableTradeData(player, key);
             return undefined;
         }
@@ -287,10 +329,11 @@ function formLoreLine(line: any) {
     return typeof line === "string" ? { text: line } : line;
 }
 
-function listingLore(listing: TradeListing) {
+function listingLore(listing: TradeListing, viewer: Player) {
     return [
-        { text: `§e求: ${displayName(listing.requested)} ×${listing.requested.amount}` },
-        ...(listing.requested.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
+        { text: requestLine(listing, viewer) },
+        ...(listing.requested?.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
+        ...(listing.targetName ? [{ text: tradeMoneyText(viewer, "trade.money.target.line", [listing.targetName]) }] : []),
         { text: `\n§7出: ${displayName(listing.offered)} ×${listing.offered.amount}` },
         ...(listing.offered.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
         { text: `\n§8出品者: ${listing.ownerName}` }
@@ -418,7 +461,9 @@ export function showTradeListings(player: Player, page = 0) {
     if (!player.isValid) return;
     const current = readListings(player);
     if (!current) return;
-    const allListings = current.filter(listing => listing.ownerId !== player.id);
+    const allListings = current.filter(listing => listing.ownerId !== player.id && listingVisibleTo(listing, player.name))
+        // Listings reserved for this player come first.
+        .sort((a, b) => Number(b.targetName !== undefined) - Number(a.targetName !== undefined));
     const maxPage = Math.max(0, Math.ceil(allListings.length / PAGE_SIZE) - 1);
     page = Math.max(0, Math.min(Math.floor(page), maxPage));
     const listings = allListings.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
@@ -433,7 +478,7 @@ export function showTradeListings(player: Player, page = 0) {
             name: `§a出: ${displayName(listing.offered)}`,
             iconPath: iconPath(listing.offered),
             stackAmount: listing.offered.amount,
-            lore: listingLore(listing),
+            lore: listingLore(listing, player),
             editedName: true,
             isGlint: (listing.offered.enchantments?.length ?? 0) > 0
         });
@@ -463,9 +508,14 @@ function confirmTrade(player: Player, listingId: number, returnPage: number) {
         player.sendMessage("§cこの出品はすでに終了しています。");
         return showTradeListings(player, returnPage);
     }
+    if (!listingVisibleTo(listing, player.name)) {
+        player.sendMessage(tradeMoneyText(player, "trade.money.not_for_you"));
+        return showTradeListings(player, returnPage);
+    }
+    if (listing.price !== undefined) return confirmMoneyTrade(player, listing, returnPage);
     const form = new ActionFormData()
         .title("アイテムトレード")
-        .body(`§e求: §f${displayName(listing.requested)} ×${listing.requested.amount}\n§a出: §f${displayName(listing.offered)} ×${listing.offered.amount}\n§7出品者: ${listing.ownerName}`)
+        .body(`§e求: §f${displayName(listing.requested!)} ×${listing.requested!.amount}\n§a出: §f${displayName(listing.offered)} ×${listing.offered.amount}\n§7出品者: ${listing.ownerName}`)
         .button("§a交換を確定")
         .button("§7戻る");
 
@@ -474,6 +524,31 @@ function confirmTrade(player: Player, listingId: number, returnPage: number) {
         if (result.canceled || result.selection === 1) return showTradeListings(player, returnPage);
         if (result.selection === 0) executeTrade(player, listingId, returnPage);
     });
+}
+
+function confirmMoneyTrade(player: Player, listing: TradeListing, returnPage: number) {
+    const balance = getMoneyTransferBalance(player);
+    if (balance === undefined) {
+        player.sendMessage(tradeMoneyText(player, "trade.money.unavailable"));
+        return;
+    }
+    new ActionFormData()
+        .title("アイテムトレード")
+        .body(tradeMoneyText(player, "trade.money.buy.body", [moneyLabel(listing.price!), displayName(listing.offered), listing.offered.amount, listing.ownerName, moneyLabel(balance)]))
+        .button(tradeMoneyText(player, "trade.money.buy.button"))
+        .button(tradeMoneyText(player, "trade.money.back.button"))
+        .show(player).then((result: any) => {
+            if (!player.isValid) return;
+            if (result.canceled || result.selection === 1) return showTradeListings(player, returnPage);
+            if (result.selection === 0) executeTrade(player, listing.id, returnPage);
+        });
+}
+
+function notifyOwner(ownerId: string, message: (owner: Player) => string) {
+    try {
+        const owner = world.getAllPlayers().find(entry => entry.id === ownerId);
+        if (owner?.isValid) owner.sendMessage(message(owner));
+    } catch { }
 }
 
 function executeTrade(player: Player, listingId: number, returnPage: number) {
@@ -495,11 +570,16 @@ function executeTrade(player: Player, listingId: number, returnPage: number) {
             player.sendMessage("§c自分の出品とは交換できません。");
             return showTradeListings(player, returnPage);
         }
+        if (!listingVisibleTo(listing, player.name)) {
+            player.sendMessage(tradeMoneyText(player, "trade.money.not_for_you"));
+            return showTradeListings(player, returnPage);
+        }
         const receipts = readReceipts(player, listing.ownerId);
         if (!receipts) return;
+        if (listing.price !== undefined) return executeMoneyTrade(player, listing, listings, receipts);
         const container = getContainer(player);
-        if (!container || countItem(container, listing.requested) < listing.requested.amount) {
-            player.sendMessage(`§c「求」のアイテムが不足しています: ${displayName(listing.requested)} ×${listing.requested.amount}`);
+        if (!container || countItem(container, listing.requested!) < listing.requested!.amount) {
+            player.sendMessage(`§c「求」のアイテムが不足しています: ${displayName(listing.requested!)} ×${listing.requested!.amount}`);
             return showTradeListings(player, returnPage);
         }
         const updatedReceipts = [...receipts, { listingId, buyerName: player.name, item: listing.requested, completedAt: Date.now() }];
@@ -512,11 +592,46 @@ function executeTrade(player: Player, listingId: number, returnPage: number) {
                 try { writeJson(TRADE_LIST_KEY, listings); } catch (restoreError) { console.error('[ItemTrade] Failed to restore listings', restoreError); }
                 throw error;
             }
-        }, listing.requested)) return;
+        }, listing.requested!)) return;
         player.sendMessage(`§a交換が成立しました。§7 出: ${displayName(listing.offered)} ×${listing.offered.amount}`);
     } finally {
         tradeLocks.delete(listingId);
     }
+}
+
+/**
+ * Pay the price from the buyer's own wallet and hand over the escrowed item in one step.
+ * The seller's money goes to the seller's claim box (the seller may be offline).
+ * Any failure puts the buyer's inventory, money, the listing and the receipts back.
+ */
+function executeMoneyTrade(player: Player, listing: TradeListing, listings: TradeListing[], receipts: TradeReceipt[]) {
+    const price = listing.price!;
+    const balance = getMoneyTransferBalance(player);
+    if (balance === undefined) {
+        player.sendMessage(tradeMoneyText(player, "trade.money.unavailable"));
+        return;
+    }
+    if (balance < price) {
+        player.sendMessage(tradeMoneyText(player, "trade.money.insufficient", [moneyLabel(price), moneyLabel(balance)]));
+        return;
+    }
+    const buyerName = player.name;
+    const updatedReceipts = [...receipts, { listingId: listing.id, buyerName, money: price, completedAt: Date.now() }];
+    if (!deliverAndCommit(player, listing.offered, () => {
+        if (!changeOwnMoney(player, -price)) throw Error('trade_money_payment_failed');
+        try {
+            writeJson(receiptKey(listing.ownerId), updatedReceipts);
+            writeJson(TRADE_LIST_KEY, listings.filter(entry => entry.id !== listing.id));
+        } catch (error) {
+            try { writeJson(receiptKey(listing.ownerId), receipts); } catch (restoreError) { console.error('[ItemTrade] Failed to restore receipts', restoreError); }
+            try { writeJson(TRADE_LIST_KEY, listings); } catch (restoreError) { console.error('[ItemTrade] Failed to restore listings', restoreError); }
+            if (!changeOwnMoney(player, price)) console.error('[ItemTrade] Failed to refund buyer', buyerName, price);
+            throw error;
+        }
+    })) return;
+    console.warn(`[ItemTrade] money trade listing=${listing.id} seller=${listing.ownerName} buyer=${buyerName} price=${price} item=${listing.offered.typeId} x${listing.offered.amount}`);
+    player.sendMessage(tradeMoneyText(player, "trade.money.bought", [displayName(listing.offered), listing.offered.amount, moneyLabel(price)]));
+    notifyOwner(listing.ownerId, owner => tradeMoneyText(owner, "trade.money.sold", [buyerName, displayName(listing.offered), listing.offered.amount, moneyLabel(price)]));
 }
 
 function beginTradeCreation(player: Player) {
@@ -529,10 +644,81 @@ function beginTradeCreation(player: Player) {
         return showTradeMainMenu(player);
     }
     chooseInventoryItem(player, "§a「出」にするアイテム", choice => chooseAmount(player, "出", choice.item.amount, offeredAmount => {
-        chooseInventoryItem(player, "§e「求」にするアイテム", requestedChoice => chooseAmount(player, "求", requestedChoice.item.maxAmount, requestedAmount => {
-            confirmCreation(player, choice, offeredAmount, requestedChoice.item, requestedAmount);
-        }), () => beginTradeCreation(player));
+        chooseRequestKind(player, () => {
+            chooseInventoryItem(player, "§e「求」にするアイテム", requestedChoice => chooseAmount(player, "求", requestedChoice.item.maxAmount, requestedAmount => {
+                confirmCreation(player, choice, offeredAmount, requestedChoice.item, requestedAmount);
+            }), () => beginTradeCreation(player));
+        }, () => choosePrice(player, (price, targetName) => confirmMoneyCreation(player, choice, offeredAmount, price, targetName)));
     }), () => showTradeMainMenu(player));
+}
+
+function chooseRequestKind(player: Player, onItem: () => void, onMoney: () => void) {
+    if (!player.isValid) return;
+    new ActionFormData()
+        .title(tradeMoneyText(player, "trade.money.kind.title"))
+        .body(tradeMoneyText(player, "trade.money.kind.body"))
+        .button(tradeMoneyText(player, "trade.money.kind.money"))
+        .button(tradeMoneyText(player, "trade.money.kind.item"))
+        .show(player).then((result: any) => {
+            if (!player.isValid) return;
+            if (result.canceled) return showTradeMainMenu(player);
+            if (result.selection === 0) onMoney();
+            else if (result.selection === 1) onItem();
+        });
+}
+
+/** Player names: letters, digits, space and underscore (Xbox gamertags), never your own. */
+export function normalizeTargetName(raw: unknown, ownName: string): string | undefined | false {
+    const name = typeof raw === 'string' ? raw.trim() : '';
+    if (!name) return undefined;
+    if (name.length > MAX_TARGET_NAME || !/^[A-Za-z0-9 _]+$/.test(name) || name.toLowerCase() === ownName.toLowerCase()) return false;
+    return name;
+}
+
+export function parsePrice(raw: unknown): number | undefined {
+    const text = typeof raw === 'string' ? raw.trim().replace(/[,，_]/g, '') : '';
+    if (!/^[1-9][0-9]*$/.test(text)) return undefined;
+    const value = Number(text);
+    return validPrice(value) ? value : undefined;
+}
+
+function choosePrice(player: Player, onSubmit: (price: number, targetName: string | undefined) => void) {
+    if (!player.isValid) return;
+    const form = new ModalFormData();
+    form.title(tradeMoneyText(player, "trade.money.price.title"));
+    form.textField(tradeMoneyText(player, "trade.money.price.label", [config.MoneyName, MAX_TRADE_PRICE]), "10000");
+    form.textField(tradeMoneyText(player, "trade.money.target.label"), tradeMoneyText(player, "trade.money.target.placeholder"));
+    form.show(player).then((result: any) => {
+        if (!player.isValid) return;
+        if (result.canceled) return showTradeMainMenu(player);
+        const price = parsePrice(result.formValues?.[0]);
+        if (price === undefined) {
+            player.sendMessage(tradeMoneyText(player, "trade.money.price.invalid", [MAX_TRADE_PRICE]));
+            return showTradeMainMenu(player);
+        }
+        const targetName = normalizeTargetName(result.formValues?.[1], player.name);
+        if (targetName === false) {
+            player.sendMessage(tradeMoneyText(player, "trade.money.target.invalid"));
+            return showTradeMainMenu(player);
+        }
+        onSubmit(price, targetName);
+    });
+}
+
+function confirmMoneyCreation(player: Player, offeredChoice: InventoryChoice, offeredAmount: number, price: number, targetName: string | undefined) {
+    if (!player.isValid) return;
+    const offered = snapshotItem(offeredChoice.item, offeredAmount);
+    const targetLine = targetName ? tradeMoneyText(player, "trade.money.target.line", [targetName]) : "";
+    new ActionFormData()
+        .title(tradeMoneyText(player, "trade.money.price.title"))
+        .body(tradeMoneyText(player, "trade.money.create.confirm", [moneyLabel(price), displayName(offered), offered.amount, targetLine]))
+        .button(tradeMoneyText(player, "trade.money.create.button"))
+        .button(tradeMoneyText(player, "trade.money.cancel.button"))
+        .show(player).then((result: any) => {
+            if (!player.isValid) return;
+            if (result.canceled || result.selection !== 0) return showTradeMainMenu(player);
+            createListing(player, offeredChoice, offered, undefined, price, targetName);
+        });
 }
 
 function chooseInventoryItem(player: Player, title: string, onSelect: (choice: InventoryChoice) => void, onBack: () => void) {
@@ -598,7 +784,8 @@ function confirmCreation(player: Player, offeredChoice: InventoryChoice, offered
     });
 }
 
-function createListing(player: Player, choice: InventoryChoice, offered: TradeItem, requested: TradeItem) {
+function createListing(player: Player, choice: InventoryChoice, offered: TradeItem, requested: TradeItem | undefined, price?: number, targetName?: string) {
+    if ((requested === undefined) === (price === undefined) || (price !== undefined && !validPrice(price))) return;
     if (!player.isValid) return;
     const listings = readListings(player);
     if (!listings) return;
@@ -632,7 +819,11 @@ function createListing(player: Player, choice: InventoryChoice, offered: TradeIt
         return showTradeMainMenu(player);
     }
 
-    listings.unshift({ id, ownerId: player.id, ownerName: player.name, offered, requested, createdAt: Date.now() });
+    const listing: TradeListing = { id, ownerId: player.id, ownerName: player.name, offered, createdAt: Date.now() };
+    if (requested) listing.requested = requested;
+    if (price !== undefined) listing.price = price;
+    if (targetName) listing.targetName = targetName;
+    listings.unshift(listing);
     try {
         writeJson(TRADE_LIST_KEY, listings);
     } catch (error) {
@@ -642,7 +833,15 @@ function createListing(player: Player, choice: InventoryChoice, offered: TradeIt
         return;
     }
     try {
-        player.sendMessage(`§aトレードを出品しました。§e 求: ${displayName(requested)} ×${requested.amount} §a 出: ${displayName(offered)} ×${offered.amount}`);
+        if (price !== undefined) {
+            player.sendMessage(tradeMoneyText(player, "trade.money.created", [moneyLabel(price), displayName(offered), offered.amount]));
+            if (targetName) {
+                const target = world.getAllPlayers().find(entry => entry.name.toLowerCase() === targetName.toLowerCase());
+                if (target?.isValid) target.sendMessage(tradeMoneyText(target, "trade.money.targeted.notice", [player.name, displayName(offered), offered.amount, moneyLabel(price)]));
+            }
+        } else {
+            player.sendMessage(`§aトレードを出品しました。§e 求: ${displayName(requested!)} ×${requested!.amount} §a 出: ${displayName(offered)} ×${offered.amount}`);
+        }
         showTradeMainMenu(player);
     } catch {
         // The listing is already committed. A failed notification never refunds it.
@@ -661,8 +860,9 @@ function showMyListings(player: Player) {
         iconPath: iconPath(listing.offered),
         stackAmount: listing.offered.amount,
         lore: [
-            { text: `§e求: ${displayName(listing.requested)} ×${listing.requested.amount}` },
-            ...(listing.requested.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
+            { text: requestLine(listing, player) },
+            ...(listing.requested?.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
+            ...(listing.targetName ? [{ text: tradeMoneyText(player, "trade.money.target.line", [listing.targetName]) }] : []),
             { text: "\n§c選択すると出品を取り消します" }
         ],
         editedName: true,
@@ -688,7 +888,9 @@ function confirmCancellation(player: Player, listingId: number) {
     }
     new ActionFormData()
         .title("出品の取り消し")
-        .body(`§a出: §f${displayName(listing.offered)} ×${listing.offered.amount}\n§e求: §f${displayName(listing.requested)} ×${listing.requested.amount}`)
+        .body(listing.price !== undefined
+            ? `${tradeMoneyText(player, "trade.money.price.line", [moneyLabel(listing.price)])}\n§a${displayName(listing.offered)} ×${listing.offered.amount}`
+            : `§a出: §f${displayName(listing.offered)} ×${listing.offered.amount}\n§e求: §f${displayName(listing.requested!)} ×${listing.requested!.amount}`)
         .button("§c取り消して返却")
         .button("§7戻る")
         .show(player).then((result: any) => {
@@ -721,17 +923,26 @@ function showReceipts(player: Player) {
     if (!receipts) return;
     const form = createChestForm("large", "§rトレード受取箱");
     menuButton(form, 0, "§c戻る", "minecraft:barrier");
-    receipts.slice(0, PAGE_SIZE).forEach((receipt, index) => form.setButton(index + 9, {
-        name: `§e受取: ${displayName(receipt.item)}`,
-        iconPath: iconPath(receipt.item),
-        stackAmount: receipt.item.amount,
+    receipts.slice(0, PAGE_SIZE).forEach((receipt, index) => receipt.money !== undefined ? form.setButton(index + 9, {
+        name: tradeMoneyText(player, "trade.money.receipt.name", [moneyLabel(receipt.money)]),
+        iconPath: "minecraft:gold_ingot",
+        stackAmount: 1,
         lore: [
             { text: `§7交換相手: ${receipt.buyerName}` },
-            ...(receipt.item.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
+            { text: "\n§a選択して受け取る" }
+        ],
+        editedName: true
+    }) : form.setButton(index + 9, {
+        name: `§e受取: ${displayName(receipt.item!)}`,
+        iconPath: iconPath(receipt.item!),
+        stackAmount: receipt.item!.amount,
+        lore: [
+            { text: `§7交換相手: ${receipt.buyerName}` },
+            ...(receipt.item!.lore ?? []).flatMap(line => [{ text: "\n§r§8  " }, formLoreLine(line)]),
             { text: "\n§a選択して受け取る" }
         ],
         editedName: true,
-        isGlint: (receipt.item.enchantments?.length ?? 0) > 0
+        isGlint: (receipt.item!.enchantments?.length ?? 0) > 0
     }));
     form.show(player).then(result => {
         if (!player.isValid) return;
@@ -743,10 +954,28 @@ function showReceipts(player: Player) {
         const targetIndex = current.findIndex(entry => entry.listingId === receipt.listingId);
         if (targetIndex < 0) return showReceipts(player);
         const target = current[targetIndex];
-        if (!deliverAndCommit(player, target.item, () => {
+        if (target.money !== undefined) {
+            // Credit first, then drop the receipt; if the receipt cannot be removed, take the credit back.
+            if (!changeOwnMoney(player, target.money)) {
+                player.sendMessage(tradeMoneyText(player, "trade.money.receipt.failed"));
+                return;
+            }
+            try {
+                writeJson(receiptKey(player.id), current.filter((_, index) => index !== targetIndex));
+            } catch (error) {
+                if (!changeOwnMoney(player, -target.money)) console.error('[ItemTrade] Failed to undo payment claim', player.name, target.money);
+                console.warn('[ItemTrade] payment claim aborted', error);
+                player.sendMessage(tradeMoneyText(player, "trade.money.receipt.failed"));
+                return;
+            }
+            console.warn(`[ItemTrade] money claimed listing=${target.listingId} seller=${player.name} amount=${target.money}`);
+            player.sendMessage(tradeMoneyText(player, "trade.money.receipt.claimed", [moneyLabel(target.money)]));
+            return showReceipts(player);
+        }
+        if (!deliverAndCommit(player, target.item!, () => {
             writeJson(receiptKey(player.id), current.filter((_, index) => index !== targetIndex));
         })) return;
-        player.sendMessage(`§a「求」のアイテムを受け取りました: ${displayName(target.item)} ×${target.item.amount}`);
+        player.sendMessage(`§a「求」のアイテムを受け取りました: ${displayName(target.item!)} ×${target.item!.amount}`);
         showReceipts(player);
     });
 }

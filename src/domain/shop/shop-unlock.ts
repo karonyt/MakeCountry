@@ -35,7 +35,8 @@ export function unlockShop(
         const shop = JSON.parse(raw);
         owner = String(shop?.owner ?? "");
         const money = Number(shop?.money) || 0;
-        const prepaid = Number(shop?.prepaidMoney) || 0;
+        // 前払い (買取の資金) は buybackConfig に入っている。古い形の prepaidMoney も読む (壊したときの返金 barrel-shop.ts と同じ)
+        const prepaid = Number(shop?.buybackConfig?.prepaidMoney ?? shop?.prepaidMoney) || 0;
         const amount = roundMoney(Math.max(0, money) + Math.max(0, prepaid));
         if (owner && amount > 0) {
             const rawOwner = read("player", `player_${owner}`);

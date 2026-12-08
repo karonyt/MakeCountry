@@ -1,3 +1,4 @@
+import { preciousHowToRawtext } from "@/content/minerals/precious-howto.js";
 import { resolveArtisanFilterPreference } from "@/shared/ui/artisan-filter-preferences.js";
 import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
 import { addCraftableFilterButton, craftableOnly, toggleCraftableOnly, filterCraftableRecipeIds, CRAFTABLE_FILTER_SLOT } from "@/shared/ui/craftable-filter.js";
@@ -1001,7 +1002,8 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             materials.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: ` x${r.ingredients[key]}` }
+                { text: ` x${r.ingredients[key]}` },
+                ...preciousHowToRawtext(key)
             );
         }
 
@@ -1010,7 +1012,7 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             catalysts.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: `` }
+                ...preciousHowToRawtext(key)
             );
         }
 
@@ -2074,7 +2076,7 @@ function finish(player: any) {
                 buff.getMultiplier("chemist") *
                 5
             ) / 100;
-        const xpReward = recipe.baseXp * mul * Math.min(lab.quantity, 25);
+        const xpReward = recipe.baseXp * mul * Math.min(lab.quantity, 25) * buff.getMultiplier("chemist"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "chemist", money: reward, xp: xpReward, rank, display: "chemistry" };
     }, () => {
         consume(player, lab.scaledIngredients);

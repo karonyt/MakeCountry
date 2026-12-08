@@ -14,8 +14,10 @@ import {
     plotSetPermission,
     plotSetSelling,
     plotSetType,
+    plotSetConsumptionTax,
     plotTrust,
 } from "@/domain/country/plot-service.js";
+import { plotTaxText } from "../../../../localization/plot-tax-text.js";
 import { togglePlotHud } from "@/features/plot/plot-hud.js";
 import type { Result } from "@/domain/country/plot-service.js";
 
@@ -28,7 +30,7 @@ import type { Result } from "@/domain/country/plot-service.js";
  */
 const ACTIONS = [
     "help", "info", "create", "name", "type", "forsale", "notforsale", "buy", "evict",
-    "trust", "untrust", "perm", "enable", "disable", "delete", "hud",
+    "trust", "untrust", "perm", "enable", "disable", "delete", "hud", "tax",
     // 思いつきやすい言い方も受ける (中身は同じ)
     "sell", "unsell", "claim",
 ];
@@ -100,7 +102,8 @@ function run(player: Player, action: string, value?: string, value2?: string): R
         case "disable": return plotSetEnabled(player, chunkId, false);
         case "delete": return plotDelete(player, chunkId);
         case "hud": return { ok: true, message: togglePlotHud(player) };
-        default: return { ok: true, message: HELP.join("\n") };
+        case "tax": return plotSetConsumptionTax(player, chunkId, value ?? "");
+        default: return { ok: true, message: [...HELP.slice(0, -1), `§f${plotTaxText(player, "plot.tax.help.plot")}`, HELP[HELP.length - 1]].join("\n") };
     }
 }
 

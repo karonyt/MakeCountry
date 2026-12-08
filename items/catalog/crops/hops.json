@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:hops",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "catalog_hops"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:hops_crop",
+        "use_on": [
+          "farmland"
+        ]
+      }
+    }
+  }
+}

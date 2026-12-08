@@ -1,7 +1,22 @@
-// 容器 (コップ・ビーカー・フラスコ) を使ったときの処理。
+// 容器 (コップ・缶・ビーカー・フラスコ) を使ったときの処理。
 // 元は 1 つの switch で、ケースの終わりで次のケースへ流れる書き方になっている。
 // 動きを変えないよう switch はそのまま共通にし、始まりのアイテムで担当のパックを分ける。
-import { BlockPermutation, ItemStack, world, type ItemUseAfterEvent } from "@minecraft/server";
+import { BlockPermutation, ItemStack, world, type Container, type ItemUseAfterEvent, type Player } from "@minecraft/server";
+
+// スニークしながら水に使うと、手に持っている容器すべてに水を入れる(11/27 要望)
+function fillAllWater(player: Player, container: Container, count: number, filledId: string) {
+    const max = new ItemStack(filledId, 1).maxAmount;
+    const inHand = Math.min(count, max);
+    container.setItem(player.selectedSlotIndex, new ItemStack(filledId, inHand));
+    let rest = count - inHand;
+    while (rest > 0) {
+        const n = Math.min(rest, max);
+        rest -= n;
+        const left = container.addItem(new ItemStack(filledId, n));
+        if (left) player.dimension.spawnItem(left, player.location);
+    };
+};
+
 function handleContainerUse(ev: ItemUseAfterEvent) {
     const { source: player, itemStack } = ev;
     // @ts-ignore TS(2532): Object is possibly 'undefined'.
@@ -15,6 +30,10 @@ function handleContainerUse(ev: ItemUseAfterEvent) {
             case 'mc:beaker': {
                 if (block) {
                     if (block.typeId == 'minecraft:water') {
+                        if (player.isSneaking) {
+                            fillAllWater(player, container, itemStack.amount, 'mc:water_beaker');
+                            break;
+                        };
                         if (itemStack.amount == 1) {
                             container.setItem(player.selectedSlotIndex);
                         } else {
@@ -26,9 +45,31 @@ function handleContainerUse(ev: ItemUseAfterEvent) {
                     };
                 };
             };
+            case 'mc:can': {
+                if (block) {
+                    if (block.typeId == 'minecraft:water') {
+                        if (player.isSneaking) {
+                            fillAllWater(player, container, itemStack.amount, 'mc:water_can');
+                            break;
+                        };
+                        if (itemStack.amount == 1) {
+                            container.setItem(player.selectedSlotIndex);
+                        } else {
+                            itemStack.amount--;
+                            container.setItem(player.selectedSlotIndex, itemStack);
+                        };
+                        player.dimension.spawnItem(new ItemStack('mc:water_can'), player.location);
+                        break;
+                    };
+                };
+            };
             case 'mc:cup': {
                 if (block) {
                     if (block.typeId == 'minecraft:water') {
+                        if (player.isSneaking) {
+                            fillAllWater(player, container, itemStack.amount, 'mc:water_cup');
+                            break;
+                        };
                         if (itemStack.amount == 1) {
                             container.setItem(player.selectedSlotIndex);
                         } else {

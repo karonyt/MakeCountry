@@ -1,9 +1,9 @@
 import { CommandPermissionLevel, CustomCommandParamType, Player, system } from "@minecraft/server";
-import { sendMoneyBetweenPlayers } from "@/domain/player/money-transfer.js";
+import { sendMoneyWithTradeNotice } from "@/domain/player/money-transfer-notice.js";
 
 function sendMoneyExecuter(origin: any, args: any) {
     if (!origin?.sourceEntity || !(origin.sourceEntity instanceof Player)) return;
-    sendMoneyBetweenPlayers(origin.sourceEntity, args[1]?.[0], args[0], 1000000000000);
+    sendMoneyWithTradeNotice(origin.sourceEntity, args[1]?.[0], args[0], 1000000000000);
 }
 
 system.beforeEvents.startup.subscribe((event) => {

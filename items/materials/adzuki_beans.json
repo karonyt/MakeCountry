@@ -7,6 +7,12 @@
     "components": {
       "minecraft:icon": {
         "texture": "adzuki_beans"
+      },
+      "minecraft:block_placer": {
+        "block": "mc:adzuki_beans_crop",
+        "use_on": [
+          "farmland"
+        ]
       }
     }
   }

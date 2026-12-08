@@ -100,6 +100,11 @@ function playerBasicSettingDefaultForm(player: any) {
             dypKey: 'isMuteLocalChat',
             lv: 0
         },
+        {
+            translate: 'settings.crop_quality_off',
+            dypKey: 'isCropQualityOff',
+            lv: 0
+        },
     ];
 
     if (national_tier_level.enabled) {

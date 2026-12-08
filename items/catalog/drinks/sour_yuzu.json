@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:sour_yuzu",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": false
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "catalog_sour_yuzu"
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "can_always_eat": true,
+        "using_converts_to": "mc:cup"
+      },
+      "minecraft:use_duration": 1.6,
+      "minecraft:use_animation": "drink",
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

@@ -1,6 +1,35 @@
 import { MineralSmeltingRecipes } from './mineral-recipes.js';
+import { withPreciousForgeAdditives } from '../minerals/precious-sinks.js';
 
-export const FurnaceRecipes = {    ...MineralSmeltingRecipes,
+const BaseFurnaceRecipes = {
+    ...MineralSmeltingRecipes,
+    /* ===============================
+       工業（自動生産機）Lv30
+    ============================== */
+    ...Object.fromEntries(([
+        ["industrial_forge", { "minecraft:blast_furnace": 1, "minecraft:piston": 2 }],
+        ["industrial_reactor", { "minecraft:brewing_stand": 2, "mc:beaker": 4, "minecraft:glass": 8 }],
+        ["industrial_kitchen", { "minecraft:smoker": 1, "minecraft:campfire": 2 }],
+    ] as const).map(([id, parts]) => [id, {
+        name: `mc:${id}`,
+        result: `mc:${id}`,
+        requiredLevel: 30,
+        baseActions: 40,
+        needTemperature: [1300, 1600],
+        ingredients: {
+            "minecraft:iron_block": 3,
+            "minecraft:hopper": 2,
+            "mc:circuit_board": 2,
+            "mc:copper_wire": 8,
+            ...parts,
+        },
+        additives: {
+            "minecraft:redstone": 2,
+        },
+        maxAdditives: 2,
+        baseMoney: 60,
+        baseXp: 40,
+    }])),
     "glass": {
         name: "minecraft:glass",
         result: "minecraft:glass",
@@ -51,6 +80,22 @@ export const FurnaceRecipes = {    ...MineralSmeltingRecipes,
         maxAdditives: 1,
         baseMoney: 5,
         baseXp: 3
+    },
+
+    // 缶ジュース用の空き缶（2026-11-24 要望）。アルミ1つから2つ。
+    "can": {
+        name: "mc:can",
+        result: { id: "mc:can", count: 2 },
+        requiredLevel: 10,
+        baseActions: 20,
+        needTemperature: [4500, 5000],
+        ingredients: {
+            "mc:aluminum": 1
+        },
+        additives: {},
+        maxAdditives: 0,
+        baseMoney: 8,
+        baseXp: 5
     },
 
     "oil_bottle": {
@@ -942,3 +987,5 @@ export const FurnaceRecipes = {    ...MineralSmeltingRecipes,
     },
 
 };
+
+export const FurnaceRecipes = withPreciousForgeAdditives(BaseFurnaceRecipes);

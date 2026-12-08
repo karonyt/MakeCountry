@@ -16,8 +16,10 @@ import {
     groupSetPermission,
     groupSetSelling,
     groupSetType,
+    groupSetConsumptionTax,
     groupTrust,
 } from "@/domain/country/plot-service.js";
+import { plotTaxText } from "../../../../localization/plot-tax-text.js";
 import type { Result } from "@/domain/country/plot-service.js";
 
 /**
@@ -31,7 +33,7 @@ const ACTIONS = [
     "help", "list", "info", "create", "delete", "rename", "add", "remove", "type",
     "forsale", "notforsale", "evict", "trust", "untrust", "perm", "enable", "disable",
     // 思いつきやすい言い方も受ける (中身は同じ)
-    "sell", "unsell", "mapcolor", "mappattern",
+    "sell", "unsell", "mapcolor", "mappattern", "tax",
 ];
 
 const ALIASES: Record<string, string> = { sell: "forsale", unsell: "notforsale" };
@@ -88,7 +90,8 @@ function run(player: Player, action: string, a?: string, b?: string, c?: string)
         }
         case "enable": return groupSetEnabled(player, a ?? "", true);
         case "disable": return groupSetEnabled(player, a ?? "", false);
-        default: return { ok: true, message: HELP.join("\n") };
+        case "tax": return groupSetConsumptionTax(player, a ?? "", b ?? "");
+        default: return { ok: true, message: [...HELP.slice(0, -1), `§f${plotTaxText(player, "plot.tax.help.group")}`, HELP[HELP.length - 1]].join("\n") };
     }
 }
 

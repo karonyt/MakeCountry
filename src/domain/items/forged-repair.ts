@@ -37,11 +37,6 @@ world.beforeEvents.playerInteractWithBlock.subscribe(event => {
     event.cancel = true;
     notice(event.player);
 });
-world.beforeEvents.playerItemAttackEntity.subscribe(event => {
-    if (!blocked(event.player, event.itemStack)) return;
-    event.cancel = true;
-    notice(event.player);
-});
 world.beforeEvents.entityHurt.subscribe(event => {
     if (event.damageSource.cause !== EntityDamageCause.entityAttack) return;
     const player = event.damageSource.damagingEntity;

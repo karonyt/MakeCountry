@@ -1,5 +1,6 @@
 import { MineralChemistryRecipes } from './mineral-recipes.js';
 import { PackagingChemistryRecipes } from './packaging-recipes.js';
+import { withPreciousLabCatalysts } from '../minerals/precious-sinks.js';
 
 const NeonLightRecipes = Object.fromEntries([
     ["red", "minecraft:red_dye"],
@@ -22,7 +23,8 @@ const NeonLightRecipes = Object.fromEntries([
             "mc:polyethylene_pellet": 4,
             "minecraft:glowstone_dust": 4,
             "minecraft:glass": 1,
-            [dye]: 1
+            [dye]: 1,
+            "mc:copper_wire": 1
         },
         catalysts: {
             "minecraft:redstone": 1
@@ -34,8 +36,9 @@ const NeonLightRecipes = Object.fromEntries([
     }
 ]));
 
-export const ChemistryRecipes = {
-    ...PackagingChemistryRecipes,    ...MineralChemistryRecipes,
+const BaseChemistryRecipes = {
+    ...PackagingChemistryRecipes,
+    ...MineralChemistryRecipes,
     ...NeonLightRecipes,
 
     /* ===============================
@@ -422,6 +425,29 @@ export const ChemistryRecipes = {
         baseXp: 42
     },
 
+    /* 工業燃料：自動生産機の燃料。石炭の 16 倍もつ */
+    "industrial_fuel": {
+        name: "mc:industrial_fuel",
+        result: {
+            id: "mc:industrial_fuel",
+            count: 2
+        },
+        reactionType: "polymerization",
+        requiredLevel: 18,
+        baseActions: 20,
+        ingredients: {
+            "mc:naphtha": 4,
+            "mc:heavy_oil": 2
+        },
+        catalysts: {
+            "minecraft:redstone": 1
+        },
+        maxCatalysts: 2,
+        optimalTemperature: [220, 300],
+        baseMoney: 80,
+        baseXp: 48
+    },
+
     "crude_oil_fraction": {
         name: "mc:heavy_oil",
         result: {
@@ -686,3 +712,5 @@ export const ChemistryRecipes = {
         baseXp: 114
     }
 };
+
+export const ChemistryRecipes = withPreciousLabCatalysts(BaseChemistryRecipes);

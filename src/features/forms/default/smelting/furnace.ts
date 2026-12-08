@@ -1,3 +1,4 @@
+import { preciousHowToRawtext } from "@/content/minerals/precious-howto.js";
 import { resolveArtisanFilterPreference } from "@/shared/ui/artisan-filter-preferences.js";
 import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } from "@/domain/recipes/artisan-filter.js";
 import { addCraftableFilterButton, craftableOnly, toggleCraftableOnly, filterCraftableRecipeIds, CRAFTABLE_FILTER_SLOT } from "@/shared/ui/craftable-filter.js";
@@ -474,7 +475,8 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             materials.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: ` x${r.ingredients[key]}` }
+                { text: ` x${r.ingredients[key]}` },
+                ...preciousHowToRawtext(key)
             );
         }
 
@@ -483,7 +485,7 @@ export function openRecipeSelect(player: any, page = 0, searchQuery = "", filter
             additives.push(
                 { text: '\n§7- ' },
                 { translate: langChangeItemName(key) },
-                { text: `` }
+                ...preciousHowToRawtext(key)
             );
         }
 
@@ -1499,7 +1501,7 @@ function finish(player: any) {
                 buff.getMultiplier("blacksmith") *
                 5
             ) / 100;
-        const xpReward = recipe.baseXp * xpMultiplier * jobs_config.blacksmithXpMultiplier * Math.min(furnace.quantity, 25);
+        const xpReward = recipe.baseXp * xpMultiplier * jobs_config.blacksmithXpMultiplier * Math.min(furnace.quantity, 25) * buff.getMultiplier("blacksmith"); // 職業ブーストを経験値にも (2026-11-21)
         return { job: "blacksmith", money: reward, xp: xpReward, rank, display: "smelting" };
     }, () => {
         consume(player, furnace.scaledIngredients);
@@ -1519,7 +1521,8 @@ function finish(player: any) {
                 lore.push({ rawtext: [{ text: '§r§6✦ ' }, { translate: traitKey }] });
             }
             lore.push({ rawtext: [{ text: '§r§a==============' }] });
-            item.setLore(lore);
+            item.setLore(lore);
+
             const leftover = inv.addItem(item);
             if (leftover) {
                 player.dimension.spawnItem(leftover, player.location);

@@ -9,6 +9,8 @@ import {
     StringifyAndSavePropertyData,
 } from "@/shared/utils/minecraft.js";
 import { PlotGroupManager } from "@/domain/country/plot-group.js";
+import { formatConsumptionTax, parseConsumptionTax, plotConsumptionTaxOverride } from "@/domain/country/plot-tax.js";
+import { plotTaxText } from "../../../localization/plot-tax-text.js";
 
 /**
  * プロットとプロットグループの操作。/plot・/plotgroup とフォームの両方がここを呼ぶ。
@@ -151,7 +153,7 @@ export function plotInfo(player: Player, chunkId: string): Result {
     const title = group
         ? `§7グループ: §f${plain(group.name)} §8(#${group.id}・${groupChunks(context.chunkData.countryId, group.id).length} チャンク)`
         : `§7プロット: §f${plain(plot.name ?? "new Plot")}`;
-    return { ok: true, message: [header, title, ...describe(plot, context.chunkData.countryId)].join("\n") };
+    return { ok: true, message: [header, title, ...describe(plot, context.chunkData.countryId), taxLine(player, plot, country)].join("\n") };
 }
 
 export function plotCreate(player: Player, chunkId: string, name: string, type: PlotType = "public"): Result {
@@ -467,6 +469,7 @@ export function groupInfo(player: Player, nameOrId: string): Result {
         message: [
             `§e[プロットグループ] §f${plain(group.name)} §8#${group.id}`,
             ...describe(group, context.country.id),
+            taxLine(player, group, context.country),
             `§7Webマップ: §f${group.mapColor || "本国の色"}・${PLOT_MAP_PATTERN_NAMES[PLOT_MAP_PATTERNS.indexOf(group.mapPattern)] || "斜線"}`,
             `§7チャンク ${chunks.length} 個: §f${coordinates || "なし"}${chunks.length > 40 ? " …" : ""}`,
         ].join("\n"),
@@ -635,4 +638,68 @@ function summarize(done: string, count: number, skipped: string[]): Result {
     const detail = [...reasons].map(([reason, n]) => `${reason} ${n}`).join("、");
     const message = `${done}。${skipped.length ? `飛ばしたもの: ${detail}。` : ""}`;
     return count > 0 ? ok(message) : fail(`変えたチャンクはありません。${detail ? `(${detail})` : ""}`);
+}
+
+// ============================ 消費税 (プロット・グループごと) ============================
+
+function taxLine(viewer: Player, plot: any, country: any): string {
+    const national = formatConsumptionTax(country?.consumptionTax ?? 0);
+    const override = plotConsumptionTaxOverride(plot);
+    return override === undefined
+        ? `§7${plotTaxText(viewer, "plot.tax.info.country", [national])}`
+        : `§7${plotTaxText(viewer, "plot.tax.info.custom", [formatConsumptionTax(override), national])}`;
+}
+
+function taxResult(viewer: Player, kind: "plot" | "group", okResult: boolean, key: string, parameters: unknown[]): Result {
+    const prefix = plotTaxText(viewer, `plot.tax.prefix.${kind}`);
+    const text = plotTaxText(viewer, key, parameters);
+    return { ok: okResult, message: okResult ? `§a${prefix} §f${text}` : `§c${prefix} ${text}` };
+}
+
+/** 消費税を決めた・戻したときの共通処理。input が reset なら国の税率に戻す */
+function applyConsumptionTax(viewer: Player, kind: "plot" | "group", plot: any, input: unknown, where: string, country: any): Result {
+    const national = formatConsumptionTax(country?.consumptionTax ?? 0);
+    const word = String(input ?? "").trim().toLowerCase();
+    if (word === "reset" || word === "default" || word === "country") {
+        if (plotConsumptionTaxOverride(plot) === undefined) return taxResult(viewer, kind, false, "plot.tax.already_country", [where, national]);
+        delete plot.consumptionTax;
+        return taxResult(viewer, kind, true, "plot.tax.reset", [where, national]);
+    }
+    const rate = parseConsumptionTax(input);
+    if (rate === null) return taxResult(viewer, kind, false, "plot.tax.invalid", [kind === "plot" ? "/plot tax 5" : "/plotgroup tax <name> 5"]);
+    plot.consumptionTax = rate;
+    return taxResult(viewer, kind, true, "plot.tax.set", [where, formatConsumptionTax(rate), national]);
+}
+
+/** /plot tax <0〜100|reset>。いま立っているプロットの消費税。この国の taxAdmin だけ */
+export function plotSetConsumptionTax(player: Player, chunkId: string, input: unknown): Result {
+    const context = contextAt(player, chunkId);
+    if (isResult(context)) return context;
+    const grouped = refuseIfGrouped(context);
+    if (grouped) return grouped;
+    if (!hasPlot(context.chunkData)) return fail(`${chunkLabel(chunkId)} にプロットがありません。先に /plot create <名前> で作ってください。`);
+    if (context.chunkData.countryId !== context.playerData.country || !HasPermission(player, "taxAdmin")) {
+        return taxResult(player, "plot", false, "plot.tax.denied", []);
+    }
+    const country = GetAndParsePropertyData(`country_${context.chunkData.countryId}`);
+    const [, x, z] = chunkId.split("_");
+    const plot = context.chunkData.plot;
+    const result = applyConsumptionTax(player, "plot", plot, input, plotTaxText(player, "plot.tax.where.chunk", [x, z]), country);
+    if (result.ok) {
+        context.chunkData.plot = plot;
+        StringifyAndSavePropertyData(chunkId, context.chunkData);
+    }
+    return result;
+}
+
+/** /plotgroup tax <名前> <0〜100|reset>。自国のグループの消費税。taxAdmin だけ */
+export function groupSetConsumptionTax(player: Player, nameOrId: string, input: unknown): Result {
+    const context = groupContext(player);
+    if (isGroupResult(context)) return context;
+    const group = findGroup(context, nameOrId);
+    if ("ok" in group) return group;
+    if (!HasPermission(player, "taxAdmin")) return taxResult(player, "group", false, "plot.tax.denied", []);
+    const result = applyConsumptionTax(player, "group", group, input, plotTaxText(player, "plot.tax.where.group", [plain(group.name)]), context.country);
+    if (result.ok) context.manager.set(group.id, group);
+    return result;
 }

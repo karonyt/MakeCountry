@@ -40,7 +40,7 @@ const EFFECT_NAMES: Readonly<Record<string, string>> = {
 
 // Quality descriptions are written on ordinary crafted ingredients. Accept only
 // this stock schema; custom names, foreign lore and properties stay protected.
-const STOCK_QUALITY_KEYS = new Set(['cooking.lore.quality', 'mixer.lore.quality', 'chemistry.lore.purity']);
+const STOCK_QUALITY_KEYS = new Set(['cooking.lore.quality', 'mixer.lore.quality', 'chemistry.lore.purity', 'crop.lore.quality']);
 const STOCK_RANKS = new Set([...Object.keys(ARTISAN_RANK_QUALITY), 'IMPOSSIBLE', 'EXTRA', 'LEGEND']);
 const stripFormatting = (value: string) => value.replace(/§[0-9a-fk-or]/gi, '');
 function stockLoreParts(value: unknown, depth = 0): RawMessage[] | undefined {

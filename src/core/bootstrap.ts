@@ -1,6 +1,7 @@
 import "@/app/startup-message.js";
 import "@/domain/chat/chat-router.js";
 import "@/app/world-events.js";
+import "@/domain/protection/shelf-guard.js";
 import "@/app/intervals.js";
 import "@/app/script-event-commands.js";
 import "@/features/combat/combat-tag.js";
@@ -13,6 +14,7 @@ import "@/maintenance/data-migration.js";
 import "@/maintenance/ops-chest-owner.js";
 import "@/maintenance/ops-country-owner.js";
 import "@/maintenance/ops-assign-chunk.js";
+import "@/maintenance/ops-id-counter.js";
 import "@/features/commands/register.js";
 import "@/features/smartphone/smartphone.js";
 import "@/domain/player/playtime.js";

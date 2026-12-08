@@ -12,8 +12,9 @@ const COOKING_STATIONS = /^(?:(?:red|blue|green|white)_)?(?:cutting_board|deep_s
 const ITEM_FOLDERS = {
   alcohol: 'cooking', drink: 'cooking', food: 'cooking', ice: 'cooking', materials: 'cooking',
   karaage: 'cooking', osechi: 'cooking', cooked_rice_vinegared: 'cooking', dirty_plate: 'cooking', plate: 'cooking',
+  catalog: 'cooking', tea: 'cooking',
   rice: 'cooking', rice_bin: 'cooking', rice_plant: 'cooking', rice_seed: 'cooking', sunny_side_up_eggs: 'cooking', xmas_chicken: 'cooking',
-  chemical: 'industry', metal: 'industry', minerals: 'industry', packaging: 'industry', tool: 'industry',
+  chemical: 'industry', industrial: 'industry', metal: 'industry', minerals: 'industry', packaging: 'industry', tool: 'industry',
   fish: 'fishing',
   armor: 'deco',
   backpack: 'life', penname_before: 'life', penname_after: 'life',
@@ -22,8 +23,8 @@ const ITEM_FOLDERS = {
 
 /** ブロックのフォルダ・ファイル名 (blocks/ 直下の名前) → パック */
 function blockFolderPack(name) {
-  if (COOKING_STATIONS.test(name) || name === 'crop' || name === 'crop_blocks' || name.endsWith('_crop')) return 'cooking';
-  if (['blacksmith', 'chemical_lab', 'minerals', 'ore', 'compressed', 'packaging'].includes(name)) return 'industry';
+  if (COOKING_STATIONS.test(name) || name === 'placed_food' || name === 'crop' || name === 'crop_blocks' || name.endsWith('_crop')) return 'cooking';
+  if (['blacksmith', 'chemical_lab', 'minerals', 'ore', 'compressed', 'packaging'].includes(name) || name.startsWith('industrial_')) return 'industry';
   if (name === 'furniture' || name === 'furniture_crafting_table' || name.startsWith('neon_light_')) return 'deco';
   if (name === 'shop_block') return 'lite';
   return undefined;
@@ -31,7 +32,7 @@ function blockFolderPack(name) {
 
 /** 地形生成 (features / feature_rules) の名前 → パック */
 function featurePack(name) {
-  if (/_plant_feature(?:_rule)?$/.test(name)) return 'cooking';
+  if (/(?:_plant_feature|^tea_bush_feature)(?:_rule)?$/.test(name)) return 'cooking';
   if (/(?:_ore_(?:regional_)?feature(?:_rule)?|_landmark|moor_crystal_feature(?:_rule)?|^oil_feature(?:_rule)?|^lime_stone_feature(?:_rule)?)$/.test(name)) return 'industry';
   return undefined;
 }

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mc:calcined_flint",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "calcined_flint",
+      "minecraft:display_name": {
+        "value": "item.mc:calcined_flint"
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
-import { extraOres, extraMaterials, extraTerrain, extraBiomes, extraTools, extraForge, extraChemistry, cookware } from './mineral-wave2.mjs';
-export { cookware };
+import { extraOres, extraMaterials, extraTerrain, extraBiomes, extraTools, extraForge, extraChemistry, cookware, preciousSinkRecipeIds, utilityItems } from './mineral-wave2.mjs';
+export { cookware, utilityItems };
 // Gameplay values are intentionally simplified; these are game recipes, not
 // real chemical procedures. Keep raw materials, recipes and worldgen together.
 export const ores = [
@@ -109,6 +109,11 @@ chemical.silver_ammonia.optimalTemperature = [400, 500];
 chemistry('platinum_polymer', 'polyethylene_pellet', 26, [['ethylene', 4], ['platinum_catalyst', 1]], 12, 'polymerization');
 chemical.platinum_polymer.optimalTemperature = [80, 120];
 for (const recipe of extraChemistry) chemistry(...recipe);
+for (const id of preciousSinkRecipeIds) {
+  const recipe = smelting[id] ?? chemical[id];
+  recipe.baseXp = recipe.requiredLevel * 6;
+  recipe.baseMoney = recipe.requiredLevel * 2;
+}
 export const cooking = {
   canned_fish: { name: 'mc:canned_fish', result: { id: 'mc:canned_fish', count: 2 }, requiredLevel: 6, baseActions: 18, ingredients: { 'minecraft:cod': 2, 'mc:tin_can': 2, 'mc:salt': 1 }, seasonings: {}, maxSeasonings: 0, needHeat: [90, 120], baseMoney: 30, baseXp: 18 },
 };

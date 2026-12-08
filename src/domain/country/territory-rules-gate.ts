@@ -17,8 +17,10 @@ const ISLAND_RULES_AT: number | null = Date.parse("2026-10-06T00:00:00+09:00");
  * 建国・チャンク購入の前に呼ぶ。止めたときはプレイヤーに理由を伝えて true を返す。
  * Earth の overworld 以外では何もしない (資源鯖には第3条を適用しない)。
  * @param countryData 建国のときは undefined
+ * @param consentingCountryId 土地の譲渡で、土地を渡す側の国。同意しているので、その国の領土は「近すぎる」「建国直後の保護」で数えない
+ *   (譲渡する土地そのものや、渡す国に残る土地との距離で止めない。ほかの国との距離はこれまでどおり見る)
  */
-export function deniesNewTerritory(player: { sendMessage(message: string): void }, targets: Cell[], dimensionId: string, countryData?: { id?: number; territories?: unknown; peace?: unknown }): boolean {
+export function deniesNewTerritory(player: { sendMessage(message: string): void }, targets: Cell[], dimensionId: string, countryData?: { id?: number; territories?: unknown; peace?: unknown }, consentingCountryId?: number): boolean {
     if (deniesLoadedGateTerritory(player, targets, dimensionId)) return true;
     if (config.world !== "karoearth") return false;
     if (Date.now() < EFFECTIVE_AT) return false;
@@ -29,6 +31,7 @@ export function deniesNewTerritory(player: { sendMessage(message: string): void 
             const raw = chunks.get(`chunk_${x}_${z}_overworld`);
             if (typeof raw !== "string") return undefined;
             const id = JSON.parse(raw)?.countryId;
+            if (consentingCountryId !== undefined && id === consentingCountryId) return undefined;
             return Number.isSafeInteger(id) && id > 0 ? id : undefined;
         } catch {
             return undefined;

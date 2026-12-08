@@ -1,0 +1,58 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mc:placed_w3_sabamiso_can",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": true
+      }
+    },
+    "components": {
+      "minecraft:block_entity": {
+        "dynamic_properties": true
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.1
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:flammable": false,
+      "minecraft:loot": "loot_tables/blocks/placed_food_empty.json",
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          5,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          5,
+          16
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:geometry": "geometry.food3d_w3_sabamiso_can",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "placed_food_w3_sabamiso_can",
+          "render_method": "alpha_test"
+        }
+      }
+    }
+  }
+}

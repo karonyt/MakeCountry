@@ -1017,7 +1017,7 @@ function finishCooking(player: Player, config: SimpleStationFormConfig, session:
             const quantity = session.quantity;
             const money = Math.floor(getRandomInteger(jobs_config.chefReward.min, jobs_config.chefReward.max)
                 * job.getReward(level) * new RewardBuff().getMultiplier("chef") * quantity * mul * 100) / 100;
-            const xp = jobs_config.chefReward.xp * Math.min(quantity, 25) * mul;
+            const xp = jobs_config.chefReward.xp * Math.min(quantity, 25) * mul * new RewardBuff().getMultiplier("chef"); // 職業ブーストを経験値にも (2026-11-21)
             return { job: "chef", money, xp, rank, display: "cooking" };
         }, produce)) return;
     } else {
