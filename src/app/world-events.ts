@@ -111,16 +111,7 @@ world.beforeEvents.itemUse.subscribe((ev) => {
     };
 });
 
-// Cancel the attack before Fire Aspect, knockback and other hit effects occur.
-world.beforeEvents.playerItemAttackEntity.subscribe((ev) => {
-    try {
-        if (isEntityAttackDenied(ev.player, ev.target)) ev.cancel = true;
-    } catch {
-        ev.cancel = true;
-    }
-});
-
-// Keep the damage guard for projectiles and scripted damage as well.
+// Melee, projectiles and scripted damage are all guarded here.
 world.beforeEvents.entityHurt.subscribe((ev) => {
     const { hurtEntity, damageSource } = ev;
     if (!(damageSource.damagingEntity instanceof Player)) return;
