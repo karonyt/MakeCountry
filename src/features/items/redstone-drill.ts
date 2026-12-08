@@ -1,9 +1,6 @@
 import { EntityComponentTypes, ItemComponentTypes, Player, system, world, type Container, type ItemStack, type RawMessage, type Vector3 } from "@minecraft/server";
 import { getArtisanQuality } from "@/domain/professions/artisan-quality.js";
 import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
-import { addLog } from "@/plugins/karoearth/server-net.js";
-import config from "@/config/server.js";
-import { isGateBlockProtected } from "../../../../karoearth/src/solo-leveling/gates/gate-block-protection-query.js";
 
 // Redstone drill (2026-11-18 要望「整地が楽になる採掘アイテムをコスト激重で」).
 // - Mines 3x3 facing the player; sneaking mines only the targeted block.
@@ -76,20 +73,6 @@ function heldDrill(player: Player): { container: Container; slot: number; item: 
     return container && item?.typeId === DRILL_ID ? { container, slot, item } : undefined;
 }
 
-function logBreak(player: Player, typeId: string, location: Vector3): void {
-    if (config.world == "dev") return;
-    const date = new Date();
-    date.setTime(date.getTime() - date.getTimezoneOffset() * 60 * 1000);
-    void addLog({
-        server: config.world,
-        table: "break_logs",
-        data: {
-            player_name: `${player.name}`, block: typeId, x: location.x, y: location.y, z: location.z,
-            dimension: `${player.dimension.id}`, timestamp: date.toISOString(),
-        },
-    });
-}
-
 function mineWithDrill(player: Player, center: Vector3): void {
     const held = heldDrill(player);
     if (!held) return;
@@ -107,14 +90,12 @@ function mineWithDrill(player: Player, center: Vector3): void {
             try { block = dimension.getBlock(location); } catch { continue; }
             if (!block || !NATURAL_BLOCKS.has(block.typeId)) continue;
             if (CheckPermissionFromLocation(player, location.x, location.z, dimension.id, "break")) continue;
-            if (isGateBlockProtected(dimension, location)) continue;
             const typeId = block.typeId;
             try {
                 // Drops as if mined with a plain netherite pickaxe (no Fortune/Silk Touch copies).
                 dimension.runCommand(`loot spawn ${location.x} ${location.y} ${location.z} mine ${location.x} ${location.y} ${location.z} netherite_pickaxe`);
                 block.setType("minecraft:air");
             } catch { continue; }
-            logBreak(player, typeId, location);
             mined++;
         }
     }

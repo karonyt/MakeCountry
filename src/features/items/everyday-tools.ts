@@ -1,6 +1,5 @@
 import { EntityComponentTypes, EquipmentSlot, ItemComponentTypes, Player, system, world, type Container, type ItemStack } from "@minecraft/server";
 import { getArtisanQuality } from "@/domain/professions/artisan-quality.js";
-import { captureHunterCombatLock } from "@/plugins/karoearth/transfer-hunter-combat.js";
 import { CheckPermissionFromLocation } from "@/shared/utils/minecraft.js";
 
 // Everyday consumables made from surplus gold, copper, redstone, diamond,
@@ -112,7 +111,7 @@ export function useEverydayTool(player: Player, typeId: string): void {
     if (player.hasTag("status:loading") || player.hasTag("status:transferring")) return;
     if (lastUse.get(player.id) === system.currentTick) return;
     lastUse.set(player.id, system.currentTick);
-    if (captureHunterCombatLock(player) !== undefined) { player.sendMessage("§7通常PvP中・終了後30秒間は使用できません。"); return; }
+    if (player.hasTag("mc_combat")) { player.sendMessage("§7戦闘中は使用できません。"); return; }
     const container = player.getComponent(EntityComponentTypes.Inventory)?.container;
     const slot = player.selectedSlotIndex, held = container?.getItem(slot);
     if (!container || held?.typeId !== typeId) return;
