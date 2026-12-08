@@ -8,7 +8,8 @@ const coloredCookingToolIds = [
 import { MINERAL_TEXTURES } from '@/content/minerals/texture-data.js';
 import { WAFUKU_ITEM_IDS } from '@/content/wafuku/data.js';
 
-export const customItemIds = [  ...Object.keys(MINERAL_TEXTURES),
+export const customItemIds = [
+  ...Object.keys(MINERAL_TEXTURES),
   ...coloredCookingToolIds,
   ...WAFUKU_ITEM_IDS,
   "mc:abalone",

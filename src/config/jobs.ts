@@ -24,7 +24,8 @@ export default {
         'builder': 50000,
         'gardener': 50000,
         'chef': 50000,
-        'blacksmith': 50000,        'chemist': 50000,
+        'blacksmith': 50000,
+        'chemist': 50000,
         'crafter': 50000,
         'tamer': 50000,
     },
@@ -102,7 +103,8 @@ export default {
             id: 'blacksmith',
             name: 'blacksmith',
             lv: 0,
-        },        //化学者
+        },
+        //化学者
         {
             id: 'chemist',
             name: 'chemist',

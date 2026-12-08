@@ -1,6 +1,7 @@
 import { MineralCookingRecipes } from './mineral-recipes.js';
 
-export const StewRecipes = {    ...MineralCookingRecipes,
+export const StewRecipes = {
+    ...MineralCookingRecipes,
     "boiled_egg": {
         name: "mc:boiled_egg",
         result: "mc:boiled_egg",

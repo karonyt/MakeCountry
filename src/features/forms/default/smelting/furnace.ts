@@ -1519,7 +1519,8 @@ function finish(player: any) {
                 lore.push({ rawtext: [{ text: '§r§6✦ ' }, { translate: traitKey }] });
             }
             lore.push({ rawtext: [{ text: '§r§a==============' }] });
-            item.setLore(lore);
+            item.setLore(lore);
+
             const leftover = inv.addItem(item);
             if (leftover) {
                 player.dimension.spawnItem(leftover, player.location);

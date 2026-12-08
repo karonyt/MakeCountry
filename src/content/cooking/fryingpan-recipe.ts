@@ -1,4 +1,5 @@
-export const FryingPanRecipes = {    steak: {
+export const FryingPanRecipes = {
+    steak: {
         name: "minecraft:cooked_beef",
         ingredients: {
             "mc:beef_loin": 1,

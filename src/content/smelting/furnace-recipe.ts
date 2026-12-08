@@ -1,6 +1,7 @@
 import { MineralSmeltingRecipes } from './mineral-recipes.js';
 
-export const FurnaceRecipes = {    ...MineralSmeltingRecipes,
+export const FurnaceRecipes = {
+    ...MineralSmeltingRecipes,
     "glass": {
         name: "minecraft:glass",
         result: "minecraft:glass",

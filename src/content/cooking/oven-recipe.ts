@@ -1,4 +1,5 @@
-export const OvenRecipes = {    "dissolved_sugar": {
+export const OvenRecipes = {
+    "dissolved_sugar": {
         name: "mc:dissolved_sugar",
         result: "mc:dissolved_sugar",
         requiredLevel: 1,

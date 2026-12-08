@@ -35,7 +35,8 @@ const NeonLightRecipes = Object.fromEntries([
 ]));
 
 export const ChemistryRecipes = {
-    ...PackagingChemistryRecipes,    ...MineralChemistryRecipes,
+    ...PackagingChemistryRecipes,
+    ...MineralChemistryRecipes,
     ...NeonLightRecipes,
 
     /* ===============================
