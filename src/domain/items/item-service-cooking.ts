@@ -24,6 +24,7 @@ const MATURE_CROP_DROPS: Record<string, string> = {
     'minecraft:carrots': 'minecraft:carrot',
     'minecraft:potatoes': 'minecraft:potato',
     'minecraft:beetroot': 'minecraft:beetroot',
+    'mc:adzuki_beans_crop': 'mc:adzuki_beans',
     'mc:asparagus_crop': 'mc:asparagus',
     'mc:basil_crop': 'mc:basil',
     'mc:bell_pepper_crop': 'mc:bell_pepper',
@@ -88,7 +89,7 @@ world.afterEvents.playerBreakBlock.subscribe((ev) => {
     }
 });
 
-registerContainerUse(['mc:cup']);
+registerContainerUse(['mc:cup', 'mc:can']);
 
 function getWeight(min: any, max: any) {
     if (!Number.isInteger(min) || !Number.isInteger(max)) {

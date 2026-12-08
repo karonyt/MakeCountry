@@ -1,4 +1,4 @@
-// 容器 (コップ・ビーカー・フラスコ) を使ったときの処理。
+// 容器 (コップ・缶・ビーカー・フラスコ) を使ったときの処理。
 // 元は 1 つの switch で、ケースの終わりで次のケースへ流れる書き方になっている。
 // 動きを変えないよう switch はそのまま共通にし、始まりのアイテムで担当のパックを分ける。
 import { BlockPermutation, ItemStack, world, type Container, type ItemUseAfterEvent, type Player } from "@minecraft/server";
@@ -41,6 +41,24 @@ function handleContainerUse(ev: ItemUseAfterEvent) {
                             container.setItem(player.selectedSlotIndex, itemStack);
                         };
                         player.dimension.spawnItem(new ItemStack('mc:water_beaker'), player.location);
+                        break;
+                    };
+                };
+            };
+            case 'mc:can': {
+                if (block) {
+                    if (block.typeId == 'minecraft:water') {
+                        if (player.isSneaking) {
+                            fillAllWater(player, container, itemStack.amount, 'mc:water_can');
+                            break;
+                        };
+                        if (itemStack.amount == 1) {
+                            container.setItem(player.selectedSlotIndex);
+                        } else {
+                            itemStack.amount--;
+                            container.setItem(player.selectedSlotIndex, itemStack);
+                        };
+                        player.dimension.spawnItem(new ItemStack('mc:water_can'), player.location);
                         break;
                     };
                 };
