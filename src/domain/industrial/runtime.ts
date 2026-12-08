@@ -78,7 +78,6 @@ import { artisanFilterLabel, filterArtisanRecipeIds, type ArtisanRecipeFilter } 
 import { resolveArtisanFilterPreference } from "@/shared/ui/artisan-filter-preferences.js";
 import { openArtisanRecipeFilter } from "@/shared/ui/artisan-recipe-filter.js";
 import { itemIdToPath } from "@/config/textures.js";
-import { finishForgedEquipmentItem } from "../../../../karoearth/src/solo-leveling/equipment/service.js";
 
 const STATE_PREFIX = "industrial:m:";
 const REGISTRY_KEY = "industrial:registry";
@@ -258,7 +257,6 @@ function createProduct(kind: IndustrialKind, id: string, amount: number, plain: 
             { rawtext: [{ text: "§r§7" }, { translate: "industrial.lore.automated" }] },
             { rawtext: [{ text: SEPARATOR }] },
         ]);
-        if (kind === "forge") finishForgedEquipmentItem(stack, "F");
     } catch {
         // 説明文を付けられない品はそのまま渡す（品質なし＝F 相当）。
     }
