@@ -4,7 +4,7 @@ import { applyConsumableEffects, applyCookingQualityEffects } from "@/config/con
 import { applyFoodFinishingEffects } from '@/domain/cooking/food-finishing.js';
 import { getToolQuality } from "@/domain/items/tool-quality.js";
 import { registerContainerUse } from "@/domain/items/container-use.js";
-import { applyCropQualityToDrops, cropQualityLore, rollPlayerCropQuality } from '@/domain/items/crop-quality.js';
+import { applyCropQualityToDrops, cropQualityLore, isCropQualityOff, rollPlayerCropQuality } from '@/domain/items/crop-quality.js';
 world.afterEvents.itemCompleteUse.subscribe((ev) => {
     applyConsumableEffects(ev.source, ev.itemStack.typeId);
     applyCookingQualityEffects(ev.source, ev.itemStack);
@@ -152,11 +152,12 @@ world.afterEvents.playerBreakBlock.subscribe((ev) => {
         // Harvested crops get a random quality (farmer level weighs most, hoe quality a little).
         const isRankedHoe = !!mainItem && RANKED_HOE_IDS.has(mainItem.typeId);
         const hoeQuality = isRankedHoe ? getToolQuality(mainItem) : 0;
-        const rank = rollPlayerCropQuality(player, hoeQuality);
-        applyCropQualityToDrops(player.dimension, block.location, cropDropId, rank);
+        // Players can turn grading off in menu > settings; the hoe bonus still drops.
+        const rank = isCropQualityOff(player) ? undefined : rollPlayerCropQuality(player, hoeQuality);
+        if (rank) applyCropQualityToDrops(player.dimension, block.location, cropDropId, rank);
         if (isRankedHoe && hoeQuality > 0) {
             const bonusCrop = new ItemStack(cropDropId, hoeQuality);
-            bonusCrop.setLore(cropQualityLore(rank));
+            if (rank) bonusCrop.setLore(cropQualityLore(rank));
             player.dimension.spawnItem(bonusCrop, block.location);
         }
     }
