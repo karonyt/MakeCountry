@@ -59,7 +59,6 @@ export const OvenRecipes = {
         baseMoney: 10,
         baseXp: 12
     },
-    ...HunterOvenRecipes,
     "dissolved_sugar": {
         name: "mc:dissolved_sugar",
         result: "mc:dissolved_sugar",
