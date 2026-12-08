@@ -1,6 +1,7 @@
 import "@/app/startup-message.js";
 import "@/domain/chat/chat-router.js";
 import "@/app/world-events.js";
+import "@/domain/protection/shelf-guard.js";
 import "@/app/intervals.js";
 import "@/app/script-event-commands.js";
 import "@/features/combat/combat-tag.js";
