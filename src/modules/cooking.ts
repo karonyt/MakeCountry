@@ -2,3 +2,5 @@
 import "@/domain/cooking/index.js";
 import "@/domain/cooking/crop-growth.js";
 import "@/domain/items/item-service-cooking.js";
+import "@/features/food/placed-food.js";
+import "@/features/food/wash-dishes.js";

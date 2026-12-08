@@ -3,7 +3,7 @@ import { PLACEABLE_FOOD_BLOCKS } from '@/content/food-catalog/generated.js';
 import { CheckPermissionFromLocation } from '@/shared/utils/minecraft.js';
 import { addItemsExactly } from '@/shared/minecraft/inventory-delivery.js';
 import { restorePortableItem, serializePortableItem } from '@/shared/minecraft/portable-item-codec.js';
-import { isGateBlockProtected } from '../../../../karoearth/src/solo-leveling/gates/gate-block-protection-query.js';
+import { isGateBlockProtected } from '@/shared/integration/standalone.js';
 
 /**
  * 料理を地面に置く・拾う（2026-11-24 運営の依頼）。
